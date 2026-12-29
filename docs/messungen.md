@@ -19,9 +19,18 @@ Trennschärfe über alle Schwellen (AUC): 0,922. Eins wäre fehlerfrei, 0,5 wär
 
 **Typisch deutsche Fehler**, mit der Computerstimme nachgestellt (104 Laute, zum Beispiel „sink“ statt „think“): Unter -3 lagen 58 davon.
 
+**Kurze Texte.** Je 40 richtige Aufnahmen aus dem Kurs, gezählt nach Lauten. Auffällig heißt: Das Modell hörte mindestens vier von zehn Lauten anders heraus.
+
+| Laute im Text | 2 | 3 | 4 | 5 | 6 | 7 bis 10 | 11 bis 20 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| auffällig von je 40 | 31 | 16 | 8 | 3 | 7 | je 1 | 0 oder 1 |
+
+An den Aufnahmen liegt es nicht: Zwischen zwei Sätzen derselben Stimme erkannte das Modell 183 von 200 Einzelwörtern, allein stehend 149.
+
 Folgen im Programm (`src/laute/regeln.ts`):
 
 - Die Schwelle ist -5.
+- Unter sieben Lauten gibt es kein Urteil. Dann hört man die eigene Aufnahme und das Original nacheinander und entscheidet selbst.
 - Etwa jede zweite Meldung ist falscher Alarm. Deshalb nennt das Programm nur Laute, die Deutschen bekanntermaßen schwerfallen (th, w, v, j, g am Wortende), höchstens zwei je Satz, und schreibt „Achte auf …“ statt „falsch“.
 - Wer weiterlernen will, kann das jederzeit. Ein gemeldeter Laut kommt nicht ins Fehlerheft.
 

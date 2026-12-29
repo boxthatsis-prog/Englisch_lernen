@@ -1,6 +1,6 @@
 import type { Antwort, Auftrag } from '../laute/arbeit.ts';
 import type { Lautwert } from '../laute/gop.ts';
-import { urteilen, type Ausspracheurteil } from '../laute/regeln.ts';
+import { beurteilbar, urteilen, type Ausspracheurteil } from '../laute/regeln.ts';
 import { verzeichnis } from './ton.ts';
 
 /* Verbindung zum Rechenhelfer, der die Aussprache bewertet */
@@ -43,10 +43,10 @@ export function ausspracheLaden(anteil?: (n: number) => void): Promise<void> {
   return bereit;
 }
 
-/** Null heißt: Für diesen Text gibt es keine Lautangaben, bewerten geht also nicht. */
+/** Null heißt: Der Text ist zu kurz oder hat keine Lautangaben. Dann vergleicht der Lernende selbst. */
 export async function ausspracheBewerten(ton: Float32Array, text: string, lektion: string): Promise<(Ausspracheurteil & { werte: Lautwert[] }) | null> {
   const worte = (await verzeichnis(lektion))?.laute[text];
-  if (!worte) return null;
+  if (!worte || !beurteilbar(worte)) return null;
   await ausspracheLaden();
   const laute = worte.flatMap(([, l]) => l.split(' ').filter(Boolean));
   const a = await senden({ art: 'bewerten', ton, laute });

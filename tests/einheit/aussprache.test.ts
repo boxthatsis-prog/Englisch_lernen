@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { bewerten } from '../../src/laute/gop.ts';
-import { urteilen } from '../../src/laute/regeln.ts';
+import { beurteilbar, urteilen } from '../../src/laute/regeln.ts';
 
 interface Fall { worte: [string, string][]; werte: [string, number][] }
 const probe = JSON.parse(readFileSync(new URL('./lautprobe.json', import.meta.url), 'utf8')) as { zeiten: number; breite: number; lp: number[]; richtig: Fall; falsch: Fall };
@@ -15,6 +15,10 @@ describe('Aussprachebewertung', () => {
   it('erkennt den richtigen Satz und lehnt einen anderen ab', () => {
     expect(urteilen(probe.richtig.worte, rechnen(probe.richtig))).toMatchObject({ anteil: 1, hinweise: [] });
     expect(urteilen(probe.falsch.worte, rechnen(probe.falsch)).anteil).toBeLessThan(0.7);
+  });
+  it('urteilt nicht über einzelne kurze Wörter', () => {
+    expect(beurteilbar([['door', 'D AO']])).toBe(false);
+    expect(beurteilbar(probe.richtig.worte)).toBe(true);
   });
   it('meldet das deutsche „s“ statt „th“ mit einem Hinweis', () => {
     const u = urteilen([['think', 'TH IH NG K']], [{ soll: 'TH', gehoert: 'S', wert: -9 }, { soll: 'IH', gehoert: 'IH', wert: 5 }, { soll: 'NG', gehoert: 'NG', wert: 5 }, { soll: 'K', gehoert: 'K', wert: 5 }]);

@@ -55,7 +55,21 @@ const steht = (text, ms) => bis(`Text „${text}“`, () => drin((t) => document
 const gehe = (weg) => drin((w) => { location.hash = `#/${w}`; return true; }, weg);
 const gut = (bedingung, was) => { if (!bedingung) throw new Error(was); console.log(`In Ordnung: ${was}`); };
 
+/** Dunkelster Wert in der Statusleiste, 0 bis 255. Auf hellem Grund müssen Uhr und Akku dunkel sein. */
+const dunkelstes = () => drin(async (b64) => {
+  const b = await createImageBitmap(new Blob([Uint8Array.from(atob(b64), (c) => c.charCodeAt(0))]));
+  const f = new OffscreenCanvas(b.width, 100).getContext('2d');
+  f.drawImage(b, 0, 0);
+  const d = f.getImageData(0, 0, b.width, 100).data;
+  let m = 255;
+  for (let i = 0; i < d.length; i += 4) m = Math.min(m, Math.max(d[i], d[i + 1], d[i + 2]));
+  return m;
+}, execFileSync('adb', ['exec-out', 'screencap', '-p'], { maxBuffer: 50e6 }).toString('base64'));
+
 await steht('Los geht’s');
+const seit = Date.now();
+await bis('Uhr und Akku sind lesbar', async () => (await dunkelstes()) < 160, 90_000);
+gut(true, `Uhr und Akku sind lesbar (nach ${Math.round((Date.now() - seit) / 1000)} s, beim ersten Start richtet der Emulator seine Leiste noch ein)`);
 bild('1-start');
 await klick('Los geht’s');
 await klick('Weiter');
@@ -77,6 +91,7 @@ await gehe('kurs');
 await steht('Ankommen');
 await warte(1000);
 bild('4-kurs');
+gut((await dunkelstes()) < 160, 'Uhr und Akku bleiben beim Blättern lesbar');
 await gehe('fortschritt');
 await warte(500);
 adb('shell', 'input', 'keyevent', '4');
@@ -139,6 +154,7 @@ const text = await bis('Startseite nach dem Neustart', () => new Promise((ok) =>
   ws2.send(JSON.stringify({ id: 1, method: 'Runtime.evaluate', params: { expression: 'document.body.innerText' } }));
 }));
 gut(text.includes('Fahrplan'), 'Der Lernstand übersteht einen Neustart');
+await warte(1000);
 bild('7-neustart');
 if (fehler.length) throw new Error(fehler.join('\n'));
 console.log('Android-App in Ordnung.');

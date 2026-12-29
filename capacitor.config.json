@@ -4,7 +4,6 @@
   "webDir": "ausgabe/web",
   "loggingBehavior": "none",
   "android": {
-    "path": "android",
-    "backgroundColor": "#0f161c"
+    "path": "android"
   }
 }

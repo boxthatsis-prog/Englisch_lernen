@@ -34,6 +34,9 @@ export interface Ausspracheurteil {
   anteil: number;
 }
 
+/** Einzelne kurze Wörter erkennt das Modell auch bei perfekter Aussprache oft nicht. Dann ist kein Urteil besser als ein falsches. */
+export const beurteilbar = (worte: [string, string][]): boolean => worte.flatMap(([, l]) => l.split(' ').filter(Boolean)).length >= 7;
+
 /** @param worte Schreibweise und Laute, wie sie zu jeder Aufnahme mitgeliefert werden: ["think", "TH IH NG K"] */
 export function urteilen(worte: [string, string][], werte: Lautwert[]): Ausspracheurteil {
   let i = 0;
