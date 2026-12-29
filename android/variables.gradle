@@ -1,7 +1,9 @@
 ext {
     minSdkVersion = 26
     compileSdkVersion = 37
-    targetSdkVersion = 37
+    // Ab 37 sperrt Android 17 das WLAN, bis der Nutzer eine eigene Erlaubnis gibt. Der Abgleich mit dem PC braucht es.
+    // https://developer.android.com/privacy-and-security/local-network-permission
+    targetSdkVersion = 36
     androidxActivityVersion = '1.13.0'
     androidxAppCompatVersion = '1.8.0'
     androidxCoordinatorLayoutVersion = '1.3.0'

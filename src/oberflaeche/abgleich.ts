@@ -53,7 +53,7 @@ export async function mitPcAbgleichen(adresse: string, code: string): Promise<{ 
   if (codeLesen(code).length !== 10) throw new Error('Der Code hat zehn Zeichen.');
   const { CapacitorHttp } = await import('@capacitor/core');
   const r = await CapacitorHttp.post({ url: `http://${host}:47110/abgleich`, headers: { 'Content-Type': 'text/plain; charset=utf-8' }, data: await verschliessen(JSON.stringify(lesen().stand), code, 'hin'), responseType: 'text', connectTimeout: 8000, readTimeout: 30_000 }).catch(() => {
-    throw new Error('Der PC ist nicht erreichbar. Sind beide Geräte im selben WLAN, und ist der Abgleich am PC noch offen? Vielleicht fragt dort auch die Firewall um Erlaubnis.');
+    throw new Error('Der PC ist nicht erreichbar. Sind beide Geräte im selben WLAN, und ist der Abgleich am PC noch offen? Vielleicht blockiert dort die Firewall. Ohne WLAN geht es mit „Automatischen Abgleich einrichten“.');
   });
   if (r.status !== 200) throw new Error(typeof r.data === 'string' && r.data ? r.data : `Der PC hat den Abgleich abgelehnt (${r.status}).`);
   const text = await aufschliessen(String(r.data), code, 'zurueck');

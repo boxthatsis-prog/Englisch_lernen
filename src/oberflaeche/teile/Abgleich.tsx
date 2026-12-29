@@ -98,7 +98,7 @@ function WolkeFormular({ fertig }: { fertig: () => void }) {
   });
   return (
     <form className="kasten" onSubmit={(e) => (e.preventDefault(), void los())}>
-      {ART === 'android' && <p>Ist der automatische Abgleich am PC schon eingerichtet? Dann brauchst du das hier nicht. Gleiche unten einmal im WLAN ab, das Handy übernimmt den Zugang.</p>}
+      {ART === 'android' && <p>Ist der automatische Abgleich am PC schon eingerichtet? Dann brauchst du das hier nicht. Gleiche unten einmal im WLAN ab, das Handy übernimmt den Zugang. Klappt das nicht, erstell hier einen zweiten Schlüssel und nimm dasselbe Passwort wie am PC.</p>}
       <ol>
         <li>Du brauchst ein <strong>privates</strong> Repo mit dem Namen „{REPO}“. <button type="button" className="link" onClick={() => oeffnen(NEUES_REPO)}>Repo bei GitHub anlegen</button></li>
         <li><button type="button" className="link" onClick={() => oeffnen(NEUER_SCHLUESSEL)}>Zugangsschlüssel bei GitHub erstellen</button>. Wähle dort „Only select repositories“ und nur dieses Repo. Unter „Permissions“ muss „Contents“ auf „Read and write“ stehen.</li>
