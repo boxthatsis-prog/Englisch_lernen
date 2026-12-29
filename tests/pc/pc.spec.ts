@@ -2,6 +2,8 @@ import { existsSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import { leererStand, standSchema, type Stand } from '../../src/kern/stand.ts';
 import { aufschliessen, verschliessen } from '../../src/kern/umschlag.ts';
+import { auspacken } from '../../src/kern/wolke.ts';
+import { TOKEN } from '../github.ts';
 import { rundeLoesen, lektion } from '../oberflaeche/hilfe.ts';
 import { anbieter, expect, gehe, test } from './hilfe.ts';
 
@@ -102,4 +104,30 @@ test('Abgleich mit dem Handy im WLAN', async ({ p: { s } }) => {
   expect(Object.keys(gemeinsam.tage)).toContain('2026-12-01');
   await expect(s.getByText('PC und Handy haben jetzt denselben Lernstand.')).toBeVisible();
   await expect(fetch('http://127.0.0.1:47110/abgleich')).rejects.toThrow();
+});
+
+test('Automatischer Abgleich über GitHub, mit Übergabe ans Handy', async ({ p: { app, s, ordner }, github: { g } }) => {
+  await gehe(s, 'einstellungen/abgleich');
+  await s.getByRole('button', { name: 'Automatischen Abgleich einrichten' }).click();
+  await s.getByLabel('Zugangsschlüssel', { exact: true }).fill(TOKEN);
+  await s.getByLabel(/Passwort für den Lernstand/).fill('nur ein Test 123');
+  await s.getByRole('button', { name: 'Einrichten', exact: true }).click();
+  await expect(s.getByText(/Zuletzt abgeglichen: \d\d:\d\d Uhr/)).toBeVisible();
+  expect(g.staende).toHaveLength(1);
+  expect(readFileSync(path.join(ordner, 'schluessel.json'), 'utf8')).not.toContain(TOKEN);
+
+  // Das Handy bekommt den Zugang beim Abgleich im WLAN mit.
+  await s.getByRole('button', { name: 'Abgleich starten' }).click();
+  const code = await s.locator('.abgleichcode dd').last().innerText();
+  const r = await fetch('http://127.0.0.1:47110/abgleich', { method: 'POST', body: await verschliessen(JSON.stringify(leererStand()), code, 'hin') });
+  expect((JSON.parse(await aufschliessen(await r.text(), code, 'zurueck')) as { wolke: object }).wolke).toEqual({ repo: 'lernende/englisch-lernstand', schluessel: TOKEN, passwort: 'nur ein Test 123' });
+  await expect(s.getByText('PC und Handy haben jetzt denselben Lernstand.')).toBeVisible();
+
+  // Beim Schließen geht der letzte Stand noch ins Repo.
+  await s.getByLabel('Name', { exact: true }).fill('Kim B.');
+  await s.getByLabel('Name', { exact: true }).blur();
+  const zu = app.waitForEvent('close');
+  await app.evaluate(({ BrowserWindow }) => BrowserWindow.getAllWindows()[0]!.close());
+  await zu;
+  expect((await auspacken(g.staende.at(-1)!, 'nur ein Test 123')).profil.name).toBe('Kim B.');
 });

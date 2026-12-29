@@ -4,6 +4,7 @@ import { createServer } from 'node:http';
 import type { AddressInfo } from 'node:net';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
+import { Github } from '../github.ts';
 
 const WURZEL = path.resolve(import.meta.dirname, '../..');
 export interface Programm {
@@ -14,9 +15,15 @@ export interface Programm {
 }
 
 /** Startet das gebaute PC-Programm mit eigenem Datenordner und nachgestelltem „claude“ und „codex“ */
-export const test = basis.extend<{ p: Programm; schalter: string[] }>({
+export const test = basis.extend<{ p: Programm; schalter: string[]; github: { g: Github; adresse: string } }>({
+  github: async ({}, use) => {
+    const g = new Github();
+    const { adresse, zu } = await g.server();
+    await use({ g, adresse });
+    zu();
+  },
   schalter: [[], { option: true }],
-  p: async ({ schalter }, use) => {
+  p: async ({ schalter, github }, use) => {
     const ordner = mkdtempSync(path.join(tmpdir(), 'englisch-test-'));
     const werkzeuge = path.join(ordner, '.local/bin');
     mkdirSync(werkzeuge, { recursive: true });
@@ -39,7 +46,7 @@ else { console.log('CODEX ' + JSON.stringify(process.argv.slice(2))); setInterva
     const app = await _electron.launch({
       // Als root (Container, CI) verweigert Chromium den Start mit Sandbox. Im ausgelieferten Programm bleibt sie an.
       args: [...(process.getuid?.() === 0 ? ['--no-sandbox'] : []), ...schalter, WURZEL],
-      env: { ...(process.env as Record<string, string>), ENGLISCH_DATEN: ordner, HOME: ordner, PATH: `${werkzeuge}${path.delimiter}${process.env.PATH}` },
+      env: { ...(process.env as Record<string, string>), ENGLISCH_DATEN: ordner, ENGLISCH_GITHUB: github.adresse, HOME: ordner, PATH: `${werkzeuge}${path.delimiter}${process.env.PATH}` },
     });
     const s = await app.firstWindow();
     s.setDefaultTimeout(15_000);

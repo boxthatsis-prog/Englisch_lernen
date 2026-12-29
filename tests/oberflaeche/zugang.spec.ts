@@ -32,6 +32,9 @@ for (const farben of ['light', 'dark'] as const)
     await s.getByRole('button', { name: /Übungen dazu/ }).click();
     await s.locator('.option').first().click({ timeout: 3000 }).catch(() => s.getByRole('button', { name: 'Weiß ich nicht' }).click());
     await pruefen('Rückmeldung');
+    await gehe(s, 'einstellungen/abgleich');
+    await s.getByRole('button', { name: 'Automatischen Abgleich einrichten' }).click();
+    await pruefen('Automatischer Abgleich');
     await gehe(s, 'lehrer/gespraech');
     await kiEinrichten(s);
     await s.getByRole('button', { name: 'Mein Tag' }).click();

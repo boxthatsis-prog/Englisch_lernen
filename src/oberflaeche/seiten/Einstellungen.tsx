@@ -1,15 +1,14 @@
-import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { useEffect, useState, type ReactNode } from 'react';
 import type { SpracheStand, Vorlesestimme } from '../../bruecke.ts';
-import { leererStand, zusammenfuehren, type Stand } from '../../kern/stand.ts';
 import { anbieterInfo, kostenSchaetzen } from '../../ki/anbieter.ts';
-import { dateiSichern, einspielen, ersetzen, mitPcAbgleichen, standLesen } from '../abgleich.ts';
-import { ART, bei, IPHONE, oeffnen, pc } from '../geraet.ts';
+import { ART, oeffnen, pc } from '../geraet.ts';
 import { sagen } from '../ton.ts';
-import { einstellen, fehlerMelden, kiEinstellen, lesen, melden, standAendern, useEinst, useStand, versuchen } from '../zustand.ts';
+import { einstellen, fehlerMelden, kiEinstellen, melden, standAendern, useEinst, useStand, versuchen } from '../zustand.ts';
+import { Abgleichwege, LernstandLoeschen } from '../teile/Abgleich.tsx';
 import { AnbieterFelder } from '../teile/KiTor.tsx';
 import { ModellFelder } from '../teile/ModellWahl.tsx';
 import { StimmeLaden } from '../teile/StimmeLaden.tsx';
-import { Fenster, gehe, Knopf, Kopf } from '../teile/teile.tsx';
+import { gehe, Knopf, Kopf } from '../teile/teile.tsx';
 
 const TEILE = [['lernen', 'Lernen'], ['ki', 'KI'], ['stimme', 'Stimme und Ton'], ['abgleich', 'Abgleich und Sicherung'], ['aussehen', 'Aussehen'], ['ueber', 'Über die App']] as const;
 export function EinstellungenSeite({ abschnitt }: { abschnitt: string }) {
@@ -103,98 +102,7 @@ function Stimme() {
   );
 }
 
-function AbgleichTeil() {
-  const [datei, setDatei] = useState<Stand | null>(null);
-  const [alles, setAlles] = useState(false);
-  const wahl = useRef<HTMLInputElement>(null);
-  return (
-    <Teil id="abgleich" titel="Abgleich und Sicherung">
-      <p>PC und Handy haben je einen eigenen Lernstand. Beim Abgleich zählt beides zusammen, nichts geht verloren.</p>
-      {pc ? <PcAbgleich /> : ART === 'android' ? <HandyAbgleich /> : <p className="klein">{IPHONE ? 'Safari' : 'Ein Browser'} darf den PC im WLAN nicht direkt ansprechen. Nimm dafür die Sicherungsdatei: hier sichern, am anderen Gerät einspielen, dort wieder sichern und hier einspielen.</p>}
-      <h3>Sicherungsdatei</h3>
-      <div className="reihe">
-        <Knopf onClick={() => void versuchen(dateiSichern)}>Lernstand sichern</Knopf>
-        <Knopf onClick={() => wahl.current?.click()}>Sicherung einspielen</Knopf>
-        <input ref={wahl} type="file" accept=".json,application/json" hidden onChange={(e) => { const f = e.target.files?.[0]; e.target.value = ''; if (f) void versuchen(async () => setDatei(standLesen(await f.text()))); }} />
-      </div>
-      <p className="klein">Schlüssel und Einstellungen gehören nicht zur Sicherung.</p>
-      {pc && <PcSicherungen beiWahl={setDatei} />}
-      <Knopf art="text" onClick={() => setAlles(true)}>Lernstand auf diesem Gerät löschen</Knopf>
-      {datei && <Einspielen s={datei} zu={() => setDatei(null)} />}
-      {alles && (
-        <Fenster titel="Wirklich von vorn anfangen?" zu={() => setAlles(false)}>
-          <p>Alle Wörter, Ergebnisse, Fehler und Texte auf diesem Gerät werden gelöscht. Sichere den Lernstand vorher, wenn du ihn noch brauchst.</p>
-          <div className="reihe"><Knopf art="haupt" onClick={() => void versuchen(dateiSichern)}>Erst sichern</Knopf><Knopf art="gefahr" onClick={() => (ersetzen(leererStand()), setAlles(false), gehe('heute'))}>Endgültig löschen</Knopf></div>
-        </Fenster>
-      )}
-    </Teil>
-  );
-}
-function Einspielen({ s, zu }: { s: Stand; zu: () => void }) {
-  const zahl = (x: Stand) => `${Object.values(x.karten).filter((k) => k.mal > 0).length} geübte Wörter, ${Object.keys(x.schritte).filter((k) => k.endsWith('/test')).length} Tests, ${Object.keys(x.tage).length} Tage`;
-  const jetzt = lesen().stand;
-  return (
-    <Fenster titel="Sicherung einspielen" zu={zu}>
-      <p>In der Datei: {zahl(s)}.</p><p>Auf diesem Gerät: {zahl(jetzt)}.</p><p>Zusammen wären es: {zahl(zusammenfuehren(jetzt, s))}.</p>
-      <div className="reihe"><Knopf art="haupt" onClick={() => (einspielen(s), melden('gut', 'Beide Lernstände sind zusammengeführt.'), zu())}>Zusammenführen</Knopf><Knopf onClick={() => (ersetzen(s), melden('gut', 'Der Lernstand aus der Datei gilt jetzt.'), zu())}>Nur die Datei behalten</Knopf></div>
-    </Fenster>
-  );
-}
-function PcAbgleich() {
-  const [da, setDa] = useState<{ adressen: string[]; code: string } | null>(null);
-  useEffect(() => bei('abgleich', (d) => {
-    if (d.stand) {
-      einspielen(standLesen(d.stand));
-      melden('gut', 'PC und Handy haben jetzt denselben Lernstand.');
-    } else melden('hinweis', 'Der Abgleich ist beendet.');
-    setDa(null);
-    if (d.stand) void pc!.abgleichBeenden();
-  }), []);
-  useEffect(() => () => void pc!.abgleichBeenden(), []);
-  if (!da) return <><h3>Mit dem Android-Handy</h3><p className="klein">Beide Geräte müssen im selben WLAN sein. Der Lernstand geht verschlüsselt direkt vom Handy zum PC und zurück.</p><Knopf art="haupt" onClick={() => void versuchen(async () => setDa(await pc!.abgleichStarten(JSON.stringify(lesen().stand))))}>Abgleich starten</Knopf></>;
-  return (
-    <div className="kasten abgleichcode">
-      <p>Öffne am Handy „Mehr“, „PC und Handy abgleichen“ und tippe das ein:</p>
-      <dl><div><dt>Adresse</dt><dd>{da.adressen.length ? da.adressen.join(' oder ') : 'Kein WLAN gefunden'}</dd></div><div><dt>Code</dt><dd>{da.code}</dd></div></dl>
-      <p className="klein" role="status">Offen für fünf Minuten. Fragt die Firewall, erlaube den Zugriff in privaten Netzwerken.</p>
-      <Knopf onClick={() => (void pc!.abgleichBeenden(), setDa(null))}>Abbrechen</Knopf>
-    </div>
-  );
-}
-function HandyAbgleich() {
-  const [adresse, setAdresse] = useState(localStorage.getItem('pc-adresse') ?? '');
-  const [code, setCode] = useState('');
-  const [laeuft, setLaeuft] = useState(false);
-  const los = () => versuchen(async () => {
-    setLaeuft(true);
-    try {
-      await mitPcAbgleichen(adresse, code);
-      localStorage.setItem('pc-adresse', adresse);
-      setCode('');
-      melden('gut', 'PC und Handy haben jetzt denselben Lernstand.');
-    } finally {
-      setLaeuft(false);
-    }
-  });
-  return (
-    <form onSubmit={(e) => (e.preventDefault(), void los())}>
-      <h3>Mit dem PC</h3>
-      <p className="klein">Öffne am PC „Einstellungen“, „Abgleich starten“. Dort stehen Adresse und Code. Beide Geräte müssen im selben WLAN sein.</p>
-      <div className="zweispaltig"><label className="feld"><span>Adresse</span><input value={adresse} inputMode="decimal" placeholder="192.168.178.20" onChange={(e) => setAdresse(e.target.value)} /></label><label className="feld"><span>Code</span><input value={code} autoCapitalize="characters" autoComplete="off" placeholder="ABCDE-12345" onChange={(e) => setCode(e.target.value)} /></label></div>
-      <Knopf art="haupt" type="submit" disabled={laeuft || !adresse || !code}>{laeuft ? 'Gleicht ab …' : 'Abgleichen'}</Knopf>
-    </form>
-  );
-}
-function PcSicherungen({ beiWahl }: { beiWahl: (s: Stand) => void }) {
-  const [l, setL] = useState<Awaited<ReturnType<NonNullable<typeof pc>['sicherungen']>>>([]);
-  useEffect(() => void pc!.sicherungen().then(setL, fehlerMelden), []);
-  return (
-    <details><summary>Automatische Sicherungen ({l.length})</summary>
-      <p className="klein">Das Programm legt jeden Lerntag eine Sicherung in „Dokumente“ ab und behält die letzten 21. <button type="button" className="link" onClick={() => void versuchen(() => pc!.sicherungenZeigen())}>Ordner öffnen</button></p>
-      <ul className="gemerkt">{l.map((x) => <li key={x.name}><span>{new Date(x.zeit).toLocaleString('de-DE')}</span><Knopf art="text" onClick={() => void versuchen(async () => beiWahl(standLesen(await pc!.sicherungLesen(x.name))))}>Einspielen</Knopf></li>)}</ul>
-    </details>
-  );
-}
+const AbgleichTeil = () => <Teil id="abgleich" titel="Abgleich und Sicherung"><Abgleichwege /><LernstandLoeschen /></Teil>;
 
 function Aussehen() {
   const { aussehen } = useEinst();

@@ -21,7 +21,8 @@ export class Abgleich {
   private server: Server | null = null;
   private uhr: ReturnType<typeof setTimeout> | undefined;
 
-  constructor(private readonly fertig: (stand: string | null) => void) {}
+  /** `mitgeben`: was das Handy außer dem Stand bekommt, nämlich den Zugang zum automatischen Abgleich */
+  constructor(private readonly fertig: (stand: string | null) => void, private readonly mitgeben: () => Promise<object> = async () => ({})) {}
 
   async starten(roh: string, port = PORT): Promise<{ adressen: string[]; code: string; port: number }> {
     this.beenden();
@@ -46,7 +47,7 @@ export class Abgleich {
         const g = standSchema.safeParse(JSON.parse(klar));
         if (!g.success) return void r.writeHead(400, kopf).end('Dieser Lernstand passt nicht zu dieser Fassung des Programms. Bitte beide Geräte aktualisieren.');
         eigener = zusammenfuehren(eigener, g.data as Stand);
-        const antwort = await verschliessen(JSON.stringify(eigener), code, 'zurueck');
+        const antwort = await verschliessen(JSON.stringify({ ...eigener, ...(await this.mitgeben()) }), code, 'zurueck');
         // Erst wenn die Antwort draußen ist: Danach schließt die Oberfläche den Empfänger und trennt alle Verbindungen.
         r.once('close', () => this.fertig(JSON.stringify(eigener)));
         r.writeHead(200, kopf).end(antwort);

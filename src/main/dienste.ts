@@ -4,6 +4,8 @@ import type { PcAufrufe, PcEreignisse } from '../bruecke.ts';
 import { anbieterInfo } from '../ki/anbieter.ts';
 import { modelle, senden } from '../ki/index.ts';
 import type { AnbieterId, Zugang } from '../ki/typen.ts';
+import { standSchema, type Stand } from '../kern/stand.ts';
+import { repoFinden, wolkeAbgleichen, zugangSchema, type WolkeZugang } from '../kern/wolke.ts';
 import { Abgleich } from './abgleich.ts';
 import { ChatgptAbo } from './chatgpt-abo.ts';
 import { Tresor } from './geheim.ts';
@@ -13,7 +15,7 @@ import { codexModelle, ptyLaden, Terminals, terminalStand } from './terminal.ts'
 
 export type Dienste = { [K in keyof PcAufrufe]: (...a: Parameters<PcAufrufe[K]>) => ReturnType<PcAufrufe[K]> | Promise<ReturnType<PcAufrufe[K]>> };
 
-export function diensteEinrichten(fenster: () => BrowserWindow | null, laufzeit: string): { dienste: Dienste; schliessen: () => Promise<void> | null } {
+export function diensteEinrichten(fenster: () => BrowserWindow | null, laufzeit: string, zumachen: () => void): { dienste: Dienste; schliessen: () => Promise<void> | null } {
   const melden = <K extends keyof PcEreignisse>(name: K, d: PcEreignisse[K]) => {
     const f = fenster();
     if (f && !f.isDestroyed()) f.webContents.send(name, d);
@@ -33,7 +35,18 @@ export function diensteEinrichten(fenster: () => BrowserWindow | null, laufzeit:
       melden('terminalEnde', { sitzung, code });
     },
   );
-  const abgleich = new Abgleich((stand) => melden('abgleich', { stand }));
+  const wolke = async (): Promise<WolkeZugang | null> => {
+    const roh = await tresor.holen('wolke');
+    return roh ? zugangSchema.parse(JSON.parse(roh)) : null;
+  };
+  // Nur für Tests aus dem Quellcode: ein nachgestelltes GitHub auf diesem Rechner
+  const github = app.isPackaged ? undefined : process.env.ENGLISCH_GITHUB;
+  const holen = (a: string, o?: RequestInit) => fetch(a, o);
+  const standAus = (roh: string) => standSchema.parse(JSON.parse(roh)) as Stand;
+  const abgleich = new Abgleich((stand) => melden('abgleich', { stand }), async () => {
+    const z = await wolke().catch(() => null);
+    return z ? { wolke: z } : {};
+  });
   const laufend = new Map<string, AbortController>();
 
   /** Eigene Adressen gelten nur dort, wo der Anbieter eine verlangt. Sonst ginge ein Schlüssel an eine fremde Adresse. */
@@ -97,6 +110,20 @@ export function diensteEinrichten(fenster: () => BrowserWindow | null, laufzeit:
     sicherungenZeigen: async () => void (await shell.openPath(sicherungen.ordner)),
     abgleichStarten: (stand) => abgleich.starten(stand),
     abgleichBeenden: () => abgleich.beenden(),
+    wolkeStand: async () => ({ repo: (await tresor.vorhanden()).has('wolke') ? ((await wolke())?.repo ?? null) : null }),
+    wolkeEinrichten: async (repo, schluessel, passwort, stand) => {
+      const g = zugangSchema.safeParse({ repo: await repoFinden(repo, schluessel, holen, github), schluessel, passwort });
+      if (!g.success) throw new Error('Der Name des Repos passt nicht. Er sieht so aus: konto/name.');
+      const neu = await wolkeAbgleichen(standAus(stand), g.data, holen, github);
+      await tresor.setzen('wolke', JSON.stringify(g.data));
+      return { repo: g.data.repo, stand: JSON.stringify(neu) };
+    },
+    wolkeAbgleichen: async (stand) => {
+      const z = await wolke();
+      return z ? JSON.stringify(await wolkeAbgleichen(standAus(stand), z, holen, github)) : stand;
+    },
+    wolkeTrennen: () => tresor.setzen('wolke', ''),
+    schliessen: () => zumachen(),
   };
   return {
     dienste,

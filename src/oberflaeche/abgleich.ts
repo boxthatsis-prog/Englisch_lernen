@@ -47,7 +47,7 @@ export const einspielen = (s: Stand): void => standAendern((alt) => zusammenfueh
 export const ersetzen = (s: Stand): void => standErsetzen(s);
 
 /** Vom Handy zum PC: Der eigene Stand geht verschlüsselt hin, der gemeinsame kommt zurück. */
-export async function mitPcAbgleichen(adresse: string, code: string): Promise<void> {
+export async function mitPcAbgleichen(adresse: string, code: string): Promise<{ wolke?: unknown }> {
   const host = adresse.trim().replace(/^https?:\/\//, '').replace(/\/.*$/, '').replace(/:\d+$/, '');
   if (!/^\d{1,3}(\.\d{1,3}){3}$/.test(host)) throw new Error('Tippe die Adresse so ein, wie sie am PC steht, zum Beispiel 192.168.178.20.');
   if (codeLesen(code).length !== 10) throw new Error('Der Code hat zehn Zeichen.');
@@ -56,5 +56,7 @@ export async function mitPcAbgleichen(adresse: string, code: string): Promise<vo
     throw new Error('Der PC ist nicht erreichbar. Sind beide Geräte im selben WLAN, und ist der Abgleich am PC noch offen? Vielleicht fragt dort auch die Firewall um Erlaubnis.');
   });
   if (r.status !== 200) throw new Error(typeof r.data === 'string' && r.data ? r.data : `Der PC hat den Abgleich abgelehnt (${r.status}).`);
-  einspielen(standLesen(await aufschliessen(String(r.data), code, 'zurueck')));
+  const text = await aufschliessen(String(r.data), code, 'zurueck');
+  einspielen(standLesen(text));
+  return { wolke: (JSON.parse(text) as { wolke?: unknown }).wolke };
 }

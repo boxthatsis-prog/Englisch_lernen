@@ -39,11 +39,20 @@ Fertige Pakete liegen unter „Releases“, sobald eine Fassung veröffentlicht 
 - **Linux:** `.AppImage` ausführbar machen und starten.
 - **Samsung und andere Android-Handys (ab Android 8):** `.apk` öffnen und die Installation aus dieser Quelle erlauben. Bei Samsung verhindert das der [Auto Blocker](https://www.samsung.com/us/support/answer/ANS10003636/), solange er eingeschaltet ist. Er steht unter „Einstellungen“, „Sicherheit und Datenschutz“, „Auto Blocker“. Zum Installieren kurz ausschalten und danach wieder einschalten.
 
-PC und Handy gleichen den Lernstand im selben WLAN ab: „Einstellungen“, dann „Abgleich“. Alternativ über eine Sicherungsdatei.
+## PC und Handy auf demselben Stand
+
+**Automatisch über GitHub.** Der Lernstand liegt mit deinem Passwort verschlüsselt in einem eigenen privaten Repo. Beide Geräte holen und speichern ihn von selbst: beim Öffnen, beim Verlassen und beim Lernen alle fünf Minuten. Ohne Internet lernst du normal weiter. In ein öffentliches Repo schreibt die App nichts.
+
+1. Am PC: „Einstellungen“, „Abgleich und Sicherung“, „Automatischen Abgleich einrichten“. Dort stehen die Schritte mit Links zu GitHub.
+2. Am Handy: einmal im WLAN abgleichen. Dabei bekommt es den Zugang verschlüsselt mit. Beim ersten Start führt „Ich lerne schon auf einem anderen Gerät“ dorthin.
+
+Der Zugangsschlüssel gilt höchstens ein Jahr, wenn du die vorgeschlagene Laufzeit nimmst. Danach unter „Schlüssel ändern“ einen neuen eintragen.
+
+**Von Hand** geht es weiterhin im selben WLAN oder über eine Sicherungsdatei.
 
 ## Was wohin geht
 
-Der Lernstand bleibt auf dem Gerät. Es gibt kein Konto, keine Werbung und keine Auswertung.
+Der Lernstand bleibt auf dem Gerät, außer du richtest den automatischen Abgleich ein. Es gibt kein Konto, keine Werbung und keine Auswertung.
 
 - Die KI bekommt etwas erst nach deinem Einverständnis: deine Eingaben, dazu Stufe, Ziel und letzte Fehler.
 - API-Schlüssel liegen am PC verschlüsselt im Schlüsselspeicher des Systems, am Handy im geschützten Bereich der App.

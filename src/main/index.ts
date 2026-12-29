@@ -33,6 +33,16 @@ const MIME: Record<string, string> = {
 
 let fenster: BrowserWindow | null = null;
 let schliessen: (() => Promise<void> | null) | null = null;
+/** Beim Schließen bekommt die Oberfläche kurz Zeit für den letzten Abgleich. Das Fenster ist dann schon weg. */
+let warten: ReturnType<typeof setTimeout> | null = null;
+let darfZu = false;
+function zumachen(): void {
+  if (!warten) return;
+  clearTimeout(warten);
+  warten = null;
+  darfZu = true;
+  fenster?.close();
+}
 
 // Für Tests: alles in einen eigenen Ordner, damit der echte Lernstand unberührt bleibt.
 if (process.env.ENGLISCH_DATEN) for (const o of ['userData', 'documents'] as const) app.setPath(o, path.resolve(process.env.ENGLISCH_DATEN));
@@ -75,6 +85,17 @@ function fensterOeffnen(): void {
     webPreferences: { preload: path.join(import.meta.dirname, '../preload/index.cjs'), sandbox: true, contextIsolation: true, nodeIntegration: false, webSecurity: true, spellcheck: false },
   });
   fenster.once('ready-to-show', () => fenster?.show());
+  darfZu = false;
+  fenster.on('close', (e) => {
+    if (darfZu || !fenster || fenster.webContents.isCrashed()) return;
+    e.preventDefault();
+    if (warten) return;
+    warten = setTimeout(zumachen, 6000);
+    fenster.hide();
+    fenster.webContents.send('schluss', null);
+  });
+  // Fährt Windows herunter, bleibt keine Zeit. Dann holt der nächste Start den Abgleich nach.
+  if (process.platform === 'win32') fenster.on('query-session-end', () => (darfZu = true));
   fenster.on('closed', () => (fenster = null));
   void fenster.loadURL(`${URSPRUNG}/index.html`);
 }
@@ -114,6 +135,10 @@ if (process.platform !== 'darwin')
 if (!app.requestSingleInstanceLock()) app.quit();
 else {
   app.on('second-instance', () => {
+    // Gleich nach dem Schließen wieder geöffnet: Das alte Fenster kommt zurück.
+    if (warten) clearTimeout(warten);
+    warten = null;
+    fenster?.show();
     if (fenster?.isMinimized()) fenster.restore();
     fenster?.focus();
   });
@@ -130,7 +155,7 @@ else {
     session.defaultSession.setPermissionCheckHandler((_w, recht, ursprung, d) => recht === 'clipboard-sanitized-write' || (recht === 'media' && d.mediaType === 'audio' && d.isMainFrame && ursprung.startsWith(URSPRUNG)));
     protocol.handle('app', ausliefern);
     Menu.setApplicationMenu(menue());
-    const d = diensteEinrichten(() => fenster, LAUFZEIT);
+    const d = diensteEinrichten(() => fenster, LAUFZEIT, zumachen);
     schliessen = d.schliessen;
     for (const name of AUFRUFE)
       ipcMain.handle(name, async (e, ...a: unknown[]) => {

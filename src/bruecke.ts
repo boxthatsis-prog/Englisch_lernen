@@ -55,6 +55,13 @@ export interface PcAufrufe {
   sicherungenZeigen(): void;
   abgleichStarten(stand: string): { adressen: string[]; code: string };
   abgleichBeenden(): void;
+  wolkeStand(): { repo: string | null };
+  /** Prüft den Zugang mit einem ersten Abgleich und merkt ihn sich dann. */
+  wolkeEinrichten(repo: string, schluessel: string, passwort: string, stand: string): { repo: string; stand: string };
+  wolkeAbgleichen(stand: string): string;
+  wolkeTrennen(): void;
+  /** Antwort auf das Ereignis „schluss“: Das Fenster darf jetzt zu. */
+  schliessen(): void;
 }
 export interface PcEreignisse {
   kiText: { id: string; text: string };
@@ -64,6 +71,8 @@ export interface PcEreignisse {
   fortschritt: { text: string; anteil: number };
   /** Zusammengeführter Stand nach einem Abgleich, oder null, wenn die Zeit um ist */
   abgleich: { stand: string | null };
+  /** Der Nutzer schließt das Programm. Vorher soll noch abgeglichen werden. */
+  schluss: null;
 }
 
 /** So liegt die Brücke im Fenster. Fehler kommen als Text, weil Electron sie sonst mit eigenem Vorspann versieht. */
@@ -75,5 +84,6 @@ export const AUFRUFE = [
   'info', 'oeffnen', 'kiSenden', 'kiAbbrechen', 'kiModelle', 'codexModelle', 'schluesselStand', 'schluesselSetzen', 'aboStand', 'aboAnmelden', 'aboAbbrechen', 'aboAbmelden',
   'terminalStarten', 'terminalEingabe', 'terminalGroesse', 'terminalBeenden', 'lernordnerZeigen', 'spracheStand', 'spracheLaden', 'spracheAbbrechen', 'spracheLoeschen', 'spracheVorbereiten',
   'spracheErkennen', 'spracheSprechen', 'spracheVerwerfen', 'sichern', 'sicherungen', 'sicherungLesen', 'sicherungenZeigen', 'abgleichStarten', 'abgleichBeenden',
+  'wolkeStand', 'wolkeEinrichten', 'wolkeAbgleichen', 'wolkeTrennen', 'schliessen',
 ] as const satisfies readonly (keyof PcAufrufe)[];
-export const EREIGNISSE = ['kiText', 'terminalDaten', 'terminalEnde', 'mitgenommen', 'fortschritt', 'abgleich'] as const satisfies readonly (keyof PcEreignisse)[];
+export const EREIGNISSE = ['kiText', 'terminalDaten', 'terminalEnde', 'mitgenommen', 'fortschritt', 'abgleich', 'schluss'] as const satisfies readonly (keyof PcEreignisse)[];

@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { STUFEN } from '../../kern/inhalt.ts';
 import { STUFEN_NAMEN } from '../../kern/kurs.ts';
 import type { Standtest } from '../../kern/stand.ts';
+import { Abgleichwege } from '../teile/Abgleich.tsx';
 import { gehe, Knopf, linie, Marke } from '../teile/teile.tsx';
 import { standAendern, useStand } from '../zustand.ts';
 import { einstiegText, Ergebnis, Standtestlauf } from './Standtest.tsx';
@@ -11,7 +12,7 @@ import { einstiegText, Ergebnis, Standtestlauf } from './Standtest.tsx';
 const ZIELE = ['Beruf', 'Reisen', 'Filme und Serien', 'Familie und Freunde', 'Prüfung', 'Einfach so'];
 export function Start({ nochmal }: { nochmal: boolean }) {
   const { profil } = useStand();
-  const [seite, setSeite] = useState<'hallo' | 'ziel' | 'wo' | 'test' | 'selbst' | 'fertig'>(nochmal ? 'wo' : 'hallo');
+  const [seite, setSeite] = useState<'hallo' | 'holen' | 'ziel' | 'wo' | 'test' | 'selbst' | 'fertig'>(nochmal ? 'wo' : 'hallo');
   const [name, setName] = useState(profil.name);
   const [ziele, setZiele] = useState<string[]>([]);
   const [beruf, setBeruf] = useState(profil.beruf);
@@ -32,7 +33,14 @@ export function Start({ nochmal }: { nochmal: boolean }) {
           {h('Einmal Englisch, von Null bis Business.')}
           <p className="gross-text">60 Lektionen führen dich vom ersten „Hello“ bis zur Verhandlung. In jeder lernst du Wörter, hörst zu, liest, sprichst und schreibst.</p>
           <label className="feld"><span>Wie heißt du? (freiwillig)</span><input value={name} maxLength={40} autoComplete="given-name" onChange={(e) => setName(e.target.value)} /></label>
-          <Knopf art="haupt" onClick={() => setSeite('ziel')}>Los geht’s</Knopf>
+          <div className="reihe"><Knopf art="haupt" onClick={() => setSeite('ziel')}>Los geht’s</Knopf><Knopf art="text" onClick={() => setSeite('holen')}>Ich lerne schon auf einem anderen Gerät</Knopf></div>
+        </>
+      )}
+      {seite === 'holen' && (
+        <>
+          {h('Hol deinen Lernstand')}
+          <Abgleichwege />
+          <Knopf onClick={() => setSeite('hallo')}>Zurück</Knopf>
         </>
       )}
       {seite === 'ziel' && (
