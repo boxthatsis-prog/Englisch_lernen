@@ -31,7 +31,12 @@ try {
     });
     p.once('exit', (c) => nein(new Error(`Programm endete mit ${c}: ${t.slice(-800)}`)));
   });
-  browser = await chromium.connectOverCDP(adresse);
+  // Erst verbinden, wenn das Fenster steht. Der allererste Start dauert unter Windows lange, weil der Virenschutz alles prüft.
+  for (let i = 0; !(await (await fetch(`http://${new URL(adresse).host}/json/list`)).json()).some((z) => z.type === 'page' && z.url.startsWith('app:')); i++) {
+    if (i > 900) throw new Error('Das Hauptfenster ist nicht erschienen.');
+    await new Promise((r) => setTimeout(r, 100));
+  }
+  browser = await chromium.connectOverCDP(adresse, { timeout: 120_000 });
   const k = browser.contexts()[0];
   const s = k.pages()[0] ?? (await k.waitForEvent('page'));
   s.setDefaultTimeout(30_000);
@@ -56,12 +61,15 @@ try {
   await gehe('lehrer/claude');
   const start = s.getByRole('button', { name: 'Claude Code starten' });
   const schirm = s.locator('.xterm-rows');
+  const steht = (text) => schirm.filter({ hasText: text }).waitFor().catch(async () => {
+    throw new Error(`Im Terminal steht nicht „${text}“, sondern: ${await s.locator('main').innerText()}`);
+  });
   await start.click();
-  await schirm.filter({ hasText: 'Bereit' }).waitFor();
+  await steht('Bereit');
   if (!(await schirm.innerText()).replace(/\s/g, '').includes('Unterricht')) throw new Error(`Das Terminal startet im falschen Ordner: ${await schirm.innerText()}`);
   await s.keyboard.type('Hallo');
   await s.keyboard.press('Enter');
-  await schirm.filter({ hasText: 'Gelesen' }).waitFor();
+  await steht('Gelesen');
   const wieder = s.getByRole('button', { name: 'Wieder starten' });
   await wieder.waitFor();
   if (!existsSync(path.join(daten, 'Englisch-Werkstatt/Unterricht/CLAUDE.md'))) throw new Error('Der Lernordner fehlt.');
@@ -71,7 +79,7 @@ try {
   // Schließen, während ein Terminal läuft: Das Programm muss sich sauber beenden. Auf dem Mac bleibt es ohne Fenster offen.
   if (process.platform !== 'darwin') {
     await wieder.click();
-    await schirm.filter({ hasText: 'Bereit' }).waitFor();
+    await steht('Bereit');
     const ende = new Promise((ok) => p.once('exit', (code, signal) => ok(code ?? signal)));
     await s.evaluate(() => window.close()).catch(() => {});
     const code = await Promise.race([ende, new Promise((ok) => setTimeout(ok, 15_000, 'gar nicht'))]);

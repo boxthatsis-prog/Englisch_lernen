@@ -61,7 +61,7 @@ await klick('Los geht’s');
 await klick('Weiter');
 await klick('Ganz von vorn');
 await steht('Fahrplan für heute');
-await warte(1000);
+await warte(2000);
 bild('2-heute');
 gut((await drin(() => `${document.documentElement.dataset.geraet} ${isSecureContext} ${location.origin}`)) === 'android true https://localhost', 'Die App erkennt Android und läuft abgesichert');
 console.log(`WebView: ${await drin(() => /Chrome\/(\d+)/.exec(navigator.userAgent)?.[1])}, Rand oben: ${await drin(() => getComputedStyle(document.body).paddingTop)}`);
@@ -75,6 +75,7 @@ bild('3-dialog');
 // Zurück-Taste: erst durch die Seiten, dann bleibt die App im Hintergrund am Leben.
 await gehe('kurs');
 await steht('Ankommen');
+await warte(1000);
 bild('4-kurs');
 await gehe('fortschritt');
 await warte(500);
@@ -99,12 +100,12 @@ const pc = createServer(async (q, r) => {
   r.writeHead(200, { 'Content-Type': 'text/plain; charset=utf-8' }).end(await verschliessen(JSON.stringify(antwort), code, 'zurueck'));
 }).listen(47_110);
 await gehe('einstellungen/abgleich');
-await bis('Felder für den Abgleich', () => drin((werte) => {
-  const l = [...document.querySelectorAll('input')].filter((x) => x.type === 'text' || x.type === 'search' || !x.type);
-  if (l.length < 2) return false;
-  werte.forEach((w, i) => { Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value').set.call(l[i], w); l[i].dispatchEvent(new Event('input', { bubbles: true })); });
-  return true;
-}, ['10.0.2.2', code]));
+await bis('Felder für den Abgleich', () => drin((werte) => Object.entries(werte).every(([platz, w]) => {
+  const feld = document.querySelector(`input[placeholder="${platz}"]`);
+  if (!feld) return false;
+  Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value').set.call(feld, w);
+  return feld.dispatchEvent(new Event('input', { bubbles: true }));
+}), { '192.168.178.20': '10.0.2.2', 'ABCDE-12345': code }));
 await warte(300);
 bild('5-abgleich');
 await klick('Abgleichen');

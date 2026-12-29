@@ -62,5 +62,11 @@
     "vite": "^8.4.6",
     "vitest": "^5.1.2",
     "zod": "^4.6.7"
+  },
+  "allowScripts": {
+    "node-pty": true,
+    "electron-winstaller": false,
+    "fsevents": false,
+    "protobufjs": false
   }
 }

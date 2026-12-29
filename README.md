@@ -53,7 +53,7 @@ Der Lernstand bleibt auf dem Gerät. Es gibt kein Konto, keine Werbung und keine
 
 ## Grenzen
 
-- Die Lektionen hat eine KI geschrieben. Programme haben Aufbau und Lösbarkeit geprüft, eine Lehrkraft hat sie nicht durchgesehen.
+- Die Lektionen hat eine KI geschrieben und in einem zweiten Durchgang gegengelesen. Programme prüfen Aufbau und Lösbarkeit. Eine Lehrkraft hat sie nicht durchgesehen.
 - Eine App allein garantiert keine Stufe. Cambridge nennt als Richtwert 500 bis 600 angeleitete Lernstunden bis B2 ([Quelle](https://support.cambridgeenglish.org/hc/en-gb/articles/202838506-Guided-learning-hours)).
 - Etwa jeder zweite Aussprachehinweis ist falscher Alarm. Wie gemessen wurde, steht in [docs/messungen.md](docs/messungen.md).
 

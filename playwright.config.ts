@@ -19,5 +19,6 @@ export default defineConfig({
     // Das PC-Programm startet jeder Test selbst.
     { name: 'pc', testDir: 'tests/pc', workers: 1 },
   ],
-  webServer: { command: 'npx vite preview --host 127.0.0.1 --port 5197 --strictPort', url: 'http://127.0.0.1:5197/', reuseExistingServer: !process.env.CI },
+  // Das PC-Programm bringt seine Oberfläche selbst mit.
+  ...(process.argv.includes('--project=pc') ? {} : { webServer: { command: 'npx vite preview --host 127.0.0.1 --port 5197 --strictPort', url: 'http://127.0.0.1:5197/', reuseExistingServer: !process.env.CI } }),
 });

@@ -90,3 +90,19 @@ test('Blitzrunde zählt', async ({ page: s }) => {
   await s.clock.fastForward(61_000);
   await expect(s.getByRole('heading', { name: 'Neuer Rekord' })).toBeVisible();
 });
+
+test('Wer gerade nicht sprechen kann, schreibt weiter und verliert nichts', async ({ page: s }) => {
+  await anfangen(s);
+  await gehe(s, 'ueben/sprechen');
+  await expect(s.getByText('Sprich den Satz nach.', { exact: true })).toBeVisible();
+  await s.getByRole('button', { name: 'Kann gerade nicht sprechen' }).click();
+  for (let i = 0; i < 2; i++) {
+    await expect(s.getByText('Bau den Satz.')).toBeVisible();
+    const de = await s.locator('.aufgabe h1').innerText();
+    const satz = l.woerter.find((w) => w.satzDe === de)!.satz;
+    for (const t of satz.replace(/[.,!?;:“”„"]/g, '').split(/\s+/)) await s.locator('.vorrat button:enabled').filter({ hasText: new RegExp(`^${t.replace(/[$()*+.?[\\\]^{|}]/g, '\\$&')}$`, 'i') }).first().click();
+    await s.getByRole('button', { name: 'Prüfen' }).click();
+    await expect(s.locator('.rueck.richtig')).toBeVisible();
+    await s.getByRole('button', { name: 'Weiter' }).click();
+  }
+});
