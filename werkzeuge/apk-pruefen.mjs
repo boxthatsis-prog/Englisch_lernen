@@ -25,6 +25,8 @@ mkdirSync(bilder, { recursive: true });
 const bild = (name) => writeFileSync(path.join(bilder, `${name}.png`), execFileSync('adb', ['exec-out', 'screencap', '-p'], { maxBuffer: 50e6 }));
 
 adb('install', '-r', apk);
+const zielSdk = Number(/targetSdk=(\d+)/.exec(adb('shell', 'dumpsys', 'package', APP))?.[1]);
+if (!(zielSdk > 0 && zielSdk <= 36)) throw new Error(`targetSdk ist ${zielSdk}. Ab 37 sperrt Android 17 den Abgleich im WLAN.`);
 adb('shell', 'pm', 'grant', APP, 'android.permission.RECORD_AUDIO');
 adb('shell', 'am', 'start', '-W', '-n', `${APP}/.MainActivity`);
 const pid = await bis('App startet', () => adb('shell', 'pidof', APP));

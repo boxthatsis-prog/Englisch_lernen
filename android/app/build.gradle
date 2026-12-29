@@ -19,6 +19,7 @@ android {
     defaultConfig {
         applicationId "de.englischwerkstatt.app"
         minSdkVersion rootProject.ext.minSdkVersion
+        targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode zahlen[0] * 10000 + zahlen[1] * 100 + zahlen[2]
         versionName fassung
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
