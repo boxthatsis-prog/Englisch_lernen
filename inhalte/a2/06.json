@@ -1,0 +1,148 @@
+{
+  "stufe": "a2",
+  "nr": 6,
+  "titel": "Have you ever ...?",
+  "thema": "Von Reisen und Erfahrungen erzählen",
+  "ziele": ["Du fragst andere nach ihren Erfahrungen.", "Du erzählst, was du schon einmal oder noch nie gemacht hast.", "Du sagst, wann und wie etwas genau war."],
+  "woerter": [
+    { "en": "travel", "de": "reisen", "auchDe": ["verreisen"], "art": "v", "satz": "She has travelled to eleven countries.", "satzDe": "Sie ist schon in elf Länder gereist.", "tipp": "Eine einzelne Reise ist „a trip“, nicht „a travel“." },
+    { "en": "abroad", "de": "im Ausland", "auchDe": ["ins Ausland"], "art": "adv", "satz": "Have you ever worked abroad?", "satzDe": "Hast du schon einmal im Ausland gearbeitet?", "tipp": "Ohne „in“ oder „to“: „live abroad“, „go abroad“." },
+    { "en": "foreign", "de": "ausländisch", "auchDe": ["fremd"], "art": "adj", "satz": "I love foreign food.", "satzDe": "Ich liebe ausländisches Essen.", "tipp": "Das „g“ ist stumm. Eine Fremdsprache ist „a foreign language“." },
+    { "en": "experience", "de": "Erfahrung", "auchDe": ["Erlebnis"], "art": "n", "satz": "The trip was a wonderful experience.", "satzDe": "Die Reise war eine wunderbare Erfahrung." },
+    { "en": "adventure", "de": "Abenteuer", "art": "n", "satz": "Our first flight was a real adventure.", "satzDe": "Unser erster Flug war ein echtes Abenteuer." },
+    { "en": "ever", "de": "jemals", "auchDe": ["schon einmal", "schon mal", "je"], "art": "adv", "satz": "Have you ever been to Scotland?", "satzDe": "Warst du schon einmal in Schottland?" },
+    { "en": "once", "de": "einmal", "auchEn": ["one time"], "art": "adv", "satz": "I've only seen snow once.", "satzDe": "Ich habe erst einmal Schnee gesehen.", "tipp": "Gesprochen etwa „uanss“." },
+    { "en": "twice", "de": "zweimal", "auchEn": ["two times"], "art": "adv", "satz": "Mia has been to Spain twice.", "satzDe": "Mia war schon zweimal in Spanien.", "tipp": "Ab drei: „three times“, „four times“." },
+    { "en": "several", "de": "mehrere", "auchDe": ["einige"], "art": "adj", "satz": "We've visited several islands.", "satzDe": "Wir haben mehrere Inseln besucht." },
+    { "en": "world", "de": "Welt", "art": "n", "satz": "She has travelled around the world.", "satzDe": "Sie ist um die Welt gereist.", "bild": "🌍" },
+    { "en": "island", "de": "Insel", "art": "n", "satz": "Have you ever lived on an island?", "satzDe": "Hast du schon einmal auf einer Insel gewohnt?", "tipp": "Das „s“ ist stumm: „eiländ“.", "bild": "🏝️" },
+    { "en": "coast", "de": "Küste", "art": "n", "satz": "We walked along the coast.", "satzDe": "Wir sind an der Küste entlanggelaufen." },
+    { "en": "lake", "de": "See", "art": "n", "satz": "We've never swum in this lake.", "satzDe": "Wir sind noch nie in diesem See geschwommen.", "tipp": "Falscher Freund: Das englische „sea“ ist das Meer." },
+    { "en": "mountain", "de": "Berg", "art": "n", "satz": "It's the highest mountain in Scotland.", "satzDe": "Es ist der höchste Berg in Schottland.", "bild": "⛰️" },
+    { "en": "forest", "de": "Wald", "auchEn": ["wood", "woods"], "art": "n", "satz": "We slept in a forest once.", "satzDe": "Wir haben einmal in einem Wald geschlafen.", "bild": "🌲" },
+    { "en": "desert", "de": "Wüste", "art": "n", "satz": "I've never been to a desert.", "satzDe": "Ich war noch nie in einer Wüste.", "tipp": "Ein „s“ und vorn betont: DEsert. Der Nachtisch „dessert“ hat zwei „s“ und wird hinten betont.", "bild": "🏜️" },
+    { "en": "castle", "de": "Burg", "auchDe": ["Schloss"], "art": "n", "satz": "Edinburgh has a famous castle.", "satzDe": "Edinburgh hat eine berühmte Burg.", "tipp": "Das „t“ ist stumm.", "bild": "🏰" },
+    { "en": "view", "de": "Aussicht", "auchDe": ["Blick", "Ausblick"], "art": "n", "satz": "Our room had a view of the sea.", "satzDe": "Unser Zimmer hatte Meerblick." },
+    { "en": "tent", "de": "Zelt", "art": "n", "satz": "Has Tom ever slept in a tent?", "satzDe": "Hat Tom schon einmal in einem Zelt geschlafen?", "bild": "⛺" },
+    { "en": "climb", "de": "besteigen", "auchDe": ["klettern", "hinaufsteigen", "steigen auf"], "art": "v", "satz": "They have climbed several mountains.", "satzDe": "Sie haben schon mehrere Berge bestiegen.", "tipp": "Das „b“ ist stumm. Kein Wort für „auf“ nötig: „climb a mountain“." },
+    { "en": "sail", "de": "segeln", "art": "v", "satz": "I've never sailed before.", "satzDe": "Ich bin noch nie gesegelt.", "bild": "⛵" },
+    { "en": "dive", "de": "tauchen", "art": "v", "satz": "Can you dive?", "satzDe": "Kannst du tauchen?" },
+    { "en": "ride", "de": "reiten", "auchDe": ["fahren"], "art": "v", "satz": "Mia has never ridden a horse.", "satzDe": "Mia ist noch nie auf einem Pferd geritten.", "tipp": "ride, rode, ridden. Man sagt auch „ride a bike“." },
+    { "en": "try", "de": "probieren", "auchDe": ["versuchen", "ausprobieren"], "art": "v", "satz": "Have you ever tried Indian food?", "satzDe": "Hast du schon einmal indisches Essen probiert?", "tipp": "Vergangenheit: „tried“." },
+    { "en": "famous", "de": "berühmt", "auchDe": ["bekannt"], "art": "adj", "satz": "I've never met a famous person.", "satzDe": "Ich habe noch nie einen berühmten Menschen getroffen." }
+  ],
+  "grammatik": {
+    "titel": "I've been, I went: Erfahrung oder Zeitpunkt",
+    "erklaerung": [
+      "Willst du sagen, dass du etwas in deinem Leben schon einmal gemacht hast, nimmst du **have** oder **has** + **3. Form**: *I've been to Rome.* Wann das war, spielt keine Rolle.",
+      "Dazu passen **ever** (schon einmal, in Fragen), **never** (noch nie), *once* und *twice*.",
+      "Sobald ein **Zeitpunkt** genannt oder gefragt ist, nimmst du die einfache Vergangenheit: *I went to Rome in 2019.* Wörter wie *yesterday*, *last year* und *ago* passen nie zu *have*.",
+      "Typisches Gespräch: Erst allgemein fragen, dann genau. *Have you ever been to Italy?* *Yes, I have. I went there last summer.*",
+      "**been to** heißt: Du warst dort und bist zurück. **gone to** heißt: Jemand ist hingefahren und noch weg.",
+      "Die 3. Form ist bei regelmäßigen Verben wie die Vergangenheit: *worked, visited*. Die anderen musst du lernen."
+    ],
+    "tabelle": { "kopf": ["Grundform", "Vergangenheit", "3. Form", "Deutsch"], "zeilen": [["be", "was, were", "been", "sein"], ["go", "went", "gone", "gehen"], ["see", "saw", "seen", "sehen"], ["eat", "ate", "eaten", "essen"], ["do", "did", "done", "tun"], ["have", "had", "had", "haben"], ["ride", "rode", "ridden", "reiten, fahren"], ["swim", "swam", "swum", "schwimmen"], ["meet", "met", "met", "treffen"], ["sleep", "slept", "slept", "schlafen"]] },
+    "beispiele": [
+      { "en": "Have you ever seen the sea at night?", "de": "Hast du schon einmal nachts das Meer gesehen?" },
+      { "en": "I've never eaten fish for breakfast.", "de": "Ich habe noch nie Fisch zum Frühstück gegessen." },
+      { "en": "She has been to Wales three times.", "de": "Sie war schon dreimal in Wales." },
+      { "en": "We went to Wales last May.", "de": "Wir waren letzten Mai in Wales." },
+      { "en": "Has Tom ever lived abroad? No, he hasn't.", "de": "Hat Tom schon einmal im Ausland gelebt? Nein." }
+    ],
+    "fallen": [
+      { "falsch": "I have been in London last year.", "richtig": "I was in London last year.", "warum": "„Last year“ ist ein Zeitpunkt. Dann passt „have“ nicht, auch wenn es auf Deutsch „ich bin gewesen“ heißt." },
+      { "falsch": "Have you ever saw a desert?", "richtig": "Have you ever seen a desert?", "warum": "Nach „have“ steht die 3. Form: see, saw, seen." },
+      { "falsch": "I have never been in Italy on holiday.", "richtig": "I have never been to Italy on holiday.", "warum": "Für „schon einmal dort gewesen“ sagt man „been to“." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "Have you ever ___ sushi?", "optionen": ["ate", "eat", "eaten"], "richtig": 2, "warum": "Nach „have“ steht die 3. Form: eat, ate, eaten." },
+    { "t": "wahl", "frage": "I ___ to Rome in 2019.", "optionen": ["went", "have been", "have gone"], "richtig": 0, "warum": "„In 2019“ ist ein Zeitpunkt, also einfache Vergangenheit." },
+    { "t": "wahl", "frage": "Grace is at home again. She has ___ to Spain.", "optionen": ["gone", "been", "went"], "richtig": 1, "warum": "Sie ist zurück, also „been to“. „Gone“ heißt: Sie ist noch dort." },
+    { "t": "wahl", "frage": "There is a lot of sand, but no water and no trees.", "optionen": ["a forest", "a coast", "a desert"], "richtig": 2 },
+    { "t": "luecke", "satz": "I have never ___ in a tent.", "loesung": ["slept"], "hilfe": "sleep", "warum": "sleep, slept, slept" },
+    { "t": "luecke", "satz": "___ your brother ever lived abroad?", "loesung": ["Has"], "hilfe": "have", "warum": "„Your brother“ ist „he“, also „has“." },
+    { "t": "luecke", "satz": "We ___ the castle yesterday. It was beautiful.", "loesung": ["saw"], "hilfe": "see", "warum": "„Yesterday“ verlangt die einfache Vergangenheit." },
+    { "t": "luecke", "satz": "I've been to London ___, in 2015 and in 2022.", "loesung": ["twice", "two times"], "hilfe": "zweimal" },
+    { "t": "ordnen", "de": "Warst du schon einmal in Schottland?", "satz": "Have you ever been to Scotland?", "stoerer": ["was"] },
+    { "t": "ordnen", "de": "Er hat noch nie das Meer gesehen.", "satz": "He has never seen the sea.", "stoerer": ["saw"] },
+    { "t": "ordnen", "de": "Wann habt ihr den Berg bestiegen?", "satz": "When did you climb the mountain?", "stoerer": ["have"], "warum": "Mit „wann“ fragst du nach dem Zeitpunkt, also „did“." },
+    { "t": "uebersetzen", "de": "Ich war noch nie in Italien.", "en": ["I have never been to Italy."], "warum": "Für „schon einmal dort gewesen“ sagt man „been to“, nicht „been in“." },
+    { "t": "uebersetzen", "de": "Hast du schon einmal in einem Zelt geschlafen?", "en": ["Have you ever slept in a tent?", "Did you ever sleep in a tent?"] },
+    { "t": "uebersetzen", "de": "Letztes Jahr waren wir in Schottland.", "en": ["Last year we were in Scotland.", "We were in Scotland last year.", "Last year we went to Scotland.", "We went to Scotland last year."], "warum": "„Last year“ ist ein Zeitpunkt, also kein „have“." },
+    { "t": "uebersetzen", "de": "Sie hat noch nie im Ausland gearbeitet.", "en": ["She has never worked abroad.", "She has never worked in a foreign country."] },
+    { "t": "fehler", "satz": "I have seen Tom yesterday.", "richtig": ["I saw Tom yesterday."], "warum": "Mit „yesterday“ steht die einfache Vergangenheit." },
+    { "t": "fehler", "satz": "Have you ever went to Paris?", "richtig": ["Have you ever been to Paris?", "Have you ever gone to Paris?"], "warum": "Nach „have“ steht die 3. Form. Für Reisen sagt man meist „been to“." },
+    { "t": "umformen", "aufgabe": "Frag mit „ever“, ob du das schon einmal gemacht hast. Benutze „you“.", "satz": "ride a horse", "loesung": ["Have you ever ridden a horse?"], "warum": "Die drei Formen sind ride, rode, ridden." }
+  ],
+  "dialog": {
+    "titel": "A man of the world",
+    "ort": "Im Pub. Mia und Grace planen die nächste Reise, Tom hört zu.",
+    "zeilen": [
+      { "wer": "mia", "en": "Edinburgh was great, Grace! Where are we going to go next?", "de": "Edinburgh war toll, Grace! Wo fahren wir als Nächstes hin?" },
+      { "wer": "grace", "en": "To a warm beach, please. Have you ever been to Greece?", "de": "An einen warmen Strand, bitte. Warst du schon einmal in Griechenland?" },
+      { "wer": "mia", "en": "No, never. But I've been to Spain twice. What about you, Tom?", "de": "Nein, noch nie. Aber ich war schon zweimal in Spanien. Und du, Tom?" },
+      { "wer": "tom", "en": "Me? I'm a man of the world. I've even been to Germany.", "de": "Ich? Ich bin ein Mann von Welt. Ich war sogar schon in Deutschland." },
+      { "wer": "mia", "en": "Really? When did you go there?", "de": "Echt? Wann warst du dort?" },
+      { "wer": "tom", "en": "In 2018. I was in Frankfurt. It's a very clean city.", "de": "2018. Ich war in Frankfurt. Eine sehr saubere Stadt." },
+      { "wer": "mia", "en": "Did you see the old town? Or the river?", "de": "Hast du die Altstadt gesehen? Oder den Fluss?" },
+      { "wer": "tom", "en": "Not really. But I saw a lot of planes.", "de": "Eigentlich nicht. Aber ich habe viele Flugzeuge gesehen." },
+      { "wer": "grace", "en": "Planes? Tom, did you ever leave the airport?", "de": "Flugzeuge? Tom, hast du den Flughafen überhaupt verlassen?" },
+      { "wer": "tom", "en": "No, I only had two hours. But I ate a real German sausage!", "de": "Nein, ich hatte nur zwei Stunden. Aber ich habe eine echte deutsche Wurst gegessen!" },
+      { "wer": "mia", "en": "And where did you fly after that?", "de": "Und wohin bist du danach geflogen?" },
+      { "wer": "tom", "en": "To Portugal. But my suitcase went to Iceland, and then to Canada.", "de": "Nach Portugal. Aber mein Koffer flog nach Island und danach nach Kanada." },
+      { "wer": "grace", "en": "Your suitcase has been to Canada?", "de": "Dein Koffer war in Kanada?" },
+      { "wer": "tom", "en": "Yes. It has seen more of the world than me.", "de": "Ja. Er hat mehr von der Welt gesehen als ich." }
+    ],
+    "fragen": [
+      { "frage": "How often has Mia been to Spain?", "optionen": ["never", "once", "twice"], "richtig": 2 },
+      { "frage": "What did Tom see in Frankfurt?", "optionen": ["the old town", "the airport", "the river"], "richtig": 1 },
+      { "frage": "What did Tom do there?", "optionen": ["He ate a sausage.", "He bought a suitcase.", "He met a friend."], "richtig": 0 },
+      { "frage": "Where did Tom go after Frankfurt?", "optionen": ["to Iceland", "to Canada", "to Portugal"], "richtig": 2 }
+    ]
+  },
+  "lesen": {
+    "titel": "Around the world without a plane",
+    "art": "Reiseblog",
+    "absaetze": [
+      "My name is Margaret Hill and I'm 68. I've visited 31 countries, but I've never been on a plane. I hate flying, so I travel by train, bus and ship.",
+      "I've slept in a tent in the desert and I've climbed several mountains. I've also eaten insects. I tried them in Thailand in 2016. They tasted like crisps!",
+      "My best adventure was in 2019. I went from London to Singapore by train and bus. The journey took 32 days and I met people from all over the world. I lost my glasses in Mongolia, but the bus driver found them under his seat.",
+      "People often ask me: “Have you ever been lonely?” No, never. But I've never seen America. A ship leaves Southampton in May, and I bought my ticket last week!"
+    ],
+    "hilfe": [{ "en": "without", "de": "ohne" }, { "en": "insect", "de": "Insekt" }, { "en": "taste like", "de": "schmecken nach" }, { "en": "crisps", "de": "Kartoffelchips" }, { "en": "from all over the world", "de": "aus der ganzen Welt" }, { "en": "lonely", "de": "einsam" }],
+    "fragen": [
+      { "frage": "How does Margaret never travel?", "optionen": ["by ship", "by plane", "by bus"], "richtig": 1 },
+      { "frage": "What did Margaret do in Thailand?", "optionen": ["She ate insects.", "She slept in the desert.", "She lost her glasses."], "richtig": 0 },
+      { "frage": "Who found Margaret's glasses?", "optionen": ["a friend", "another tourist", "the bus driver"], "richtig": 2 },
+      { "frage": "Where is Margaret going to travel next?", "optionen": ["to America", "to Singapore", "to Mongolia"], "richtig": 0 }
+    ]
+  },
+  "aussprache": {
+    "titel": "Das harte th in „three“ und „north“",
+    "erklaerung": "Leg die Zungenspitze zwischen die Zähne und blas nur Luft durch, ohne Stimme. Hörst du ein „s“, ist die Zunge zu weit hinten. Hörst du ein „f“, berühren die Zähne die Lippe statt der Zunge.",
+    "paare": [["think", "sink"], ["thick", "sick"], ["mouth", "mouse"], ["path", "pass"], ["worth", "worse"], ["thumb", "sum"]],
+    "saetze": ["I've been to the north three times.", "I think it was in the south.", "We walked for a month.", "Thank you for everything."]
+  },
+  "sprechen": {
+    "situation": "Im Zug nach Schottland kommst du mit einer Frau ins Gespräch, die viel gereist ist.",
+    "deineRolle": "Du erzählst von deinen Reisen und fragst nach ihren.",
+    "rolleKi": "You are Margaret, a cheerful 68-year-old woman who has travelled to 31 countries without a plane. You are on a train to Scotland. Ask the other passenger about their travels with “Have you ever ...?” and then ask when and how it was. Tell one funny story.",
+    "start": "Hello! Is this your first trip to Scotland, or have you been there before?",
+    "aufgaben": ["Sag, wo du schon warst und wo noch nie.", "Erzähl von einer Reise: wann, wo, wie es war.", "Frag Margaret nach einer Erfahrung."],
+    "redemittel": [
+      { "en": "I've been to ... twice.", "de": "Ich war schon zweimal in ..." },
+      { "en": "I've never been to ...", "de": "Ich war noch nie in ..." },
+      { "en": "I went there last year.", "de": "Letztes Jahr war ich dort." },
+      { "en": "It was a wonderful experience.", "de": "Es war eine wunderbare Erfahrung." },
+      { "en": "Have you ever ...?", "de": "Haben Sie schon einmal ...?" },
+      { "en": "When was that?", "de": "Wann war das?" }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "In einem Reiseforum stellst du dich kurz vor. Schreib, was du schon erlebt hast.",
+    "punkte": ["Schreib, wo du schon warst.", "Schreib, was du noch nie gemacht hast.", "Erzähl von einer Reise mit Zeitpunkt.", "Stell den anderen eine Frage."],
+    "woerter": 65,
+    "muster": "Hello everyone! I'm Mia and I love travelling by train. I've been to Spain twice and I've visited several islands there. I've never travelled outside Europe. Last month I went to Edinburgh with a friend. We saw the castle and climbed a small mountain. The view was wonderful, but it was very cold! I've never slept in a tent. Have you ever been to Scotland with a tent?"
+  }
+}

@@ -1,0 +1,73 @@
+appId: de.englischwerkstatt.programm
+productName: Englisch-Werkstatt
+directories:
+  output: ausgabe/pakete
+  buildResources: bau
+files:
+  - out/**
+  - package.json
+extraResources:
+  - from: ressourcen/laufzeit
+    to: laufzeit
+  - from: LIZENZEN-DRITTER.txt
+    to: LIZENZEN-DRITTER.txt
+  # Terminal: liegt als eigener Ordner neben dem Archiv, weil Windows und macOS seine Hilfsprogramme als echte Dateien brauchen.
+  - from: node_modules/node-pty
+    to: node-pty
+    filter: [package.json, LICENSE, 'lib/**/*.js', '!lib/**/*.test.js']
+npmRebuild: false
+publish: null
+asar: true
+electronLanguages: [de, en-US]
+# Härtung nach https://www.electronjs.org/docs/latest/tutorial/fuses
+electronFuses:
+  runAsNode: false
+  enableCookieEncryption: true
+  enableNodeOptionsEnvironmentVariable: false
+  enableNodeCliInspectArguments: false
+  enableEmbeddedAsarIntegrityValidation: true
+  onlyLoadAppFromAsar: true
+  grantFileProtocolExtraPrivileges: false
+win:
+  icon: bau/symbol.png
+  extraResources:
+    - from: node_modules/node-pty/prebuilds/win32-${arch}
+      to: node-pty/prebuilds/win32-${arch}
+      filter: [conpty.node, 'conpty/**']
+  target:
+    - target: nsis
+      arch: [x64]
+    - target: portable
+      arch: [x64]
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  installerLanguages: [de_DE, en_US]
+  language: '1031'
+  deleteAppDataOnUninstall: false
+  artifactName: Englisch-Werkstatt-Installation-${version}.${ext}
+portable:
+  artifactName: Englisch-Werkstatt-ohne-Installation-${version}.${ext}
+linux:
+  icon: bau/symbol.png
+  executableName: englisch-werkstatt
+  extraResources:
+    - from: node_modules/node-pty/build/Release
+      to: node-pty/build/Release
+      filter: [pty.node]
+  category: Education
+  synopsis: Englisch lernen von Null bis Business English
+  target: [AppImage]
+mac:
+  icon: bau/symbol.png
+  extraResources:
+    - from: node_modules/node-pty/prebuilds/darwin-${arch}
+      to: node-pty/prebuilds/darwin-${arch}
+  category: public.app-category.education
+  entitlements: bau/entitlements.mac.plist
+  entitlementsInherit: bau/entitlements.mac.plist
+  extendInfo:
+    NSMicrophoneUsageDescription: Für das Nachsprechen und für Gespräche. Deine Stimme bleibt auf diesem Computer.
+  target:
+    - target: dmg
+      arch: [x64, arm64]

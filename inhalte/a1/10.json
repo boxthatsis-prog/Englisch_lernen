@@ -1,0 +1,146 @@
+{
+  "stufe": "a1",
+  "nr": 10,
+  "titel": "Can you help me?",
+  "thema": "Fähigkeiten, Arbeit und um Hilfe bitten",
+  "ziele": ["Du sagst, was du kannst und was nicht.", "Du bittest um Hilfe und bietest Hilfe an.", "Du sagst Bescheid, wenn du etwas nicht verstehst."],
+  "woerter": [
+    { "en": "help", "de": "helfen", "auchDe": ["Hilfe"], "art": "v", "satz": "Can you help me, please?", "satzDe": "Kannst du mir bitte helfen?" },
+    { "en": "ask", "de": "fragen", "art": "v", "satz": "You can always ask me.", "satzDe": "Du kannst mich immer fragen.", "tipp": "Eine Frage stellen heißt „ask a question“." },
+    { "en": "call", "de": "anrufen", "auchDe": ["rufen"], "auchEn": ["phone", "ring"], "art": "v", "satz": "I can call you at six.", "satzDe": "Ich kann dich um sechs anrufen." },
+    { "en": "write", "de": "schreiben", "art": "v", "satz": "Can you write your name here?", "satzDe": "Können Sie hier Ihren Namen hinschreiben?", "tipp": "Das w ist stumm." },
+    { "en": "speak", "de": "sprechen", "auchEn": ["talk"], "art": "v", "satz": "She can speak four languages.", "satzDe": "Sie kann vier Sprachen." },
+    { "en": "understand", "de": "verstehen", "art": "v", "satz": "Sorry, I don't understand this word.", "satzDe": "Entschuldigung, ich verstehe dieses Wort nicht." },
+    { "en": "find", "de": "finden", "art": "v", "satz": "I can't find my glasses.", "satzDe": "Ich kann meine Brille nicht finden." },
+    { "en": "open", "de": "öffnen", "auchDe": ["aufmachen", "offen", "geöffnet"], "art": "v", "satz": "Can you open the door for her?", "satzDe": "Kannst du ihr die Tür aufmachen?" },
+    { "en": "close", "de": "schließen", "auchDe": ["zumachen"], "auchEn": ["shut"], "art": "v", "satz": "Please close the window.", "satzDe": "Mach bitte das Fenster zu." },
+    { "en": "use", "de": "benutzen", "auchDe": ["verwenden"], "art": "v", "satz": "Can I use your bathroom?", "satzDe": "Kann ich dein Bad benutzen?" },
+    { "en": "repair", "de": "reparieren", "auchEn": ["fix", "mend"], "art": "v", "satz": "Tom can repair your bike.", "satzDe": "Tom kann dein Fahrrad reparieren." },
+    { "en": "show", "de": "zeigen", "art": "v", "satz": "Can you show us the way?", "satzDe": "Können Sie uns den Weg zeigen?" },
+    { "en": "give", "de": "geben", "art": "v", "satz": "Give them the keys, please.", "satzDe": "Gib ihnen bitte die Schlüssel." },
+    { "en": "office", "de": "Büro", "art": "n", "satz": "Priya is in her office.", "satzDe": "Priya ist in ihrem Büro." },
+    { "en": "workshop", "de": "Werkstatt", "auchDe": ["Workshop"], "art": "n", "satz": "The workshop is behind the office.", "satzDe": "Die Werkstatt ist hinter dem Büro." },
+    { "en": "boss", "de": "Chef", "auchDe": ["Chefin"], "art": "n", "satz": "Priya is our boss.", "satzDe": "Priya ist unsere Chefin.", "tipp": "Falscher Freund: „chef“ ist ein Koch." },
+    { "en": "customer", "de": "Kunde", "auchDe": ["Kundin"], "auchEn": ["client"], "art": "n", "satz": "A customer would like to speak to you.", "satzDe": "Eine Kundin möchte mit dir sprechen." },
+    { "en": "phone", "de": "Telefon", "auchDe": ["Handy"], "auchEn": ["telephone", "mobile", "mobile phone", "cell phone"], "art": "n", "satz": "Can I use your phone?", "satzDe": "Kann ich dein Telefon benutzen?", "tipp": "„Handy“ sagt man nur auf Deutsch. In Großbritannien heißt es „mobile“, in den USA „cell phone“.", "bild": "📱" },
+    { "en": "message", "de": "Nachricht", "art": "n", "satz": "There's a message for him.", "satzDe": "Es gibt eine Nachricht für ihn." },
+    { "en": "break", "de": "Pause", "art": "n", "satz": "We have a break at eleven.", "satzDe": "Um elf machen wir Pause.", "tipp": "Pause machen heißt „have a break“ oder „take a break“." },
+    { "en": "easy", "de": "einfach", "auchDe": ["leicht"], "auchEn": ["simple"], "art": "adj", "satz": "This question is easy for me.", "satzDe": "Diese Frage ist einfach für mich." },
+    { "en": "difficult", "de": "schwierig", "auchDe": ["schwer"], "auchEn": ["hard"], "art": "adj", "satz": "Is English difficult for you?", "satzDe": "Ist Englisch schwierig für dich?" },
+    { "en": "heavy", "de": "schwer (vom Gewicht)", "auchDe": ["schwer"], "art": "adj", "satz": "This box is very heavy.", "satzDe": "Diese Kiste ist sehr schwer.", "tipp": "Nur beim Gewicht. Eine schwere Frage ist „difficult“." },
+    { "en": "again", "de": "noch einmal", "auchDe": ["wieder", "nochmal"], "auchEn": ["once more", "one more time"], "art": "adv", "satz": "Can you say that again, please?", "satzDe": "Kannst du das bitte noch einmal sagen?" },
+    { "en": "slowly", "de": "langsam", "art": "adv", "satz": "Can you speak slowly, please?", "satzDe": "Können Sie bitte langsam sprechen?" }
+  ],
+  "grammatik": {
+    "titel": "can und can't, me, him, her, us, them",
+    "erklaerung": [
+      "**can** heißt „können“ und ist für alle Personen gleich, auch bei *he* und *she*: *She can swim.* Danach steht immer die Grundform ohne *to*.",
+      "Verneint heißt es **can't** oder lang *cannot*. In der Frage rückt *can* nach vorn, ein *do* brauchst du nicht: *Can you swim?*",
+      "Mit *can* sagst du, was jemand kann, bittest um etwas oder fragst, ob du darfst: *I can cook. Can you help me? Can I use your phone?*",
+      "Bei Sprachen gehört *speak* dazu: *I can speak English.* „Ich kann Englisch“ ohne Verb geht nicht.",
+      "Nach einem Verb und nach Wörtern wie *for, with, to* nimmst du **me, him, her, us, them**. Mich und mir sind dabei gleich: *Call me. Help me.*"
+    ],
+    "tabelle": { "kopf": ["wer?", "wen oder wem?", "Deutsch"], "zeilen": [["I", "me", "mich, mir"], ["you", "you", "dich, dir, euch, Sie, Ihnen"], ["he", "him", "ihn, ihm"], ["she", "her", "sie, ihr"], ["it", "it", "es, ihm"], ["we", "us", "uns"], ["they", "them", "sie, ihnen"]] },
+    "beispiele": [
+      { "en": "My sister can speak Spanish.", "de": "Meine Schwester kann Spanisch." },
+      { "en": "I can't find them.", "de": "Ich kann sie nicht finden." },
+      { "en": "Can you give me the menu, please?", "de": "Kannst du mir bitte die Karte geben?" },
+      { "en": "Can Tom swim? No, he can't.", "de": "Kann Tom schwimmen? Nein." },
+      { "en": "This message is for her.", "de": "Diese Nachricht ist für sie." }
+    ],
+    "fallen": [
+      { "falsch": "I can good English.", "richtig": "I can speak good English.", "warum": "Nach „can“ muss ein Verb kommen, bei Sprachen „speak“." },
+      { "falsch": "Do you can help me?", "richtig": "Can you help me?", "warum": "„Can“ macht die Frage allein, ohne „do“." },
+      { "falsch": "She can to swim.", "richtig": "She can swim.", "warum": "Nach „can“ steht die Grundform ohne „to“." },
+      { "falsch": "This is for he.", "richtig": "This is for him.", "warum": "Nach „for“, „with“ und „to“ stehen me, him, her, us, them." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "My sister can ___ three languages.", "optionen": ["speaks", "speak", "to speak"], "richtig": 1, "warum": "Nach „can“ steht die Grundform, auch bei „she“." },
+    { "t": "wahl", "frage": "Where's Tom? I can't find ___.", "optionen": ["he", "his", "him"], "richtig": 2 },
+    { "t": "wahl", "frage": "___ you open the door, please?", "optionen": ["Can", "Are", "Does"], "richtig": 0 },
+    { "t": "luecke", "satz": "Sorry, I ___ come on Friday. I work on Fridays.", "loesung": ["can't", "cannot"], "hilfe": "can + not" },
+    { "t": "luecke", "satz": "Grace is my friend. I often call ___.", "loesung": ["her"], "hilfe": "sie (eine Frau)" },
+    { "t": "luecke", "satz": "We don't know the way. Can you help ___?", "loesung": ["us"], "hilfe": "uns" },
+    { "t": "luecke", "satz": "My parents are here. This cake is for ___.", "loesung": ["them"], "hilfe": "sie (mehrere)", "warum": "Nach „for“ wird aus „they“ „them“." },
+    { "t": "ordnen", "de": "Kannst du mir die Schlüssel geben?", "satz": "Can you give me the keys?", "stoerer": ["gives"] },
+    { "t": "ordnen", "de": "Er kann sein Fahrrad nicht reparieren.", "satz": "He can't repair his bike.", "stoerer": ["him"], "warum": "„His“ zeigt den Besitz, „him“ heißt „ihn“ oder „ihm“." },
+    { "t": "ordnen", "de": "Können Sie das bitte noch einmal sagen?", "satz": "Can you say that again, please?", "auch": ["Can you please say that again?", "Please can you say that again?"], "stoerer": ["do"] },
+    { "t": "uebersetzen", "de": "Kannst du mir helfen?", "en": ["Can you help me?", "Could you help me?"] },
+    { "t": "uebersetzen", "de": "Ich kann meine Brille nicht finden.", "en": ["I can't find my glasses.", "I cannot find my glasses."] },
+    { "t": "uebersetzen", "de": "Bitte sprechen Sie langsam.", "en": ["Please speak slowly.", "Speak slowly, please.", "Please talk slowly.", "Talk slowly, please."] },
+    { "t": "uebersetzen", "de": "Kannst du Englisch?", "en": ["Can you speak English?", "Do you speak English?"], "warum": "Bei Sprachen gehört „speak“ dazu." },
+    { "t": "fehler", "satz": "Do you can repair it?", "richtig": ["Can you repair it?"], "warum": "Mit „can“ brauchst du kein „do“." },
+    { "t": "fehler", "satz": "The message is for she.", "richtig": ["The message is for her."], "warum": "Nach „for“ steht „her“." },
+    { "t": "umformen", "aufgabe": "Ersetze „Tom and Grace“ durch ein kurzes Wort.", "satz": "I work with Tom and Grace.", "loesung": ["I work with them."] },
+    { "t": "umformen", "aufgabe": "Mach eine höfliche Bitte daraus, mit „Can you“.", "satz": "Close the window.", "loesung": ["Can you close the window?", "Can you close the window, please?", "Can you please close the window?", "Please can you close the window?"] }
+  ],
+  "dialog": {
+    "titel": "The wrong bike",
+    "ort": "Mia arbeitet bei Tidewell am Telefon. Ein Kunde hat ein Problem. Tom hört über den Lautsprecher mit.",
+    "namen": { "mann": "Mr Lewis" },
+    "zeilen": [
+      { "wer": "mia", "en": "Tidewell, good morning. Can I help you?", "de": "Tidewell, guten Morgen. Kann ich Ihnen helfen?" },
+      { "wer": "mann", "en": "Yes, please. I can't start my bike.", "de": "Ja, bitte. Ich bekomme mein Rad nicht an." },
+      { "wer": "mia", "en": "I'm sorry to hear that. Can you see a green light?", "de": "Das tut mir leid. Sehen Sie ein grünes Licht?" },
+      { "wer": "mann", "en": "No, I can't. And I can't turn the key.", "de": "Nein. Und ich kann den Schlüssel nicht drehen." },
+      { "wer": "mia", "en": "One moment, please. Tom? A customer can't start his bike. Can you help him?", "de": "Einen Moment, bitte. Tom? Ein Kunde bekommt sein Rad nicht an. Kannst du ihm helfen?" },
+      { "wer": "tom", "en": "Ask him about the key. Is it the right one?", "de": "Frag ihn nach dem Schlüssel. Ist es der richtige?" },
+      { "wer": "mia", "en": "Mr Lewis, is that the right key?", "de": "Herr Lewis, ist das der richtige Schlüssel?" },
+      { "wer": "mann", "en": "Of course! I use it every day.", "de": "Natürlich! Ich benutze ihn jeden Tag." },
+      { "wer": "tom", "en": "What colour is his bike?", "de": "Welche Farbe hat sein Rad?" },
+      { "wer": "mann", "en": "It's blue. But this bike is ... red. Oh dear.", "de": "Es ist blau. Aber dieses Rad ist ... rot. Ach du je." },
+      { "wer": "mia", "en": "Can you see your blue bike, Mr Lewis?", "de": "Sehen Sie Ihr blaues Rad, Herr Lewis?" },
+      { "wer": "mann", "en": "Yes! It's next to this one. And here's a woman with a red key. Can you talk to her, please?", "de": "Ja! Es steht neben diesem. Und hier ist eine Frau mit einem roten Schlüssel. Können Sie bitte mit ihr reden?" },
+      { "wer": "tom", "en": "We can repair bikes, Mia. We can't repair customers.", "de": "Wir können Räder reparieren, Mia. Kunden können wir nicht reparieren." }
+    ],
+    "fragen": [
+      { "frage": "What is Mr Lewis's problem?", "optionen": ["He can't find his key.", "He can't start the bike.", "He can't open a door."], "richtig": 1 },
+      { "frage": "Who does Mia ask for help?", "optionen": ["Tom", "Priya", "a customer"], "richtig": 0 },
+      { "frage": "What colour is Mr Lewis's bike?", "optionen": ["red", "green", "blue"], "richtig": 2 },
+      { "frage": "Where is his bike?", "optionen": ["next to the red bike", "in the workshop", "at home"], "richtig": 0 }
+    ]
+  },
+  "lesen": {
+    "titel": "Can we repair it?",
+    "art": "Aushang für ein Repair Café",
+    "absaetze": [
+      "Is your lamp broken? Is there a problem with your phone? Bring it to the Repair Café! We're twelve people and we love repairing old things.",
+      "Paul can repair your bike and Nina can help you with your phone. You can ask them questions, and you can have a coffee with us too. Sorry, we can't repair fridges. They're very heavy!",
+      "You can find us at the school in Mill Street, on Saturdays from ten to two. It doesn't cost any money, but you can always bring us a cake."
+    ],
+    "hilfe": [{ "en": "broken", "de": "kaputt" }, { "en": "bring", "de": "mitbringen" }, { "en": "thing", "de": "Ding" }],
+    "fragen": [
+      { "frage": "Who can repair a bike?", "optionen": ["Nina", "Paul", "Paul and Nina"], "richtig": 1 },
+      { "frage": "Why can't they repair fridges?", "optionen": ["because they're heavy", "because they're old", "because they're expensive"], "richtig": 0 },
+      { "frage": "Where is the Repair Café?", "optionen": ["in an office", "in a workshop", "at a school"], "richtig": 2 },
+      { "frage": "What can you give them?", "optionen": ["five pounds", "a cake", "an old bike"], "richtig": 1 }
+    ]
+  },
+  "aussprache": {
+    "titel": "„can“ ist kurz, „can't“ ist lang",
+    "erklaerung": "Mitten im Satz ist „can“ ganz schwach, fast nur „kn“. Betont wird das Verb danach: „I kn HELP you“. „Can't“ ist lang und betont, mit einem „ah“ wie in „Kahn“. Das t hört man oft kaum, achte also auf den Vokal.",
+    "saetze": ["I can help you.", "I can't help you.", "She can swim, but she can't dance.", "Can you call me? Yes, I can."]
+  },
+  "sprechen": {
+    "situation": "Heute ist dein erster Tag in einem Büro in Bristol. Du kommst nicht zurecht, da kommt ein Kollege vorbei.",
+    "deineRolle": "Du bittest um Hilfe und erzählst, was du schon kannst.",
+    "rolleKi": "You are Daniel, a helpful colleague in an office in Bristol. It is the learner's first day. You can show the kitchen, the phone and the computer. Sometimes use one difficult word, so that the learner can ask you to repeat it. Use short sentences with can and can't.",
+    "start": "Hi, I'm Daniel! Is everything okay? Can I help you?",
+    "aufgaben": ["Sag, was du nicht finden oder nicht öffnen kannst.", "Bitte Daniel, etwas noch einmal oder langsam zu sagen.", "Erzähl, was du gut kannst."],
+    "redemittel": [
+      { "en": "Can you help me, please?", "de": "Kannst du mir bitte helfen?" },
+      { "en": "I can't find ...", "de": "Ich kann ... nicht finden." },
+      { "en": "Can you say that again, please?", "de": "Kannst du das bitte noch einmal sagen?" },
+      { "en": "Sorry, I don't understand.", "de": "Entschuldigung, das verstehe ich nicht." },
+      { "en": "Can you show me ...?", "de": "Kannst du mir ... zeigen?" },
+      { "en": "I can speak German and ...", "de": "Ich kann Deutsch und ..." }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Bei der Arbeit klappt etwas nicht. Bitte einen Kollegen per Nachricht um Hilfe.",
+    "punkte": ["Bitte um Hilfe.", "Schreib, was du nicht kannst oder nicht findest.", "Schreib, warum es wichtig ist.", "Bitte um einen Anruf."],
+    "woerter": 35,
+    "muster": "Hi Tom, can you help me, please? I can't open the workshop because I can't find my key. A customer is here. He'd like to see his bike and I can't show it to him. Can you call me? Thank you! Mia"
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "stufe": "a2",
+  "nr": 8,
+  "titel": "When I was a child",
+  "thema": "Von Kindheit und Schule erzählen",
+  "ziele": ["Du erzählst, was früher anders war.", "Du beschreibst, was gerade passierte, als etwas dazwischenkam.", "Du sprichst über deine Schulzeit."],
+  "woerter": [
+    { "en": "childhood", "de": "Kindheit", "art": "n", "satz": "She had a happy childhood.", "satzDe": "Sie hatte eine glückliche Kindheit." },
+    { "en": "grow up", "de": "aufwachsen", "auchDe": ["groß werden", "erwachsen werden"], "art": "v", "satz": "Where did you grow up?", "satzDe": "Wo bist du aufgewachsen?", "tipp": "grow, grew, grown. „I grew up in Dresden.“" },
+    { "en": "primary school", "de": "Grundschule", "auchEn": ["elementary school"], "art": "n", "satz": "I walked to primary school every day.", "satzDe": "Ich bin jeden Tag zu Fuß zur Grundschule gegangen.", "tipp": "Danach kommt die „secondary school“. In den USA: „elementary school“." },
+    { "en": "pupil", "de": "Schüler", "auchDe": ["Schülerin"], "auchEn": ["student", "schoolchild"], "art": "n", "satz": "There were thirty pupils in my class.", "satzDe": "In meiner Klasse waren dreißig Schüler.", "tipp": "In den USA sagt man „student“." },
+    { "en": "classroom", "de": "Klassenzimmer", "auchDe": ["Klassenraum"], "art": "n", "satz": "Our classroom was cold in winter.", "satzDe": "Unser Klassenzimmer war im Winter kalt." },
+    { "en": "playground", "de": "Schulhof", "auchDe": ["Spielplatz", "Pausenhof"], "art": "n", "satz": "We were playing football in the playground.", "satzDe": "Wir haben auf dem Schulhof Fußball gespielt.", "tipp": "Heißt auch „Spielplatz“." },
+    { "en": "headteacher", "de": "Schulleiter", "auchDe": ["Schulleiterin", "Rektor", "Rektorin", "Direktor"], "auchEn": ["principal", "head"], "art": "n", "satz": "The headteacher knew all our names.", "satzDe": "Die Schulleiterin kannte alle unsere Namen.", "tipp": "In den USA: „principal“." },
+    { "en": "subject", "de": "Schulfach", "auchDe": ["Fach", "Thema", "Betreff"], "art": "n", "satz": "What was your favourite subject at school?", "satzDe": "Was war in der Schule dein Lieblingsfach?" },
+    { "en": "maths", "de": "Mathe", "auchDe": ["Mathematik"], "auchEn": ["math", "mathematics"], "art": "n", "satz": "I used to be good at maths.", "satzDe": "Früher war ich gut in Mathe.", "tipp": "In den USA „math“. Gut in einem Fach: „good at“, nicht „good in“." },
+    { "en": "history", "de": "Geschichte", "art": "n", "satz": "Our history teacher told great stories.", "satzDe": "Unser Geschichtslehrer erzählte tolle Geschichten.", "tipp": "„History“ ist das Fach und die Vergangenheit. Eine erzählte Geschichte ist „a story“." },
+    { "en": "homework", "de": "Hausaufgaben", "auchDe": ["Hausaufgabe"], "art": "n", "satz": "I was doing my homework when you called.", "satzDe": "Ich habe gerade Hausaufgaben gemacht, als du angerufen hast.", "tipp": "Keine Mehrzahl. Man sagt „do homework“, nicht „make“." },
+    { "en": "exam", "de": "Prüfung", "auchDe": ["Klausur", "Examen"], "auchEn": ["test", "examination"], "art": "n", "satz": "The exam was more difficult than last year.", "satzDe": "Die Prüfung war schwerer als letztes Jahr." },
+    { "en": "mark", "de": "Note", "auchDe": ["Schulnote", "Punktzahl"], "auchEn": ["grade"], "art": "n", "satz": "She always got good marks.", "satzDe": "Sie bekam immer gute Noten.", "tipp": "In den USA „grade“. Das englische „note“ ist eine Notiz oder ein Ton." },
+    { "en": "pass", "de": "bestehen", "auchDe": ["vorbeigehen"], "art": "v", "satz": "Did you pass the exam?", "satzDe": "Hast du die Prüfung bestanden?" },
+    { "en": "fail", "de": "durchfallen", "auchDe": ["nicht bestehen", "scheitern"], "art": "v", "satz": "I failed my first driving test.", "satzDe": "Bei meiner ersten Fahrprüfung bin ich durchgefallen." },
+    { "en": "strict", "de": "streng", "art": "adj", "satz": "My grandfather used to be very strict.", "satzDe": "Mein Großvater war früher sehr streng." },
+    { "en": "naughty", "de": "frech", "auchDe": ["unartig", "ungezogen"], "auchEn": ["cheeky"], "art": "adj", "satz": "Tom was a naughty child.", "satzDe": "Tom war ein freches Kind.", "tipp": "Vor allem für Kinder und Hunde." },
+    { "en": "shy", "de": "schüchtern", "art": "adj", "satz": "I used to be very shy.", "satzDe": "Früher war ich sehr schüchtern." },
+    { "en": "afraid", "de": "ängstlich", "auchDe": ["Angst haben"], "auchEn": ["scared", "frightened"], "art": "adj", "satz": "Were you afraid of the dark?", "satzDe": "Hattest du Angst im Dunkeln?", "tipp": "„I'm afraid of dogs“: Ich habe Angst vor Hunden. Immer mit „of“." },
+    { "en": "remember", "de": "sich erinnern", "auchDe": ["sich erinnern an", "daran denken"], "art": "v", "satz": "Do you remember your first teacher?", "satzDe": "Erinnerst du dich an deinen ersten Lehrer?", "tipp": "Ohne „me“ und ohne „an“: „I remember her“." },
+    { "en": "memory", "de": "Erinnerung", "auchDe": ["Gedächtnis"], "art": "n", "satz": "That's my first memory of my grandma.", "satzDe": "Das ist meine erste Erinnerung an meine Oma.", "tipp": "Mehrzahl: memories." },
+    { "en": "laugh", "de": "lachen", "art": "v", "satz": "We used to laugh a lot in class.", "satzDe": "Früher haben wir im Unterricht viel gelacht.", "tipp": "Gesprochen „laaf“. Über jemanden lachen: „laugh at someone“.", "bild": "😂" },
+    { "en": "hide", "de": "sich verstecken", "auchDe": ["verstecken"], "art": "v", "satz": "The children used to hide behind the church.", "satzDe": "Die Kinder haben sich früher hinter der Kirche versteckt.", "tipp": "hide, hid, hidden" },
+    { "en": "toy", "de": "Spielzeug", "art": "n", "satz": "We didn't use to have many toys.", "satzDe": "Früher hatten wir nicht viel Spielzeug.", "bild": "🧸" },
+    { "en": "while", "de": "während", "art": "konj", "satz": "Tom fell asleep while we were watching the film.", "satzDe": "Tom ist eingeschlafen, während wir den Film geschaut haben." }
+  ],
+  "grammatik": {
+    "titel": "used to und was doing: früher und gerade dabei",
+    "erklaerung": [
+      "**used to** + Grundform heißt „früher immer, heute nicht mehr“: *I used to be shy.* Es ist für alle Personen gleich.",
+      "Verneinung und Frage bildest du mit *did*. Dann fällt das „d“ weg: *I didn't use to like fish. Did you use to walk to school?*",
+      "**was** oder **were** + **-ing** zeigt, was gerade im Gange war: *At eight, I was having breakfast.*",
+      "Kommt etwas dazwischen, steht das Kurze in der einfachen Vergangenheit: *We were playing when it started to rain.*",
+      "„Als“ heißt hier **when**, nicht *as* oder *than*: *when I was a child*. „Während“ heißt **while**."
+    ],
+    "tabelle": { "kopf": ["Satzart", "used to", "was und were + -ing"], "zeilen": [["Aussage", "He used to live here.", "He was sleeping."], ["Verneinung", "He didn't use to live here.", "He wasn't sleeping."], ["Frage", "Did he use to live here?", "Was he sleeping?"]] },
+    "beispiele": [
+      { "en": "We used to play in the street.", "de": "Früher haben wir auf der Straße gespielt." },
+      { "en": "I didn't use to drink coffee.", "de": "Früher habe ich keinen Kaffee getrunken." },
+      { "en": "What were you doing at ten last night?", "de": "Was hast du gestern Abend um zehn gemacht?" },
+      { "en": "I was cooking when the phone rang.", "de": "Ich habe gerade gekocht, als das Telefon klingelte." },
+      { "en": "When I was six, I had a red bike.", "de": "Als ich sechs war, hatte ich ein rotes Fahrrad." }
+    ],
+    "fallen": [
+      { "falsch": "As I was a child, I hated school.", "richtig": "When I was a child, I hated school.", "warum": "„Als“ für eine Zeit in der Vergangenheit heißt „when“." },
+      { "falsch": "I use to go to bed at ten.", "richtig": "I usually go to bed at ten.", "warum": "„Used to“ gibt es nur für früher. Für heute nimmst du „usually“." },
+      { "falsch": "I slept when you called.", "richtig": "I was sleeping when you called.", "warum": "Das Schlafen war gerade im Gange, also „was“ und die ing-Form." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "I ___ be afraid of dogs. Now I love them.", "optionen": ["use to", "used to", "was used"], "richtig": 1, "warum": "Früher war es so, heute nicht mehr: „used to“." },
+    { "t": "wahl", "frage": "We ___ football when it started to rain.", "optionen": ["were playing", "are playing", "was playing"], "richtig": 0, "warum": "Bei „we“ heißt es „were“, und das Spielen war im Gange." },
+    { "t": "wahl", "frage": "„Als ich klein war“ heißt auf Englisch:", "optionen": ["than I was little", "if I was little", "when I was little"], "richtig": 2, "warum": "„Than“ steht nur beim Vergleich, „if“ heißt „falls“." },
+    { "t": "wahl", "frage": "She studied hard, so she ___ the exam.", "optionen": ["passed", "failed", "hid"], "richtig": 0, "warum": "„Pass“ heißt bestehen, „fail“ heißt durchfallen." },
+    { "t": "luecke", "satz": "My brother used ___ play the piano. Now he never plays.", "loesung": ["to"], "hilfe": "ein kleines Wort" },
+    { "t": "luecke", "satz": "Grace was ___ her homework when the phone rang.", "loesung": ["doing"], "hilfe": "do", "warum": "Nach „was“ steht hier die ing-Form." },
+    { "t": "luecke", "satz": "They ___ sleeping when we came home.", "loesung": ["were"], "hilfe": "be, Vergangenheit" },
+    { "t": "luecke", "satz": "Did you ___ to walk to school?", "loesung": ["use"], "hilfe": "used to", "warum": "„Did“ zeigt schon die Vergangenheit, deshalb fällt das „d“ weg." },
+    { "t": "ordnen", "de": "Früher sind wir zu Fuß zur Schule gegangen.", "satz": "We used to walk to school.", "stoerer": ["walking"] },
+    { "t": "ordnen", "de": "Ich habe geschlafen, als du angerufen hast.", "satz": "I was sleeping when you called.", "auch": ["When you called, I was sleeping."], "stoerer": ["were"] },
+    { "t": "ordnen", "de": "Hattest du früher Angst im Dunkeln?", "satz": "Did you use to be afraid of the dark?", "stoerer": ["was"] },
+    { "t": "uebersetzen", "de": "Mein Lehrer war sehr streng.", "en": ["My teacher was very strict.", "My teacher was really strict."] },
+    { "t": "uebersetzen", "de": "Früher hatte ich lange Haare.", "en": ["I used to have long hair.", "In the past, I had long hair.", "I had long hair in the past.", "My hair used to be long."], "warum": "Für „früher“ gibt es kein einzelnes Wort. „Used to“ sagt es am besten." },
+    { "t": "uebersetzen", "de": "Als ich klein war, hatte ich einen Hund.", "en": ["When I was little, I had a dog.", "When I was small, I had a dog.", "When I was young, I had a dog.", "When I was a child, I had a dog.", "I had a dog when I was little.", "I had a dog when I was small.", "I had a dog when I was young.", "I had a dog when I was a child.", "When I was little, I used to have a dog.", "I used to have a dog when I was little.", "When I was a kid, I had a dog.", "I had a dog when I was a kid."] },
+    { "t": "uebersetzen", "de": "Was hast du gestern um acht gemacht?", "en": ["What were you doing at eight yesterday?", "What were you doing yesterday at eight?", "What were you doing at eight o'clock yesterday?", "What were you doing yesterday at eight o'clock?", "What did you do at eight yesterday?", "What did you do yesterday at eight?", "What did you do at eight o'clock yesterday?", "What did you do yesterday at eight o'clock?"] },
+    { "t": "fehler", "satz": "As I was ten, we moved to Leeds.", "richtig": ["When I was ten, we moved to Leeds."], "warum": "„Als“ für eine Zeit in der Vergangenheit heißt „when“." },
+    { "t": "fehler", "satz": "I was cook when she arrived.", "richtig": ["I was cooking when she arrived."], "warum": "Nach „was“ steht hier die ing-Form." },
+    { "t": "umformen", "aufgabe": "Sag mit „used to“, dass es heute nicht mehr so ist.", "satz": "She worked in a hospital.", "loesung": ["She used to work in a hospital."], "warum": "Nach „used to“ steht die Grundform." }
+  ],
+  "dialog": {
+    "titel": "The ears of Mr Bell",
+    "ort": "Mia holt Grace von der Schule ab. Auf dem Hof spielen Kinder.",
+    "zeilen": [
+      { "wer": "mia", "en": "What a noise! Did you always want to be a teacher, Grace?", "de": "Was für ein Lärm! Wolltest du schon immer Lehrerin werden, Grace?" },
+      { "wer": "grace", "en": "Me? No! I used to hate school.", "de": "Ich? Nein! Früher habe ich die Schule gehasst." },
+      { "wer": "mia", "en": "Really? I thought you were the best pupil in the class.", "de": "Echt? Ich dachte, du warst die beste Schülerin der Klasse." },
+      { "wer": "grace", "en": "I was shy and I was terrible at maths. And Mr Bell, our maths teacher, was very strict.", "de": "Ich war schüchtern und furchtbar schlecht in Mathe. Und Herr Bell, unser Mathelehrer, war sehr streng." },
+      { "wer": "mia", "en": "I had a teacher like that. I used to hide in the toilets before every exam.", "de": "So einen Lehrer hatte ich auch. Ich habe mich vor jeder Prüfung auf der Toilette versteckt." },
+      { "wer": "grace", "en": "One day, I was drawing Mr Bell with very big ears when he walked past my table.", "de": "Eines Tages habe ich Herrn Bell gerade mit riesigen Ohren gezeichnet, als er an meinem Tisch vorbeikam." },
+      { "wer": "mia", "en": "Oh no! What did he do?", "de": "Oh nein! Was hat er gemacht?" },
+      { "wer": "grace", "en": "He looked at the picture for a long time. Then he said: “The ears aren't big enough.”", "de": "Er hat das Bild lange angesehen. Dann hat er gesagt: „Die Ohren sind nicht groß genug.“" },
+      { "wer": "mia", "en": "Ha! So he was nicer than you thought.", "de": "Ha! Er war also netter, als du dachtest." },
+      { "wer": "grace", "en": "Much nicer. After that, he helped me every Tuesday, and I passed the exam.", "de": "Viel netter. Danach hat er mir jeden Dienstag geholfen, und ich habe die Prüfung bestanden." },
+      { "wer": "mia", "en": "Is he still a teacher?", "de": "Ist er immer noch Lehrer?" },
+      { "wer": "grace", "en": "Yes, he is. Look, that's him over there. We work together now.", "de": "Ja. Schau, das da drüben ist er. Wir arbeiten jetzt zusammen." },
+      { "wer": "mia", "en": "No! And does he still have your picture?", "de": "Nein! Und hat er dein Bild noch?" },
+      { "wer": "grace", "en": "Of course. It's in his classroom, with my name on it. All my pupils have seen it!", "de": "Natürlich. Es hängt in seinem Klassenzimmer, mit meinem Namen drauf. Alle meine Schüler haben es gesehen!" }
+    ],
+    "fragen": [
+      { "frage": "What was Grace like as a child?", "optionen": ["naughty and noisy", "shy and bad at maths", "the best pupil in the class"], "richtig": 1 },
+      { "frage": "Where did Mia use to hide?", "optionen": ["in the toilets", "behind a tree", "under her table"], "richtig": 0 },
+      { "frage": "What did Mr Bell say about the picture?", "optionen": ["It wasn't funny.", "It was the best picture in the class.", "The ears needed to be bigger."], "richtig": 2 },
+      { "frage": "Where is the picture now?", "optionen": ["in Grace's flat", "in Mr Bell's classroom", "in the headteacher's office"], "richtig": 1 }
+    ]
+  },
+  "lesen": {
+    "titel": "Do you remember?",
+    "art": "Erinnerungen eines Lesers in der Stadtteilzeitung",
+    "absaetze": [
+      "When I was a boy, our street looked very different. There were only two cars, so we used to play football in the middle of the road. Every Saturday, my grandmother gave me some coins and I bought sweets at Mr Webb's shop. We were all afraid of him, because he never smiled.",
+      "I remember one evening in 1964 very well. We were playing football when suddenly the ball flew through Mr Webb's window. Everyone ran away and I hid behind the church. But my little brother didn't run. He was still standing there when Mr Webb came out.",
+      "“Sorry,” said my brother. “Can we have our ball back?”",
+      "Mr Webb looked at him and started to laugh. After that day, he always gave my brother extra sweets. I never got any! Derek Hobbs, 71"
+    ],
+    "hilfe": [{ "en": "coin", "de": "Münze" }, { "en": "sweets", "de": "Süßigkeiten" }, { "en": "smile", "de": "lächeln" }, { "en": "fly, flew", "de": "fliegen, flog" }, { "en": "run away, ran away", "de": "weglaufen, lief weg" }, { "en": "laugh", "de": "lachen" }],
+    "fragen": [
+      { "frage": "Why did the children play in the road?", "optionen": ["There weren't many cars.", "The park was closed.", "Mr Webb liked it."], "richtig": 0 },
+      { "frage": "Why were the children afraid of Mr Webb?", "optionen": ["He took their ball.", "He had a big dog.", "He never smiled."], "richtig": 2 },
+      { "frage": "What was Derek's brother doing when Mr Webb came out?", "optionen": ["He was hiding behind the church.", "He was standing in the street.", "He was running home."], "richtig": 1 },
+      { "frage": "Who got extra sweets after that day?", "optionen": ["Derek", "all the children", "Derek's brother"], "richtig": 2 }
+    ]
+  },
+  "aussprache": {
+    "titel": "„used to“ und schwaches „was“",
+    "erklaerung": "In „used to“ hörst du ein scharfes „s“ und nur ein „t“: „juhsstu“. „Was“ und „were“ sind mitten im Satz schwach und kurz: „wes“ und „we“. Betont wird das Verb danach: I was SLEEPing.",
+    "saetze": ["I used to live here.", "We used to play outside.", "I was sleeping when you called.", "They were waiting for the bus."]
+  },
+  "sprechen": {
+    "situation": "Auf einem Fest sprichst du mit einem Kollegen von Grace über die Schulzeit.",
+    "deineRolle": "Du erzählst von deiner Kindheit und fragst nach seiner.",
+    "rolleKi": "You are Mr Bell, a 61-year-old maths teacher with dry humour. You look strict, but you are kind. Ask the other guest about their childhood, their school and their favourite subject. Tell a short story about a naughty pupil.",
+    "start": "Good evening! So, where did you grow up?",
+    "aufgaben": ["Erzähl, wo du aufgewachsen bist.", "Sag, was du früher gern oder ungern gemacht hast.", "Frag Mr Bell, wie er als Kind war."],
+    "redemittel": [
+      { "en": "I grew up in a small town.", "de": "Ich bin in einer kleinen Stadt aufgewachsen." },
+      { "en": "When I was a child, ...", "de": "Als ich ein Kind war, ..." },
+      { "en": "I used to play in the forest.", "de": "Früher habe ich im Wald gespielt." },
+      { "en": "I was good at history.", "de": "Ich war gut in Geschichte." },
+      { "en": "I was afraid of my teacher.", "de": "Ich hatte Angst vor meinem Lehrer." },
+      { "en": "What were you like as a child?", "de": "Wie waren Sie als Kind?" }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Eine Zeitung sammelt Erinnerungen ihrer Leser. Schreib kurz über deine Kindheit.",
+    "punkte": ["Schreib, wo du aufgewachsen bist.", "Schreib, was du früher immer gemacht hast.", "Erzähl eine kleine Geschichte: Was hast du gerade gemacht, als etwas passierte?"],
+    "woerter": 70,
+    "muster": "I grew up in a small village in the north of Germany. When I was a child, I used to play outside every day. My brother and I had an old boat and a lot of toys. One afternoon, we were sitting in the boat when it suddenly started to rain. The boat was old and there was more and more water in it. We were very wet when we got home. My mother wasn't angry. She laughed and made us hot chocolate."
+  }
+}

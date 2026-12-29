@@ -1,0 +1,148 @@
+{
+  "stufe": "bu",
+  "nr": 12,
+  "titel": "The bigger picture",
+  "thema": "Verträge, Strategie, Führung, andere Kulturen",
+  "ziele": ["Du verstehst Verträge in klarer Sprache und erkennst Pflichten, Rechte und Verbote.", "Du sprichst über langfristige Ziele und gute Führung.", "Du deutest britische und amerikanische Untertöne richtig und erklärst deutsche Direktheit."],
+  "woerter": [
+    { "en": "contract", "de": "Vertrag", "auchEn": ["agreement"], "art": "n", "satz": "Never sign a contract you haven't read.", "satzDe": "Unterschreib nie einen Vertrag, den du nicht gelesen hast." },
+    { "en": "clause", "de": "Klausel", "auchDe": ["Vertragsklausel"], "art": "n", "satz": "Our lawyer wants to delete the last clause.", "satzDe": "Unsere Anwältin will die letzte Klausel streichen." },
+    { "en": "party", "de": "Vertragspartei", "auchDe": ["Partei", "Vertragspartner"], "auchEn": ["contracting party"], "art": "n", "satz": "Each party receives one copy of the document.", "satzDe": "Jede Vertragspartei erhält eine Ausfertigung des Dokuments.", "tipp": "Im Vertrag keine Feier, sondern eine der beteiligten Seiten." },
+    { "en": "term", "de": "Laufzeit", "auchDe": ["Vertragslaufzeit", "Vertragsdauer"], "auchEn": ["duration"], "art": "n", "satz": "The rent can't go up during the term of the contract.", "satzDe": "Während der Laufzeit des Vertrags darf die Miete nicht steigen.", "tipp": "In der Mehrzahl sind „terms“ die Bedingungen." },
+    { "en": "amendment", "de": "Änderung", "auchDe": ["Vertragsänderung", "Nachtrag", "Zusatz"], "auchEn": ["change", "modification"], "art": "n", "satz": "The other side has asked for two small amendments.", "satzDe": "Die andere Seite hat um zwei kleine Änderungen gebeten." },
+    { "en": "breach of contract", "de": "Vertragsbruch", "auchDe": ["Vertragsverletzung"], "art": "n", "satz": "Not paying for three months is a breach of contract.", "satzDe": "Drei Monate nicht zu zahlen ist Vertragsbruch." },
+    { "en": "liability", "de": "Haftung", "art": "n", "satz": "The garage accepts no liability for stolen items.", "satzDe": "Die Werkstatt übernimmt keine Haftung für gestohlene Gegenstände." },
+    { "en": "confidentiality", "de": "Vertraulichkeit", "auchDe": ["Verschwiegenheit"], "art": "n", "satz": "Confidentiality is essential when you work with patients.", "satzDe": "Vertraulichkeit ist unerlässlich, wenn man mit Patienten arbeitet." },
+    { "en": "dispute", "de": "Streitfall", "auchDe": ["Streit", "Streitigkeit", "Auseinandersetzung"], "auchEn": ["conflict", "disagreement"], "art": "n", "satz": "They settled the dispute without going to court.", "satzDe": "Sie haben den Streitfall beigelegt, ohne vor Gericht zu gehen." },
+    { "en": "signature", "de": "Unterschrift", "art": "n", "satz": "There's a signature missing on page four.", "satzDe": "Auf Seite vier fehlt eine Unterschrift.", "bild": "✍️" },
+    { "en": "objective", "de": "Ziel", "auchDe": ["Zielsetzung"], "auchEn": ["goal", "aim", "target"], "art": "n", "satz": "Our main objective is to keep our best people.", "satzDe": "Unser wichtigstes Ziel ist es, unsere besten Leute zu halten." },
+    { "en": "leadership", "de": "Führung", "auchDe": ["Leitung", "Mitarbeiterführung"], "art": "n", "satz": "Good leadership starts with listening.", "satzDe": "Gute Führung beginnt mit Zuhören." },
+    { "en": "hierarchy", "de": "Hierarchie", "auchDe": ["Rangordnung"], "art": "n", "satz": "There's hardly any hierarchy in our office.", "satzDe": "In unserem Büro gibt es kaum Hierarchie.", "tipp": "Vorn betont, das h wird gesprochen: HAI-ə-ra-ki." },
+    { "en": "subsidiary", "de": "Tochtergesellschaft", "auchDe": ["Tochterfirma", "Tochterunternehmen"], "art": "n", "satz": "The company runs its Asian business through a subsidiary.", "satzDe": "Die Firma betreibt ihr Asiengeschäft über eine Tochtergesellschaft." },
+    { "en": "renew", "de": "verlängern", "auchDe": ["erneuern"], "auchEn": ["extend"], "art": "v", "satz": "I've decided not to renew my gym membership.", "satzDe": "Ich habe beschlossen, meine Mitgliedschaft im Fitnessstudio nicht zu verlängern." },
+    { "en": "terminate", "de": "einen Vertrag kündigen", "auchDe": ["kündigen", "beenden", "auflösen"], "auchEn": ["cancel", "end"], "art": "v", "satz": "Either side can terminate the contract with three months' notice.", "satzDe": "Jede Seite kann den Vertrag mit einer Frist von drei Monaten kündigen." },
+    { "en": "come into force", "de": "in Kraft treten", "auchEn": ["come into effect", "take effect", "enter into force"], "art": "wendung", "satz": "The new safety rules come into force in April.", "satzDe": "Die neuen Sicherheitsregeln treten im April in Kraft." },
+    { "en": "lead by example", "de": "mit gutem Beispiel vorangehen", "auchDe": ["ein Vorbild sein", "mit gutem Beispiel führen"], "auchEn": ["set an example", "set a good example"], "art": "wendung", "satz": "She leads by example and never asks for special treatment.", "satzDe": "Sie geht mit gutem Beispiel voran und verlangt nie eine Sonderbehandlung.", "tipp": "lead, led, led" },
+    { "en": "adapt to", "de": "sich anpassen an", "auchDe": ["sich einstellen auf"], "auchEn": ["adjust to"], "art": "v", "satz": "It took me a year to adapt to the British sense of humour.", "satzDe": "Ich habe ein Jahr gebraucht, um mich an den britischen Humor anzupassen." },
+    { "en": "binding", "de": "verbindlich", "auchDe": ["bindend"], "art": "adj", "satz": "A handshake can be legally binding.", "satzDe": "Ein Handschlag kann rechtlich verbindlich sein." },
+    { "en": "long-term", "de": "langfristig", "art": "adj", "satz": "We're looking for a long-term partner, not a quick sale.", "satzDe": "Wir suchen einen langfristigen Partner, nicht das schnelle Geschäft." },
+    { "en": "blunt", "de": "unverblümt", "auchDe": ["schonungslos direkt", "sehr direkt", "schroff", "stumpf"], "auchEn": ["very direct"], "art": "adj", "satz": "Sorry to be blunt, but this plan won't work.", "satzDe": "Entschuldige, wenn ich so unverblümt bin, aber dieser Plan funktioniert nicht." },
+    { "en": "in writing", "de": "schriftlich", "auchEn": ["in written form"], "art": "adv", "satz": "Could I have that in writing, please?", "satzDe": "Könnte ich das bitte schriftlich haben?" },
+    { "en": "the bigger picture", "de": "das große Ganze", "auchDe": ["das Gesamtbild", "der Gesamtzusammenhang"], "auchEn": ["the big picture"], "art": "wendung", "satz": "Don't get lost in details. Look at the bigger picture.", "satzDe": "Verlier dich nicht in Einzelheiten. Sieh auf das große Ganze." },
+    { "en": "read between the lines", "de": "zwischen den Zeilen lesen", "art": "wendung", "satz": "If you read between the lines, he's not happy at all.", "satzDe": "Wenn man zwischen den Zeilen liest, ist er überhaupt nicht zufrieden." }
+  ],
+  "grammatik": {
+    "titel": "Vertragssprache: shall, may, unless otherwise agreed",
+    "erklaerung": [
+      "**shall** hat im Vertrag nichts mit Zukunft zu tun. Es ist eine **Pflicht**: *The supplier shall deliver within ten weeks* heißt: Er muss liefern. In modernen Verträgen steht dafür oft **must**.",
+      "**may** ist ein **Recht**: *Either party may terminate the contract.* **may not** ist ein **Verbot**. *The customer may not copy the software* heißt „darf nicht“, nicht „vielleicht nicht“.",
+      "Bedingungen stehen kurz und fest: **unless otherwise agreed** (sofern nicht anders vereinbart), **in the event of** (im Falle von) und **subject to** (vorbehaltlich). Nach den letzten beiden folgt ein Nomen, kein ganzer Satz.",
+      "Statt „if“ steht in förmlichen Texten oft **Should** am Satzanfang, danach die Grundform: *Should you need more time, please contact us.* Das passt auch ans Ende höflicher E-Mails.",
+      "**either party** ist jede der beiden Seiten, **both parties** beide zusammen, **neither party** keine von beiden. Nach „either“ und „neither“ steht das Verb in der Einzahl."
+    ],
+    "tabelle": { "kopf": ["Englisch", "Bedeutung", "Beispiel"], "zeilen": [["shall", "muss", "The customer shall pay within 30 days."], ["may", "darf", "The customer may return the goods."], ["may not", "darf nicht", "Neither party may share this information."], ["should ... (statt if)", "falls", "Should a part be missing, we'll send it at once."], ["in the event of", "im Falle von", "in the event of a strike"], ["subject to", "vorbehaltlich", "subject to approval by the bank"]] },
+    "beispiele": [
+      { "en": "Unless otherwise agreed, delivery is free of charge.", "de": "Sofern nicht anders vereinbart, ist die Lieferung kostenlos." },
+      { "en": "Either party may terminate the contract in writing.", "de": "Jede Partei darf den Vertrag schriftlich kündigen." },
+      { "en": "In the event of a dispute, both parties shall first talk to each other.", "de": "Im Streitfall müssen beide Parteien zuerst miteinander reden." },
+      { "en": "Should you have any questions, please don't hesitate to call.", "de": "Sollten Sie Fragen haben, rufen Sie gern an." },
+      { "en": "The dates are subject to change.", "de": "Terminänderungen sind vorbehalten." }
+    ],
+    "fallen": [
+      { "falsch": "In the event of the delivery is late, call us.", "richtig": "In the event of a late delivery, call us.", "warum": "Nach „in the event of“ steht ein Nomen. Mit einem ganzen Satz nimmst du „if“." },
+      { "falsch": "Please confirm the date written.", "richtig": "Please confirm the date in writing.", "warum": "„Schriftlich“ als Art und Weise heißt „in writing“. „Written“ steht nur vor einem Nomen: „a written offer“." },
+      { "falsch": "Should you will need help, call me.", "richtig": "Should you need help, call me.", "warum": "Nach diesem „should“ folgt nur die Grundform." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "„The supplier may not sell to anybody else in Chicago.“ Was steht da?", "optionen": ["Er verkauft vielleicht an niemand anderen.", "Er darf an niemand anderen verkaufen.", "Er muss an niemand anderen verkaufen."], "richtig": 1, "warum": "„May not“ ist im Vertrag ein Verbot." },
+    { "t": "wahl", "frage": "___ you have any questions, please contact us.", "optionen": ["Would", "Might", "Should"], "richtig": 2, "warum": "„Should“ am Satzanfang ersetzt hier „if“." },
+    { "t": "wahl", "frage": "The work starts at 7 a.m. ___ otherwise agreed.", "optionen": ["unless", "except", "without"], "richtig": 0 },
+    { "t": "wahl", "frage": "She said the plan was rubbish, in front of everybody. She was very ___.", "optionen": ["binding", "blunt", "long-term"], "richtig": 1 },
+    { "t": "luecke", "satz": "Could you confirm that ___ writing, please?", "loesung": ["in"], "de": "Könnten Sie das bitte schriftlich bestätigen?" },
+    { "t": "luecke", "satz": "In the ___ of a strike, deliveries may be late.", "loesung": ["event", "case"], "de": "Im Falle eines Streiks können sich Lieferungen verspäten." },
+    { "t": "luecke", "satz": "The new rules come into ___ on 1 January.", "loesung": ["force", "effect"], "de": "Die neuen Regeln treten am 1. Januar in Kraft." },
+    { "t": "luecke", "satz": "Neither party ___ responsible for delays caused by bad weather.", "loesung": ["is"], "hilfe": "be, Gegenwart", "warum": "Nach „neither“ steht das Verb in der Einzahl." },
+    { "t": "ordnen", "de": "Beide Parteien müssen alle Änderungen unterschreiben.", "satz": "Both parties must sign all amendments.", "stoerer": ["either"] },
+    { "t": "ordnen", "de": "Eine gute Chefin geht mit gutem Beispiel voran.", "satz": "A good boss leads by example.", "stoerer": ["with"] },
+    { "t": "ordnen", "de": "Sollten Sie Fragen haben, rufen Sie uns bitte an.", "satz": "Should you have any questions, please call us.", "auch": ["Please call us should you have any questions.", "Should you have any questions, call us please."] },
+    { "t": "uebersetzen", "de": "Wir brauchen das schriftlich.", "en": ["We need that in writing.", "We need it in writing.", "We need this in writing.", "We need that in written form.", "We need it in written form.", "We need this in written form."] },
+    { "t": "uebersetzen", "de": "Wann tritt der Vertrag in Kraft?", "en": ["When does the contract come into force?", "When does the contract come into effect?", "When does the contract take effect?", "When does the contract enter into force?", "When will the contract come into force?", "When will the contract come into effect?", "When does the agreement come into force?", "When does the agreement come into effect?", "When does the agreement take effect?", "When will the contract take effect?", "When does the contract become effective?"] },
+    { "t": "uebersetzen", "de": "Der Vertrag läuft zwei Jahre.", "en": ["The contract runs for two years.", "The contract is valid for two years.", "The contract lasts two years.", "The contract lasts for two years.", "The contract is for two years.", "The contract has a term of two years.", "The term of the contract is two years.", "The agreement runs for two years.", "The contract will run for two years.", "The contract has a duration of two years.", "The agreement lasts two years.", "The agreement is valid for two years."] },
+    { "t": "uebersetzen", "de": "Hier muss man zwischen den Zeilen lesen.", "en": ["You have to read between the lines here.", "You need to read between the lines here.", "You must read between the lines here.", "Here you have to read between the lines.", "Here you need to read between the lines.", "Here you must read between the lines.", "One has to read between the lines here.", "One must read between the lines here."] },
+    { "t": "fehler", "satz": "Please confirm the appointment written.", "richtig": ["Please confirm the appointment in writing.", "Please confirm the appointment in written form."], "warum": "„Schriftlich“ heißt hier „in writing“." },
+    { "t": "fehler", "satz": "In the event of the goods are damaged, please call us.", "richtig": ["If the goods are damaged, please call us.", "In the event of damage to the goods, please call us.", "In the event of damaged goods, please call us.", "In the event that the goods are damaged, please call us.", "Should the goods be damaged, please call us."], "warum": "Nach „in the event of“ steht ein Nomen, kein ganzer Satz." },
+    { "t": "umformen", "aufgabe": "Schreib es förmlicher: ohne „If“, mit „Should“ am Anfang.", "satz": "If you need more time, please let us know.", "loesung": ["Should you need more time, please let us know."], "warum": "Nach „should“ bleibt die Grundform „need“." }
+  ],
+  "dialog": {
+    "titel": "Not bad at all",
+    "ort": "Chicago, 17. März, ein Jahr nach der Messe. Auf der Werkbank in der neuen Werkstatt liegt der Vertrag.",
+    "zeilen": [
+      { "wer": "jack", "en": "Twenty-two pages. Lauren read every word. She says it's fine, so it's fine.", "de": "Zweiundzwanzig Seiten. Lauren hat jedes Wort gelesen. Sie sagt, es passt, also passt es." },
+      { "wer": "priya", "en": "I must say, it's not bad at all.", "de": "Ich muss sagen, der ist gar nicht schlecht." },
+      { "wer": "jack", "en": "Not bad? What's wrong with it?", "de": "Nicht schlecht? Was stimmt denn nicht damit?" },
+      { "wer": "mia", "en": "Nothing, Jack. You have to read between the lines. From Priya, that's a standing ovation.", "de": "Alles gut, Jack. Sie müssen zwischen den Zeilen lesen. Bei Priya ist das stürmischer Beifall." },
+      { "wer": "jack", "en": "OK. Clause seven: \"Should either party wish to terminate the contract ...\" Are you leaving me already?", "de": "Na gut. Klausel sieben: „Sollte eine der Parteien den Vertrag kündigen wollen ...“ Verlassen Sie mich jetzt schon?" },
+      { "wer": "priya", "en": "Of course not. It's like a fire exit. You're glad it's there, and you hope you'll never need it.", "de": "Natürlich nicht. Das ist wie ein Notausgang. Man ist froh, dass es ihn gibt, und hofft, dass man ihn nie braucht." },
+      { "wer": "jack", "en": "And clause fourteen? \"The supplier shall provide forty pink battery jackets.\"", "de": "Und Klausel vierzehn? „Der Lieferant liefert vierzig rosa Akkujacken.“" },
+      { "wer": "mia", "en": "Tom insisted on having that in writing.", "de": "Tom hat darauf bestanden, das schriftlich zu haben." },
+      { "wer": "jack", "en": "Good man. Where do I sign?", "de": "Guter Mann. Wo unterschreibe ich?" },
+      { "wer": "mia", "en": "Here and here. And now for something very German. After a year, we could stop saying \"Sie\" and start saying \"du\".", "de": "Hier und hier. Und jetzt kommt etwas sehr Deutsches. Nach einem Jahr könnten wir das „Sie“ lassen und „du“ sagen." },
+      { "wer": "jack", "en": "What's the difference?", "de": "Wo ist da der Unterschied?" },
+      { "wer": "mia", "en": "It's like first names in America. It just takes a year longer and usually involves a beer.", "de": "Das ist wie mit den Vornamen in Amerika. Es dauert nur ein Jahr länger, und meistens gehört ein Bier dazu." },
+      { "wer": "jack", "en": "So what have you been calling me in your head all this time?", "de": "Und wie hast du mich in Gedanken die ganze Zeit genannt?" },
+      { "wer": "mia", "en": "\"Sie\". But with a cowboy hat.", "de": "„Sie“. Aber mit Cowboyhut." }
+    ],
+    "fragen": [
+      { "frage": "Why does Jack think something is wrong with the contract?", "optionen": ["Lauren has found a mistake.", "He takes Priya's words literally.", "It is far too long."], "richtig": 1 },
+      { "frage": "What does Priya compare clause seven with?", "optionen": ["a fire exit", "a standing ovation", "a first name"], "richtig": 0 },
+      { "frage": "Why are the pink jackets part of the contract?", "optionen": ["Jack's riders asked for them.", "Lauren added them as a joke.", "Tom wanted a written promise."], "richtig": 2 },
+      { "frage": "What does Mia explain at the end?", "optionen": ["a German rule about signing contracts", "a German way of becoming less formal", "why Germans like cowboy hats"], "richtig": 1 }
+    ]
+  },
+  "lesen": {
+    "titel": "Supply contract: clauses 1 to 9",
+    "art": "Vertragsauszug in klarer Sprache",
+    "absaetze": [
+      "This contract is between Tidewell Ltd, Bristol (\"the supplier\") and Lakeshore Delivery Inc., Chicago (\"the customer\"). 1. Purpose. The supplier shall sell electric cargo bikes to the customer and repair them.",
+      "2. Term. The contract comes into force on the date of the second signature and runs for two years. It is then renewed for another year unless either party objects in writing at least three months before the end of the term.",
+      "3. Quantity and price. The customer shall order 300 bikes during the term, at least 150 of them in the first twelve months. The price is $4,680 per bike. Should the supplier's costs rise or fall by more than 8 per cent, the parties shall agree on a new price within 30 days.",
+      "4. Repairs. The supplier shall repair faulty bikes within 24 hours, provided that the customer offers a suitable workshop free of charge. This doesn't include damage caused by accidents. 5. Exclusivity. For twelve months, the supplier may not sell its bikes to any other delivery company in Chicago. This right ends if the customer orders fewer than 150 bikes in this period.",
+      "6. Confidentiality. Neither party may pass on prices or technical information. This also applies for two years after the end of the contract. 7. Termination. Should either party wish to terminate the contract early, it must give six months' notice in writing. In the event of a serious breach of contract, no notice is needed.",
+      "8. Disputes. The parties shall first try to resolve any dispute in a personal conversation. Should this fail, they shall ask an independent person for help. Only then may either party go to court. 9. Amendments. Changes to this contract are only valid if both parties have signed them. Emails are not enough."
+    ],
+    "hilfe": [{ "en": "supply contract", "de": "Liefervertrag" }, { "en": "purpose", "de": "Zweck, Gegenstand" }, { "en": "suitable", "de": "geeignet" }, { "en": "early", "de": "hier: vorzeitig" }, { "en": "independent", "de": "unabhängig" }, { "en": "go to court", "de": "vor Gericht gehen" }],
+    "fragen": [
+      { "frage": "What happens after two years if nobody objects?", "optionen": ["The contract ends automatically.", "The parties have to negotiate a new price.", "The contract continues for another year."], "richtig": 2 },
+      { "frage": "When could the customer lose the exclusivity?", "optionen": ["if it orders too few bikes in the first year", "if the costs rise by 8 per cent", "if there is a dispute"], "richtig": 0 },
+      { "frage": "What must happen before anybody goes to court?", "optionen": ["Six months have to pass.", "They have to talk and then ask somebody neutral.", "Both parties have to change the contract."], "richtig": 1 },
+      { "frage": "How can the contract be changed?", "optionen": ["by an exchange of emails", "by a document that both parties sign", "by a phone call within 30 days"], "richtig": 1 }
+    ]
+  },
+  "aussprache": {
+    "titel": "Lange Wörter: Betonung kurz vor -ity und -tion",
+    "erklaerung": "Bei Wörtern auf „-ity“ und „-tion“ liegt die Betonung immer auf der Silbe direkt davor: lia-BIL-ity, exclu-SIV-ity, termi-NA-tion, negoti-A-tion. Such diese eine Silbe, sprich sie laut und lang, und lass den Rest schnell laufen.",
+    "saetze": ["We need a clause on liability.", "Confidentiality is our top priority.", "The negotiation took a year.", "Termination is only possible in writing."]
+  },
+  "sprechen": {
+    "situation": "Du leitest seit Kurzem ein Team mit deutschen und britischen Kollegen. Emma aus London findet deine E-Mails schroff und überlegt, das Team zu verlassen.",
+    "deineRolle": "Du willst verstehen, was los ist, die deutsche Direktheit erklären und eine gemeinsame Regel finden.",
+    "rolleKi": "You are Emma, an experienced British colleague. You find your new team leader's emails blunt, but you are too polite to say so directly. Use British understatement such as \"I was a little surprised\" and \"it's fine, really\". Open up when the team leader asks the right questions. You want to stay if things change.",
+    "start": "Thanks for making time. It's nothing serious, really. I was just a little surprised by your last email.",
+    "aufgaben": ["Lies zwischen den Zeilen und frag nach, was Emma wirklich gestört hat.", "Erklär, wie Direktheit in Deutschland gemeint ist, und entschuldige dich für die Wirkung.", "Schlag eine Regel für das ganze Team vor, bei der beide Seiten etwas ändern."],
+    "redemittel": [
+      { "en": "I get the feeling that something is bothering you.", "de": "Ich habe das Gefühl, dass dich etwas stört." },
+      { "en": "I didn't mean to be blunt.", "de": "Ich wollte nicht schroff sein." },
+      { "en": "In Germany, being direct is a sign of respect.", "de": "In Deutschland ist Direktheit ein Zeichen von Respekt." },
+      { "en": "I can see how that came across.", "de": "Ich verstehe, wie das angekommen ist." },
+      { "en": "What if we agreed on a simple rule for the whole team?", "de": "Wie wäre es, wenn wir uns auf eine einfache Regel für das ganze Team einigen?" },
+      { "en": "Let's look at the bigger picture.", "de": "Sehen wir uns das große Ganze an." }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Dein Betrieb arbeitet seit einem Jahr probeweise mit einer britischen Partnerfirma zusammen. Es läuft gut. Schlag in einer E-Mail eine langfristige Zusammenarbeit mit einem richtigen Vertrag vor.",
+    "punkte": ["Blick kurz und positiv auf das erste Jahr zurück.", "Nenn dein langfristiges Ziel und was beide Seiten davon haben.", "Schlag zwei oder drei Punkte für den Vertrag vor, zum Beispiel Laufzeit, Mengen oder Kündigung.", "Lade zu einem Gespräch ein und schließ förmlich ab."],
+    "woerter": 160,
+    "muster": "Dear Ms Reid, it has been a year since we delivered the first tables to your shop in Edinburgh. Since then you've sold more than two hundred of them, and there hasn't been a single dispute between us. We would therefore like to turn our trial into a long-term partnership. Our objective is to grow in Scotland without opening a branch of our own. In return, you would get a reliable supplier and exclusivity for your region. For the contract, I would suggest a term of three years, which would be renewed automatically unless either party objects. The prices would stay the same for the first year, provided that you order at least fifteen tables a month. Either party could terminate the contract with six months' notice. Of course, nothing is binding until we have both signed. I'd be happy to visit you in May to discuss the details. Should you have any questions before then, please don't hesitate to call me. I look forward to hearing from you. Kind regards, Jana Weber"
+  }
+}

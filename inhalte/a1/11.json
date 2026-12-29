@@ -1,0 +1,148 @@
+{
+  "stufe": "a1",
+  "nr": 11,
+  "titel": "What are you doing?",
+  "thema": "Wetter und was gerade passiert",
+  "ziele": ["Du sagst, was du gerade machst.", "Du redest über das Wetter.", "Du unterscheidest, was gerade passiert und was immer so ist."],
+  "woerter": [
+    { "en": "weather", "de": "Wetter", "art": "n", "satz": "How's the weather in Dresden?", "satzDe": "Wie ist das Wetter in Dresden?", "tipp": "Ohne „a“: It's nice weather today." },
+    { "en": "rain", "de": "regnen", "auchDe": ["Regen"], "art": "v", "satz": "It's raining again.", "satzDe": "Es regnet schon wieder.", "tipp": "Auch als Nomen: in the rain.", "bild": "🌧️" },
+    { "en": "snow", "de": "schneien", "auchDe": ["Schnee"], "art": "v", "satz": "It's snowing in the garden.", "satzDe": "Im Garten schneit es.", "bild": "❄️" },
+    { "en": "sun", "de": "Sonne", "art": "n", "satz": "The sun is shining.", "satzDe": "Die Sonne scheint.", "bild": "☀️" },
+    { "en": "sunny", "de": "sonnig", "art": "adj", "satz": "It's a sunny day.", "satzDe": "Es ist ein sonniger Tag." },
+    { "en": "windy", "de": "windig", "art": "adj", "satz": "It's very windy on the bridge.", "satzDe": "Auf der Brücke ist es sehr windig.", "bild": "🌬️" },
+    { "en": "cloudy", "de": "bewölkt", "auchDe": ["wolkig"], "art": "adj", "satz": "It's cloudy, but it isn't raining.", "satzDe": "Es ist bewölkt, aber es regnet nicht.", "bild": "☁️" },
+    { "en": "cold", "de": "kalt", "art": "adj", "satz": "I'm cold. Can you close the window?", "satzDe": "Mir ist kalt. Kannst du das Fenster zumachen?", "tipp": "Als Nomen heißt es „Erkältung“: I've got a cold.", "bild": "🥶" },
+    { "en": "hot", "de": "heiß", "auchDe": ["scharf"], "art": "adj", "satz": "The soup is very hot.", "satzDe": "Die Suppe ist sehr heiß.", "tipp": "Beim Essen kann es auch „scharf“ heißen.", "bild": "🥵" },
+    { "en": "degree", "de": "Grad", "art": "n", "satz": "It's only five degrees.", "satzDe": "Es sind nur fünf Grad.", "tipp": "Nur bei eins ohne s: one degree, five degrees." },
+    { "en": "wet", "de": "nass", "art": "adj", "satz": "My shoes are wet.", "satzDe": "Meine Schuhe sind nass." },
+    { "en": "dry", "de": "trocken", "art": "adj", "satz": "The kitchen is warm and dry.", "satzDe": "Die Küche ist warm und trocken." },
+    { "en": "umbrella", "de": "Regenschirm", "auchDe": ["Schirm"], "art": "n", "satz": "Take an umbrella with you.", "satzDe": "Nimm einen Schirm mit.", "bild": "☂️" },
+    { "en": "spring", "de": "Frühling", "auchDe": ["Frühjahr"], "art": "n", "satz": "The park is beautiful in spring.", "satzDe": "Im Frühling ist der Park wunderschön." },
+    { "en": "summer", "de": "Sommer", "art": "n", "satz": "In summer we eat in the garden.", "satzDe": "Im Sommer essen wir im Garten." },
+    { "en": "autumn", "de": "Herbst", "auchEn": ["fall"], "art": "n", "satz": "It often rains in autumn.", "satzDe": "Im Herbst regnet es oft.", "tipp": "Das n am Ende ist stumm. In den USA sagt man „fall“.", "bild": "🍂" },
+    { "en": "season", "de": "Jahreszeit", "auchDe": ["Saison"], "art": "n", "satz": "Winter is my favourite season.", "satzDe": "Der Winter ist meine liebste Jahreszeit." },
+    { "en": "now", "de": "jetzt", "auchDe": ["nun"], "art": "adv", "satz": "Are you working now?", "satzDe": "Arbeitest du jetzt?" },
+    { "en": "at the moment", "de": "im Moment", "auchDe": ["gerade", "zurzeit", "momentan"], "auchEn": ["right now", "currently"], "art": "wendung", "satz": "She's sleeping at the moment.", "satzDe": "Sie schläft gerade." },
+    { "en": "today", "de": "heute", "art": "adv", "satz": "Today I'm working at home.", "satzDe": "Heute arbeite ich zu Hause." },
+    { "en": "outside", "de": "draußen", "auchDe": ["nach draußen", "außerhalb"], "auchEn": ["outdoors"], "art": "adv", "satz": "The children are playing outside.", "satzDe": "Die Kinder spielen draußen." },
+    { "en": "wait", "de": "warten", "art": "v", "satz": "Mia is waiting for the bus.", "satzDe": "Mia wartet auf den Bus.", "tipp": "Auf jemanden warten: wait for." },
+    { "en": "sit", "de": "sitzen", "auchDe": ["sich setzen"], "art": "v", "satz": "The cat is sitting on my bed.", "satzDe": "Die Katze sitzt auf meinem Bett." },
+    { "en": "look", "de": "schauen", "auchDe": ["gucken", "sehen", "aussehen"], "auchEn": ["watch"], "art": "v", "satz": "Look! It's snowing!", "satzDe": "Schau mal! Es schneit!", "tipp": "Etwas ansehen: look at." },
+    { "en": "talk", "de": "reden", "auchDe": ["sprechen"], "auchEn": ["speak"], "art": "v", "satz": "They're talking about the weather.", "satzDe": "Sie reden über das Wetter.", "tipp": "Das l ist stumm." }
+  ],
+  "grammatik": {
+    "titel": "I'm working: was gerade passiert",
+    "erklaerung": [
+      "Was **jetzt gerade** passiert, sagst du mit *am, is, are* und einem Verb mit **-ing**: *I'm cooking* heißt „Ich koche gerade“.",
+      "Frage und Verneinung gehen wie bei *be*, ohne *do*: *Are you working? I'm not working.*",
+      "Das Deutsche hat dafür keine eigene Form. Englisch macht einen Unterschied: *I work at Tidewell* gilt immer, *I'm working* gilt jetzt in diesem Moment.",
+      "Diese Wörter helfen: *now, at the moment* gehören zu -ing. *always, usually, often, every day* gehören zur einfachen Gegenwart.",
+      "**Schreibweise:** Ein stummes e fällt weg (*make, making*). Nach einem kurzen Vokal verdoppelt sich oft der letzte Buchstabe (*sit, sitting*).",
+      "Einige Verben stehen fast nie mit -ing: *like, love, hate, know, understand* und *have got*. *I like this song* gilt auch jetzt gerade."
+    ],
+    "tabelle": { "kopf": ["Satz", "jetzt gerade", "immer, oft"], "zeilen": [["ich", "I'm working.", "I work."], ["er, sie (eine)", "She's working.", "She works."], ["wir, sie (mehrere)", "They're working.", "They work."], ["Frage", "Are you working?", "Do you work?"], ["Verneinung", "I'm not working.", "I don't work."]] },
+    "beispiele": [
+      { "en": "What are you doing?", "de": "Was machst du gerade?" },
+      { "en": "I'm waiting for Grace.", "de": "Ich warte gerade auf Grace." },
+      { "en": "It isn't raining at the moment.", "de": "Im Moment regnet es nicht." },
+      { "en": "I usually walk, but today I'm taking the bus.", "de": "Normalerweise gehe ich zu Fuß, aber heute nehme ich den Bus." },
+      { "en": "Is Tom cooking? Yes, he is.", "de": "Kocht Tom gerade? Ja." }
+    ],
+    "fallen": [
+      { "falsch": "Look! It rains!", "richtig": "Look! It's raining!", "warum": "Es passiert jetzt gerade, also „is“ und -ing." },
+      { "falsch": "I working today.", "richtig": "I'm working today.", "warum": "Vor dem Verb mit -ing darf „am“, „is“ oder „are“ nie fehlen." },
+      { "falsch": "I'm going to work by bus every day.", "richtig": "I go to work by bus every day.", "warum": "Was jeden Tag passiert, steht in der einfachen Gegenwart." },
+      { "falsch": "I'm liking this song.", "richtig": "I like this song.", "warum": "„Like“ steht nicht mit -ing hinter „am“." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "Look! It ___!", "optionen": ["snows", "is snowing", "snow"], "richtig": 1, "warum": "Du siehst es jetzt gerade." },
+    { "t": "wahl", "frage": "Tom usually ___ to work by bike.", "optionen": ["goes", "is going", "going"], "richtig": 0, "warum": "„Usually“ zeigt, dass es regelmäßig passiert." },
+    { "t": "wahl", "frage": "What ___ you doing?", "optionen": ["do", "is", "are"], "richtig": 2 },
+    { "t": "luecke", "satz": "Mia ___ for the bus at the moment.", "loesung": ["is waiting"], "hilfe": "wait" },
+    { "t": "luecke", "satz": "We're ___ in the garden.", "loesung": ["sitting"], "hilfe": "sit", "warum": "Das t verdoppelt sich: sitting." },
+    { "t": "luecke", "satz": "It often ___ here in autumn.", "loesung": ["rains"], "hilfe": "rain", "warum": "„Often“ gehört zur einfachen Gegenwart." },
+    { "t": "luecke", "satz": "Look, it ___ raining now. We can go outside!", "loesung": ["is not"], "hilfe": "be + not" },
+    { "t": "ordnen", "de": "Was machen die Kinder gerade?", "satz": "What are the children doing?", "stoerer": ["do"] },
+    { "t": "ordnen", "de": "Sie redet gerade mit ihrem Chef.", "satz": "She is talking to her boss.", "stoerer": ["talk"] },
+    { "t": "ordnen", "de": "Draußen ist es kalt und windig.", "satz": "It is cold and windy outside.", "auch": ["It is windy and cold outside.", "Outside it is cold and windy.", "Outside it is windy and cold."], "stoerer": ["are"] },
+    { "t": "uebersetzen", "de": "Es regnet gerade.", "en": ["It is raining.", "It is raining now.", "It is raining at the moment.", "It is raining right now.", "It is currently raining."] },
+    { "t": "uebersetzen", "de": "Mir ist kalt.", "en": ["I am cold.", "I feel cold.", "I am feeling cold."], "warum": "Auf Englisch „bist“ du kalt: I'm cold." },
+    { "t": "uebersetzen", "de": "Was machst du gerade?", "en": ["What are you doing?", "What are you doing now?", "What are you doing right now?", "What are you doing at the moment?"] },
+    { "t": "uebersetzen", "de": "Ich arbeite heute zu Hause.", "en": ["I am working at home today.", "I am working from home today.", "Today I am working at home.", "Today I am working from home."], "warum": "Es gilt nur für heute, also mit -ing." },
+    { "t": "fehler", "satz": "I working at the moment.", "richtig": ["I am working at the moment."], "warum": "Vor „working“ fehlt „am“." },
+    { "t": "fehler", "satz": "Grace is liking this music.", "richtig": ["Grace likes this music."], "warum": "„Like“ steht nicht mit -ing hinter „is“." },
+    { "t": "umformen", "aufgabe": "Es passiert jetzt gerade. Ersetze „every day“ durch „now“.", "satz": "She reads every day.", "loesung": ["She is reading now.", "She is now reading.", "Now she is reading."] },
+    { "t": "umformen", "aufgabe": "Mach eine Frage daraus.", "satz": "They are waiting outside.", "loesung": ["Are they waiting outside?"] }
+  ],
+  "dialog": {
+    "titel": "Tom's summer party",
+    "ort": "Samstagnachmittag im Juni. Es regnet in Strömen. Grace ruft Mia an.",
+    "zeilen": [
+      { "wer": "grace", "en": "Hi Mia! What are you doing?", "de": "Hallo Mia! Was machst du gerade?" },
+      { "wer": "mia", "en": "I'm sitting in a café and waiting. It's raining!", "de": "Ich sitze in einem Café und warte. Es regnet!" },
+      { "wer": "grace", "en": "I know. It's raining here too. And Tom is cooking.", "de": "Ich weiß. Hier regnet es auch. Und Tom kocht." },
+      { "wer": "mia", "en": "Oh no. In his kitchen?", "de": "Oje. In seiner Küche?" },
+      { "wer": "grace", "en": "No, in the garden! He's holding an umbrella and making burgers.", "de": "Nein, im Garten! Er hält einen Schirm und macht Burger." },
+      { "wer": "mia", "en": "In this weather? Why isn't he cooking inside?", "de": "Bei diesem Wetter? Warum kocht er nicht drinnen?" },
+      { "wer": "grace", "en": "It's June, Mia. In June we always eat outside.", "de": "Es ist Juni, Mia. Im Juni essen wir immer draußen." },
+      { "wer": "mia", "en": "But it's only eleven degrees!", "de": "Aber es sind nur elf Grad!" },
+      { "wer": "grace", "en": "I know. Eight neighbours are standing in the garden with umbrellas. They're talking about the weather.", "de": "Ich weiß. Acht Nachbarn stehen mit Schirmen im Garten. Sie reden über das Wetter." },
+      { "wer": "tom", "en": "Is that Mia? Tell her the burgers are ready!", "de": "Ist das Mia? Sag ihr, die Burger sind fertig!" },
+      { "wer": "mia", "en": "Are they good?", "de": "Sind sie gut?" },
+      { "wer": "grace", "en": "They're black. And now they're wet too.", "de": "Sie sind schwarz. Und jetzt sind sie auch noch nass." },
+      { "wer": "mia", "en": "And what are you eating?", "de": "Und was isst du?" },
+      { "wer": "grace", "en": "A cheese sandwich. I'm standing in my kitchen. It's lovely and dry here!", "de": "Ein Käsesandwich. Ich stehe in meiner Küche. Hier ist es schön trocken!" }
+    ],
+    "fragen": [
+      { "frage": "Where is Mia?", "optionen": ["in the garden", "in a café", "in her flat"], "richtig": 1 },
+      { "frage": "What is Tom doing?", "optionen": ["He's making burgers.", "He's buying an umbrella.", "He's calling Mia."], "richtig": 0 },
+      { "frage": "How are the burgers?", "optionen": ["cold and dry", "small, but good", "black and wet"], "richtig": 2 },
+      { "frage": "What is Grace eating?", "optionen": ["a burger", "a sandwich", "some soup"], "richtig": 1 }
+    ]
+  },
+  "lesen": {
+    "titel": "Hello from Scotland",
+    "art": "Postkarte an die Kollegen",
+    "absaetze": [
+      "Dear all, it's Tuesday and we're sitting in a small café by the sea. It's windy and it's only nine degrees, but we're happy!",
+      "My husband is reading the newspaper and our sons are playing outside. They're very wet and they're laughing. The weather changes every hour here. At the moment the sun is shining, so I'm eating an ice cream.",
+      "Is it raining in Bristol? Is Tom working, or is he having a break? See you on Monday! Priya"
+    ],
+    "hilfe": [{ "en": "Scotland", "de": "Schottland" }, { "en": "Dear all", "de": "Ihr Lieben" }, { "en": "by the sea", "de": "am Meer" }, { "en": "newspaper", "de": "Zeitung" }, { "en": "laugh", "de": "lachen" }, { "en": "change", "de": "sich ändern" }, { "en": "ice cream", "de": "Eis" }],
+    "fragen": [
+      { "frage": "Where is Priya sitting?", "optionen": ["outside", "on a train", "in a café"], "richtig": 2 },
+      { "frage": "What are her sons doing?", "optionen": ["They're playing.", "They're reading.", "They're eating."], "richtig": 0 },
+      { "frage": "What is the weather like at the moment?", "optionen": ["It's raining.", "It's sunny.", "It's snowing."], "richtig": 1 },
+      { "frage": "What is Priya eating?", "optionen": ["an ice cream", "some fish", "a piece of cake"], "richtig": 0 }
+    ]
+  },
+  "aussprache": {
+    "titel": "Kurz in „sun“, lang in „park“",
+    "erklaerung": "In „sun“, „come“ und „umbrella“ ist der Laut kurz, wie das a in „Kamm“. Er wird oft mit u oder o geschrieben, klingt hier aber nicht wie ein deutsches u. In „park“ und „car“ ist das a lang und tief wie in „Bahn“, und das r hört man in Großbritannien nicht.",
+    "paare": [["cut", "cart"], ["hut", "heart"], ["duck", "dark"], ["come", "calm"], ["much", "march"], ["bun", "barn"]],
+    "saetze": ["It's sunny in summer.", "My umbrella is in the car.", "Come to the park on Sunday."]
+  },
+  "sprechen": {
+    "situation": "Samstagnachmittag. Eine Freundin aus London ruft dich an und will wissen, was bei dir los ist.",
+    "deineRolle": "Du erzählst vom Wetter und davon, was du gerade machst.",
+    "rolleKi": "You are Kate, a friend from London. You call the learner on a Saturday afternoon. It is raining in London, you are sitting in the kitchen and your children are making a cake. Talk about the weather and about what you are both doing right now. Use short sentences in the present continuous and present simple.",
+    "start": "Hi! It's Kate. It's raining here in London. How's the weather there?",
+    "aufgaben": ["Beschreib das Wetter bei dir.", "Sag, was du gerade machst.", "Frag Kate, was sie und ihre Kinder gerade machen."],
+    "redemittel": [
+      { "en": "It's sunny and warm here.", "de": "Hier ist es sonnig und warm." },
+      { "en": "It's ten degrees.", "de": "Es sind zehn Grad." },
+      { "en": "At the moment I'm ...", "de": "Im Moment ... ich ..." },
+      { "en": "I usually ... on Saturdays.", "de": "Samstags ... ich normalerweise." },
+      { "en": "What are you doing?", "de": "Was machst du gerade?" },
+      { "en": "That sounds nice!", "de": "Das klingt gut!" }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Du sitzt im Urlaub in einem Café. Schreib deinen Kollegen eine Postkarte.",
+    "punkte": ["Schreib, wo du bist.", "Beschreib das Wetter.", "Schreib, was du und die anderen gerade machen.", "Stell eine Frage."],
+    "woerter": 40,
+    "muster": "Dear all, I'm in Dresden and I'm sitting in a small café. It's cold and cloudy, but it isn't raining. My sister is drinking coffee and her daughter is eating my cake! Otto is sleeping under the table. What are you doing? See you on Monday, Mia"
+  }
+}

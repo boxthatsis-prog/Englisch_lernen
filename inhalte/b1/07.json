@@ -1,0 +1,149 @@
+{
+  "stufe": "b1",
+  "nr": 7,
+  "titel": "He said he was busy",
+  "thema": "Weitersagen und Missverständnisse",
+  "ziele": ["Du gibst weiter, was andere gesagt oder gefragt haben.", "Du klärst ein Missverständnis.", "Du entschuldigst dich ehrlich."],
+  "woerter": [
+    { "en": "misunderstanding", "de": "Missverständnis", "art": "n", "satz": "It was just a silly misunderstanding.", "satzDe": "Das war nur ein dummes Missverständnis." },
+    { "en": "rumour", "de": "Gerücht", "art": "n", "satz": "There's a rumour about a new boss.", "satzDe": "Es gibt ein Gerücht über einen neuen Chef.", "tipp": "In den USA schreibt man „rumor“." },
+    { "en": "promise", "de": "versprechen", "art": "v", "satz": "He promised to call me back.", "satzDe": "Er hat versprochen, mich zurückzurufen." },
+    { "en": "admit", "de": "zugeben", "art": "v", "satz": "She admitted that she was wrong.", "satzDe": "Sie gab zu, dass sie unrecht hatte.", "tipp": "admit, admitted, admitted" },
+    { "en": "deny", "de": "abstreiten", "auchDe": ["leugnen", "bestreiten"], "art": "v", "satz": "He denied that he had taken the money.", "satzDe": "Er stritt ab, das Geld genommen zu haben." },
+    { "en": "warn", "de": "warnen", "art": "v", "satz": "I warned you about that dog.", "satzDe": "Ich habe dich vor diesem Hund gewarnt." },
+    { "en": "remind", "de": "erinnern", "art": "v", "satz": "Remind me to call Grace tomorrow.", "satzDe": "Erinnere mich daran, morgen Grace anzurufen.", "tipp": "Jemanden erinnern: remind. Sich selbst erinnern: remember." },
+    { "en": "suggest", "de": "vorschlagen", "art": "v", "satz": "Tom suggested a walk by the river.", "satzDe": "Tom schlug einen Spaziergang am Fluss vor.", "tipp": "Nie „suggest me“, sondern „suggest something to me“." },
+    { "en": "apologise", "de": "sich entschuldigen", "auchEn": ["say sorry"], "art": "v", "satz": "I'd like to apologise for yesterday.", "satzDe": "Ich möchte mich für gestern entschuldigen." },
+    { "en": "argument", "de": "Streit", "auchDe": ["Auseinandersetzung", "Argument"], "art": "n", "satz": "They had an argument about money.", "satzDe": "Sie hatten einen Streit wegen Geld." },
+    { "en": "blame", "de": "die Schuld geben", "auchDe": ["beschuldigen", "verantwortlich machen"], "art": "v", "satz": "Don't blame me for the rain!", "satzDe": "Gib mir nicht die Schuld am Regen!" },
+    { "en": "keep a secret", "de": "ein Geheimnis bewahren", "auchDe": ["ein Geheimnis für sich behalten"], "art": "wendung", "satz": "Can you keep a secret?", "satzDe": "Kannst du ein Geheimnis bewahren?" },
+    { "en": "exaggerate", "de": "übertreiben", "art": "v", "satz": "Don't exaggerate! It was only five minutes.", "satzDe": "Übertreib nicht! Es waren nur fünf Minuten." },
+    { "en": "truth", "de": "Wahrheit", "art": "n", "satz": "Please tell me the truth.", "satzDe": "Bitte sag mir die Wahrheit.", "tipp": "Die Wahrheit „sagen“ heißt „tell the truth“, nicht „say“." },
+    { "en": "upset", "de": "aufgewühlt", "auchDe": ["verärgert", "traurig", "bestürzt", "aufgebracht", "gekränkt"], "art": "adj", "satz": "Why is she so upset?", "satzDe": "Warum ist sie so aufgewühlt?", "tipp": "Eine Mischung aus traurig, verletzt und verärgert." },
+    { "en": "annoyed", "de": "genervt", "auchDe": ["verärgert"], "art": "adj", "satz": "I was annoyed because he was late.", "satzDe": "Ich war genervt, weil er zu spät kam." },
+    { "en": "fall out", "de": "sich zerstreiten", "auchDe": ["sich streiten", "sich verkrachen"], "art": "v", "satz": "Let's not fall out over a parking space.", "satzDe": "Lass uns nicht wegen eines Parkplatzes streiten.", "tipp": "fall, fell, fallen" },
+    { "en": "make up", "de": "sich versöhnen", "auchDe": ["sich vertragen", "sich wieder vertragen"], "art": "v", "satz": "They always make up after a fight.", "satzDe": "Nach einem Streit versöhnen sie sich immer." },
+    { "en": "pass on", "de": "weitergeben", "auchDe": ["weitersagen", "ausrichten"], "art": "v", "satz": "Could you pass on a message to Priya?", "satzDe": "Könntest du eine Nachricht an Priya weitergeben?" },
+    { "en": "on purpose", "de": "absichtlich", "auchDe": ["mit Absicht"], "auchEn": ["deliberately", "intentionally"], "art": "wendung", "satz": "He didn't do it on purpose.", "satzDe": "Er hat es nicht absichtlich getan." },
+    { "en": "apparently", "de": "anscheinend", "auchDe": ["offenbar", "wohl", "angeblich"], "art": "adv", "satz": "Apparently, he's looking for a new job.", "satzDe": "Anscheinend sucht er eine neue Stelle." },
+    { "en": "confused", "de": "verwirrt", "auchDe": ["durcheinander"], "art": "adj", "satz": "Now I'm totally confused.", "satzDe": "Jetzt bin ich völlig verwirrt." },
+    { "en": "get the wrong idea", "de": "etwas falsch verstehen", "auchDe": ["einen falschen Eindruck bekommen"], "auchEn": ["misunderstand something"], "art": "wendung", "satz": "Don't get the wrong idea. We're just friends.", "satzDe": "Versteh das nicht falsch. Wir sind nur Freunde." },
+    { "en": "behind my back", "de": "hinter meinem Rücken", "art": "wendung", "satz": "Don't talk about me behind my back.", "satzDe": "Rede nicht hinter meinem Rücken über mich." },
+    { "en": "overhear", "de": "zufällig mithören", "auchDe": ["mitbekommen", "zufällig hören"], "art": "v", "satz": "I overheard them in the kitchen.", "satzDe": "Ich habe sie in der Küche zufällig mitgehört.", "tipp": "overhear, overheard, overheard. „Überhören“ heißt dagegen „not hear“ oder „miss“." }
+  ],
+  "grammatik": {
+    "titel": "Weitersagen, was jemand gesagt hat",
+    "erklaerung": [
+      "Gibst du später weiter, was jemand gesagt hat, rutscht die Zeitform meist **einen Schritt zurück**. Aus *I'm busy* wird *He said (that) he was busy.* Das *that* darf fehlen.",
+      "**tell** braucht eine Person: *She told me that ...* **say** steht ohne Person: *She said that ...*",
+      "Auch anderes passt sich an: *I* wird zu *he* oder *she*, *my* zu *his* oder *her*, *tomorrow* zu *the next day*, *here* zu *there*.",
+      "Fragen gibst du mit normaler Wortstellung weiter, ohne *do*: *She asked me where I lived.* Ohne Fragewort steht *if*: *He asked if I was angry.*",
+      "Bitten und Aufforderungen baust du mit Person und *to*: *She asked me to wait.* *He told me not to worry.*",
+      "Stimmt die Aussage immer noch, darf die Gegenwart bleiben: *She said she lives in Bath.* Mit dem Schritt zurück liegst du aber nie falsch."
+    ],
+    "tabelle": { "kopf": ["gesagt", "weitergesagt"], "zeilen": [["I'm tired.", "She said she was tired."], ["I live in Bath.", "He said he lived in Bath."], ["I've lost my key.", "She said she had lost her key."], ["I saw him.", "He said he had seen him."], ["I'll call you.", "She said she would call me."], ["I can't come.", "He said he couldn't come."]] },
+    "beispiele": [
+      { "en": "Tom said he was too busy.", "de": "Tom sagte, er habe zu viel zu tun." },
+      { "en": "She told me that she'd found a new flat.", "de": "Sie hat mir erzählt, dass sie eine neue Wohnung gefunden hat." },
+      { "en": "He asked me if I had seen his phone.", "de": "Er fragte mich, ob ich sein Handy gesehen hätte." },
+      { "en": "Priya told us not to worry.", "de": "Priya sagte, wir sollten uns keine Sorgen machen." },
+      { "en": "They said they would be there at eight.", "de": "Sie sagten, sie wären um acht da." }
+    ],
+    "fallen": [
+      { "falsch": "She said me that she was ill.", "richtig": "She told me that she was ill.", "warum": "„Say“ steht nicht direkt vor einer Person. Mit Person nimmst du „tell“." },
+      { "falsch": "He asked me where did I live.", "richtig": "He asked me where I lived.", "warum": "Weitergegebene Fragen haben die normale Wortstellung und kein „did“." },
+      { "falsch": "She wanted that I wait.", "richtig": "She wanted me to wait.", "warum": "Nach „want“ folgt die Person und „to“, kein Satz mit „that“." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "Grace ___ me that she was tired.", "optionen": ["said", "told", "spoke"], "richtig": 1, "warum": "Direkt vor einer Person steht „told“, nicht „said“." },
+    { "t": "wahl", "frage": "He asked me where ___.", "optionen": ["did I work", "do I work", "I worked"], "richtig": 2, "warum": "Normale Wortstellung ohne „do“ oder „did“." },
+    { "t": "wahl", "frage": "She told me ___ worry.", "optionen": ["not to", "don't", "that I not"], "richtig": 0, "warum": "Verneinte Aufforderungen gibst du mit „not to“ weiter." },
+    { "t": "wahl", "frage": "“It was my mistake,” he said. He ___ that it was his mistake.", "optionen": ["denied", "reminded", "admitted"], "richtig": 2, "warum": "Er gibt es zu: „admit“." },
+    { "t": "luecke", "satz": "“I'm busy.” Tom said that he ___ busy.", "loesung": ["was"], "hilfe": "be, ein Schritt zurück" },
+    { "t": "luecke", "satz": "“I'll help you.” She said she ___ help me.", "loesung": ["would"], "hilfe": "will, ein Schritt zurück", "warum": "Aus „will“ wird „would“." },
+    { "t": "luecke", "satz": "“I've lost my phone.” He said he ___ lost his phone.", "loesung": ["had"], "hilfe": "have, ein Schritt zurück", "warum": "Aus „have lost“ wird „had lost“." },
+    { "t": "luecke", "satz": "She asked me ___ I was angry.", "loesung": ["if", "whether"], "hilfe": "ob" },
+    { "t": "ordnen", "de": "Er hat mir gesagt, dass er keine Zeit hatte.", "satz": "He told me that he had no time.", "stoerer": ["to"], "warum": "Nach „told“ kommt die Person ohne „to“." },
+    { "t": "ordnen", "de": "Sie fragte mich, ob ich Hilfe brauche.", "satz": "She asked me if I needed help.", "stoerer": ["did"] },
+    { "t": "ordnen", "de": "Priya hat uns gebeten, pünktlich zu sein.", "satz": "Priya asked us to be on time.", "stoerer": ["that"] },
+    { "t": "uebersetzen", "de": "Es war nur ein Missverständnis.", "en": ["It was just a misunderstanding.", "It was only a misunderstanding.", "It was simply a misunderstanding."] },
+    { "t": "uebersetzen", "de": "Sie sagte, dass sie müde sei.", "en": ["She said that she was tired.", "She said she was tired.", "She said that she is tired.", "She said she is tired."], "warum": "Mit „was“ bist du auf der sicheren Seite." },
+    { "t": "uebersetzen", "de": "Er hat mich gebeten zu warten.", "en": ["He asked me to wait.", "He has asked me to wait."] },
+    { "t": "uebersetzen", "de": "Ich möchte mich für gestern entschuldigen.", "en": ["I would like to apologise for yesterday.", "I want to apologise for yesterday.", "I would like to say sorry for yesterday.", "I want to say sorry for yesterday."] },
+    { "t": "fehler", "satz": "He said me that he was ill.", "richtig": ["He told me that he was ill.", "He said that he was ill.", "He said to me that he was ill."], "warum": "„Say“ steht nicht direkt vor einer Person." },
+    { "t": "fehler", "satz": "She asked me where did I live.", "richtig": ["She asked me where I lived.", "She asked me where I live."], "warum": "In der weitergegebenen Frage steht kein „did“." },
+    { "t": "umformen", "aufgabe": "Tom hat das gestern gesagt. Gib es weiter und geh mit der Zeitform einen Schritt zurück. Beginne mit „Tom said“.", "satz": "I can't find my keys.", "loesung": ["Tom said he could not find his keys.", "Tom said that he could not find his keys."], "warum": "Aus „can't“ wird „couldn't“, aus „my“ wird „his“." }
+  ],
+  "dialog": {
+    "titel": "Only on Wednesday",
+    "ort": "Montagabend im Treppenhaus. Mia hat etwas über Tom gehört und ist gekränkt.",
+    "zeilen": [
+      { "wer": "tom", "en": "Hi Mia! Are you all right? You didn't say hello at work today.", "de": "Hi Mia! Alles in Ordnung? Du hast heute bei der Arbeit gar nicht Hallo gesagt." },
+      { "wer": "mia", "en": "Didn't I? Maybe I was too busy with my project. Alone.", "de": "Nicht? Vielleicht war ich zu beschäftigt mit meinem Projekt. Allein." },
+      { "wer": "tom", "en": "Alone? What do you mean?", "de": "Allein? Was meinst du?" },
+      { "wer": "mia", "en": "Priya told me that you couldn't work with me.", "de": "Priya hat mir gesagt, dass du nicht mit mir arbeiten kannst." },
+      { "wer": "tom", "en": "What? I told her that I couldn't work with you on Wednesday. I've got a dentist's appointment!", "de": "Was? Ich habe ihr gesagt, dass ich am Mittwoch nicht mit dir arbeiten kann. Da habe ich einen Zahnarzttermin!" },
+      { "wer": "mia", "en": "On Wednesday? She didn't mention Wednesday.", "de": "Am Mittwoch? Den Mittwoch hat sie nicht erwähnt." },
+      { "wer": "tom", "en": "Mia, I asked her weeks ago if I could join your team.", "de": "Mia, ich habe sie schon vor Wochen gefragt, ob ich in dein Team kommen kann." },
+      { "wer": "mia", "en": "Oh. But Grace said that you'd called the project boring.", "de": "Oh. Aber Grace hat gesagt, dass du das Projekt langweilig genannt hast." },
+      { "wer": "grace", "en": "I heard my name! No, I said that he'd called the meetings boring. Not the project.", "de": "Ich habe meinen Namen gehört! Nein, ich habe gesagt, dass er die Besprechungen langweilig genannt hat. Nicht das Projekt." },
+      { "wer": "tom", "en": "That's true. That's exactly what I said.", "de": "Das stimmt. Genau das habe ich gesagt." },
+      { "wer": "mia", "en": "I'm so sorry, Tom. I got the wrong idea. Next time I'll ask you first.", "de": "Es tut mir so leid, Tom. Ich habe das falsch verstanden. Nächstes Mal frage ich dich zuerst." },
+      { "wer": "tom", "en": "It's fine. You can make up for it with a cake.", "de": "Schon gut. Du kannst es mit einem Kuchen wiedergutmachen." },
+      { "wer": "grace", "en": "Tom, you told me yesterday that her cakes were too dry.", "de": "Tom, du hast mir gestern gesagt, dass ihre Kuchen zu trocken sind." },
+      { "wer": "tom", "en": "Grace! Please don't pass everything on!", "de": "Grace! Erzähl bitte nicht alles weiter!" }
+    ],
+    "fragen": [
+      { "frage": "Why is Mia cold to Tom at first?", "optionen": ["He was late for work.", "She thinks he doesn't want to work with her.", "He forgot her birthday."], "richtig": 1 },
+      { "frage": "Why can't Tom work with Mia on Wednesday?", "optionen": ["He is going to the dentist.", "He has another project.", "He is on holiday."], "richtig": 0 },
+      { "frage": "What had Tom asked Priya weeks ago?", "optionen": ["if he could have a day off", "if Mia was angry", "if he could join Mia's team"], "richtig": 2 },
+      { "frage": "What did Tom really call boring?", "optionen": ["the project", "the meetings", "Grace's stories"], "richtig": 1 }
+    ]
+  },
+  "lesen": {
+    "titel": "The quiet birthday",
+    "art": "Beitrag aus einer Firmenzeitung",
+    "absaetze": [
+      "Last month, our boss Helen told her assistant that she didn't want a big party for her fiftieth birthday. She said that a small cake in the kitchen would be fine.",
+      "The assistant, Dan, was in a hurry. He told Meera in sales that Helen wanted a party, but not a big one. He asked her to organise a cake. Meera passed it on to Luke. She told him that there was a party and that they needed cakes. Luke asked how many people were coming. Nobody knew, so he guessed.",
+      "When Helen opened the kitchen door on Friday, she found sixty people, forty balloons, five cakes and a man with a guitar. He told her that he had been booked for two hours.",
+      "For a moment, nobody spoke. Then Helen started to laugh. She admitted that she had been afraid of a boring afternoon.",
+      "Later, we tried to find out who had made the mistake. Dan said that he had been busy. Meera said that Dan had talked too fast. Luke said that he had only tried to help. Helen said that it was the best misunderstanding of her life. But she also asked us to do one thing next time: write it down."
+    ],
+    "hilfe": [{ "en": "assistant", "de": "Assistent" }, { "en": "be in a hurry", "de": "es eilig haben" }, { "en": "sales", "de": "Vertrieb" }, { "en": "guess", "de": "raten" }, { "en": "balloon", "de": "Luftballon" }],
+    "fragen": [
+      { "frage": "What did Helen want at first?", "optionen": ["a big party", "a small cake", "a free day"], "richtig": 1 },
+      { "frage": "What did Luke do about the number of guests?", "optionen": ["He guessed it.", "He asked Helen.", "He wrote a list."], "richtig": 0 },
+      { "frage": "How did Helen react to the party?", "optionen": ["She was angry with Dan.", "She went home.", "She laughed."], "richtig": 2 },
+      { "frage": "What should the team do next time?", "optionen": ["write messages down", "ask Meera first", "book a better musician"], "richtig": 0 }
+    ]
+  },
+  "aussprache": {
+    "titel": "Kurzes e und offenes a: „said“ und „sad“",
+    "erklaerung": "„Said“ reimt sich auf „bed“, nicht auf „paid“. Der Laut ist ein kurzes „e“ wie in „Bett“. Bei „sad“ öffnest du den Mund viel weiter und ziehst die Mundwinkel zur Seite, als läge der Laut zwischen „a“ und „ä“.",
+    "paare": [["said", "sad"], ["bed", "bad"], ["men", "man"], ["pen", "pan"], ["send", "sand"], ["guess", "gas"]],
+    "saetze": ["He said he was sad.", "The man said that the weather was bad.", "She guessed that ten men had left.", "Dan sent Jack a message."]
+  },
+  "sprechen": {
+    "situation": "Deine Kollegin Beth hat gehört, dass du ihre Präsentation langweilig genannt hast. So hast du das aber nicht gesagt.",
+    "deineRolle": "Du klärst das Missverständnis und bleibst freundlich.",
+    "rolleKi": "You are Beth, a colleague who is upset. Dan told you that the other person had called your presentation boring. You are cold at first, but you listen. If the person explains what they really said and apologises, you accept it and suggest a coffee together.",
+    "start": "Can we talk? Dan told me what you said about my presentation.",
+    "aufgaben": ["Frag, was genau Dan erzählt hat.", "Erklär, was du wirklich gesagt hast.", "Entschuldige dich und vertragt euch wieder."],
+    "redemittel": [
+      { "en": "What exactly did he tell you?", "de": "Was genau hat er dir erzählt?" },
+      { "en": "That's not what I said.", "de": "Das habe ich so nicht gesagt." },
+      { "en": "I only said that ...", "de": "Ich habe nur gesagt, dass ..." },
+      { "en": "I think you got the wrong idea.", "de": "Ich glaube, du hast das falsch verstanden." },
+      { "en": "I didn't mean to upset you.", "de": "Ich wollte dich nicht kränken." },
+      { "en": "I'd like to apologise.", "de": "Ich möchte mich entschuldigen." }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Ein Freund ist gekränkt, weil jemand etwas falsch weitergesagt hat. Schreib ihm eine Nachricht.",
+    "punkte": ["Schreib, was du gehört hast.", "Erklär, was du wirklich gesagt hast.", "Entschuldige dich.", "Mach einen Vorschlag für ein Treffen."],
+    "woerter": 90,
+    "muster": "Hi Marco, Lena told me that you were upset, and I think I know why. She said you'd heard that I didn't want to come to your party. That's not what I said! I told Lena that I couldn't come on Friday because I had to work until ten. Then she asked me if I liked big parties, and I said no. That was silly, and I'm really sorry. I'd love to celebrate with you. Can I invite you to dinner on Sunday? I promise to be on time, and I promise not to sing. Your friend, Jan"
+  }
+}

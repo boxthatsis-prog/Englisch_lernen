@@ -1,0 +1,150 @@
+{
+  "stufe": "b1",
+  "nr": 10,
+  "titel": "I'd like my money back",
+  "thema": "Reklamieren und Dienstleistungen",
+  "ziele": ["Du reklamierst höflich und bestimmt.", "Du beschreibst, was nicht stimmt und welche Folgen das hat.", "Du sagst, was du dir anders wünschst."],
+  "woerter": [
+    { "en": "waste of money", "de": "Geldverschwendung", "auchDe": ["rausgeworfenes Geld"], "art": "wendung", "satz": "That machine was a waste of money.", "satzDe": "Dieses Gerät war Geldverschwendung." },
+    { "en": "excuse", "de": "Ausrede", "auchDe": ["Entschuldigung"], "art": "n", "satz": "That's a terrible excuse.", "satzDe": "Das ist eine schlechte Ausrede.", "tipp": "Als Nomen mit scharfem s am Ende, als Verb mit weichem." },
+    { "en": "refund", "de": "Rückerstattung", "auchDe": ["Erstattung"], "art": "n", "satz": "Can I get a refund?", "satzDe": "Kann ich eine Rückerstattung bekommen?" },
+    { "en": "receipt", "de": "Kassenbon", "auchDe": ["Quittung", "Beleg", "Kassenzettel"], "art": "n", "satz": "Have you still got the receipt?", "satzDe": "Haben Sie den Kassenbon noch?", "tipp": "Das p ist stumm. Ein Kochrezept ist „a recipe“.", "bild": "🧾" },
+    { "en": "exchange", "de": "umtauschen", "auchEn": ["change"], "art": "v", "satz": "I'd like to exchange this jumper.", "satzDe": "Ich möchte diesen Pullover umtauschen." },
+    { "en": "faulty", "de": "defekt", "auchDe": ["fehlerhaft"], "auchEn": ["broken", "defective"], "art": "adj", "satz": "I think the battery is faulty.", "satzDe": "Ich glaube, der Akku ist defekt." },
+    { "en": "replacement", "de": "Ersatz", "auchDe": ["Ersatzgerät", "Ersatzteil"], "art": "n", "satz": "They sent me a free replacement.", "satzDe": "Sie haben mir kostenlos Ersatz geschickt." },
+    { "en": "guarantee", "de": "Garantie", "auchEn": ["warranty"], "art": "n", "satz": "It comes with a two-year guarantee.", "satzDe": "Es hat zwei Jahre Garantie.", "tipp": "Das u ist stumm." },
+    { "en": "voucher", "de": "Gutschein", "auchEn": ["gift card", "coupon"], "art": "n", "satz": "I don't want a voucher, thank you.", "satzDe": "Ich möchte keinen Gutschein, danke." },
+    { "en": "delivery", "de": "Lieferung", "art": "n", "satz": "Delivery takes three to five days.", "satzDe": "Die Lieferung dauert drei bis fünf Tage." },
+    { "en": "return", "de": "zurückgeben", "auchDe": ["zurückbringen", "zurückschicken"], "auchEn": ["give back", "bring back", "take back"], "art": "v", "satz": "You can return it within 30 days.", "satzDe": "Sie können es innerhalb von 30 Tagen zurückgeben." },
+    { "en": "item", "de": "Artikel", "auchDe": ["Gegenstand", "Ware"], "auchEn": ["article"], "art": "n", "satz": "This item is not for sale.", "satzDe": "Dieser Artikel ist unverkäuflich." },
+    { "en": "scratch", "de": "Kratzer", "art": "n", "satz": "There's a scratch on the screen.", "satzDe": "Auf dem Bildschirm ist ein Kratzer." },
+    { "en": "missing", "de": "fehlend", "auchDe": ["verschwunden", "vermisst"], "art": "adj", "satz": "One screw is missing.", "satzDe": "Eine Schraube fehlt.", "tipp": "„Es fehlt etwas“ heißt „Something is missing“." },
+    { "en": "spare part", "de": "Ersatzteil", "art": "n", "satz": "They don't make spare parts any more.", "satzDe": "Es werden keine Ersatzteile mehr hergestellt." },
+    { "en": "bargain", "de": "Schnäppchen", "art": "n", "satz": "This lamp was a real bargain.", "satzDe": "Diese Lampe war ein echtes Schnäppchen." },
+    { "en": "disappointed", "de": "enttäuscht", "art": "adj", "satz": "I was really disappointed with the hotel.", "satzDe": "Ich war vom Hotel richtig enttäuscht." },
+    { "en": "satisfied", "de": "zufrieden", "auchEn": ["happy", "content"], "art": "adj", "satz": "Are you satisfied with our service?", "satzDe": "Sind Sie mit unserem Service zufrieden?" },
+    { "en": "postage", "de": "Porto", "auchDe": ["Versandkosten"], "art": "n", "satz": "Do I have to pay the postage?", "satzDe": "Muss ich das Porto bezahlen?" },
+    { "en": "out of stock", "de": "nicht vorrätig", "auchDe": ["ausverkauft", "nicht auf Lager"], "auchEn": ["sold out"], "art": "wendung", "satz": "The blue one is out of stock.", "satzDe": "Der blaue ist nicht vorrätig." },
+    { "en": "available", "de": "verfügbar", "auchDe": ["erhältlich", "lieferbar"], "art": "adj", "satz": "Is it available in black?", "satzDe": "Ist es in Schwarz verfügbar?" },
+    { "en": "unacceptable", "de": "nicht hinnehmbar", "auchDe": ["inakzeptabel", "unannehmbar"], "art": "adj", "satz": "Six weeks is completely unacceptable.", "satzDe": "Sechs Wochen sind absolut nicht hinnehmbar." },
+    { "en": "sort out", "de": "klären", "auchDe": ["regeln", "in Ordnung bringen", "lösen"], "art": "v", "satz": "Don't worry, we'll sort it out.", "satzDe": "Keine Sorge, das klären wir." },
+    { "en": "subscription", "de": "Abo", "auchDe": ["Abonnement"], "art": "n", "satz": "How can I cancel my subscription?", "satzDe": "Wie kann ich mein Abo kündigen?" },
+    { "en": "inconvenience", "de": "Unannehmlichkeiten", "auchDe": ["Unannehmlichkeit", "Umstände"], "art": "n", "satz": "We're sorry for the inconvenience.", "satzDe": "Wir bitten um Entschuldigung für die Unannehmlichkeiten." }
+  ],
+  "grammatik": {
+    "titel": "so und such, I wish I had",
+    "erklaerung": [
+      "**so** steht vor einem Adjektiv allein: *The machine is so loud.* **such** steht, wenn danach noch ein Nomen kommt: *It's such a loud machine.*",
+      "Das deutsche „so ein“ heißt also *such a*, nie *so a*. Vor Mehrzahl und Unzählbarem fällt das *a* weg: *such nice people*, *such bad weather*.",
+      "Mit **that** nennst du die Folge: *It was so loud that I couldn't sleep.* *It was such a mess that we left.*",
+      "**I wish** heißt „ich wünschte“. Danach steht das **past simple**, obwohl du über jetzt redest: *I wish I had more time.* („Ich wünschte, ich hätte mehr Zeit.“) Du hast aber zu wenig.",
+      "Bei *be* nimmst du *were*, locker gesprochen auch *was*: *I wish it were cheaper.* Für „könnte“ steht *could*: *I wish I could help you.*",
+      "*I wish they would answer* sagst du, wenn jemand anders endlich etwas tun soll. Über dich selbst sagst du nie *I wish I would*."
+    ],
+    "tabelle": { "kopf": ["so", "such"], "zeilen": [["so loud", "such a loud machine"], ["so nice", "such nice people"], ["so bad", "such bad weather"], ["so many problems", "such a lot of problems"], ["so much money", "such a lot of money"]] },
+    "beispiele": [
+      { "en": "The staff were so friendly.", "de": "Das Personal war so freundlich." },
+      { "en": "It was such a long queue that we went home.", "de": "Die Schlange war so lang, dass wir nach Hause gegangen sind." },
+      { "en": "I've never had such bad service.", "de": "Ich habe noch nie so schlechten Service erlebt." },
+      { "en": "I wish I knew the answer.", "de": "Ich wünschte, ich wüsste die Antwort." },
+      { "en": "She wishes she lived closer to work.", "de": "Sie wünschte, sie würde näher an der Arbeit wohnen." }
+    ],
+    "fallen": [
+      { "falsch": "It was a so nice evening.", "richtig": "It was such a nice evening.", "warum": "Folgt ein Nomen, brauchst du „such a“." },
+      { "falsch": "We had such a bad weather.", "richtig": "We had such bad weather.", "warum": "„Weather“ kann man nicht zählen, deshalb steht kein „a“." },
+      { "falsch": "I wish I have more money.", "richtig": "I wish I had more money.", "warum": "Nach „I wish“ geht die Zeitform einen Schritt zurück, wie bei „ich hätte“." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "The shop was ___ expensive!", "optionen": ["such", "so", "such an"], "richtig": 1, "warum": "Danach kommt nur ein Adjektiv, kein Nomen." },
+    { "t": "wahl", "frage": "It was ___ good film.", "optionen": ["so", "such", "such a"], "richtig": 2, "warum": "„Film“ ist ein zählbares Nomen in der Einzahl, also „such a“." },
+    { "t": "wahl", "frage": "We had ___ bad weather that we stayed at home.", "optionen": ["such", "such a", "so"], "richtig": 0, "warum": "„Weather“ ist ein Nomen, aber nicht zählbar: „such“ ohne „a“." },
+    { "t": "wahl", "frage": "I wish I ___ a bigger kitchen.", "optionen": ["have", "had", "would have"], "richtig": 1, "warum": "Nach „I wish“ steht das past simple." },
+    { "t": "luecke", "satz": "The queue was ___ long that I left.", "loesung": ["so"], "hilfe": "so oder such" },
+    { "t": "luecke", "satz": "Your neighbours are ___ nice people.", "loesung": ["such"], "hilfe": "so oder such", "warum": "„People“ ist ein Nomen, also „such“." },
+    { "t": "luecke", "satz": "I've lost the box, but I've still got the ___.", "loesung": ["receipt"], "hilfe": "Kassenbon" },
+    { "t": "luecke", "satz": "I wish I ___ help you, but I don't know how.", "loesung": ["could"], "hilfe": "können", "warum": "Aus „can“ wird nach „I wish“ „could“." },
+    { "t": "ordnen", "de": "Es war so ein langer Tag.", "satz": "It was such a long day.", "stoerer": ["one"], "warum": "„So ein“ heißt „such a“." },
+    { "t": "ordnen", "de": "Ich wünschte, wir hätten mehr Zeit.", "satz": "I wish we had more time.", "stoerer": ["have"] },
+    { "t": "ordnen", "de": "Die Suppe war so salzig, dass ich sie nicht essen konnte.", "satz": "The soup was so salty that I couldn't eat it.", "stoerer": ["such"] },
+    { "t": "uebersetzen", "de": "Ich hätte gern mein Geld zurück.", "en": ["I would like my money back.", "I would like to have my money back.", "I would like to get my money back.", "I want my money back.", "I would like a refund."] },
+    { "t": "uebersetzen", "de": "Eine Schraube fehlt.", "en": ["One screw is missing.", "A screw is missing.", "There is a screw missing.", "There is one screw missing.", "There is a missing screw."] },
+    { "t": "uebersetzen", "de": "Das war so ein guter Film!", "en": ["That was such a good film!", "It was such a good film!", "This was such a good film!", "That was such a good movie!", "It was such a good movie!", "This was such a good movie!", "That was such a great film!", "It was such a great film!"], "warum": "Mit Nomen brauchst du „such a“." },
+    { "t": "uebersetzen", "de": "Ich wünschte, ich hätte einen Garten.", "en": ["I wish I had a garden.", "I wish that I had a garden.", "I wish I had a yard."], "warum": "Nach „I wish“ steht das past simple." },
+    { "t": "fehler", "satz": "It was a so boring evening.", "richtig": ["It was such a boring evening.", "The evening was so boring.", "It was a very boring evening.", "It was a boring evening."], "warum": "Vor einem Nomen heißt „so ein“ „such a“." },
+    { "t": "fehler", "satz": "I wish I know his name.", "richtig": ["I wish I knew his name."], "warum": "Nach „I wish“ geht die Zeitform einen Schritt zurück." },
+    { "t": "umformen", "aufgabe": "Sag dasselbe mit „such“. Beginne mit „It was“.", "satz": "The flight was so long.", "loesung": ["It was such a long flight."], "warum": "Mit dem Nomen „flight“ brauchst du „such a“." }
+  ],
+  "dialog": {
+    "titel": "The loudest coffee machine in Bristol",
+    "ort": "In einem Elektrogeschäft. Mia will eine Kaffeemaschine zurückgeben, Tom trägt den Karton.",
+    "namen": { "frau": "Donna" },
+    "zeilen": [
+      { "wer": "frau", "en": "Good morning. How can I help you?", "de": "Guten Morgen. Wie kann ich Ihnen helfen?" },
+      { "wer": "mia", "en": "I bought this coffee machine here two weeks ago, and it's faulty. I'd like my money back, please.", "de": "Ich habe diese Kaffeemaschine vor zwei Wochen hier gekauft, und sie ist defekt. Ich hätte gern mein Geld zurück." },
+      { "wer": "frau", "en": "Oh dear. What's wrong with it?", "de": "Oje. Was stimmt denn nicht damit?" },
+      { "wer": "mia", "en": "It's so loud that the neighbours complain. And the coffee is always cold.", "de": "Sie ist so laut, dass sich die Nachbarn beschweren. Und der Kaffee ist immer kalt." },
+      { "wer": "tom", "en": "I'm the neighbour. It sounds like a plane.", "de": "Ich bin der Nachbar. Sie klingt wie ein Flugzeug." },
+      { "wer": "frau", "en": "I see. I can offer you a voucher, or we can repair it.", "de": "Verstehe. Ich kann Ihnen einen Gutschein anbieten, oder wir reparieren sie." },
+      { "wer": "mia", "en": "Thank you, but I've had it for less than thirty days. I'd prefer a refund.", "de": "Danke, aber ich habe sie seit weniger als dreißig Tagen. Mir wäre eine Rückerstattung lieber." },
+      { "wer": "frau", "en": "I wish I could help you, but I need the receipt for that.", "de": "Ich wünschte, ich könnte Ihnen helfen, aber dafür brauche ich den Kassenbon." },
+      { "wer": "mia", "en": "Here it is. And here's the guarantee.", "de": "Hier ist er. Und hier ist die Garantie." },
+      { "wer": "tom", "en": "She even kept the bag.", "de": "Sie hat sogar die Tüte aufgehoben." },
+      { "wer": "frau", "en": "All right. The money will be back in your account within five days. Between you and me, I've got the same machine at home.", "de": "Na gut. Das Geld ist innerhalb von fünf Tagen wieder auf Ihrem Konto. Unter uns: Ich habe dieselbe Maschine zu Hause." },
+      { "wer": "mia", "en": "Really? And are you satisfied with it?", "de": "Wirklich? Und sind Sie zufrieden damit?" },
+      { "wer": "frau", "en": "I wish I had your receipt.", "de": "Ich wünschte, ich hätte Ihren Kassenbon." }
+    ],
+    "fragen": [
+      { "frage": "What is wrong with the machine?", "optionen": ["It is loud and the coffee is cold.", "It is too big for the kitchen.", "It is losing water."], "richtig": 0 },
+      { "frage": "What does Donna offer first?", "optionen": ["a refund", "a new machine", "a voucher or a repair"], "richtig": 2 },
+      { "frage": "When will Mia get her money?", "optionen": ["today", "within five days", "in thirty days"], "richtig": 1 },
+      { "frage": "What do we find out about Donna?", "optionen": ["She has the same machine.", "She is new in the shop.", "She doesn't drink coffee."], "richtig": 0 }
+    ]
+  },
+  "lesen": {
+    "titel": "Beautiful sofa, terrible service",
+    "art": "Bewertung im Internet mit Antwort der Firma",
+    "absaetze": [
+      "Two stars. I ordered a green sofa from Nestwell in March. The website promised delivery within ten days. After six weeks, I was still sitting on the floor. When I called, I had to wait so long that I learned the music by heart.",
+      "The sofa finally arrived in May. It was blue. The driver was such a nice man that I felt sorry for him. He told me that it happened all the time.",
+      "The sofa itself is great. It's so comfortable that I fall asleep on it every evening. But one leg was missing, so I've been using three cookbooks instead. I wish the company were as good as its sofas! Olivia M., Bath",
+      "Reply from Nestwell: Dear Olivia, we're so sorry about the delay and the wrong colour. The missing leg was sent to you this morning. We'd like to offer you two solutions: we can exchange the sofa for a green one, or you can keep the blue one and get a refund of £150. Please call our new service number. There's no music any more.",
+      "Kind regards, Peter Dunn, Customer Service. PS: Which cookbooks are you using? My wife needs a birthday present."
+    ],
+    "hilfe": [{ "en": "by heart", "de": "auswendig" }, { "en": "feel sorry for somebody", "de": "Mitleid mit jemandem haben" }, { "en": "leg", "de": "Bein" }, { "en": "delay", "de": "Verspätung" }, { "en": "solution", "de": "Lösung" }],
+    "fragen": [
+      { "frage": "What colour did Olivia order?", "optionen": ["blue", "green", "grey"], "richtig": 1 },
+      { "frage": "What does she like about the sofa?", "optionen": ["It is comfortable.", "It was cheap.", "It is easy to clean."], "richtig": 0 },
+      { "frage": "Why is she using the cookbooks?", "optionen": ["She is learning to cook.", "The sofa is too high.", "A leg was missing."], "richtig": 2 },
+      { "frage": "What happens if she keeps the blue sofa?", "optionen": ["She gets £150 back.", "She gets a second sofa.", "She pays nothing at all."], "richtig": 0 }
+    ]
+  },
+  "aussprache": {
+    "titel": "Das harte th in „thing“ und „nothing“",
+    "erklaerung": "Leg die Zungenspitze locker zwischen die Zähne und blas nur Luft durch, ohne Stimme. Es klingt wie ein leises Lispeln. Bleibt die Zunge hinter den Zähnen, hörst du ein „s“, und aus „think“ (denken) wird „sink“ (sinken).",
+    "paare": [["thing", "sing"], ["think", "sink"], ["thick", "sick"], ["mouth", "mouse"], ["worth", "worse"], ["path", "pass"]],
+    "saetze": ["I think there's something wrong with it.", "Both things cost thirty pounds.", "Nothing worked for three months.", "Thanks for everything!"]
+  },
+  "sprechen": {
+    "situation": "Du hast online Schuhe bestellt. Sie sind zu klein, und auf einem Schuh ist ein Kratzer. Du rufst den Kundendienst an.",
+    "deineRolle": "Du bleibst höflich, willst aber dein Geld zurück.",
+    "rolleKi": "You are Kevin from the customer service of Stepwell, an online shoe shop. You are polite. First ask for the order number and what is wrong. Then offer only a voucher. If the customer insists politely and gives good reasons, agree to a full refund and explain how to return the shoes.",
+    "start": "Good morning, Stepwell customer service, Kevin speaking. How can I help you?",
+    "aufgaben": ["Beschreib, was mit den Schuhen nicht stimmt.", "Lehn den Gutschein höflich ab und sag, was du möchtest.", "Klär, wie du die Schuhe zurückschickst und wann das Geld kommt."],
+    "redemittel": [
+      { "en": "I'm calling about an order.", "de": "Ich rufe wegen einer Bestellung an." },
+      { "en": "There's something wrong with ...", "de": "Mit ... stimmt etwas nicht." },
+      { "en": "They're so small that ...", "de": "Sie sind so klein, dass ..." },
+      { "en": "I'd prefer a refund.", "de": "Mir wäre eine Rückerstattung lieber." },
+      { "en": "I wish I could keep them, but ...", "de": "Ich wünschte, ich könnte sie behalten, aber ..." },
+      { "en": "How do I return them?", "de": "Wie schicke ich sie zurück?" },
+      { "en": "Thank you for sorting this out.", "de": "Danke, dass Sie das klären." }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Du hast eine Lampe bestellt, und sie kam beschädigt an. Schreib eine E-Mail an den Kundendienst.",
+    "punkte": ["Schreib, was du wann bestellt hast.", "Beschreib den Schaden.", "Sag, warum du enttäuscht bist.", "Schreib, welche Lösung du möchtest."],
+    "woerter": 100,
+    "muster": "Dear Sir or Madam, I'm writing to complain about a lamp that I ordered on 3 May (order number 58213). It was delivered yesterday, but there is a deep scratch on it, and the instructions are missing. The packaging was so thin that I'm not surprised. I'm very disappointed, because the lamp was supposed to be a birthday present for my mother. Could you please send me a replacement before Friday? If the lamp is out of stock, I would like a full refund. You will find two photos and a copy of the receipt below. I look forward to hearing from you. Yours faithfully, Martin Albers"
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "stufe": "bu",
+  "nr": 4,
+  "titel": "Let's get started",
+  "thema": "Besprechungen leiten, Meinung sagen, unterbrechen",
+  "ziele": ["Du eröffnest eine Besprechung und führst durch die Tagesordnung.", "Du machst Vorschläge, stimmst zu und widersprichst, ohne jemanden zu verletzen.", "Du unterbrichst höflich und holst alle zum Thema zurück."],
+  "woerter": [
+    { "en": "agenda", "de": "Tagesordnung", "auchDe": ["Agenda"], "art": "n", "satz": "What's the first point on the agenda?", "satzDe": "Was ist der erste Punkt auf der Tagesordnung?" },
+    { "en": "minutes", "de": "Protokoll", "auchDe": ["Besprechungsprotokoll", "Sitzungsprotokoll"], "art": "n", "satz": "The minutes of the last meeting were far too long.", "satzDe": "Das Protokoll der letzten Besprechung war viel zu lang.", "tipp": "Nur in der Mehrzahl. Falscher Freund: „protocol“ meint feste Regeln, nicht das Protokoll einer Sitzung." },
+    { "en": "agenda item", "de": "Tagesordnungspunkt", "auchDe": ["Punkt auf der Tagesordnung"], "auchEn": ["item on the agenda", "item"], "art": "n", "satz": "We've got ten minutes for each agenda item.", "satzDe": "Wir haben zehn Minuten für jeden Tagesordnungspunkt." },
+    { "en": "proposal", "de": "Vorschlag", "auchEn": ["suggestion"], "art": "n", "satz": "I like your proposal, but who is going to pay for it?", "satzDe": "Mir gefällt dein Vorschlag, aber wer soll das bezahlen?" },
+    { "en": "priority", "de": "Priorität", "auchDe": ["Vorrang"], "art": "n", "satz": "Our top priority is the safety of our staff.", "satzDe": "Unsere höchste Priorität ist die Sicherheit unserer Mitarbeiter." },
+    { "en": "drawback", "de": "Nachteil", "auchEn": ["disadvantage", "downside"], "art": "n", "satz": "The only drawback is the long journey to work.", "satzDe": "Der einzige Nachteil ist der lange Weg zur Arbeit." },
+    { "en": "concern", "de": "Bedenken", "auchDe": ["Sorge"], "auchEn": ["worry"], "art": "n", "satz": "My main concern is the noise at night.", "satzDe": "Meine größten Bedenken gelten dem Lärm in der Nacht.", "tipp": "Falscher Freund: Ein Konzern ist ein „group“ oder „corporation“." },
+    { "en": "majority", "de": "Mehrheit", "art": "n", "satz": "The majority of the team would like flexible hours.", "satzDe": "Die Mehrheit des Teams wünscht sich flexible Zeiten." },
+    { "en": "consensus", "de": "Einigkeit", "auchDe": ["Konsens", "Übereinstimmung", "Einigung"], "auchEn": ["agreement"], "art": "n", "satz": "There is a clear consensus that we need more space.", "satzDe": "Es herrscht klare Einigkeit, dass wir mehr Platz brauchen." },
+    { "en": "action point", "de": "vereinbarte Aufgabe", "auchDe": ["Aufgabe", "To-do", "Aufgabe aus der Besprechung"], "auchEn": ["action item", "action", "task"], "art": "n", "satz": "Every action point needs a name and a date.", "satzDe": "Jede vereinbarte Aufgabe braucht einen Namen und ein Datum." },
+    { "en": "any other business", "de": "Verschiedenes", "auchDe": ["Sonstiges"], "art": "wendung", "satz": "Is there any other business, or can we go home?", "satzDe": "Gibt es noch etwas unter Verschiedenes, oder können wir nach Hause gehen?", "tipp": "Letzter Punkt jeder Tagesordnung, geschrieben oft „AOB“." },
+    { "en": "chair", "de": "eine Besprechung leiten", "auchDe": ["leiten", "den Vorsitz haben", "den Vorsitz führen", "moderieren"], "auchEn": ["lead", "run"], "art": "v", "satz": "Who is going to chair the meeting on Friday?", "satzDe": "Wer leitet am Freitag die Besprechung?", "tipp": "Gemeint ist das Leiten einer Besprechung. Die Person heißt auch „the chair“." },
+    { "en": "attend", "de": "teilnehmen an", "auchDe": ["teilnehmen", "besuchen"], "auchEn": ["take part in", "participate in", "go to"], "art": "v", "satz": "All drivers have to attend the safety course.", "satzDe": "Alle Fahrer müssen am Sicherheitskurs teilnehmen.", "tipp": "Ohne Präposition: „attend a meeting“." },
+    { "en": "raise", "de": "ansprechen", "auchDe": ["zur Sprache bringen", "vorbringen", "aufwerfen", "erhöhen", "heben"], "auchEn": ["bring up", "address", "mention"], "art": "v", "satz": "I'd like to raise a question about parking.", "satzDe": "Ich möchte eine Frage zum Parken ansprechen." },
+    { "en": "approve", "de": "genehmigen", "auchDe": ["bewilligen", "billigen", "zustimmen"], "auchEn": ["authorise", "sign off"], "art": "v", "satz": "The boss has approved the new budget.", "satzDe": "Die Chefin hat das neue Budget genehmigt." },
+    { "en": "object to", "de": "Einwände haben gegen", "auchDe": ["etwas dagegen haben", "ablehnen", "Einspruch erheben gegen"], "auchEn": ["oppose", "be against"], "art": "v", "satz": "Nobody objects to a longer lunch break.", "satzDe": "Niemand hat Einwände gegen eine längere Mittagspause.", "tipp": "Als Verb hinten betont: ob-JECT." },
+    { "en": "take the minutes", "de": "Protokoll führen", "auchDe": ["das Protokoll führen", "Protokoll schreiben", "das Protokoll schreiben"], "auchEn": ["take minutes", "keep the minutes"], "art": "wendung", "satz": "I took the minutes last time. It's your turn.", "satzDe": "Letztes Mal habe ich Protokoll geführt. Du bist dran." },
+    { "en": "wrap up", "de": "abschließen", "auchDe": ["zum Ende kommen", "beenden", "zu Ende bringen"], "auchEn": ["finish", "conclude", "finish off"], "art": "v", "satz": "Let's wrap up. The next group needs this room.", "satzDe": "Lasst uns abschließen. Die nächste Gruppe braucht diesen Raum." },
+    { "en": "get sidetracked", "de": "vom Thema abkommen", "auchDe": ["abschweifen", "sich ablenken lassen"], "auchEn": ["get off topic", "go off topic", "get distracted"], "art": "wendung", "satz": "Sorry, I got sidetracked. Back to the figures.", "satzDe": "Entschuldigung, ich bin vom Thema abgekommen. Zurück zu den Zahlen." },
+    { "en": "reach a decision", "de": "zu einer Entscheidung kommen", "auchDe": ["eine Entscheidung treffen", "sich entscheiden"], "auchEn": ["come to a decision", "make a decision", "decide"], "art": "wendung", "satz": "We talked for two hours without reaching a decision.", "satzDe": "Wir haben zwei Stunden geredet, ohne zu einer Entscheidung zu kommen." },
+    { "en": "feasible", "de": "machbar", "auchDe": ["durchführbar", "umsetzbar", "realisierbar"], "auchEn": ["doable", "workable", "possible"], "art": "adj", "satz": "Two deliveries a day are not feasible with one van.", "satzDe": "Zwei Lieferungen am Tag sind mit einem Transporter nicht machbar." },
+    { "en": "unanimous", "de": "einstimmig", "art": "adj", "satz": "The vote was unanimous: no more meetings on Fridays.", "satzDe": "Die Abstimmung war einstimmig: keine Besprechungen mehr am Freitag.", "tipp": "Betont auf der zweiten Silbe: u-NAN-imous." },
+    { "en": "be on the same page", "de": "sich einig sein", "auchDe": ["auf demselben Stand sein", "das Gleiche meinen", "dasselbe Verständnis haben"], "auchEn": ["be in agreement", "agree"], "art": "wendung", "satz": "Before we start, let's make sure we're all on the same page.", "satzDe": "Bevor wir anfangen, sollten wir sichergehen, dass wir uns alle einig sind." },
+    { "en": "I see your point.", "de": "Ich verstehe, was Sie meinen.", "auchDe": ["Ich verstehe, was du meinst.", "Ich verstehe Ihren Punkt.", "Ich verstehe deinen Punkt."], "auchEn": ["I see what you mean.", "I understand what you mean.", "I know what you mean.", "I take your point."], "art": "wendung", "satz": "I see your point, but we can't afford it this year.", "satzDe": "Ich verstehe, was Sie meinen, aber dieses Jahr können wir uns das nicht leisten.", "tipp": "Danach kommt meist ein „but“. Es ist ein höflicher Auftakt zum Widerspruch." },
+    { "en": "Can I just come in here?", "de": "Darf ich hier kurz einhaken?", "auchDe": ["Kann ich hier kurz einhaken?", "Darf ich kurz einhaken?", "Darf ich kurz unterbrechen?", "Kann ich kurz unterbrechen?"], "auchEn": ["Could I just come in here?", "May I just come in here?", "Can I just jump in here?", "Can I just interrupt?", "Sorry to interrupt."], "art": "wendung", "satz": "Can I just come in here? The price has changed.", "satzDe": "Darf ich hier kurz einhaken? Der Preis hat sich geändert." }
+  ],
+  "grammatik": {
+    "titel": "Vorschlagen und widersprechen: I suggest, How about, I agree",
+    "erklaerung": [
+      "Nach **suggest** steht nie ein Verb mit „to“. Es gibt zwei Wege: das Verb mit **-ing** (*I suggest waiting.*) oder ein kleiner Satz mit **we** (*I suggest we wait.*).",
+      "**How about** steht ebenfalls mit **-ing**: *How about starting earlier?* **Why don't we** und **shall we** stehen mit der Grundform: *Why don't we ask them?*",
+      "**agree** ist ein normales Verb, kein Zustand. Es heißt *I agree* und *I don't agree*, nicht I am agree. Mit Menschen steht **with**: *I agree with Dev.*",
+      "Ein nacktes *No* oder *That's wrong* klingt auf Englisch hart. Nimm zuerst etwas auf und widersprich dann: *I see your point, but ...* oder *I'm afraid I don't agree.*",
+      "Nach **object to** steht ein Nomen oder das Verb mit **-ing**: *I object to paying twice.*"
+    ],
+    "tabelle": { "kopf": ["Anfang", "Danach", "Beispiel"], "zeilen": [["I suggest", "Verb mit -ing", "I suggest taking a break."], ["I suggest we", "Grundform", "I suggest we take a break."], ["Why don't we", "Grundform", "Why don't we take a break?"], ["How about", "Verb mit -ing", "How about taking a break?"], ["Shall we", "Grundform", "Shall we take a break?"]] },
+    "beispiele": [
+      { "en": "I suggest starting with the easy points.", "de": "Ich schlage vor, mit den leichten Punkten anzufangen." },
+      { "en": "Why don't we ask the drivers first?", "de": "Warum fragen wir nicht zuerst die Fahrer?" },
+      { "en": "I agree with Dev on the costs, but not on the date.", "de": "Bei den Kosten stimme ich Dev zu, beim Termin nicht." },
+      { "en": "I see your point, but I'm not sure it's feasible.", "de": "Ich verstehe, was du meinst, aber ich weiß nicht, ob es machbar ist." },
+      { "en": "I'm afraid I don't see it that way.", "de": "Das sehe ich leider anders." }
+    ],
+    "fallen": [
+      { "falsch": "I suggest to wait until May.", "richtig": "I suggest waiting until May.", "warum": "Nach „suggest“ steht -ing oder ein Satz mit „we“." },
+      { "falsch": "I'm agree with you.", "richtig": "I agree with you.", "warum": "„Agree“ ist selbst schon das Verb." },
+      { "falsch": "Who writes the protocol?", "richtig": "Who's taking the minutes?", "warum": "Das Protokoll einer Besprechung heißt „the minutes“, und man „nimmt“ es." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "I suggest ___ until we have the figures.", "optionen": ["waiting", "to wait", "wait"], "richtig": 0, "warum": "Nach „suggest“ steht das Verb mit -ing." },
+    { "t": "wahl", "frage": "„Ich bin deiner Meinung.“ Was stimmt?", "optionen": ["I am agree with you.", "I agree with you.", "I agree you."], "richtig": 1, "warum": "„Agree“ ist ein Verb, und zu Menschen gehört „with“." },
+    { "t": "wahl", "frage": "Du brauchst jemanden für das Protokoll. Was fragst du?", "optionen": ["Who's writing the protocol today?", "Who's making the minute today?", "Who's taking the minutes today?"], "richtig": 2 },
+    { "t": "wahl", "frage": "Ein Kollege redet seit fünf Minuten. Du willst höflich etwas einwerfen.", "optionen": ["Stop. Now it's my turn.", "Can I just come in here?", "Let me in, please."], "richtig": 1, "warum": "„Come in“ heißt hier: sich ins Gespräch einschalten." },
+    { "t": "luecke", "satz": "Why ___ we take a short break?", "loesung": ["don't"], "de": "Warum machen wir nicht eine kurze Pause?" },
+    { "t": "luecke", "satz": "How about ___ the difficult items first?", "loesung": ["doing", "we do"], "hilfe": "do", "warum": "Nach „how about“ steht -ing." },
+    { "t": "luecke", "satz": "I see your ___, but I'm worried about the costs.", "loesung": ["point"], "de": "Ich verstehe, was du meinst, aber ich mache mir Sorgen wegen der Kosten." },
+    { "t": "luecke", "satz": "Does anyone object ___ starting at eight?", "loesung": ["to"], "de": "Hat jemand etwas dagegen, um acht anzufangen?" },
+    { "t": "ordnen", "de": "Ich schlage vor, wir fangen mit dem Budget an.", "satz": "I suggest we start with the budget.", "stoerer": ["to"], "warum": "Nach „suggest“ kein „to“." },
+    { "t": "ordnen", "de": "Könnten wir zum nächsten Punkt übergehen?", "satz": "Could we move on to the next item?", "stoerer": ["at"] },
+    { "t": "ordnen", "de": "Ich fürchte, wir kommen vom Thema ab.", "satz": "I'm afraid we're getting sidetracked.", "stoerer": ["fear"], "warum": "„Ich fürchte“ als höflicher Auftakt heißt „I'm afraid“." },
+    { "t": "uebersetzen", "de": "Steht das auf der Tagesordnung?", "en": ["Is that on the agenda?", "Is this on the agenda?", "Is it on the agenda?"] },
+    { "t": "uebersetzen", "de": "Ist das machbar?", "en": ["Is that feasible?", "Is this feasible?", "Is it feasible?", "Is that doable?", "Is this doable?", "Is it doable?", "Is that possible?", "Is this possible?", "Can that be done?", "Can this be done?", "Can it be done?"] },
+    { "t": "uebersetzen", "de": "Warum fragen wir nicht die Kunden? (als Vorschlag)", "en": ["Why don't we ask the customers?", "Why don't we ask the clients?", "Why don't we ask our customers?", "Why don't we ask our clients?", "Why not ask the customers?", "Why not ask our customers?"], "warum": "„Why don't we“ ist die häufigste Form für einen Vorschlag." },
+    { "t": "uebersetzen", "de": "Ich stimme Priya zu.", "en": ["I agree with Priya."], "warum": "Mit Menschen steht „agree with“." },
+    { "t": "fehler", "satz": "I suggest to postpone the decision.", "richtig": ["I suggest postponing the decision.", "I suggest we postpone the decision.", "I suggest that we postpone the decision."], "warum": "Nach „suggest“ steht nie „to“." },
+    { "t": "fehler", "satz": "I'm not agree with this proposal.", "richtig": ["I don't agree with this proposal.", "I disagree with this proposal."], "warum": "„Agree“ ist ein Verb und wird mit „don't“ verneint." },
+    { "t": "umformen", "aufgabe": "Mach denselben Vorschlag mit „How about“.", "satz": "Let's meet every Monday.", "loesung": ["How about meeting every Monday?", "How about we meet every Monday?"] }
+  ],
+  "dialog": {
+    "titel": "Only one item",
+    "ort": "Montagsbesprechung bei Tidewell. Mia leitet sie zum ersten Mal.",
+    "zeilen": [
+      { "wer": "mia", "en": "Right, let's get started. Tom, would you mind taking the minutes?", "de": "Gut, fangen wir an. Tom, würdest du Protokoll führen?" },
+      { "wer": "tom", "en": "Fine. \"Ten o'clock. No biscuits.\"", "de": "Na gut. „Zehn Uhr. Keine Kekse.“" },
+      { "wer": "mia", "en": "There's only one item on the agenda today: do we take our bikes to Chicago?", "de": "Heute steht nur ein Punkt auf der Tagesordnung: Gehen wir mit unseren Rädern nach Chicago?" },
+      { "wer": "priya", "en": "Can I just come in here? I like the idea, but I have two concerns: the costs and the winters.", "de": "Darf ich hier kurz einhaken? Mir gefällt die Idee, aber ich habe zwei Bedenken: die Kosten und die Winter." },
+      { "wer": "tom", "en": "I see your point about the winters. But I've got a plan for the batteries: a little jacket.", "de": "Das mit den Wintern verstehe ich. Aber ich habe einen Plan für die Akkus: eine kleine Jacke." },
+      { "wer": "priya", "en": "A jacket? For a battery?", "de": "Eine Jacke? Für einen Akku?" },
+      { "wer": "tom", "en": "My mum has already made one. It's got little pockets.", "de": "Meine Mutter hat schon eine genäht. Mit kleinen Taschen." },
+      { "wer": "mia", "en": "I'm afraid we're getting sidetracked. I suggest starting small, with a test. Forty bikes.", "de": "Ich fürchte, wir kommen vom Thema ab. Ich schlage vor, klein anzufangen, mit einem Test. Vierzig Räder." },
+      { "wer": "priya", "en": "Is that feasible? Who's going to build them?", "de": "Ist das machbar? Wer soll die bauen?" },
+      { "wer": "mia", "en": "It's feasible if we postpone the new children's seat. That's the main drawback.", "de": "Machbar ist es, wenn wir den neuen Kindersitz verschieben. Das ist der größte Nachteil." },
+      { "wer": "tom", "en": "I object to that! No, wait. I don't. I hate that seat.", "de": "Einspruch! Nein, Moment. Doch nicht. Ich hasse diesen Sitz." },
+      { "wer": "priya", "en": "Then how about this? Mia presents the idea to Jack in person, and we decide after that.", "de": "Wie wäre es dann damit? Mia stellt Jack die Idee persönlich vor, und danach entscheiden wir." },
+      { "wer": "mia", "en": "In person? You mean in Chicago?", "de": "Persönlich? Du meinst, in Chicago?" },
+      { "wer": "priya", "en": "I've already looked at flights. And Tom, please write: \"Next time, biscuits.\"", "de": "Ich habe schon nach Flügen geschaut. Und Tom, schreib bitte: „Nächstes Mal Kekse.“" }
+    ],
+    "fragen": [
+      { "frage": "What is Priya worried about?", "optionen": ["the costs and the weather", "the flight and the language", "the quality of the bikes"], "richtig": 0 },
+      { "frage": "How does Tom want to help the batteries in winter?", "optionen": ["with a bigger charger", "with a garage", "with something that keeps them warm"], "richtig": 2 },
+      { "frage": "What would have to wait if they do the test?", "optionen": ["the trip to Chicago", "the new children's seat", "the battery jacket"], "richtig": 1 },
+      { "frage": "What do they decide?", "optionen": ["Mia will present the idea in Chicago.", "Jack will visit them in Bristol.", "They will send forty bikes immediately."], "richtig": 0 }
+    ]
+  },
+  "lesen": {
+    "titel": "Project meeting \"Chicago\", 14 April",
+    "art": "Besprechungsprotokoll",
+    "absaetze": [
+      "Present: Mia Brandt (chair), Priya Shah, Dev Shah, Tom Ellis (minutes). Apologies: Helen Carter, who is ill.",
+      "1. Budget. Dev explained that a test would cost about £30,000 before the first bike is paid for. He raised the question of what happens if Mr Miller doesn't order anything after the test. Priya said this was a risk the company could live with, but only once. Dev approved the money for Mia's trip, but not yet for the test itself.",
+      "2. Safety rules. Electric bikes need a different certificate in the US. Mia has asked two companies for a price. One can start at once. The other is half the price but can't start before July. There was a consensus that the lower price is worth the wait.",
+      "3. Winter. Tom presented his battery jacket, which keeps a battery warm down to minus fifteen degrees. Dev objected to the colour, which is pink. The group agreed that the colour isn't a priority. Dev disagreed.",
+      "4. Any other business. Helen had asked by email who will deal with calls from Chicago in the evening, when the office in Bristol is empty. We didn't reach a decision. Priya suggested discussing this again next time.",
+      "Action points. Mia: book a flight for the second week of May and prepare the presentation (by 2 May). Dev: find out what insurance we need (by 21 April). Tom: make two more jackets, in black (by the end of the month). Next meeting: 28 April, 10 a.m. Priya will bring biscuits."
+    ],
+    "hilfe": [{ "en": "apologies", "de": "hier: entschuldigt fehlend" }, { "en": "at once", "de": "sofort" }, { "en": "certificate", "de": "Zulassung, Bescheinigung" }, { "en": "be worth the wait", "de": "das Warten wert sein" }, { "en": "insurance", "de": "Versicherung" }],
+    "fragen": [
+      { "frage": "What has Dev approved so far?", "optionen": ["the money for the whole test", "no money at all", "the money for the trip"], "richtig": 2 },
+      { "frage": "Why are they going to wait until July for the certificate?", "optionen": ["It costs less.", "It is safer.", "Mr Miller asked them to."], "richtig": 0 },
+      { "frage": "Which question is still open?", "optionen": ["who will fly to Chicago", "who will answer calls in the evening", "how to keep the batteries warm"], "richtig": 1 },
+      { "frage": "What does Tom have to do by the end of the month?", "optionen": ["make jackets in a different colour", "ask about insurance", "prepare the presentation"], "richtig": 0 }
+    ]
+  },
+  "aussprache": {
+    "titel": "Höflich widersprechen: die Stimme geht runter und wieder hoch",
+    "erklaerung": "Bleibt die Stimme am Ende flach oder fällt sie hart, klingt Widerspruch auf Englisch schroff. Geh auf dem wichtigsten Wort kurz nach unten und dann wieder leicht nach oben: „I see your POINT ...“. So hören die anderen, dass noch ein Aber kommt und du es freundlich meinst.",
+    "saetze": ["I see your point, but I'm not sure.", "Can I just come in here?", "I'm afraid I don't agree.", "That's true, but what about the costs?"]
+  },
+  "sprechen": {
+    "situation": "Teambesprechung. Dein Kollege Sam möchte, dass alle ab nächstem Monat um sieben Uhr anfangen. Du siehst das anders.",
+    "deineRolle": "Du leitest die Besprechung, nimmst Sam ernst und schlägst eine andere Lösung vor.",
+    "rolleKi": "You are Sam, an enthusiastic colleague who wants the whole team to start work at 7 a.m. You love early mornings. You like to talk about other things too, so the chair has to bring you back to the topic at least once. Accept a fair compromise.",
+    "start": "So here's my idea: from next month, we all start at seven. It'll be brilliant!",
+    "aufgaben": ["Zeig Verständnis und nenn dann deine Bedenken.", "Hol Sam höflich zum Thema zurück, wenn er abschweift.", "Mach einen Gegenvorschlag und fass die Entscheidung zusammen."],
+    "redemittel": [
+      { "en": "I see your point, but ...", "de": "Ich verstehe, was du meinst, aber ..." },
+      { "en": "My main concern is ...", "de": "Meine größten Bedenken sind ..." },
+      { "en": "I'm afraid we're getting sidetracked.", "de": "Ich fürchte, wir kommen vom Thema ab." },
+      { "en": "How about trying it for a month?", "de": "Wie wäre es, wenn wir es einen Monat lang ausprobieren?" },
+      { "en": "Are we on the same page?", "de": "Sind wir uns einig?" },
+      { "en": "So, to wrap up, we've agreed that ...", "de": "Also, zum Abschluss: Wir haben uns geeinigt, dass ..." }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Du leitest nächste Woche eine Besprechung. Lade dein Team per E-Mail ein.",
+    "punkte": ["Nenn Tag, Uhrzeit, Ort und Dauer.", "Liste drei Tagesordnungspunkte auf.", "Bitte jemanden, Protokoll zu führen.", "Sag, was alle vorbereiten sollen."],
+    "woerter": 100,
+    "muster": "Subject: Team meeting on Wednesday, 9 to 9.45 a.m., Room 2. Hi everyone, our next team meeting is on Wednesday at 9 a.m. in Room 2. We should be finished in 45 minutes. There are three items on the agenda: 1. holiday plans for the summer, 2. the new software, 3. any other business. Before the meeting, please write your holiday dates in the shared calendar, so that we can see any problems in advance. Ben, would you mind taking the minutes this time? If you can't attend, please let me know by Monday. I'll bring the coffee. Best wishes, Jana"
+  }
+}

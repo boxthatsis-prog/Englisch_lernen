@@ -1,0 +1,146 @@
+{
+  "stufe": "a2",
+  "nr": 2,
+  "titel": "Let's meet",
+  "thema": "Sich verabreden und Pläne machen",
+  "ziele": ["Du schlägst ein Treffen vor.", "Du sagst zu oder lehnst freundlich ab.", "Du erzählst, was du vorhast."],
+  "woerter": [
+    { "en": "invite", "de": "einladen", "art": "v", "satz": "Are you going to invite your boss?", "satzDe": "Willst du deine Chefin einladen?" },
+    { "en": "invitation", "de": "Einladung", "art": "n", "satz": "Thank you for the invitation!", "satzDe": "Danke für die Einladung!", "bild": "💌" },
+    { "en": "plan", "de": "Plan", "art": "n", "satz": "Do you have any plans for Sunday?", "satzDe": "Hast du am Sonntag schon etwas vor?" },
+    { "en": "appointment", "de": "Termin", "art": "n", "satz": "I have an appointment at the bank.", "satzDe": "Ich habe einen Termin bei der Bank.", "tipp": "Für Arzt, Bank oder Friseur. Ein Treffen mit Freunden ist kein „appointment“." },
+    { "en": "diary", "de": "Terminkalender", "auchDe": ["Tagebuch", "Kalender"], "auchEn": ["calendar"], "art": "n", "satz": "Wait, I need to look in my diary.", "satzDe": "Warte, ich muss in meinen Terminkalender schauen.", "tipp": "Heißt auch „Tagebuch“. In den USA heißt der Terminkalender „planner“ oder „calendar“." },
+    { "en": "date", "de": "Datum", "auchDe": ["Verabredung", "Date"], "art": "n", "satz": "What's the date of the party?", "satzDe": "An welchem Datum ist die Party?", "tipp": "„I have a date“ heißt: Ich habe eine romantische Verabredung.", "bild": "📅" },
+    { "en": "cancel", "de": "absagen", "auchDe": ["stornieren", "streichen"], "auchEn": ["call off"], "art": "v", "satz": "Are they going to cancel the concert?", "satzDe": "Sagen sie das Konzert ab?" },
+    { "en": "join", "de": "mitmachen", "auchDe": ["sich anschließen", "dazukommen", "mitkommen", "beitreten"], "art": "v", "satz": "We're having lunch. Do you want to join us?", "satzDe": "Wir essen zu Mittag. Möchtest du dazukommen?", "tipp": "Ohne „with“: „join us“." },
+    { "en": "pick up", "de": "abholen", "auchDe": ["aufheben"], "auchEn": ["collect"], "art": "v", "satz": "I'm picking up Grace at six.", "satzDe": "Ich hole Grace um sechs ab.", "tipp": "Bei „me“, „him“ und „her“ steht das Wort in der Mitte: „pick me up“." },
+    { "en": "celebrate", "de": "feiern", "art": "v", "satz": "We're going to celebrate at home.", "satzDe": "Wir feiern zu Hause.", "bild": "🎉" },
+    { "en": "surprise", "de": "Überraschung", "art": "n", "satz": "Don't tell Tom, it's a surprise!", "satzDe": "Sag Tom nichts, es ist eine Überraschung!" },
+    { "en": "guest", "de": "Gast", "art": "n", "satz": "The first guests are coming at seven.", "satzDe": "Die ersten Gäste kommen um sieben." },
+    { "en": "concert", "de": "Konzert", "art": "n", "satz": "The concert starts at eight.", "satzDe": "Das Konzert beginnt um acht.", "bild": "🎵" },
+    { "en": "exhibition", "de": "Ausstellung", "auchEn": ["exhibit"], "art": "n", "satz": "There's a new exhibition at the museum.", "satzDe": "Im Museum gibt es eine neue Ausstellung.", "tipp": "Das „h“ ist stumm: „eksi-bischn“." },
+    { "en": "on time", "de": "pünktlich", "auchDe": ["rechtzeitig"], "auchEn": ["punctual"], "art": "wendung", "satz": "Please be on time tomorrow.", "satzDe": "Sei morgen bitte pünktlich." },
+    { "en": "tonight", "de": "heute Abend", "auchDe": ["heute Nacht"], "auchEn": ["this evening"], "art": "adv", "satz": "What are you doing tonight?", "satzDe": "Was machst du heute Abend?" },
+    { "en": "the day after tomorrow", "de": "übermorgen", "art": "wendung", "satz": "I'm seeing my sister the day after tomorrow.", "satzDe": "Ich treffe übermorgen meine Schwester." },
+    { "en": "instead", "de": "stattdessen", "art": "adv", "satz": "I'm busy on Friday. How about Sunday instead?", "satzDe": "Am Freitag kann ich nicht. Wie wäre es stattdessen mit Sonntag?" },
+    { "en": "maybe", "de": "vielleicht", "auchEn": ["perhaps"], "art": "adv", "satz": "Maybe Grace is free tonight.", "satzDe": "Vielleicht hat Grace heute Abend Zeit." },
+    { "en": "definitely", "de": "auf jeden Fall", "auchDe": ["bestimmt", "definitiv"], "art": "adv", "satz": "I'm definitely coming to your party.", "satzDe": "Ich komme auf jeden Fall zu deiner Party.", "tipp": "Oft falsch geschrieben: Es steckt „finite“ darin, kein „a“." },
+    { "en": "look forward to", "de": "sich freuen auf", "auchDe": ["sich auf etwas freuen"], "art": "v", "satz": "I'm looking forward to the weekend.", "satzDe": "Ich freue mich auf das Wochenende.", "tipp": "Nur für etwas, das noch kommt." },
+    { "en": "Are you free ...?", "de": "Hast du ... Zeit?", "auchDe": ["Hast du Zeit?", "Haben Sie Zeit?"], "art": "wendung", "satz": "Are you free on Saturday?", "satzDe": "Hast du am Samstag Zeit?" },
+    { "en": "How about ...?", "de": "Wie wäre es mit ...?", "auchDe": ["Wie wär's mit ...?"], "auchEn": ["What about ...?"], "art": "wendung", "satz": "How about a walk after lunch?", "satzDe": "Wie wäre es mit einem Spaziergang nach dem Mittagessen?" },
+    { "en": "I'd love to.", "de": "Sehr gern.", "auchDe": ["Liebend gern.", "Total gern."], "art": "wendung", "satz": "Dinner on Friday? I'd love to!", "satzDe": "Abendessen am Freitag? Sehr gern!" },
+    { "en": "I'm afraid I can't.", "de": "Leider kann ich nicht.", "auchDe": ["Ich kann leider nicht."], "auchEn": ["Unfortunately, I can't."], "art": "wendung", "satz": "I'm afraid I can't. I'm working on Sunday.", "satzDe": "Leider kann ich nicht. Ich arbeite am Sonntag.", "tipp": "„I'm afraid“ heißt hier „leider“. Mit Angst hat es nichts zu tun." }
+  ],
+  "grammatik": {
+    "titel": "going to und I'm meeting: über Pläne sprechen",
+    "erklaerung": [
+      "**going to** + Grundform nimmst du für alles, was du vorhast: *I'm going to cook tonight.* Davor steht *am*, *is* oder *are*.",
+      "Ist etwas fest ausgemacht, mit Uhrzeit oder mit anderen Leuten, nimmst du die Form mit **-ing**: *I'm meeting Grace at seven.*",
+      "Oft passt beides. Zu Verabredungen und Terminen passt die ing-Form besser, zu Ideen und Vorsätzen *going to*.",
+      "Auf Deutsch reicht die Gegenwart: „Ich treffe morgen Grace.“ Auf Englisch ist *I meet Grace tomorrow* falsch.",
+      "Uhrzeiten bekommen **at**, Wochentage **on**: *at eight on Saturday*. Vor *tonight*, *tomorrow* und *next week* steht nichts."
+    ],
+    "tabelle": { "kopf": ["Satzart", "Das habe ich vor", "Das ist ausgemacht"], "zeilen": [["Aussage", "I'm going to stay at home.", "I'm meeting Tom at six."], ["Verneinung", "She isn't going to come.", "We aren't working tomorrow."], ["Frage", "Are you going to invite them?", "What are you doing tonight?"]] },
+    "beispiele": [
+      { "en": "We're going to paint the kitchen this weekend.", "de": "Wir wollen am Wochenende die Küche streichen." },
+      { "en": "I'm having dinner with Priya on Tuesday.", "de": "Am Dienstag esse ich mit Priya zu Abend." },
+      { "en": "Is Tom going to bring a cake?", "de": "Bringt Tom einen Kuchen mit?" },
+      { "en": "They aren't coming to the party.", "de": "Sie kommen nicht zur Party." },
+      { "en": "What are you doing on Sunday?", "de": "Was machst du am Sonntag?" }
+    ],
+    "fallen": [
+      { "falsch": "I meet Grace tomorrow.", "richtig": "I'm meeting Grace tomorrow.", "warum": "Eine Verabredung in der Zukunft steht mit „am/is/are“ und „-ing“." },
+      { "falsch": "We're meeting us at seven.", "richtig": "We're meeting at seven.", "warum": "„Sich treffen“ heißt nur „meet“. Das „uns“ fällt weg." },
+      { "falsch": "I'm going to cooking tonight.", "richtig": "I'm going to cook tonight.", "warum": "Nach „going to“ steht die Grundform." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "What are you ___ to do tonight?", "optionen": ["go", "going", "goes"], "richtig": 1, "warum": "Es heißt „are you going to“ und dann die Grundform." },
+    { "t": "wahl", "frage": "I can't come tomorrow evening. I ___ my sister at the station.", "optionen": ["meeting", "meet", "'m meeting"], "richtig": 2, "warum": "Es ist fest ausgemacht: am, is oder are und die ing-Form." },
+    { "t": "wahl", "frage": "“Do you want to come to a concert with me?” Du willst gern. Was sagst du?", "optionen": ["I'd love to!", "I'm afraid I can't.", "I'm looking forward!"], "richtig": 0, "warum": "„I'm afraid I can't“ ist eine Absage. „Look forward“ braucht noch „to it“." },
+    { "t": "wahl", "frage": "The concert starts ___ eight o'clock ___ Saturday.", "optionen": ["on ... at", "in ... on", "at ... on"], "richtig": 2, "warum": "Uhrzeit mit „at“, Wochentag mit „on“." },
+    { "t": "luecke", "satz": "We ___ going to celebrate Grace's birthday on Saturday.", "loesung": ["are"], "hilfe": "be", "de": "Wir feiern am Samstag Graces Geburtstag.", "warum": "Vor „going to“ steht am, is oder are." },
+    { "t": "luecke", "satz": "I'm not ___ on Monday. Let's meet for breakfast!", "loesung": ["working", "going to work"], "hilfe": "work", "warum": "Nach „I'm not“ steht hier die ing-Form." },
+    { "t": "luecke", "satz": "Are they going to ___ the party? The weather is terrible.", "loesung": ["cancel", "call off"], "hilfe": "absagen", "warum": "Nach „going to“ steht die Grundform." },
+    { "t": "luecke", "satz": "I'm really looking forward ___ your party.", "loesung": ["to"], "hilfe": "das kleine Wort für „auf“" },
+    { "t": "ordnen", "de": "Was machst du heute Abend?", "satz": "What are you doing tonight?", "stoerer": ["do"] },
+    { "t": "ordnen", "de": "Ich treffe Grace morgen um sieben.", "satz": "I'm meeting Grace tomorrow at seven.", "auch": ["I'm meeting Grace at seven tomorrow.", "Tomorrow I'm meeting Grace at seven.", "Tomorrow at seven I'm meeting Grace.", "At seven tomorrow I'm meeting Grace."], "stoerer": ["meet"] },
+    { "t": "ordnen", "de": "Wir laden sie nicht ein.", "satz": "We aren't going to invite them.", "stoerer": ["isn't"] },
+    { "t": "uebersetzen", "de": "Hast du am Samstag Zeit?", "en": ["Are you free on Saturday?", "Are you free Saturday?", "Do you have time on Saturday?", "Have you got time on Saturday?"] },
+    { "t": "uebersetzen", "de": "Ich freue mich auf das Konzert.", "en": ["I am looking forward to the concert.", "I look forward to the concert."] },
+    { "t": "uebersetzen", "de": "Wir gehen morgen ins Kino.", "en": ["We are going to the cinema tomorrow.", "Tomorrow we are going to the cinema.", "We are going to go to the cinema tomorrow.", "Tomorrow we are going to go to the cinema.", "We are going to the movies tomorrow.", "Tomorrow we are going to the movies."], "warum": "„We go to the cinema tomorrow“ geht nicht: Ein Plan braucht „are going“." },
+    { "t": "uebersetzen", "de": "Ich arbeite diesen Sonntag nicht.", "en": ["I am not working this Sunday.", "This Sunday I am not working.", "I am not going to work this Sunday.", "This Sunday I am not going to work."] },
+    { "t": "fehler", "satz": "We're meeting us at the station at six.", "richtig": ["We're meeting at the station at six."], "warum": "„Uns treffen“ heißt auf Englisch nur „meet“, ohne „us“." },
+    { "t": "fehler", "satz": "I'm going to cooking dinner tonight.", "richtig": ["I'm going to cook dinner tonight.", "I'm cooking dinner tonight."], "warum": "Nach „going to“ steht die Grundform." },
+    { "t": "umformen", "aufgabe": "Mach daraus eine Frage.", "satz": "They are going to come by bus.", "loesung": ["Are they going to come by bus?"], "warum": "Bei Fragen tauschen „they“ und „are“ den Platz." }
+  ],
+  "dialog": {
+    "titel": "Saturday night",
+    "ort": "Im Treppenhaus. Grace wedelt mit zwei Konzertkarten.",
+    "zeilen": [
+      { "wer": "grace", "en": "Hi Mia! Are you free on Saturday night? I have two tickets for a jazz concert.", "de": "Hallo Mia! Hast du am Samstagabend Zeit? Ich habe zwei Karten für ein Jazzkonzert." },
+      { "wer": "mia", "en": "Oh no! I'd love to, but I'm afraid I can't.", "de": "Oh nein! Sehr gern, aber leider kann ich nicht." },
+      { "wer": "grace", "en": "Are you working?", "de": "Arbeitest du?" },
+      { "wer": "mia", "en": "No, I'm having dinner with Tom. He's going to cook for me.", "de": "Nein, ich esse mit Tom zu Abend. Er will für mich kochen." },
+      { "wer": "grace", "en": "Tom? Our Tom? Last week he burned a salad, Mia. A salad!", "de": "Tom? Unser Tom? Letzte Woche hat er einen Salat anbrennen lassen, Mia. Einen Salat!" },
+      { "wer": "mia", "en": "He bought a cookbook. He's going to make a curry.", "de": "Er hat ein Kochbuch gekauft. Er will ein Curry machen." },
+      { "wer": "grace", "en": "That's very brave. Oh, look, here he is.", "de": "Das ist sehr mutig. Oh, schau, da ist er." },
+      { "wer": "tom", "en": "Hello, you two. What are you talking about?", "de": "Hallo, ihr zwei. Worüber redet ihr?" },
+      { "wer": "grace", "en": "About Saturday. And about your curry.", "de": "Über Samstag. Und über dein Curry." },
+      { "wer": "tom", "en": "Ah, yes. There's a small problem. My cooker is broken. How about fish and chips instead?", "de": "Ach ja. Es gibt ein kleines Problem. Mein Herd ist kaputt. Wie wäre es stattdessen mit Fish and Chips?" },
+      { "wer": "mia", "en": "Great idea! We can eat at six. Then Grace and I are going to a jazz concert.", "de": "Super Idee! Wir können um sechs essen. Danach gehen Grace und ich in ein Jazzkonzert." },
+      { "wer": "grace", "en": "Perfect! Tom, do you want to join us? Maybe they have one more ticket.", "de": "Perfekt! Tom, willst du mitkommen? Vielleicht haben sie noch eine Karte." },
+      { "wer": "tom", "en": "To a jazz concert? No, thank you. On Saturday night, I'm meeting my sofa.", "de": "In ein Jazzkonzert? Nein, danke. Am Samstagabend bin ich mit meinem Sofa verabredet." }
+    ],
+    "fragen": [
+      { "frage": "What does Grace have?", "optionen": ["two concert tickets", "a new cookbook", "a new cooker"], "richtig": 0 },
+      { "frage": "Why does Mia say no at first?", "optionen": ["She's working on Saturday.", "She doesn't like jazz.", "She's having dinner with Tom."], "richtig": 2 },
+      { "frage": "Why isn't Tom going to make a curry?", "optionen": ["He lost his cookbook.", "His cooker is broken.", "Mia doesn't like it."], "richtig": 1 },
+      { "frage": "What is Tom doing on Saturday night?", "optionen": ["He's staying at home.", "He's going to the concert.", "He's repairing the cooker."], "richtig": 0 }
+    ]
+  },
+  "lesen": {
+    "titel": "Our street party",
+    "art": "Aushang im Hausflur",
+    "absaetze": [
+      "Dear neighbours, on Saturday 13 September we're having a street party! We're meeting at 3 pm in front of number 12.",
+      "What are we going to do? At 4 pm, the school band is playing. Grace from our house is going to organise games for the children. In the evening, Mr Lopez is bringing his barbecue and his famous sausages. We're going to finish at 10 pm, because small children need to sleep. So do their parents!",
+      "Please bring a salad or a cake, and a chair. Don't bring your car: there's no parking in the street after 2 pm. And don't worry about rain. We can use the school hall instead.",
+      "Are you coming? Please call Helen on 07700 900127 before 6 September. We're looking forward to seeing you!"
+    ],
+    "hilfe": [{ "en": "in front of", "de": "vor" }, { "en": "barbecue", "de": "Grill" }, { "en": "famous", "de": "berühmt" }, { "en": "sausage", "de": "Wurst" }, { "en": "So do their parents.", "de": "Ihre Eltern auch." }, { "en": "school hall", "de": "Aula, Schulsaal" }],
+    "fragen": [
+      { "frage": "What is happening at four o'clock?", "optionen": ["The barbecue starts.", "A band is playing.", "The party finishes."], "richtig": 1 },
+      { "frage": "Who is going to organise games?", "optionen": ["Grace", "Helen", "Mr Lopez"], "richtig": 0 },
+      { "frage": "What do the guests need to bring?", "optionen": ["sausages and drinks", "games for the children", "food and a chair"], "richtig": 2 },
+      { "frage": "What is the plan for bad weather?", "optionen": ["They are going to cancel the party.", "They are going to use the school hall.", "They are going to meet on Sunday."], "richtig": 1 }
+    ]
+  },
+  "aussprache": {
+    "titel": "w und v: „invite“ und „weekend“",
+    "erklaerung": "Beim „w“ machst du die Lippen rund wie bei „u“ und öffnest sie schnell. Die Zähne berühren nichts. Beim „v“ liegen die oberen Zähne auf der Unterlippe und die Stimme summt, wie beim deutschen „w“.",
+    "paare": [["west", "vest"], ["wine", "vine"], ["wet", "vet"], ["while", "vile"], ["wail", "veil"]],
+    "saetze": ["We're having visitors this weekend.", "I want to invite William and Vera.", "I have a very important visit on Wednesday."]
+  },
+  "sprechen": {
+    "situation": "Eine Freundin ruft dich an. Ihr wollt euch in den nächsten Tagen treffen.",
+    "deineRolle": "Du verabredest dich und hast selbst einen vollen Kalender.",
+    "rolleKi": "You are Ruby, a cheerful friend with a full diary. You want to meet the caller this week. You are busy on the first day they suggest, so say what you are doing then. Agree on a day, a time and a place.",
+    "start": "Hi, it's Ruby! Are you free this week?",
+    "aufgaben": ["Schlag einen Tag und etwas zum Unternehmen vor.", "Lehn einen Vorschlag freundlich ab und nenn den Grund.", "Mach Uhrzeit und Treffpunkt fest."],
+    "redemittel": [
+      { "en": "Are you free on ...?", "de": "Hast du am ... Zeit?" },
+      { "en": "How about dinner on Friday?", "de": "Wie wäre es mit Abendessen am Freitag?" },
+      { "en": "I'd love to!", "de": "Sehr gern!" },
+      { "en": "I'm afraid I can't. I'm working.", "de": "Leider kann ich nicht. Ich arbeite." },
+      { "en": "Let's meet at the station.", "de": "Treffen wir uns am Bahnhof." },
+      { "en": "See you on Friday at seven!", "de": "Bis Freitag um sieben!" }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Du feierst nächste Woche deinen Geburtstag. Schreib einem Kollegen eine Einladung.",
+    "punkte": ["Schreib, wann und wo du feierst.", "Schreib, was ihr machen wollt.", "Sag, was er mitbringen kann.", "Bitte um eine Antwort."],
+    "woerter": 60,
+    "muster": "Hi Ben, are you free next Saturday? It's my birthday and I'm having a small party at my flat. We're starting at seven. My neighbour is going to cook Indian food and we're going to play some games. Tom and Grace are coming too. Please bring something to drink, but don't bring a present! Can you tell me before Thursday? I'm looking forward to seeing you. Mia"
+  }
+}

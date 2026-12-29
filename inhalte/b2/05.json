@@ -1,0 +1,164 @@
+{
+  "stufe": "b2",
+  "nr": 5,
+  "titel": "Getting it done",
+  "thema": "Handwerker, Dienstleister und Verwaltung",
+  "ziele": ["Du sagst, was du von anderen erledigen lässt.", "Du gibst weiter, was man so hört, ohne dich festzulegen.", "Du setzt dich bei Handwerkern und Behörden freundlich durch."],
+  "woerter": [
+    { "en": "renovate", "de": "renovieren", "auchDe": ["sanieren"], "auchEn": ["refurbish", "redecorate"], "art": "v", "satz": "They're renovating the flat above us.", "satzDe": "Sie renovieren die Wohnung über uns." },
+    { "en": "install", "de": "einbauen", "auchDe": ["installieren"], "auchEn": ["fit"], "art": "v", "satz": "We're having new windows installed.", "satzDe": "Wir lassen neue Fenster einbauen." },
+    { "en": "plumber", "de": "Klempner", "auchDe": ["Klempnerin", "Installateur"], "art": "n", "satz": "The plumber can't come before Tuesday.", "satzDe": "Der Klempner kann nicht vor Dienstag kommen.", "tipp": "Das b ist stumm: „plammer“." },
+    { "en": "electrician", "de": "Elektriker", "auchDe": ["Elektrikerin"], "art": "n", "satz": "Don't touch the cable, call an electrician.", "satzDe": "Fass das Kabel nicht an, ruf einen Elektriker." },
+    { "en": "boiler", "de": "Heizkessel", "auchDe": ["Therme", "Boiler"], "art": "n", "satz": "The boiler has broken down again.", "satzDe": "Der Heizkessel ist schon wieder ausgefallen." },
+    { "en": "leak", "de": "undichte Stelle", "auchDe": ["Leck"], "art": "n", "satz": "There's a leak under the kitchen sink.", "satzDe": "Unter der Küchenspüle ist eine undichte Stelle.", "tipp": "Auch als Verb: The roof leaks. Das Dach ist undicht." },
+    { "en": "quote", "de": "Kostenvoranschlag", "auchDe": ["Angebot", "Preisangebot", "Zitat"], "auchEn": ["estimate", "quotation"], "art": "n", "satz": "Get three quotes before you decide.", "satzDe": "Hol drei Kostenvoranschläge ein, bevor du dich entscheidest." },
+    { "en": "fee", "de": "Gebühr", "auchDe": ["Honorar"], "auchEn": ["charge"], "art": "n", "satz": "There's a small fee for the certificate.", "satzDe": "Für die Bescheinigung fällt eine kleine Gebühr an." },
+    { "en": "overcharge", "de": "zu viel berechnen", "auchDe": ["zu viel verlangen"], "auchEn": ["charge too much"], "art": "v", "satz": "I think you've overcharged me.", "satzDe": "Ich glaube, Sie haben mir zu viel berechnet." },
+    { "en": "rip-off", "de": "Abzocke", "auchDe": ["Wucher", "Nepp"], "art": "n", "satz": "Ninety pounds for ten minutes? What a rip-off!", "satzDe": "Neunzig Pfund für zehn Minuten? Was für eine Abzocke!", "tipp": "Nur im lockeren Gespräch." },
+    { "en": "reputation", "de": "Ruf", "auchDe": ["Ansehen"], "art": "n", "satz": "The company has a good reputation.", "satzDe": "Die Firma hat einen guten Ruf." },
+    { "en": "council", "de": "Stadtverwaltung", "auchDe": ["Stadtrat", "Gemeinderat"], "auchEn": ["city council", "town council"], "art": "n", "satz": "The council has closed the swimming pool.", "satzDe": "Die Stadtverwaltung hat das Schwimmbad geschlossen.", "tipp": "Meint in Großbritannien den Rat und die Verwaltung zusammen." },
+    { "en": "application", "de": "Antrag", "auchDe": ["Bewerbung", "Anwendung"], "art": "n", "satz": "Your application is incomplete.", "satzDe": "Ihr Antrag ist unvollständig." },
+    { "en": "permit", "de": "Genehmigung", "auchDe": ["Erlaubnis"], "auchEn": ["permission"], "art": "n", "satz": "You need a permit to park here.", "satzDe": "Hier braucht man zum Parken eine Genehmigung.", "tipp": "Das Nomen betont man vorn, das Verb „permit“ (erlauben) hinten." },
+    { "en": "certificate", "de": "Bescheinigung", "auchDe": ["Zertifikat", "Urkunde", "Zeugnis"], "art": "n", "satz": "Please bring your birth certificate.", "satzDe": "Bitte bringen Sie Ihre Geburtsurkunde mit." },
+    { "en": "inspection", "de": "Prüfung", "auchDe": ["Kontrolle", "Überprüfung", "Inspektion"], "auchEn": ["check"], "art": "n", "satz": "The lift passed the inspection.", "satzDe": "Der Aufzug hat die Prüfung bestanden." },
+    { "en": "approve", "de": "genehmigen", "auchDe": ["zustimmen", "billigen"], "art": "v", "satz": "The council hasn't approved our plans yet.", "satzDe": "Die Stadt hat unsere Pläne noch nicht genehmigt." },
+    { "en": "valid", "de": "gültig", "auchDe": ["berechtigt"], "art": "adj", "satz": "Is this ticket still valid?", "satzDe": "Ist diese Fahrkarte noch gültig?" },
+    { "en": "expire", "de": "ablaufen", "auchDe": ["ungültig werden"], "auchEn": ["run out"], "art": "v", "satz": "My passport expires in March.", "satzDe": "Mein Reisepass läuft im März ab." },
+    { "en": "paperwork", "de": "Papierkram", "auchDe": ["Schreibarbeit"], "art": "n", "satz": "I spent the whole morning on paperwork.", "satzDe": "Ich habe den ganzen Vormittag mit Papierkram verbracht.", "tipp": "Ohne Mehrzahl." },
+    { "en": "waiting list", "de": "Warteliste", "art": "n", "satz": "We've been on the waiting list since autumn.", "satzDe": "Wir stehen seit Herbst auf der Warteliste." },
+    { "en": "sort out", "de": "regeln", "auchDe": ["klären", "in Ordnung bringen"], "art": "v", "satz": "Don't worry, I'll sort it out.", "satzDe": "Keine Sorge, ich regle das." },
+    { "en": "chase up", "de": "nachhaken", "auchDe": ["nachhaken bei"], "auchEn": ["follow up"], "art": "v", "satz": "Could you chase up the electrician, please?", "satzDe": "Kannst du bitte beim Elektriker nachhaken?" },
+    { "en": "rumour", "de": "Gerücht", "auchEn": ["rumor"], "art": "n", "satz": "It's only a rumour, so don't tell anyone.", "satzDe": "Es ist nur ein Gerücht, also erzähl es niemandem.", "tipp": "In den USA schreibt man „rumor“." },
+    { "en": "allegedly", "de": "angeblich", "auchDe": ["mutmaßlich"], "auchEn": ["supposedly"], "art": "adv", "satz": "He allegedly took the money and ran.", "satzDe": "Angeblich hat er das Geld genommen und ist weggelaufen.", "tipp": "Oft in den Nachrichten, wenn etwas nicht bewiesen ist." }
+  ],
+  "grammatik": {
+    "titel": "Etwas machen lassen und „es heißt, dass“",
+    "erklaerung": [
+      "Wenn jemand anderes etwas für dich erledigt, sagst du **have + Sache + 3. Form**: *I have my hair cut*, ich lasse mir die Haare schneiden. Die Sache steht immer **zwischen** *have* und der dritten Form.",
+      "Die Zeit steckt nur in *have*: *We're having the roof repaired*, *we had it repaired*, *we'll have it repaired*. Locker geht auch *get*: *I got my phone fixed*.",
+      "Nimm dafür nie *let*. **let** heißt „erlauben“: *She let me drive*, sie hat mich fahren lassen.",
+      "Gerüchte und Meinungen anderer gibst du mit **is said to + Grundform** weiter: *He is said to be rich*, er soll reich sein. Ebenso *is believed to*, *is thought to* und *is supposed to*.",
+      "Geht es um früher, nimm **to have + 3. Form**: *She is said to have lived here*, sie soll hier gelebt haben."
+    ],
+    "tabelle": {
+      "kopf": ["Deutsch", "Englisch"],
+      "zeilen": [
+        ["Ich repariere das Rad selbst.", "I repair the bike."],
+        ["Ich lasse das Rad reparieren.", "I have the bike repaired."],
+        ["Ich habe das Rad reparieren lassen.", "I had the bike repaired."],
+        ["Das Rad soll neu sein. (sagt man)", "The bike is said to be new."],
+        ["Das Rad soll teuer gewesen sein.", "The bike is said to have been expensive."]
+      ]
+    },
+    "beispiele": [
+      { "en": "Where do you have your car serviced?", "de": "Wo lässt du dein Auto warten?" },
+      { "en": "We had the kitchen painted last summer.", "de": "Wir haben die Küche letzten Sommer streichen lassen." },
+      { "en": "The new plumber is said to be very reliable.", "de": "Der neue Klempner soll sehr zuverlässig sein." },
+      { "en": "The house is believed to have belonged to a sailor.", "de": "Man glaubt, dass das Haus einem Seemann gehört hat." }
+    ],
+    "fallen": [
+      { "falsch": "I let repair my car.", "richtig": "I have my car repaired.", "warum": "„Machen lassen“ heißt „have something done“. „Let“ bedeutet „erlauben“." },
+      { "falsch": "We had painted the kitchen by a friend.", "richtig": "We had the kitchen painted by a friend.", "warum": "Die Sache steht zwischen „had“ und der dritten Form." },
+      { "falsch": "The film shall be very good.", "richtig": "The film is said to be very good.", "warum": "„Soll“ im Sinn von „man sagt“ ist „is said to“ oder „is supposed to“, nie „shall“." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "I can't repair this myself. I'm going to ___.", "optionen": ["have repaired it", "have it repaired", "let it repair"], "richtig": 1, "warum": "Die Sache steht zwischen „have“ und der dritten Form." },
+    { "t": "wahl", "frage": "We ___ our heating checked every autumn.", "optionen": ["have", "let", "make"], "richtig": 0, "warum": "Jemand anderes prüft sie für euch: „have something done“." },
+    { "t": "luecke", "satz": "We're ___ the kitchen painted next week.", "loesung": ["having", "getting"], "hilfe": "have", "warum": "Nach „we are“ braucht „have“ die ing-Form." },
+    { "t": "ordnen", "de": "Wo lässt du dir die Haare schneiden?", "satz": "Where do you have your hair cut?", "stoerer": ["let"] },
+    { "t": "wahl", "frage": "The builder gave us a ___ for the work, but the final bill was much higher.", "optionen": ["permit", "rumour", "quote"], "richtig": 2, "warum": "Der Preis, den man vorher nennt, ist „a quote“." },
+    { "t": "fehler", "satz": "I let cut my hair at Marco's yesterday.", "richtig": ["I had my hair cut at Marco's yesterday.", "I got my hair cut at Marco's yesterday."], "warum": "„Schneiden lassen“ heißt „have something cut“." },
+    { "t": "umformen", "aufgabe": "Beginne mit „He“ und benutz „is said to“.", "satz": "People say that he is very rich.", "loesung": ["He is said to be very rich."] },
+    { "t": "ordnen", "de": "Ich habe gestern mein Rad warten lassen.", "satz": "I had my bike serviced yesterday.", "auch": ["Yesterday I had my bike serviced."], "stoerer": ["let"] },
+    { "t": "uebersetzen", "de": "Wir haben die Küche streichen lassen.", "en": ["We had the kitchen painted.", "We have had the kitchen painted.", "We got the kitchen painted.", "We had our kitchen painted.", "We have had our kitchen painted.", "We got our kitchen painted."] },
+    { "t": "luecke", "satz": "The bill should be sixty pounds, not eighty. I think you've ___ me.", "loesung": ["overcharged"], "hilfe": "zu viel berechnet" },
+    { "t": "ordnen", "de": "Das Gebäude soll dreihundert Jahre alt sein.", "satz": "The building is said to be three hundred years old.", "stoerer": ["shall"], "warum": "„Soll“ im Sinn von „man sagt“ heißt „is said to“." },
+    { "t": "fehler", "satz": "We had repaired the washing machine by a plumber.", "richtig": ["We had the washing machine repaired by a plumber.", "We got the washing machine repaired by a plumber.", "We had a plumber repair the washing machine."], "warum": "Die Waschmaschine steht zwischen „had“ und „repaired“." },
+    { "t": "luecke", "satz": "Nobody has seen her for weeks. She is believed ___ in Spain.", "loesung": ["to be", "to be living", "to live"], "hilfe": "sein", "warum": "Nach „is believed“ steht „to“ und die Grundform." },
+    { "t": "uebersetzen", "de": "Hast du das Dach reparieren lassen?", "en": ["Have you had the roof repaired?", "Did you have the roof repaired?", "Have you had the roof fixed?", "Did you have the roof fixed?", "Did you get the roof repaired?", "Did you get the roof fixed?", "Have you got the roof repaired?", "Have you got the roof fixed?", "Have you had the roof mended?", "Did you have the roof mended?"], "warum": "Das Dach steht vor der dritten Form." },
+    { "t": "wahl", "frage": "The first mayor is said ___ in this house in 1890.", "optionen": ["to live", "that he lived", "to have lived"], "richtig": 2, "warum": "Es geht um früher, also „to have“ und die dritte Form." },
+    { "t": "umformen", "aufgabe": "Sag, dass ihr es machen lasst. Beginne mit „We“.", "satz": "Somebody is going to check our boiler.", "loesung": ["We are going to have our boiler checked.", "We are having our boiler checked.", "We are going to get our boiler checked.", "We are getting our boiler checked.", "We will have our boiler checked."] },
+    { "t": "uebersetzen", "de": "Das Restaurant soll sehr gut sein.", "en": ["The restaurant is said to be very good.", "The restaurant is supposed to be very good.", "The restaurant is meant to be very good.", "They say the restaurant is very good.", "They say that the restaurant is very good.", "People say the restaurant is very good.", "People say that the restaurant is very good.", "It is said that the restaurant is very good.", "Apparently the restaurant is very good.", "The restaurant is apparently very good."], "warum": "Hier gibst du weiter, was andere sagen." },
+    { "t": "uebersetzen", "de": "Er soll hier gewohnt haben.", "en": ["He is said to have lived here.", "He is supposed to have lived here.", "He is believed to have lived here.", "They say he lived here.", "They say that he lived here.", "People say he lived here.", "People say that he lived here.", "It is said that he lived here.", "They say he used to live here.", "People say he used to live here.", "He is said to have been living here.", "Apparently he lived here.", "He apparently lived here.", "He allegedly lived here.", "Allegedly he lived here.", "He is thought to have lived here."], "warum": "Gerücht über früher: „is said to have“ und die dritte Form." }
+  ],
+  "dialog": {
+    "titel": "The stamp",
+    "ort": "Bürgerbüro der Stadt. Bevor die reparierten Räder wieder auf die Straße dürfen, braucht Tidewell eine Bescheinigung.",
+    "zeilen": [
+      { "wer": "mann", "en": "Number forty-seven? What can I do for you?", "de": "Nummer siebenundvierzig? Was kann ich für Sie tun?" },
+      { "wer": "mia", "en": "At last! We've had a hundred and forty bikes repaired, and now I need a safety certificate.", "de": "Endlich! Wir haben hundertvierzig Räder reparieren lassen, und jetzt brauche ich eine Sicherheitsbescheinigung." },
+      { "wer": "mann", "en": "I see. Have you had the application signed?", "de": "Verstehe. Haben Sie den Antrag unterschreiben lassen?" },
+      { "wer": "mia", "en": "Yes, by my boss. Here you are.", "de": "Ja, von meiner Chefin. Bitte schön." },
+      { "wer": "mann", "en": "And have you had the photos stamped?", "de": "Und haben Sie die Fotos stempeln lassen?" },
+      { "wer": "mia", "en": "Stamped? Where do I get photos stamped?", "de": "Stempeln? Wo lässt man denn Fotos stempeln?" },
+      { "wer": "mann", "en": "In room twelve. But not today. They're having the stamp repaired.", "de": "In Zimmer zwölf. Aber nicht heute. Der Stempel wird gerade repariert." },
+      { "wer": "mia", "en": "Somebody is repairing a stamp? Can't you just buy a new one?", "de": "Jemand repariert einen Stempel? Können Sie nicht einfach einen neuen kaufen?" },
+      { "wer": "mann", "en": "Oh no, it's very old. It's said to have belonged to the first mayor.", "de": "O nein, der ist sehr alt. Er soll dem ersten Bürgermeister gehört haben." },
+      { "wer": "mia", "en": "A hundred and forty people are waiting for their bikes. Is there anybody I can complain to?", "de": "Hundertvierzig Menschen warten auf ihre Räder. Kann ich mich irgendwo beschweren?" },
+      { "wer": "mann", "en": "You could ask Ms Okafor, a teacher. She waited three hours on Monday, and now she's said to be standing for the council, just to have this office modernised.", "de": "Fragen Sie Frau Okafor, eine Lehrerin. Sie hat am Montag drei Stunden gewartet, und jetzt soll sie für den Stadtrat kandidieren, nur um dieses Büro modernisieren zu lassen." },
+      { "wer": "mia", "en": "Grace? She's one of my best friends! She hasn't said a word about it.", "de": "Grace? Sie ist eine meiner besten Freundinnen! Davon hat sie kein Wort gesagt." },
+      { "wer": "mann", "en": "Your friend? Ah. Well, now that I think about it, there might be a second stamp in this drawer.", "de": "Ihre Freundin? Ah. Tja, wenn ich es mir recht überlege, könnte in dieser Schublade noch ein zweiter Stempel liegen." }
+    ],
+    "namen": { "mann": "Mr Dean" },
+    "fragen": [
+      { "frage": "What does Mia need?", "optionen": ["a parking permit", "a new passport", "a certificate for the bikes"], "richtig": 2 },
+      { "frage": "Why can't Mia get the photos stamped in room twelve?", "optionen": ["The stamp is being repaired.", "The room is being painted.", "The office is closed on Mondays."], "richtig": 0 },
+      { "frage": "What does Mia find out about Grace?", "optionen": ["She works for the council.", "She wants to be elected to the council.", "She has bought the old stamp."], "richtig": 1 },
+      { "frage": "What happens when Mr Dean hears that Mia knows Grace?", "optionen": ["He suddenly finds a solution.", "He asks her to leave.", "He calls the mayor."], "richtig": 0 }
+    ]
+  },
+  "lesen": {
+    "titel": "Sparkle & Sons: two stars, and here's why",
+    "art": "Online-Bewertung",
+    "absaetze": [
+      "We had our bathroom renovated by Sparkle & Sons in March. They're said to be the best in the area, and their van certainly looks wonderful. The quote was reasonable: four thousand two hundred pounds, everything included.",
+      "Week one. On Monday two friendly men arrived, and by lunchtime they had removed the old bathroom. Then they left. On Tuesday nobody came. When I rang the office, I was told that the tiles were \"on their way from Italy\".",
+      "Week two. Still no tiles, so we washed at my sister's house. We also had to have the kitchen ceiling painted, because somebody hadn't turned the water off properly and there was a leak above the cooker. I have to be fair here: Mr Sparkle (that's really his name) apologised and paid for it at once. That's worth one star.",
+      "Week three. The tiles arrived. They should have been white, but they were pink. Apparently there had been a mix-up, and a hotel in Bath is said to have a lovely white bathroom now. We were too tired to argue, so we had the pink ones installed.",
+      "The final bill was four thousand nine hundred pounds. We had been charged seven hundred pounds for \"additional waiting time\", although we were the ones who had waited! I had the bill checked by a consumer advice service, and after a single phone call the extra seven hundred vanished.",
+      "The second star is for the result. The pink bathroom is beautiful, and every visitor wants to see it. Would I have it done by the same company again? Ask me in ten years. My advice: get everything in writing, take photos, and be nice to your sister. You might need her shower."
+    ],
+    "hilfe": [
+      { "en": "certainly", "de": "auf jeden Fall, sicherlich" },
+      { "en": "included", "de": "inbegriffen" },
+      { "en": "tile", "de": "Fliese" },
+      { "en": "ceiling", "de": "Zimmerdecke" },
+      { "en": "cooker", "de": "Herd" },
+      { "en": "consumer advice service", "de": "Verbraucherberatung" },
+      { "en": "in writing", "de": "schriftlich" }
+    ],
+    "fragen": [
+      { "frage": "Why did the kitchen ceiling need painting?", "optionen": ["Water had come through it.", "The men had hit it with a ladder.", "The customer wanted a new colour."], "richtig": 0 },
+      { "frage": "What was wrong with the tiles?", "optionen": ["They were broken.", "They were the wrong colour.", "There were too few of them."], "richtig": 1 },
+      { "frage": "What did the customer pay in the end?", "optionen": ["seven hundred pounds more than agreed", "less than the quote", "the price in the quote"], "richtig": 2 },
+      { "frage": "Why does the company get a second star?", "optionen": ["The workers were friendly.", "The new bathroom looks great.", "They finished in time."], "richtig": 1 }
+    ]
+  },
+  "aussprache": {
+    "titel": "Stumme Buchstaben: plumber, receipt, doubt",
+    "erklaerung": "Manche Buchstaben schreibt man, spricht sie aber nicht. Stumm ist das b nach m am Wortende und in „plumber“, das b in „doubt“ und „debt“, das p in „receipt“, das l in „half“ und das t in „listen“. Lies diese Wörter so, als stünde der Buchstabe nicht da.",
+    "saetze": ["The plumber left without a receipt.", "I doubt that he'll climb up there.", "Listen, half the paperwork is missing.", "They're in debt, so they can't build a new kitchen."]
+  },
+  "sprechen": {
+    "situation": "Aus deinem Heizkessel tropft Wasser, und es ist kalt. Du rufst einen Handwerksbetrieb an.",
+    "deineRolle": "Du beschreibst das Problem und willst schnell einen Termin zu einem fairen Preis.",
+    "rolleKi": "You are Denise, who answers the phone at Hartley Heating. You are friendly but very busy. First you offer an appointment in nine days. If the user explains that it is urgent and asks politely, you find something for tomorrow. There is a call-out fee of eighty pounds, which you only mention if the user asks about the price.",
+    "start": "Hartley Heating, Denise speaking. How can I help?",
+    "aufgaben": ["Beschreib das Problem und sag, was du machen lassen willst.", "Setz dich für einen früheren Termin ein.", "Frag nach den Kosten und bitte um einen schriftlichen Kostenvoranschlag."],
+    "redemittel": [
+      { "en": "I need to have my boiler repaired.", "de": "Ich muss meinen Heizkessel reparieren lassen." },
+      { "en": "There's a leak in ...", "de": "Da ist eine undichte Stelle in ..." },
+      { "en": "Is there any chance of an earlier appointment?", "de": "Gibt es vielleicht einen früheren Termin?" },
+      { "en": "Could you put me on the waiting list?", "de": "Können Sie mich auf die Warteliste setzen?" },
+      { "en": "Do you charge a call-out fee?", "de": "Berechnen Sie eine Anfahrtsgebühr?" },
+      { "en": "Could I have a quote in writing?", "de": "Kann ich einen schriftlichen Kostenvoranschlag bekommen?" }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "In deiner Mietwohnung ist die Heizung seit einer Woche kaputt. Schreib deiner Vermieterin eine E-Mail.",
+    "punkte": ["Beschreib das Problem und seit wann es besteht.", "Schreib, was du schon hast prüfen lassen.", "Fordere eine Lösung mit einer Frist.", "Sag, was du sonst selbst unternimmst."],
+    "woerter": 120,
+    "muster": "Dear Mrs Cole, I'm writing about the heating in flat 3. It hasn't been working since last Monday, and the temperature in the living room is only fourteen degrees. I rang you twice, but unfortunately I couldn't reach you. On Thursday I had the boiler checked by an electrician. He says that the pump is faulty and needs to be replaced. I have attached his report and a quote. Could you please have the pump replaced by the end of this week? The company Hartley Heating is said to be fast and reliable. If you prefer, I can have the work done myself and send you the bill. Please let me know by Wednesday. Kind regards, Julia Berger"
+  }
+}

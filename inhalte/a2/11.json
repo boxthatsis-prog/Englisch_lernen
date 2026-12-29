@@ -1,0 +1,148 @@
+{
+  "stufe": "a2",
+  "nr": 11,
+  "titel": "The man who lives upstairs",
+  "thema": "Menschen und Charakter beschreiben",
+  "ziele": ["Du beschreibst, wie jemand ist.", "Du erklärst genauer, wen oder was du meinst.", "Du sprichst ein Problem mit Nachbarn an."],
+  "woerter": [
+    { "en": "kind", "de": "freundlich", "auchDe": ["nett", "lieb", "gütig"], "auchEn": ["friendly", "nice"], "art": "adj", "satz": "She's the kindest person I know.", "satzDe": "Sie ist der netteste Mensch, den ich kenne.", "tipp": "Heißt auch „Art, Sorte“: „What kind of cake is it?“ Ein Kind ist „child“." },
+    { "en": "polite", "de": "höflich", "art": "adj", "satz": "He's always polite to older people.", "satzDe": "Er ist immer höflich zu älteren Leuten." },
+    { "en": "rude", "de": "unhöflich", "auchDe": ["frech", "unverschämt"], "auchEn": ["impolite"], "art": "adj", "satz": "I don't like people who are rude.", "satzDe": "Ich mag keine Leute, die unhöflich sind." },
+    { "en": "honest", "de": "ehrlich", "art": "adj", "satz": "Be honest: do you like my soup?", "satzDe": "Sei ehrlich: Magst du meine Suppe?", "tipp": "Das „h“ ist stumm, deshalb „an honest man“." },
+    { "en": "generous", "de": "großzügig", "art": "adj", "satz": "It was very generous of her to pay.", "satzDe": "Es war sehr großzügig von ihr, zu bezahlen." },
+    { "en": "patient", "de": "geduldig", "art": "adj", "satz": "A teacher has to be patient.", "satzDe": "Eine Lehrerin muss geduldig sein.", "tipp": "Als Nomen heißt „patient“ Patient." },
+    { "en": "impatient", "de": "ungeduldig", "art": "adj", "satz": "Don't be so impatient, I'm coming!", "satzDe": "Sei nicht so ungeduldig, ich komme ja!" },
+    { "en": "reliable", "de": "zuverlässig", "auchDe": ["verlässlich"], "art": "adj", "satz": "We need someone who is reliable.", "satzDe": "Wir brauchen jemanden, der zuverlässig ist.", "tipp": "Betont wird „LAI“: „ri-LAI-ebl“." },
+    { "en": "funny", "de": "lustig", "auchDe": ["witzig", "komisch"], "art": "adj", "satz": "Tom is the funniest person in the office.", "satzDe": "Tom ist der Lustigste im Büro.", "tipp": "„Fun“ heißt Spaß: „The party was fun.“ Wer Witze macht, ist „funny“." },
+    { "en": "serious", "de": "ernst", "auchDe": ["ernsthaft", "schwer"], "art": "adj", "satz": "He looks serious, but he's very funny.", "satzDe": "Er sieht ernst aus, aber er ist sehr witzig." },
+    { "en": "cheerful", "de": "fröhlich", "auchDe": ["gut gelaunt"], "auchEn": ["happy"], "art": "adj", "satz": "She's always cheerful in the morning.", "satzDe": "Sie ist morgens immer fröhlich." },
+    { "en": "confident", "de": "selbstbewusst", "auchDe": ["selbstsicher", "zuversichtlich"], "auchEn": ["self-confident"], "art": "adj", "satz": "Mia is more confident than last year.", "satzDe": "Mia ist selbstbewusster als letztes Jahr.", "tipp": "Falscher Freund: „self-conscious“ heißt gehemmt, nicht selbstbewusst." },
+    { "en": "selfish", "de": "egoistisch", "auchDe": ["selbstsüchtig"], "auchEn": ["egoistic"], "art": "adj", "satz": "It's selfish to eat all the biscuits.", "satzDe": "Es ist egoistisch, alle Kekse aufzuessen." },
+    { "en": "helpful", "de": "hilfsbereit", "auchDe": ["hilfreich"], "art": "adj", "satz": "The people who work here are very helpful.", "satzDe": "Die Leute, die hier arbeiten, sind sehr hilfsbereit." },
+    { "en": "lonely", "de": "einsam", "art": "adj", "satz": "He was lonely when he moved here.", "satzDe": "Er war einsam, als er hierherzog.", "tipp": "„Alone“ heißt nur allein, ohne trauriges Gefühl." },
+    { "en": "annoying", "de": "nervig", "auchDe": ["lästig", "ärgerlich"], "art": "adj", "satz": "There's an annoying noise that never stops.", "satzDe": "Da ist ein nerviges Geräusch, das nie aufhört." },
+    { "en": "downstairs", "de": "unten (im Haus)", "auchDe": ["nach unten", "im unteren Stock"], "art": "adv", "satz": "The woman who lives downstairs is a teacher.", "satzDe": "Die Frau, die unten wohnt, ist Lehrerin.", "tipp": "Das Gegenteil ist „upstairs“. Beide stehen ohne „in“ oder „at“: „He lives upstairs“." },
+    { "en": "stranger", "de": "Fremder", "auchDe": ["Fremde", "Unbekannter", "Unbekannte"], "art": "n", "satz": "A stranger helped me with my bags.", "satzDe": "Ein Fremder hat mir mit den Taschen geholfen.", "tipp": "Jemand, den du nicht kennst. Jemand aus einem anderen Land ist „from abroad“." },
+    { "en": "get on with", "de": "sich verstehen mit", "auchDe": ["auskommen mit", "klarkommen mit"], "auchEn": ["get along with"], "art": "v", "satz": "I get on with everyone at work.", "satzDe": "Ich verstehe mich mit allen bei der Arbeit.", "tipp": "Nicht „understand“: „We understand us“ sagt niemand." },
+    { "en": "trust", "de": "vertrauen", "auchDe": ["trauen"], "art": "v", "satz": "You can trust him, he's honest.", "satzDe": "Du kannst ihm vertrauen, er ist ehrlich.", "tipp": "Ohne „to“: „trust him“." },
+    { "en": "argue", "de": "streiten", "auchDe": ["sich streiten"], "auchEn": ["quarrel", "fight"], "art": "v", "satz": "They argue about money all the time.", "satzDe": "Sie streiten ständig über Geld." },
+    { "en": "complain", "de": "sich beschweren", "auchDe": ["sich beklagen", "meckern"], "art": "v", "satz": "I'm going to complain about the noise.", "satzDe": "Ich werde mich über den Lärm beschweren.", "tipp": "„Über“ heißt hier „about“." },
+    { "en": "lie", "de": "lügen", "auchDe": ["liegen"], "art": "v", "satz": "He never lies to his friends.", "satzDe": "Er lügt seine Freunde nie an.", "tipp": "lie, lied, lied. „Liegen“ heißt auch „lie“, aber mit anderen Formen: lie, lay, lain.", "bild": "🤥" },
+    { "en": "share", "de": "teilen", "auchDe": ["sich teilen"], "art": "v", "satz": "I share a flat with two friends.", "satzDe": "Ich teile mir eine Wohnung mit zwei Freunden." },
+    { "en": "secret", "de": "Geheimnis", "art": "n", "satz": "Grace is someone who can keep a secret.", "satzDe": "Grace ist jemand, der ein Geheimnis für sich behalten kann.", "bild": "🤫" }
+  ],
+  "grammatik": {
+    "titel": "who, which, that, where: genauer sagen, wen du meinst",
+    "erklaerung": [
+      "„Der, die, das“ mitten im Satz heißt bei Menschen **who** und bei Dingen **which**: *the man who lives upstairs*, *the bus which goes to town*.",
+      "**that** passt für beides: *the man that lives upstairs*, *the bus that goes to town*. Im Gespräch ist es bei Dingen am häufigsten.",
+      "Bei Orten nimmst du **where**, wenn du auf Deutsch „in dem“ oder „wo“ sagst: *the café where we met*.",
+      "Das Verb bleibt an seinem Platz, nicht wie im Deutschen am Ende: *the woman who works in the shop*. Und es steht **kein Komma** davor.",
+      "Folgt gleich eine neue Person wie *I* oder *you*, kannst du *who*, *which* und *that* weglassen: *the film I saw*."
+    ],
+    "tabelle": { "kopf": ["Wofür", "Wort", "Beispiel"], "zeilen": [["Menschen", "who, that", "the woman who called you"], ["Dinge und Tiere", "which, that", "the key which opens this door"], ["Orte", "where", "the house where I grew up"], ["weglassen", "nichts", "the people I met"]] },
+    "beispiele": [
+      { "en": "I have a friend who can cook very well.", "de": "Ich habe einen Freund, der sehr gut kochen kann." },
+      { "en": "Is this the train that goes to Bath?", "de": "Ist das der Zug, der nach Bath fährt?" },
+      { "en": "That's the shop where I bought my sofa.", "de": "Das ist der Laden, in dem ich mein Sofa gekauft habe." },
+      { "en": "The book you gave me is great.", "de": "Das Buch, das du mir gegeben hast, ist toll." },
+      { "en": "She's a person who never complains.", "de": "Sie ist ein Mensch, der sich nie beschwert." }
+    ],
+    "fallen": [
+      { "falsch": "The man which lives upstairs is a baker.", "richtig": "The man who lives upstairs is a baker.", "warum": "„Which“ passt nur zu Dingen und Tieren. Menschen sind „who“." },
+      { "falsch": "The woman who she works here is kind.", "richtig": "The woman who works here is kind.", "warum": "„Who“ steht schon für die Frau. Ein zweites „she“ ist zu viel." },
+      { "falsch": "I know a man, who seven cats has.", "richtig": "I know a man who has seven cats.", "warum": "Kein Komma, und das Verb steht gleich hinter „who“." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "The woman ___ lives next door is a nurse.", "optionen": ["which", "who", "where"], "richtig": 1, "warum": "Eine Frau ist ein Mensch: „who“." },
+    { "t": "wahl", "frage": "This is the café ___ I met Grace.", "optionen": ["where", "which", "who"], "richtig": 0, "warum": "„In dem“ oder „wo“: Bei Orten steht dann „where“." },
+    { "t": "wahl", "frage": "A person who gives a lot to others is ___.", "optionen": ["selfish", "rude", "generous"], "richtig": 2 },
+    { "t": "wahl", "frage": "A stranger is a person ___.", "optionen": ["who you don't know him", "you don't know", "which you don't know"], "richtig": 1, "warum": "Vor „you“ darfst du „who“ weglassen. Ein zusätzliches „him“ ist zu viel." },
+    { "t": "luecke", "satz": "Where's the key ___ opens this door?", "loesung": ["which", "that"], "hilfe": "der", "warum": "Ein Schlüssel ist ein Ding: „which“ oder „that“." },
+    { "t": "luecke", "satz": "I like people ___ can laugh at themselves.", "loesung": ["who", "that"], "hilfe": "die" },
+    { "t": "luecke", "satz": "That's the house ___ I grew up.", "loesung": ["where"], "hilfe": "in dem" },
+    { "t": "luecke", "satz": "You can trust Helen. She never lies. She's very ___.", "loesung": ["honest"], "hilfe": "ehrlich" },
+    { "t": "ordnen", "de": "Der Mann, der oben wohnt, ist Bäcker.", "satz": "The man who lives upstairs is a baker.", "stoerer": ["which"] },
+    { "t": "ordnen", "de": "Das ist der Bus, der zum Bahnhof fährt.", "satz": "This is the bus that goes to the station.", "stoerer": ["who"], "warum": "Ein Bus ist ein Ding: „that“ oder „which“, nicht „who“." },
+    { "t": "ordnen", "de": "Ich mag Leute, die geduldig sind.", "satz": "I like people who are patient.", "stoerer": ["is"] },
+    { "t": "uebersetzen", "de": "Ich kenne jemanden, der Klavier spielt.", "en": ["I know someone who plays the piano.", "I know somebody who plays the piano.", "I know someone who plays piano.", "I know somebody who plays piano.", "I know someone that plays the piano.", "I know somebody that plays the piano.", "I know someone who can play the piano.", "I know somebody who can play the piano."] },
+    { "t": "uebersetzen", "de": "Das ist der Laden, in dem ich arbeite.", "en": ["This is the shop where I work.", "That is the shop where I work.", "This is the shop I work in.", "That is the shop I work in.", "That is the shop that I work in.", "That is the shop in which I work.", "This is the shop that I work in.", "This is the shop which I work in.", "This is the shop in which I work.", "This is the store where I work.", "That is the store where I work."] },
+    { "t": "uebersetzen", "de": "Wir verstehen uns gut.", "en": ["We get on well.", "We get along well.", "We get on well with each other.", "We get along well with each other.", "We get on well together.", "We get along well together."], "warum": "„Sich verstehen“ zwischen Menschen heißt „get on“, nicht „understand“." },
+    { "t": "uebersetzen", "de": "Die Frau, die unten wohnt, ist sehr nett.", "en": ["The woman who lives downstairs is very nice.", "The woman that lives downstairs is very nice.", "The woman who lives downstairs is very kind.", "The woman that lives downstairs is very kind.", "The lady who lives downstairs is very nice."] },
+    { "t": "fehler", "satz": "The man which called you is my boss.", "richtig": ["The man who called you is my boss.", "The man that called you is my boss."], "warum": "Bei Menschen steht „who“ oder „that“." },
+    { "t": "fehler", "satz": "The neighbour who she lives downstairs is a teacher.", "richtig": ["The neighbour who lives downstairs is a teacher.", "The neighbour that lives downstairs is a teacher."], "warum": "„Who“ steht schon für die Nachbarin. „She“ ist zu viel." },
+    { "t": "umformen", "aufgabe": "Verbinde die Sätze mit „who“.", "satz": "I have a friend. She works in a hospital.", "loesung": ["I have a friend who works in a hospital."], "warum": "„Who“ ersetzt „she“." }
+  ],
+  "dialog": {
+    "titel": "What noise?",
+    "ort": "Mia hat schlecht geschlafen. Tom frühstückt bei ihr, dann gehen die beiden eine Treppe höher.",
+    "namen": { "mann": "Leo, der neue Nachbar" },
+    "zeilen": [
+      { "wer": "mia", "en": "Tom, do you know the man who lives upstairs?", "de": "Tom, kennst du den Mann, der oben wohnt?" },
+      { "wer": "tom", "en": "The new one who never says hello? No. Nobody knows him.", "de": "Den neuen, der nie grüßt? Nein. Den kennt niemand." },
+      { "wer": "mia", "en": "He makes a terrible noise at three o'clock in the morning. I'm going to complain.", "de": "Der macht um drei Uhr morgens einen schrecklichen Lärm. Ich werde mich beschweren." },
+      { "wer": "tom", "en": "I'll come with you. You need someone who looks strong.", "de": "Ich komme mit. Du brauchst jemanden, der stark aussieht." },
+      { "wer": "mia", "en": "Good idea. Do you know anyone?", "de": "Gute Idee. Kennst du jemanden?" },
+      { "wer": "mann", "en": "Yes? Oh, good morning. Can I help you?", "de": "Ja? Oh, guten Morgen. Kann ich Ihnen helfen?" },
+      { "wer": "mia", "en": "Hello, I'm Mia, the neighbour who lives downstairs. There's a noise that wakes me up every night.", "de": "Hallo, ich bin Mia, die Nachbarin von unten. Da ist ein Geräusch, das mich jede Nacht weckt." },
+      { "wer": "mann", "en": "Oh no, I'm so sorry! That's my coffee machine. It's older than me. I'm Leo. I'm a baker, so I start work at four.", "de": "Oh nein, das tut mir so leid! Das ist meine Kaffeemaschine. Die ist älter als ich. Ich bin Leo. Ich bin Bäcker, deshalb fange ich um vier an." },
+      { "wer": "tom", "en": "A baker? Do you work at the bakery where they make those wonderful cinnamon buns?", "de": "Bäcker? Arbeiten Sie in der Bäckerei, wo sie diese wunderbaren Zimtschnecken machen?" },
+      { "wer": "mann", "en": "I'm the person who makes them. Wait a moment. Here, these are for you. They're still warm.", "de": "Ich bin derjenige, der sie macht. Einen Moment. Hier, die sind für Sie. Sie sind noch warm." },
+      { "wer": "mia", "en": "Oh. Mmm! These are the best buns I've ever eaten.", "de": "Oh. Mmm! Das sind die besten Zimtschnecken, die ich je gegessen habe." },
+      { "wer": "mann", "en": "Thank you. I'm a bit shy, so I don't know many people here. And I'll buy a new machine, I promise.", "de": "Danke. Ich bin ein bisschen schüchtern, deshalb kenne ich hier kaum Leute. Und ich kaufe eine neue Maschine, versprochen." },
+      { "wer": "tom", "en": "So, Mia. What about the noise that wakes you up?", "de": "Na, Mia. Was ist mit dem Geräusch, das dich immer weckt?" },
+      { "wer": "mia", "en": "Noise? What noise?", "de": "Geräusch? Welches Geräusch?" }
+    ],
+    "fragen": [
+      { "frage": "Why is Mia angry at first?", "optionen": ["Leo never says hello.", "A noise wakes her up at night.", "Tom ate her breakfast."], "richtig": 1 },
+      { "frage": "What makes the noise?", "optionen": ["a coffee machine", "a washing machine", "a radio"], "richtig": 0 },
+      { "frage": "Why does Leo get up so early?", "optionen": ["He can't sleep.", "He goes running.", "He starts work at four."], "richtig": 2 },
+      { "frage": "Why doesn't Leo know many people?", "optionen": ["He's shy.", "He's rude.", "He's never at home."], "richtig": 0 }
+    ]
+  },
+  "lesen": {
+    "titel": "Room in a friendly flat",
+    "art": "Anzeige für ein WG-Zimmer",
+    "absaetze": [
+      "We're Sam and Aisha, two friends who share a sunny flat in Bristol. We're looking for a third person who would like to live with us.",
+      "Your room is small, but it has a big window that looks onto the garden. The kitchen is the place where we spend most of our time. We cook together on Sundays, and everyone who eats has to help with the washing-up!",
+      "Who are we looking for? Someone who is honest, reliable and a little bit tidy. You don't have to be cheerful before nine in the morning, because we aren't either. But if you argue about every spoon, this isn't the flat for you.",
+      "The rent is £620 a month. Do you play the drums? Then we're sorry, the man who lives downstairs is very nice, but he isn't that patient!"
+    ],
+    "hilfe": [{ "en": "sunny", "de": "sonnig" }, { "en": "third", "de": "dritter" }, { "en": "look onto", "de": "hinausgehen auf" }, { "en": "spend time", "de": "Zeit verbringen" }, { "en": "washing-up", "de": "Abwasch" }, { "en": "tidy", "de": "ordentlich" }, { "en": "rent", "de": "Miete" }, { "en": "drums", "de": "Schlagzeug" }],
+    "fragen": [
+      { "frage": "Where do Sam and Aisha spend most of their time?", "optionen": ["in the garden", "in the living room", "in the kitchen"], "richtig": 2 },
+      { "frage": "What do they do on Sundays?", "optionen": ["They cook together.", "They clean the flat.", "They play music."], "richtig": 0 },
+      { "frage": "What are Sam and Aisha like early in the morning?", "optionen": ["very cheerful", "not very cheerful", "very noisy"], "richtig": 1 },
+      { "frage": "Who shouldn't take the room?", "optionen": ["people who can't cook", "people who play the drums", "people who get up late"], "richtig": 1 }
+    ]
+  },
+  "aussprache": {
+    "titel": "Weiche Enden: „bad“ ist nicht „bat“",
+    "erklaerung": "Im Deutschen klingt ein „d“ am Wortende wie „t“. Im Englischen bleibt es weich und die Stimme summt bis zum Schluss. Der Vokal davor wird länger. Das gilt auch für „b“, „g“, „v“ und „s“: kind, five, eyes.",
+    "paare": [["bad", "bat"], ["bag", "back"], ["eyes", "ice"], ["prize", "price"], ["leave", "leaf"], ["cab", "cap"]],
+    "saetze": ["He lives upstairs.", "She's a very kind friend.", "I need a big bag.", "It was a rude word."]
+  },
+  "sprechen": {
+    "situation": "Du bewirbst dich um ein Zimmer in einer Wohngemeinschaft in Bristol und kommst zum Kennenlernen.",
+    "deineRolle": "Du stellst dich vor und findest heraus, ob ihr zusammenpasst.",
+    "rolleKi": "You are Aisha, an open and funny person who shares a flat with Sam. You are looking for a new flatmate. Ask what the visitor is like, what they like doing at home and what makes them angry. Be honest about one bad habit of your own.",
+    "start": "Hi, come in! I'm Aisha. So, tell me, what are you like?",
+    "aufgaben": ["Beschreib deinen Charakter in zwei oder drei Sätzen.", "Sag, mit was für Menschen du gut auskommst.", "Frag nach Sam und nach den Nachbarn."],
+    "redemittel": [
+      { "en": "I'm quite patient and reliable.", "de": "Ich bin ziemlich geduldig und zuverlässig." },
+      { "en": "I'm someone who likes cooking.", "de": "Ich bin jemand, der gern kocht." },
+      { "en": "I get on well with people who are honest.", "de": "Ich komme gut mit Leuten aus, die ehrlich sind." },
+      { "en": "I don't like people who are always late.", "de": "Ich mag keine Leute, die immer zu spät kommen." },
+      { "en": "What's Sam like?", "de": "Wie ist Sam so?" },
+      { "en": "Who's the man who lives downstairs?", "de": "Wer ist der Mann, der unten wohnt?" }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Eine Zeitschrift fragt: „Wer ist ein wichtiger Mensch in deinem Leben?“ Beschreib diese Person.",
+    "punkte": ["Schreib, wer die Person ist und woher du sie kennst.", "Beschreib ihren Charakter.", "Erzähl ein Beispiel, das zu ihr passt.", "Sag, warum sie dir wichtig ist."],
+    "woerter": 70,
+    "muster": "A person who is important to me is my neighbour Grace. I met her on my first day in Bristol. She's a teacher who is very patient, but she can also be very funny. Last month there was water everywhere in my kitchen. Grace came upstairs and solved the problem in one minute. She's honest too: if I make a mistake, she tells me. Grace is the friend who I trust with all my secrets."
+  }
+}

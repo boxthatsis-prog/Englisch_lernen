@@ -1,0 +1,162 @@
+{
+  "stufe": "b2",
+  "nr": 9,
+  "titel": "What I really mean is ...",
+  "thema": "Überzeugen und betonen",
+  "ziele": ["Du hebst hervor, worauf es dir ankommt.", "Du bringst einen Standpunkt vor Publikum auf den Punkt.", "Du stellst Sätze um, damit sie stärker wirken."],
+  "woerter": [
+    { "en": "election", "de": "Wahl", "auchDe": ["Wahlen"], "auchEn": ["elections"], "art": "n", "satz": "The local election is on 7 May.", "satzDe": "Die Kommunalwahl ist am 7. Mai.", "tipp": "Nur für politische Wahlen. Die Wahl zwischen Dingen ist „choice“." },
+    { "en": "vote", "de": "wählen", "auchDe": ["abstimmen", "stimmen"], "art": "v", "satz": "Who are you going to vote for?", "satzDe": "Wen wirst du wählen?" },
+    { "en": "stand for election", "de": "kandidieren", "auchDe": ["sich zur Wahl stellen"], "auchEn": ["run for election", "run for office", "stand as a candidate"], "art": "wendung", "satz": "My neighbour is standing for election.", "satzDe": "Meine Nachbarin kandidiert.", "tipp": "In den USA sagt man „run for office“." },
+    { "en": "campaign", "de": "Wahlkampf", "auchDe": ["Kampagne", "Aktion"], "art": "n", "satz": "Her campaign started in a pub.", "satzDe": "Ihr Wahlkampf begann in einem Pub.", "tipp": "Das g ist stumm." },
+    { "en": "supporter", "de": "Unterstützer", "auchDe": ["Unterstützerin", "Anhänger", "Fan"], "art": "n", "satz": "Dozens of supporters came to the meeting.", "satzDe": "Dutzende Unterstützer kamen zu dem Treffen." },
+    { "en": "opponent", "de": "Gegner", "auchDe": ["Gegnerin", "Gegenkandidat"], "art": "n", "satz": "She always speaks politely about her opponent.", "satzDe": "Sie spricht immer höflich über ihren Gegner." },
+    { "en": "speech", "de": "Rede", "auchDe": ["Ansprache"], "art": "n", "satz": "I have to give a speech at the wedding.", "satzDe": "Ich muss auf der Hochzeit eine Rede halten.", "tipp": "Eine Rede halten: give a speech oder make a speech, nie „hold“." },
+    { "en": "audience", "de": "Publikum", "auchDe": ["Zuschauer", "Zuhörer"], "art": "n", "satz": "The audience laughed in the right places.", "satzDe": "Das Publikum lachte an den richtigen Stellen." },
+    { "en": "leaflet", "de": "Flugblatt", "auchDe": ["Faltblatt", "Prospekt", "Broschüre"], "auchEn": ["flyer", "pamphlet"], "art": "n", "satz": "We put a leaflet through every door.", "satzDe": "Wir haben in jeden Briefkasten ein Flugblatt geworfen." },
+    { "en": "policy", "de": "politische Linie", "auchDe": ["Politik", "Richtlinie", "Grundsatz"], "art": "n", "satz": "I like her, but not her housing policy.", "satzDe": "Ich mag sie, aber nicht ihre Wohnungspolitik.", "tipp": "„Policy“ ist das, was man umsetzen will. Politik allgemein heißt „politics“." },
+    { "en": "priority", "de": "Priorität", "auchDe": ["Vorrang"], "art": "n", "satz": "Safe roads are my top priority.", "satzDe": "Sichere Straßen haben für mich oberste Priorität." },
+    { "en": "emphasise", "de": "betonen", "auchDe": ["hervorheben"], "auchEn": ["stress", "highlight", "emphasize"], "art": "v", "satz": "I'd like to emphasise one point.", "satzDe": "Ich möchte einen Punkt betonen." },
+    { "en": "matter", "de": "wichtig sein", "auchDe": ["zählen", "von Bedeutung sein", "eine Rolle spielen"], "auchEn": ["be important", "count"], "art": "v", "satz": "Your opinion matters to me.", "satzDe": "Deine Meinung ist mir wichtig.", "tipp": "„It doesn't matter“ heißt: Das macht nichts." },
+    { "en": "crucial", "de": "entscheidend", "auchDe": ["äußerst wichtig", "ausschlaggebend"], "auchEn": ["decisive"], "art": "adj", "satz": "The first ten seconds are crucial.", "satzDe": "Die ersten zehn Sekunden sind entscheidend." },
+    { "en": "genuine", "de": "echt", "auchDe": ["aufrichtig", "ernst gemeint"], "auchEn": ["real", "authentic"], "art": "adj", "satz": "People can tell whether your interest is genuine.", "satzDe": "Die Leute merken, ob dein Interesse echt ist.", "tipp": "Die letzte Silbe klingt wie „in“, nicht wie „ein“." },
+    { "en": "confident", "de": "selbstbewusst", "auchDe": ["selbstsicher", "zuversichtlich"], "auchEn": ["self-confident"], "art": "adj", "satz": "She sounded calm and confident.", "satzDe": "Sie klang ruhig und selbstbewusst.", "tipp": "Falscher Freund: „self-conscious“ heißt „gehemmt“." },
+    { "en": "nerve-racking", "de": "nervenaufreibend", "auchDe": ["aufreibend"], "auchEn": ["nerve-wracking"], "art": "adj", "satz": "Waiting for the result was nerve-racking.", "satzDe": "Das Warten auf das Ergebnis war nervenaufreibend." },
+    { "en": "get to the point", "de": "zur Sache kommen", "auchDe": ["auf den Punkt kommen"], "auchEn": ["come to the point"], "art": "wendung", "satz": "Please get to the point, I'm in a hurry.", "satzDe": "Komm bitte zur Sache, ich habe es eilig." },
+    { "en": "get your point across", "de": "sich verständlich machen", "auchDe": ["seinen Standpunkt klarmachen", "rüberbringen, was man meint"], "auchEn": ["make yourself understood"], "art": "wendung", "satz": "You got your point across without shouting.", "satzDe": "Du hast deinen Standpunkt klargemacht, ohne zu schreien." },
+    { "en": "waffle", "de": "schwafeln", "auchDe": ["labern", "herumreden"], "art": "v", "satz": "He waffled for twenty minutes and said nothing.", "satzDe": "Er schwafelte zwanzig Minuten und sagte nichts.", "tipp": "Britisch und locker. In den USA heißt es eher „herumeiern“." },
+    { "en": "win over", "de": "für sich gewinnen", "auchDe": ["überzeugen"], "art": "v", "satz": "Her honesty won over even her critics.", "satzDe": "Ihre Ehrlichkeit gewann sogar ihre Kritiker für sich." },
+    { "en": "stand up for", "de": "sich einsetzen für", "auchDe": ["eintreten für", "verteidigen"], "auchEn": ["fight for"], "art": "v", "satz": "Thank you for standing up for me.", "satzDe": "Danke, dass du dich für mich eingesetzt hast." },
+    { "en": "keep a promise", "de": "ein Versprechen halten", "auchDe": ["Wort halten"], "art": "wendung", "satz": "A politician who keeps a promise is rare.", "satzDe": "Politiker, die ein Versprechen halten, sind selten.", "tipp": "Das Gegenteil heißt „break a promise“." },
+    { "en": "make a difference", "de": "etwas bewirken", "auchDe": ["einen Unterschied machen", "etwas verändern"], "art": "wendung", "satz": "Even one hour a week can make a difference.", "satzDe": "Schon eine Stunde pro Woche kann etwas bewirken." },
+    { "en": "above all", "de": "vor allem", "auchDe": ["in erster Linie"], "auchEn": ["most of all"], "art": "adv", "satz": "Be clear, be honest and, above all, be short.", "satzDe": "Sei klar, sei ehrlich und vor allem: Fass dich kurz." }
+  ],
+  "grammatik": {
+    "titel": "Betonen mit „What ... is“, „It is ... that“ und Umstellung",
+    "erklaerung": [
+      "Willst du etwas hervorheben, stell **What + Satz + is** voran: *I need time* wird zu *What I need is time*. Alles vor *is* bereitet den wichtigen Teil vor.",
+      "Mit **It is ... that** oder **It was ... who** zeigst du auf eine Sache oder Person: *It was Tom who found the mistake*. Auf Deutsch betonst du oft nur mit der Stimme: „**Tom** hat den Fehler gefunden.“",
+      "Beginnt ein Satz mit *never, rarely, only then, not only* oder *under no circumstances*, drehst du Verb und Person um **wie in einer Frage**: *Never have I seen such a mess*.",
+      "Fehlt ein Hilfsverb, nimmst du **do, does, did**: *Only then did I understand*. Das klingt feierlich und passt in Reden und Texte, nicht zum Plausch in der Küche.",
+      "Auch ein einfaches **do** betont: *I do like your idea*, ich mag deine Idee wirklich."
+    ],
+    "tabelle": {
+      "kopf": ["Normal", "Betont"],
+      "zeilen": [
+        ["I want an answer.", "What I want is an answer."],
+        ["Your tone annoyed me.", "It was your tone that annoyed me."],
+        ["I have never been so proud.", "Never have I been so proud."],
+        ["She rarely complains.", "Rarely does she complain."],
+        ["He was late and rude.", "Not only was he late, he was also rude."]
+      ]
+    },
+    "beispiele": [
+      { "en": "What bothers me is the noise, not the people.", "de": "Was mich stört, ist der Lärm, nicht die Leute." },
+      { "en": "It's not the money that matters, it's the principle.", "de": "Es geht nicht ums Geld, es geht ums Prinzip." },
+      { "en": "Only when I got home did I notice the hole in my trousers.", "de": "Erst zu Hause habe ich das Loch in meiner Hose bemerkt." },
+      { "en": "All I'm asking for is ten minutes of your time.", "de": "Ich bitte Sie nur um zehn Minuten Ihrer Zeit." }
+    ],
+    "fallen": [
+      { "falsch": "Never I have seen so many people.", "richtig": "Never have I seen so many people.", "warum": "Nach „never“ am Satzanfang kommt zuerst das Hilfsverb, dann die Person." },
+      { "falsch": "It was Tom, what called.", "richtig": "It was Tom who called.", "warum": "Nach Personen steht „who“ oder „that“, nie „what“, und davor kein Komma." },
+      { "falsch": "I hold a speech tomorrow.", "richtig": "I'm giving a speech tomorrow.", "warum": "Eine Rede „gibt“ oder „macht“ man auf Englisch." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "___ I need is a long holiday.", "optionen": ["That", "What", "Which"], "richtig": 1, "warum": "„Das, was ich brauche“ heißt „what I need“." },
+    { "t": "wahl", "frage": "It was Grace ___ wrote the letter.", "optionen": ["what", "which", "who"], "richtig": 2, "warum": "Grace ist eine Person, also „who“." },
+    { "t": "ordnen", "de": "Was mich stört, ist der Lärm.", "satz": "What bothers me is the noise.", "auch": ["The noise is what bothers me."], "stoerer": ["it"] },
+    { "t": "umformen", "aufgabe": "Betone den letzten Teil. Beginne mit „What“.", "satz": "I want a straight answer.", "loesung": ["What I want is a straight answer."] },
+    { "t": "luecke", "satz": "It's not the money ___ matters, it's the principle.", "loesung": ["that", "which"], "hilfe": "zeigt auf „the money“", "warum": "Das Muster heißt „It is ... that“." },
+    { "t": "fehler", "satz": "What I need it is more time.", "richtig": ["What I need is more time."], "warum": "Der What-Teil ist schon das Subjekt, „it“ ist zu viel." },
+    { "t": "wahl", "frage": "Stop ___ and get to the point!", "optionen": ["waffling", "voting", "matter"], "richtig": 0, "warum": "„Waffle“ heißt viel reden und nichts sagen." },
+    { "t": "umformen", "aufgabe": "Betone „her tone“. Beginne mit „It was“.", "satz": "Her tone annoyed me.", "loesung": ["It was her tone that annoyed me.", "It was her tone which annoyed me."] },
+    { "t": "uebersetzen", "de": "Komm zur Sache!", "en": ["Get to the point!", "Come to the point!", "Cut to the chase!"] },
+    { "t": "wahl", "frage": "Not only ___ late, but he also forgot the tickets.", "optionen": ["he was", "was he", "he is"], "richtig": 1, "warum": "Nach „not only“ am Satzanfang steht das Verb vor der Person." },
+    { "t": "luecke", "satz": "Rarely ___ she lose her temper.", "loesung": ["does"], "de": "Sie verliert selten die Beherrschung.", "hilfe": "Hilfsverb", "warum": "Nach „rarely“ am Anfang drehst du um wie in einer Frage." },
+    { "t": "fehler", "satz": "Never I have seen such a mess.", "richtig": ["Never have I seen such a mess.", "I have never seen such a mess."], "warum": "Nach „never“ am Anfang kommt erst „have“, dann „I“." },
+    { "t": "uebersetzen", "de": "Tom war es, der das gesagt hat.", "en": ["It was Tom who said that.", "It was Tom who said it.", "It was Tom who said this.", "It was Tom that said that.", "It was Tom that said it.", "It was Tom that said this.", "Tom was the one who said that.", "Tom was the one who said it.", "Tom was the one who said this.", "Tom is the one who said that.", "Tom is the one who said it."] },
+    { "t": "luecke", "satz": "We can't do everything at once. We need to set ___.", "loesung": ["priorities"], "hilfe": "Prioritäten" },
+    { "t": "ordnen", "de": "Erst dann habe ich das Problem verstanden.", "satz": "Only then did I understand the problem.", "stoerer": ["understood"], "warum": "Nach „only then“ steht „did“ und danach die Grundform." },
+    { "t": "uebersetzen", "de": "Was wirklich zählt, ist Vertrauen.", "en": ["What really matters is trust.", "What really counts is trust.", "Trust is what really matters.", "Trust is what really counts.", "What is really important is trust.", "The thing that really matters is trust.", "It is trust that really matters.", "It is trust that really counts."] },
+    { "t": "ordnen", "de": "Unter keinen Umständen solltest du das unterschreiben.", "satz": "Under no circumstances should you sign this.", "auch": ["You should under no circumstances sign this.", "You should sign this under no circumstances."], "stoerer": ["not"], "warum": "Die Verneinung steckt schon in „no“, danach wird umgestellt." },
+    { "t": "uebersetzen", "de": "Noch nie war ich so nervös.", "en": ["Never have I been so nervous.", "I have never been so nervous.", "Never before have I been so nervous.", "I have never been so nervous before.", "Never have I been this nervous.", "I have never been this nervous.", "Never before have I been this nervous.", "I have never been this nervous before.", "I have never been so nervous in my life.", "Never in my life have I been so nervous."], "warum": "Mit „never“ am Anfang drehst du „have“ und „I“ um." }
+  ],
+  "dialog": {
+    "titel": "The audience falls asleep",
+    "ort": "Mias Küche, zwei Tage vor Graces wichtigster Rede. Tom spielt das Publikum.",
+    "zeilen": [
+      { "wer": "grace", "en": "\"Ladies and gentlemen, it is with great pleasure that I stand here tonight to speak about a number of important matters ...\"", "de": "„Meine Damen und Herren, mit großer Freude stehe ich heute Abend hier, um über eine Reihe wichtiger Angelegenheiten zu sprechen ...“" },
+      { "wer": "tom", "en": "Hm? Sorry. Is it over?", "de": "Hm? Entschuldigung. Ist es vorbei?" },
+      { "wer": "mia", "en": "Tom! What he means is that the beginning is a little slow.", "de": "Tom! Er meint, dass der Anfang ein bisschen langsam ist." },
+      { "wer": "tom", "en": "What I mean is that I fell asleep.", "de": "Ich meine, dass ich eingeschlafen bin." },
+      { "wer": "grace", "en": "He's right. I sound like a letter from the bank. It's the nerves.", "de": "Er hat recht. Ich klinge wie ein Brief von der Bank. Das sind die Nerven." },
+      { "wer": "mia", "en": "Put the paper away for a moment. What is it that really makes you angry?", "de": "Leg den Zettel mal weg. Was macht dich eigentlich richtig wütend?" },
+      { "wer": "grace", "en": "Waiting three hours for a stamp! Never have I felt so helpless. And the man next to me was eighty, and it was his third visit!", "de": "Drei Stunden auf einen Stempel zu warten! Noch nie habe ich mich so hilflos gefühlt. Und der Mann neben mir war achtzig und schon zum dritten Mal da!" },
+      { "wer": "mia", "en": "Go on.", "de": "Weiter." },
+      { "wer": "grace", "en": "It isn't the stamp that's the problem. It's the fact that nobody listens! What we need is an office that opens on Saturdays, and people who pick up the phone!", "de": "Nicht der Stempel ist das Problem. Das Problem ist, dass niemand zuhört! Was wir brauchen, ist ein Amt, das samstags öffnet, und Leute, die ans Telefon gehen!" },
+      { "wer": "tom", "en": "Now I'm awake.", "de": "Jetzt bin ich wach." },
+      { "wer": "mia", "en": "That's your speech, Grace. Not only was it clear, it was also short.", "de": "Das ist deine Rede, Grace. Sie war nicht nur klar, sie war auch kurz." },
+      { "wer": "grace", "en": "But I was shouting! I can't do that in front of two hundred people.", "de": "Aber ich habe geschrien! Das kann ich doch nicht vor zweihundert Leuten machen." },
+      { "wer": "tom", "en": "All you have to do is imagine that every one of them has lost your form.", "de": "Du musst dir nur vorstellen, dass jeder Einzelne von ihnen dein Formular verloren hat." },
+      { "wer": "grace", "en": "In that case, they'd better bring ear plugs.", "de": "Dann sollten sie besser Ohrstöpsel mitbringen." }
+    ],
+    "fragen": [
+      { "frage": "What is wrong with Grace's first version?", "optionen": ["It's too angry.", "It's boring.", "It's too short."], "richtig": 1 },
+      { "frage": "What is the real problem, according to Grace?", "optionen": ["Nobody listens to people.", "The stamp is too old.", "The office is too small."], "richtig": 0 },
+      { "frage": "What does Grace want the office to do?", "optionen": ["send people more letters", "stop using forms", "open at the weekend"], "richtig": 2 },
+      { "frage": "What does Tom tell Grace to imagine?", "optionen": ["that the people in the audience are asleep", "that the people in the audience have lost her form", "that the audience is very small"], "richtig": 1 }
+    ]
+  },
+  "lesen": {
+    "titel": "Grace Okafor for Millbrook",
+    "art": "Flugblatt zur Kommunalwahl",
+    "absaetze": [
+      "Hello, I'm Grace. Some of you know me as the teacher who takes away your children's phones. On 7 May I'd like you to know me as your voice on the council.",
+      "What I'm not going to do is promise you the moon. What I can promise is that I'll pick up the phone when you call. Last month I waited three hours in a council office to have a form stamped. Never have I had so much time to think about what has to change. Here are my three priorities.",
+      "First, an office that is open when you are. Most of us work during the week, so what we need is a council office that opens on Saturdays. Second, the youth club. It was closed two years ago to save forty thousand pounds a year. Since then, the council has spent even more than that on removing graffiti. It isn't more cameras that our teenagers need, it's an open door. Third, a safe crossing in Mill Lane. Not only is it the busiest road in Millbrook, it's also the road that three hundred children cross every morning.",
+      "My opponent, Mr Harding, has been on the council for sixteen years. He's a decent man, and he has done a lot for our parks. It's because I respect him that I say this politely: sixteen years is long enough.",
+      "You don't agree with me? Then it's you I'd like to talk to, above all. I'll be in the Tide Bell every Thursday from seven o'clock. What matters to me most is not your vote but your opinion. (I'd be happy to have both, of course.) The first drink is on me. The second one is on Mr Harding, if he dares to come."
+    ],
+    "hilfe": [
+      { "en": "promise the moon", "de": "das Blaue vom Himmel versprechen" },
+      { "en": "youth club", "de": "Jugendclub" },
+      { "en": "crossing", "de": "Übergang, Zebrastreifen" },
+      { "en": "decent", "de": "anständig" },
+      { "en": "respect", "de": "achten, schätzen" },
+      { "en": "dare", "de": "sich trauen" }
+    ],
+    "fragen": [
+      { "frage": "What does Grace promise?", "optionen": ["to answer when people call", "to lower the taxes", "to build a new council office"], "richtig": 0 },
+      { "frage": "What does she say about the youth club?", "optionen": ["It should be moved to Mill Lane.", "It needs more cameras.", "Closing it hasn't really saved money."], "richtig": 2 },
+      { "frage": "What does she say about Mr Harding?", "optionen": ["He has never done anything useful.", "She respects him, but it's time for a change.", "He closed the parks."], "richtig": 1 },
+      { "frage": "Who does Grace want to meet most of all?", "optionen": ["people who disagree with her", "teenagers", "people who work at the council"], "richtig": 0 }
+    ]
+  },
+  "aussprache": {
+    "titel": "Das wichtige Wort betonen",
+    "erklaerung": "Im Englischen trägt ein Wort im Satz den stärksten Druck: Es ist lauter, länger und höher. Die übrigen Wörter werden kurz und schnell. Wechselst du die Betonung, ändert sich die Aussage. Lies die Sätze laut und übertreib beim groß geschriebenen Wort.",
+    "saetze": ["What I need is TIME.", "It was TOM who called, not Ben.", "It's not the MONEY, it's the PRINCIPLE.", "I never said you were WRONG.", "I DO like your idea."]
+  },
+  "sprechen": {
+    "situation": "Deine Straße soll sonntags für Autos gesperrt werden, damit Kinder spielen können. Du sammelst Unterschriften und klingelst bei einer skeptischen Nachbarin.",
+    "deineRolle": "Du willst sie überzeugen, ohne zu drängen.",
+    "rolleKi": "You are Brenda, 67, a sceptical neighbour. You are worried about noise, footballs in your roses, and where your daughter will park when she visits on Sundays. You don't like long speeches: if the user waffles, tell them to get to the point. If they answer your worries clearly and honestly, you may sign, but only under one condition of your own.",
+    "start": "Yes? If you're selling something, I don't want it.",
+    "aufgaben": ["Sag in einem Satz, worum es dir geht.", "Betone den Punkt, der dir am wichtigsten ist.", "Geh auf eine ihrer Sorgen ein und bitte um ihre Unterschrift."],
+    "redemittel": [
+      { "en": "What we'd like to do is ...", "de": "Wir möchten Folgendes: ..." },
+      { "en": "What matters most to me is ...", "de": "Am wichtigsten ist mir ..." },
+      { "en": "It's not about ..., it's about ...", "de": "Es geht nicht um ..., es geht um ..." },
+      { "en": "All we're asking for is ...", "de": "Wir bitten nur um ..." },
+      { "en": "I do understand your concerns.", "de": "Ich verstehe Ihre Bedenken wirklich." },
+      { "en": "Even one signature makes a difference.", "de": "Schon eine Unterschrift bewirkt etwas." }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Dein Sportverein soll aus Geldmangel schließen. Schreib eine kurze Rede für die Versammlung und überzeuge die Leute, weiterzumachen.",
+    "punkte": ["Beginne mit einem Satz, der alle aufweckt.", "Betone, was dir am wichtigsten ist.", "Mach einen konkreten Vorschlag.", "Schließ mit einer Bitte."],
+    "woerter": 120,
+    "muster": "Good evening, everyone. I'll be short, because the heating goes off at nine. Never have I seen this room so full. That's what gives me hope. Yes, we have a problem. But it isn't members that we need, it's money: six thousand euros by the end of June. What this club does for our town can't be measured. Forty children train here every week, and what they learn is not only how to throw a ball, but also how to lose. What I suggest is simple. If each of us finds one local company that gives a hundred euros, we'll have solved the problem before the summer. All I'm asking for tonight is one phone call from each of you. Please don't wait for somebody else to make it. Thank you."
+  }
+}

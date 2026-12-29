@@ -1,0 +1,148 @@
+{
+  "stufe": "b1",
+  "nr": 8,
+  "titel": "Trying to change",
+  "thema": "Gesundheit und Gewohnheiten",
+  "ziele": ["Du sprichst über gute und schlechte Gewohnheiten.", "Du erzählst, was du ändern willst und was dir schwerfällt.", "Du machst anderen Mut und gibst Tipps."],
+  "woerter": [
+    { "en": "habit", "de": "Gewohnheit", "auchDe": ["Angewohnheit"], "art": "n", "satz": "Drinking coffee late is a bad habit.", "satzDe": "Spät Kaffee zu trinken ist eine schlechte Gewohnheit." },
+    { "en": "give up", "de": "aufgeben", "auchDe": ["aufhören mit"], "art": "v", "satz": "Don't give up now!", "satzDe": "Gib jetzt nicht auf!", "tipp": "Mit einer Gewohnheit aufhören: give up smoking." },
+    { "en": "cut down on", "de": "einschränken", "auchDe": ["reduzieren", "weniger zu sich nehmen"], "auchEn": ["reduce", "cut back on"], "art": "v", "satz": "I'm trying to cut down on sugar.", "satzDe": "Ich versuche, meinen Zuckerkonsum einzuschränken." },
+    { "en": "avoid", "de": "vermeiden", "auchDe": ["meiden"], "art": "v", "satz": "I avoid eating late at night.", "satzDe": "Ich vermeide es, spät abends zu essen." },
+    { "en": "manage", "de": "schaffen", "auchDe": ["es schaffen", "hinbekommen"], "art": "v", "satz": "Did you manage to sleep?", "satzDe": "Hast du es geschafft zu schlafen?", "tipp": "Danach steht „to“: manage to do something." },
+    { "en": "struggle", "de": "sich schwertun", "auchDe": ["kämpfen", "Mühe haben"], "art": "v", "satz": "I struggle with early mornings.", "satzDe": "Ich tue mich mit dem frühen Aufstehen schwer.", "tipp": "Mit Verb und „to“: I struggle to get up." },
+    { "en": "addicted", "de": "süchtig", "auchDe": ["abhängig"], "art": "adj", "satz": "I'm addicted to chocolate.", "satzDe": "Ich bin süchtig nach Schokolade." },
+    { "en": "lack", "de": "Mangel", "art": "n", "satz": "Lack of sleep makes me sad.", "satzDe": "Mangel an Schlaf macht mich traurig." },
+    { "en": "exhausted", "de": "erschöpft", "auchDe": ["völlig fertig"], "art": "adj", "satz": "After the run, we were exhausted.", "satzDe": "Nach dem Lauf waren wir erschöpft." },
+    { "en": "lose weight", "de": "abnehmen", "art": "wendung", "satz": "He wants to lose weight before summer.", "satzDe": "Er will vor dem Sommer abnehmen.", "tipp": "„Lose“ mit einem o. „Loose“ heißt „locker“. Zunehmen: put on weight." },
+    { "en": "diet", "de": "Ernährung", "auchDe": ["Diät"], "art": "n", "satz": "A healthy diet is important.", "satzDe": "Eine gesunde Ernährung ist wichtig.", "tipp": "Eine Diät machen heißt „be on a diet“." },
+    { "en": "work out", "de": "trainieren", "auchDe": ["Sport treiben", "Sport machen"], "auchEn": ["exercise", "train"], "art": "v", "satz": "She works out twice a week.", "satzDe": "Sie trainiert zweimal pro Woche." },
+    { "en": "willpower", "de": "Willenskraft", "art": "n", "satz": "I have no willpower when I see cake.", "satzDe": "Wenn ich Kuchen sehe, habe ich keine Willenskraft." },
+    { "en": "stretch", "de": "dehnen", "auchDe": ["sich dehnen", "sich strecken"], "art": "v", "satz": "Stretch your legs after every run.", "satzDe": "Dehne nach jedem Lauf deine Beine." },
+    { "en": "recover", "de": "sich erholen", "auchDe": ["gesund werden", "genesen"], "art": "v", "satz": "She needs time to recover.", "satzDe": "Sie braucht Zeit, um sich zu erholen.", "tipp": "Nach Krankheit oder Anstrengung. Im Urlaub sagt man „relax“." },
+    { "en": "get used to", "de": "sich gewöhnen an", "art": "wendung", "satz": "You'll get used to the cold water.", "satzDe": "Du wirst dich an das kalte Wasser gewöhnen.", "tipp": "Mit Verb und -ing: get used to getting up early." },
+    { "en": "get rid of", "de": "loswerden", "art": "wendung", "satz": "I want to get rid of this habit.", "satzDe": "Ich will diese Gewohnheit loswerden." },
+    { "en": "can't stand", "de": "nicht ausstehen können", "auchDe": ["nicht leiden können", "nicht ertragen können"], "auchEn": ["can't bear"], "art": "wendung", "satz": "I can't stand running in the rain.", "satzDe": "Ich kann Laufen im Regen nicht ausstehen." },
+    { "en": "persuade", "de": "überreden", "auchDe": ["überzeugen"], "auchEn": ["convince"], "art": "v", "satz": "Grace persuaded me to join a gym.", "satzDe": "Grace hat mich überredet, in ein Fitnessstudio zu gehen." },
+    { "en": "encourage", "de": "ermutigen", "auchDe": ["ermuntern"], "art": "v", "satz": "My doctor encouraged me to walk more.", "satzDe": "Mein Arzt hat mich ermutigt, mehr zu Fuß zu gehen." },
+    { "en": "effort", "de": "Mühe", "auchDe": ["Anstrengung"], "art": "n", "satz": "It takes a lot of effort.", "satzDe": "Das kostet viel Mühe." },
+    { "en": "mental health", "de": "psychische Gesundheit", "auchDe": ["seelische Gesundheit"], "art": "n", "satz": "Sleep is important for your mental health.", "satzDe": "Schlaf ist wichtig für die psychische Gesundheit." },
+    { "en": "progress", "de": "Fortschritt", "auchDe": ["Fortschritte"], "art": "n", "satz": "You're making good progress.", "satzDe": "Du machst gute Fortschritte.", "tipp": "Ohne „a“ und ohne Mehrzahl." },
+    { "en": "instead of", "de": "statt", "auchDe": ["anstatt", "anstelle von"], "art": "präp", "satz": "Take the stairs instead of the lift.", "satzDe": "Nimm die Treppe statt des Aufzugs." },
+    { "en": "out of breath", "de": "außer Atem", "art": "wendung", "satz": "I was out of breath after two minutes.", "satzDe": "Nach zwei Minuten war ich außer Atem." }
+  ],
+  "grammatik": {
+    "titel": "Zwei Verben hintereinander: -ing oder to?",
+    "erklaerung": [
+      "Folgt auf ein Verb ein zweites, steht es mit **-ing** oder mit **to**. Das erste Verb bestimmt, was kommt. Lern es am besten gleich mit.",
+      "**Mit -ing:** *enjoy, avoid, finish, give up, keep, mind, can't stand*: *I enjoy cooking.* **Mit to:** *want, decide, plan, hope, manage, promise, refuse, learn*: *We decided to walk.* Bei *like, love* und *start* geht beides.",
+      "**Nach Wörtchen wie** *for, of, about, without* und *instead of* steht immer *-ing*: *Thanks for helping.* *She left without paying.* Das gilt auch für *look forward to* und *get used to*.",
+      "**stop** hat zwei Bedeutungen: *He stopped smoking* heißt „Er raucht nicht mehr“. *He stopped to smoke* heißt „Er hielt an, um zu rauchen“.",
+      "Am Satzanfang nimmst du die *-ing*-Form: *Swimming is good for your back.* Und „um zu“ heißt einfach *to*: *I run to relax.*"
+    ],
+    "tabelle": { "kopf": ["mit -ing", "mit to"], "zeilen": [["enjoy reading", "want to read"], ["avoid eating late", "decide to eat less"], ["finish working", "plan to work"], ["keep trying", "manage to sleep"], ["can't stand waiting", "refuse to wait"], ["look forward to meeting", "hope to meet"]] },
+    "beispiele": [
+      { "en": "I've decided to give up sugar.", "de": "Ich habe beschlossen, auf Zucker zu verzichten." },
+      { "en": "She enjoys working in the garden.", "de": "Sie arbeitet gern im Garten." },
+      { "en": "He left without saying a word.", "de": "Er ging, ohne ein Wort zu sagen." },
+      { "en": "I'm looking forward to meeting your family.", "de": "Ich freue mich darauf, deine Familie kennenzulernen." },
+      { "en": "Getting up early isn't easy for me.", "de": "Früh aufzustehen fällt mir nicht leicht." }
+    ],
+    "fallen": [
+      { "falsch": "I'm looking forward to see you.", "richtig": "I'm looking forward to seeing you.", "warum": "„To“ gehört hier fest zu „look forward“. Danach steht das Verb mit -ing." },
+      { "falsch": "I enjoy to cook.", "richtig": "I enjoy cooking.", "warum": "Nach „enjoy“ steht immer die -ing-Form." },
+      { "falsch": "I run for to lose weight.", "richtig": "I run to lose weight.", "warum": "„Um zu“ ist im Englischen nur „to“." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "I really enjoy ___ in the sea.", "optionen": ["swim", "to swim", "swimming"], "richtig": 2, "warum": "Nach „enjoy“ steht -ing." },
+    { "t": "wahl", "frage": "We decided ___ a gym.", "optionen": ["to join", "joining", "join"], "richtig": 0, "warum": "Nach „decide“ steht „to“." },
+    { "t": "wahl", "frage": "She left without ___ goodbye.", "optionen": ["to say", "saying", "say"], "richtig": 1, "warum": "Nach „without“ steht immer -ing." },
+    { "t": "wahl", "frage": "Er ist Nichtraucher geworden. Welcher Satz passt?", "optionen": ["He stopped to smoke.", "He stopped smoking.", "He stopped smoke."], "richtig": 1, "warum": "„Stop“ mit -ing heißt „mit etwas aufhören“." },
+    { "t": "luecke", "satz": "You should avoid ___ coffee late at night.", "loesung": ["drinking"], "hilfe": "drink" },
+    { "t": "luecke", "satz": "He promised ___ less.", "loesung": ["to work"], "hilfe": "work", "warum": "Nach „promise“ steht „to“." },
+    { "t": "luecke", "satz": "Did you manage ___ any sleep?", "loesung": ["to get"], "hilfe": "get" },
+    { "t": "luecke", "satz": "I'm looking forward to ___ you.", "loesung": ["seeing"], "hilfe": "see", "warum": "Nach „look forward to“ steht -ing." },
+    { "t": "ordnen", "de": "Ich versuche, weniger Zucker zu essen.", "satz": "I'm trying to eat less sugar.", "stoerer": ["for"] },
+    { "t": "ordnen", "de": "Früh aufzustehen fällt mir nicht leicht.", "satz": "Getting up early isn't easy for me.", "stoerer": ["it"], "warum": "Am Satzanfang steht das Verb mit -ing." },
+    { "t": "ordnen", "de": "Ich habe mich daran gewöhnt, allein zu wohnen.", "satz": "I've got used to living alone.", "stoerer": ["me"] },
+    { "t": "uebersetzen", "de": "Ich freue mich darauf, dich zu sehen.", "en": ["I am looking forward to seeing you.", "I look forward to seeing you."] },
+    { "t": "uebersetzen", "de": "Er hat mit dem Rauchen aufgehört.", "en": ["He has stopped smoking.", "He stopped smoking.", "He has given up smoking.", "He gave up smoking.", "He quit smoking.", "He has quit smoking."] },
+    { "t": "uebersetzen", "de": "Ich kann Warten nicht ausstehen.", "en": ["I cannot stand waiting.", "I cannot bear waiting.", "I cannot bear to wait.", "I cannot stand to wait.", "I hate waiting."] },
+    { "t": "uebersetzen", "de": "Sie hat mich überredet, mehr Sport zu machen.", "en": ["She persuaded me to do more sport.", "She persuaded me to exercise more.", "She persuaded me to do more exercise.", "She persuaded me to work out more.", "She has persuaded me to do more sport.", "She has persuaded me to exercise more.", "She has persuaded me to do more exercise.", "She has persuaded me to work out more.", "She convinced me to do more sport.", "She convinced me to exercise more.", "She convinced me to do more exercise.", "She convinced me to work out more.", "She persuaded me to do more sports.", "She convinced me to do more sports.", "She talked me into doing more sport.", "She talked me into exercising more.", "She talked me into doing more exercise.", "She talked me into working out more."], "warum": "persuade somebody to do something" },
+    { "t": "fehler", "satz": "I enjoy to read in bed.", "richtig": ["I enjoy reading in bed."], "warum": "Nach „enjoy“ steht -ing, nie „to“." },
+    { "t": "fehler", "satz": "Thank you for help me.", "richtig": ["Thank you for helping me.", "Thank you for your help."], "warum": "Nach „for“ bekommt das Verb -ing." },
+    { "t": "umformen", "aufgabe": "Verbinde die beiden Sätze mit „without“.", "satz": "He left. He didn't pay.", "loesung": ["He left without paying."], "warum": "„Without“ enthält schon das „nicht“, danach steht -ing." }
+  ],
+  "dialog": {
+    "titel": "Six o'clock on a Sunday",
+    "ort": "Sonntag, sechs Uhr morgens, vor dem Haus. Grace hat Mia und Tom zum Laufen überredet.",
+    "zeilen": [
+      { "wer": "grace", "en": "Good morning! Are you ready to change your lives?", "de": "Guten Morgen! Seid ihr bereit, euer Leben zu ändern?" },
+      { "wer": "mia", "en": "I'm ready to go back to bed.", "de": "Ich bin bereit, wieder ins Bett zu gehen." },
+      { "wer": "grace", "en": "Come on, you both promised to do this for a month. What's wrong with Tom?", "de": "Na kommt, ihr habt beide versprochen, das einen Monat lang zu machen. Was ist mit Tom los?" },
+      { "wer": "mia", "en": "He's decided to give up coffee. He isn't enjoying it.", "de": "Er hat beschlossen, auf Kaffee zu verzichten. Es macht ihm keinen Spaß." },
+      { "wer": "tom", "en": "I got up ten minutes ago, and I already hate everybody.", "de": "Ich bin vor zehn Minuten aufgestanden, und ich hasse jetzt schon alle." },
+      { "wer": "grace", "en": "You'll get used to getting up early.", "de": "An das frühe Aufstehen gewöhnst du dich." },
+      { "wer": "tom", "en": "That's what they told me about school.", "de": "Das haben sie mir über die Schule auch gesagt." },
+      { "wer": "grace", "en": "Stop talking and start running!", "de": "Hört auf zu reden und lauft los!" },
+      { "wer": "mia", "en": "Grace, wait! I'm out of breath. And where's Tom?", "de": "Grace, warte! Ich bin außer Atem. Und wo ist Tom?" },
+      { "wer": "grace", "en": "He was right behind us five minutes ago.", "de": "Vor fünf Minuten war er noch direkt hinter uns." },
+      { "wer": "mia", "en": "Look, over there. In the window of the café.", "de": "Schau mal, da drüben. Am Fenster vom Café." },
+      { "wer": "grace", "en": "Tom Ellis! You promised to give up coffee!", "de": "Tom Ellis! Du hast versprochen, keinen Kaffee mehr zu trinken!" },
+      { "wer": "tom", "en": "I have! I only stopped to tie my shoe.", "de": "Trinke ich auch nicht! Ich habe nur angehalten, um mir den Schuh zu binden." },
+      { "wer": "mia", "en": "With a piece of chocolate cake in your hand?", "de": "Mit einem Stück Schokoladenkuchen in der Hand?" }
+    ],
+    "fragen": [
+      { "frage": "How long do they want to go running together?", "optionen": ["for a week", "for a month", "for a year"], "richtig": 1 },
+      { "frage": "What does Tom want to give up?", "optionen": ["coffee", "smoking", "chocolate"], "richtig": 0 },
+      { "frage": "Where do the women find Tom?", "optionen": ["at home in bed", "by the river", "in a café"], "richtig": 2 },
+      { "frage": "Why did Tom stop, according to him?", "optionen": ["to tie his shoe", "to make a phone call", "to wait for a friend"], "richtig": 0 }
+    ]
+  },
+  "lesen": {
+    "titel": "Thirty nights without my phone",
+    "art": "Tagebuch aus einem Blog",
+    "absaetze": [
+      "Day 1: I used to take my phone to bed every night. I only wanted to check the weather, and an hour later I was watching a man who repairs old clocks in Finland. Lack of sleep was normal for me. So I've decided to leave the phone in the kitchen for thirty nights.",
+      "Day 4: I can't stand being alone with my thoughts. I've read the back of my shampoo bottle twice. I also miss using my phone as an alarm clock, so I've bought a real one. It sounds like a lorry.",
+      "Day 11: I've started reading again. I'm making progress: yesterday I managed to finish a whole chapter. My girlfriend suggested playing cards instead of sitting in front of a screen. She always wins.",
+      "Day 19: I failed. I had a terrible day at work and took the phone to bed. I didn't fall asleep before two, and the next morning I was exhausted.",
+      "Day 30: I fall asleep faster now, and I've stopped checking my messages before breakfast. Would I encourage others to try it? Yes, but don't expect to enjoy the first week. And the man with the clocks? I still watch him, but only at lunchtime."
+    ],
+    "hilfe": [{ "en": "thought", "de": "Gedanke" }, { "en": "alarm clock", "de": "Wecker" }, { "en": "lorry", "de": "Lastwagen" }, { "en": "chapter", "de": "Kapitel" }, { "en": "screen", "de": "Bildschirm" }, { "en": "fall asleep", "de": "einschlafen" }],
+    "fragen": [
+      { "frage": "What did the writer often do in bed before?", "optionen": ["watch videos", "answer work emails", "read novels"], "richtig": 0 },
+      { "frage": "Why did the writer buy an alarm clock?", "optionen": ["The girlfriend wanted one.", "The phone was broken.", "The phone was in the kitchen at night."], "richtig": 2 },
+      { "frage": "What happened on day 19?", "optionen": ["The writer took the phone to bed.", "The writer won at cards.", "The writer worked until two."], "richtig": 0 },
+      { "frage": "What does the writer say about the first week?", "optionen": ["It is easy.", "You probably won't like it.", "It is the most important one."], "richtig": 1 }
+    ]
+  },
+  "aussprache": {
+    "titel": "Kurzes i und langes iː",
+    "erklaerung": "Das lange iː in „leave“ klingt wie das deutsche „ie“ in „Liebe“. Beim kurzen i in „live“ liegt die Zunge tiefer und lockerer, fast schon in Richtung „e“. Verwechselst du beide, wird aus „sleep“ (schlafen) schnell „slip“ (ausrutschen).",
+    "paare": [["live", "leave"], ["sit", "seat"], ["slip", "sleep"], ["it", "eat"], ["chip", "cheap"], ["fill", "feel"]],
+    "saetze": ["Eat a bit less and sleep a bit more.", "He lives here, but he's leaving this week.", "It isn't easy to keep fit.", "I feel ill when I eat cheap sweets."]
+  },
+  "sprechen": {
+    "situation": "Du willst eine Gewohnheit ändern, zum Beispiel weniger Süßes essen oder früher schlafen gehen. Du sprichst mit einer Gesundheitsberaterin.",
+    "deineRolle": "Du erzählst von deiner Gewohnheit und suchst mit ihr nach einem Plan.",
+    "rolleKi": "You are Amy Ford, a cheerful health coach. You ask which habit the person wants to change, why, and what they have already tried. You suggest small, realistic steps and encourage them. You never judge.",
+    "start": "Welcome! So, which habit would you like to change?",
+    "aufgaben": ["Beschreib die Gewohnheit und warum sie dich stört.", "Sag, was du schon versucht hast.", "Legt zusammen ein kleines Ziel für die nächste Woche fest."],
+    "redemittel": [
+      { "en": "I'd like to give up ...", "de": "Ich möchte mit ... aufhören." },
+      { "en": "I'm trying to cut down on ...", "de": "Ich versuche, weniger ... zu essen oder zu trinken." },
+      { "en": "I've tried ..., but I always fail.", "de": "Ich habe versucht ..., aber ich scheitere immer." },
+      { "en": "I find it hard to ...", "de": "Es fällt mir schwer, ... zu ..." },
+      { "en": "Instead of ..., I could ...", "de": "Statt ... könnte ich ..." },
+      { "en": "My goal for next week is to ...", "de": "Mein Ziel für nächste Woche ist es, ... zu ..." }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Auf einer Internetseite erzählen Leute, welche Gewohnheit sie geändert haben. Schreib auch einen Beitrag.",
+    "punkte": ["Welche Gewohnheit wolltest du ändern und warum?", "Was war am Anfang schwer?", "Was machst du jetzt anders?", "Welchen Tipp gibst du anderen?"],
+    "woerter": 100,
+    "muster": "Three months ago, I decided to give up eating in front of the TV. It was a bad habit, because I never noticed how much I ate. At first, I hated sitting alone at the table. After two weeks, I got used to it. Now I enjoy cooking, and I even put flowers on the table. I've also managed to lose a little weight, but that wasn't my goal. What helped me most? I invited my neighbour to eat with me on Wednesdays. If you want to change something, don't try to do it alone. And don't give up after the first bad day!"
+  }
+}

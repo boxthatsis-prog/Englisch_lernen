@@ -1,0 +1,164 @@
+{
+  "stufe": "b2",
+  "nr": 6,
+  "titel": "I see your point, but ...",
+  "thema": "Diskutieren und widersprechen",
+  "ziele": ["Du widersprichst, ohne jemanden vor den Kopf zu stoßen.", "Du stellst Gegensätze in einem Satz dar.", "Du schwächst Aussagen ab, damit sie nicht zu hart klingen."],
+  "woerter": [
+    { "en": "argument", "de": "Argument", "auchDe": ["Streit", "Auseinandersetzung"], "art": "n", "satz": "Your main argument doesn't convince me.", "satzDe": "Dein Hauptargument überzeugt mich nicht.", "tipp": "„We had an argument“ heißt: Wir haben uns gestritten." },
+    { "en": "point of view", "de": "Standpunkt", "auchDe": ["Sichtweise", "Perspektive"], "auchEn": ["viewpoint", "standpoint", "position"], "art": "n", "satz": "Try to see it from her point of view.", "satzDe": "Versuch, es von ihrem Standpunkt aus zu sehen." },
+    { "en": "That's a fair point.", "de": "Da ist was dran.", "auchDe": ["Guter Einwand.", "Da hast du nicht unrecht.", "Das ist ein berechtigter Einwand."], "art": "wendung", "satz": "That's a fair point. I hadn't thought of the costs.", "satzDe": "Da ist was dran. An die Kosten hatte ich nicht gedacht." },
+    { "en": "objection", "de": "Einwand", "auchDe": ["Einspruch"], "art": "n", "satz": "Does anybody have any objections?", "satzDe": "Hat jemand Einwände?" },
+    { "en": "concern", "de": "Bedenken", "auchDe": ["Sorge"], "auchEn": ["worry"], "art": "n", "satz": "My main concern is safety.", "satzDe": "Meine größte Sorge ist die Sicherheit.", "tipp": "Ein Konzern ist „a corporation“ oder „a group“." },
+    { "en": "admit", "de": "zugeben", "auchDe": ["eingestehen"], "art": "v", "satz": "I have to admit that you were right.", "satzDe": "Ich muss zugeben, dass du recht hattest." },
+    { "en": "claim", "de": "behaupten", "auchEn": ["maintain"], "art": "v", "satz": "He claims that he never got the letter.", "satzDe": "Er behauptet, den Brief nie bekommen zu haben.", "tipp": "Falscher Freund: „reklamieren“ heißt „complain“." },
+    { "en": "convince", "de": "überzeugen", "art": "v", "satz": "You'll have to convince the boss.", "satzDe": "Du musst die Chefin überzeugen." },
+    { "en": "persuade", "de": "überreden", "auchDe": ["überzeugen"], "art": "v", "satz": "She persuaded me to stay for dinner.", "satzDe": "Sie hat mich überredet, zum Abendessen zu bleiben.", "tipp": "Danach „to“ und Grundform: persuade someone to do something." },
+    { "en": "compromise", "de": "Kompromiss", "art": "n", "satz": "In the end we reached a compromise.", "satzDe": "Am Ende fanden wir einen Kompromiss.", "tipp": "Betont wird die erste Silbe, die letzte reimt sich auf „eyes“." },
+    { "en": "benefit", "de": "Vorteil", "auchDe": ["Nutzen"], "auchEn": ["advantage"], "art": "n", "satz": "One benefit of the plan is the lower price.", "satzDe": "Ein Vorteil des Plans ist der niedrigere Preis." },
+    { "en": "drawback", "de": "Nachteil", "auchEn": ["disadvantage", "downside"], "art": "n", "satz": "The only drawback is the noise.", "satzDe": "Der einzige Nachteil ist der Lärm." },
+    { "en": "weigh up", "de": "abwägen", "art": "v", "satz": "We need to weigh up the risks first.", "satzDe": "Wir müssen zuerst die Risiken abwägen." },
+    { "en": "reasonable", "de": "vernünftig", "auchDe": ["angemessen", "fair"], "auchEn": ["sensible"], "art": "adj", "satz": "Be reasonable, we can't do it all today.", "satzDe": "Sei vernünftig, wir schaffen heute nicht alles." },
+    { "en": "biased", "de": "voreingenommen", "auchDe": ["parteiisch"], "art": "adj", "satz": "I'm biased, of course. He's my brother.", "satzDe": "Ich bin natürlich voreingenommen. Er ist mein Bruder." },
+    { "en": "controversial", "de": "umstritten", "auchDe": ["kontrovers", "strittig"], "auchEn": ["disputed"], "art": "adj", "satz": "The new parking rules are controversial.", "satzDe": "Die neuen Parkregeln sind umstritten." },
+    { "en": "take sides", "de": "Partei ergreifen", "auchDe": ["sich auf eine Seite schlagen"], "art": "wendung", "satz": "I don't want to take sides in this argument.", "satzDe": "Ich will in diesem Streit nicht Partei ergreifen." },
+    { "en": "stick to", "de": "bleiben bei", "auchDe": ["festhalten an", "sich halten an"], "art": "v", "satz": "Let's stick to the facts, please.", "satzDe": "Bleiben wir bitte bei den Tatsachen.", "tipp": "stick, stuck, stuck." },
+    { "en": "overreact", "de": "überreagieren", "art": "v", "satz": "Maybe I overreacted a little.", "satzDe": "Vielleicht habe ich ein wenig überreagiert." },
+    { "en": "tend to", "de": "dazu neigen", "auchDe": ["neigen zu", "meistens tun"], "auchEn": ["be inclined to"], "art": "v", "satz": "I tend to agree with Priya.", "satzDe": "Ich neige dazu, Priya zuzustimmen.", "tipp": "Damit klingt eine Aussage weicher." },
+    { "en": "to some extent", "de": "bis zu einem gewissen Grad", "auchDe": ["in gewissem Maße", "teilweise"], "auchEn": ["to a certain extent", "up to a point", "to some degree", "to a certain degree"], "art": "adv", "satz": "To some extent, both sides are right.", "satzDe": "Bis zu einem gewissen Grad haben beide Seiten recht." },
+    { "en": "nevertheless", "de": "trotzdem", "auchDe": ["dennoch", "nichtsdestotrotz"], "auchEn": ["nonetheless", "still"], "art": "adv", "satz": "It was expensive. Nevertheless, we bought it.", "satzDe": "Es war teuer. Trotzdem haben wir es gekauft." },
+    { "en": "whereas", "de": "während", "auchDe": ["wohingegen"], "auchEn": ["while"], "art": "konj", "satz": "I love the city, whereas he prefers the country.", "satzDe": "Ich liebe die Stadt, während er lieber auf dem Land ist.", "tipp": "Nur für Gegensätze, nie für die Zeit." },
+    { "en": "despite", "de": "trotz", "auchEn": ["in spite of"], "art": "präp", "satz": "Despite the rain, the market was full.", "satzDe": "Trotz des Regens war der Markt voll." },
+    { "en": "regardless of", "de": "ungeachtet", "auchDe": ["unabhängig von", "egal"], "auchEn": ["irrespective of"], "art": "präp", "satz": "Everyone pays the same, regardless of age.", "satzDe": "Alle zahlen dasselbe, unabhängig vom Alter." }
+  ],
+  "grammatik": {
+    "titel": "Gegensätze verbinden und vorsichtig formulieren",
+    "erklaerung": [
+      "Nach **although**, **though** und **even though** (obwohl) steht ein ganzer Satz mit Verb: *Although it was late, we stayed*.",
+      "Nach **despite** und **in spite of** (trotz) steht ein Nomen oder die ing-Form: *Despite the late hour, we stayed*. *Despite being tired, we stayed*. Es heißt nie „despite of“.",
+      "**whereas** stellt zwei Dinge gegenüber: *He wants to wait, whereas she wants to start*. **However** und **nevertheless** verbinden zwei getrennte Sätze.",
+      "Briten widersprechen gern gedämpft. **I'm not sure that's right** heißt oft „Das ist falsch“. Weicher machen: *might, tend to, perhaps, a bit, not entirely, I'm afraid*.",
+      "Beliebt ist **erst zustimmen, dann einwenden**: *I see your point, but ...*, *That may be true, but ...*, *I agree to some extent. However, ...*"
+    ],
+    "tabelle": {
+      "kopf": ["Direkt", "Vorsichtig"],
+      "zeilen": [
+        ["That's wrong.", "I'm not sure that's quite right."],
+        ["I disagree.", "I tend to see it differently."],
+        ["It's too expensive.", "It might be a bit too expensive."],
+        ["You haven't thought about the costs.", "Have you thought about the costs?"]
+      ]
+    },
+    "beispiele": [
+      { "en": "Although I like the idea, I'm not entirely convinced.", "de": "Obwohl mir die Idee gefällt, bin ich nicht ganz überzeugt." },
+      { "en": "Despite all our efforts, the shop had to close.", "de": "Trotz aller Mühe musste der Laden schließen." },
+      { "en": "Trains are quiet, whereas planes wake up the whole village.", "de": "Züge sind leise, während Flugzeuge das ganze Dorf wecken." },
+      { "en": "That may be true, but it isn't the whole story.", "de": "Das mag stimmen, ist aber nicht die ganze Wahrheit." }
+    ],
+    "fallen": [
+      { "falsch": "Despite it was cold, we went swimming.", "richtig": "Although it was cold, we went swimming.", "warum": "Vor einem ganzen Satz steht „although“. „Despite“ braucht ein Nomen oder die ing-Form." },
+      { "falsch": "Despite of the noise, I slept well.", "richtig": "Despite the noise, I slept well.", "warum": "Entweder „despite“ allein oder „in spite of“, aber nicht gemischt." },
+      { "falsch": "You are right, I am your opinion.", "richtig": "You're right, I agree with you.", "warum": "„Ich bin deiner Meinung“ heißt „I agree with you“." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "___ it was raining, we went for a walk.", "optionen": ["Despite", "In spite of", "Although"], "richtig": 2, "warum": "Danach kommt ein ganzer Satz mit Verb, also „although“." },
+    { "t": "wahl", "frage": "___ the rain, we went for a walk.", "optionen": ["Despite", "Although", "Whereas"], "richtig": 0, "warum": "Danach kommt nur ein Nomen, also „despite“." },
+    { "t": "luecke", "satz": "Tom wants to wait, ___ Mia wants to start right away.", "loesung": ["whereas", "while", "whilst"], "hilfe": "während, als Gegensatz" },
+    { "t": "ordnen", "de": "Trotzdem sollten wir beide Seiten hören.", "satz": "Nevertheless, we should hear both sides.", "auch": ["We should nevertheless hear both sides.", "We should hear both sides nevertheless."], "stoerer": ["despite"] },
+    { "t": "fehler", "satz": "Despite he was tired, he kept working.", "richtig": ["Although he was tired, he kept working.", "Though he was tired, he kept working.", "Even though he was tired, he kept working.", "Despite being tired, he kept working.", "In spite of being tired, he kept working.", "Despite the fact that he was tired, he kept working."], "warum": "„He was tired“ ist ein ganzer Satz und braucht „although“." },
+    { "t": "wahl", "frage": "Jemand nennt eine falsche Zahl. Wie sagst du es am höflichsten?", "optionen": ["That's nonsense.", "I'm not sure that's quite right.", "You haven't got a clue."], "richtig": 1, "warum": "„I'm not sure“ macht den Widerspruch weich." },
+    { "t": "luecke", "satz": "That's a fair ___, but I still don't agree.", "loesung": ["point"], "hilfe": "feste Wendung: Da ist was dran", "warum": "„A fair point“ ist ein berechtigter Einwand." },
+    { "t": "uebersetzen", "de": "Da bin ich anderer Meinung.", "en": ["I disagree.", "I do not agree.", "I disagree with that.", "I do not agree with that.", "I see it differently.", "I see that differently.", "I have a different opinion.", "I have a different opinion on that.", "I have a different opinion about that.", "I disagree there.", "I do not share that opinion.", "I am of a different opinion.", "I take a different view.", "I see things differently."], "warum": "„I have another meaning“ gibt es nicht. „Meinung“ heißt „opinion“." },
+    { "t": "ordnen", "de": "Obwohl er recht hat, gibt sie es nicht zu.", "satz": "Although he is right, she does not admit it.", "auch": ["She does not admit it although he is right."], "stoerer": ["despite"] },
+    { "t": "umformen", "aufgabe": "Mach die Aussage weicher: Benutz „tend to“.", "satz": "People overreact.", "loesung": ["People tend to overreact."], "warum": "So heißt es „die Leute neigen dazu“ und nicht „alle, immer“." },
+    { "t": "wahl", "frage": "He didn't want to come at first, but I finally ___ him to join us.", "optionen": ["admitted", "claimed", "persuaded"], "richtig": 2, "warum": "Nur „persuade“ passt zu „someone to do something“." },
+    { "t": "fehler", "satz": "Although the high price, many people bought it.", "richtig": ["Despite the high price, many people bought it.", "In spite of the high price, many people bought it.", "Although the price was high, many people bought it.", "Even though the price was high, many people bought it.", "Though the price was high, many people bought it."], "warum": "„The high price“ hat kein Verb, also „despite“." },
+    { "t": "uebersetzen", "de": "Bis zu einem gewissen Grad hast du recht.", "en": ["To some extent you are right.", "You are right to some extent.", "To a certain extent you are right.", "You are right to a certain extent.", "Up to a point you are right.", "You are right up to a point.", "To some degree you are right.", "You are right to some degree.", "To a certain degree you are right.", "You are right to a certain degree."] },
+    { "t": "luecke", "satz": "We treat everybody the same, ___ of where they come from.", "loesung": ["regardless", "irrespective"], "hilfe": "unabhängig davon", "warum": "„Regardless of“ heißt „egal, ungeachtet“." },
+    { "t": "umformen", "aufgabe": "Benutz „despite“ statt „although“.", "satz": "Although the weather was bad, we had a good time.", "loesung": ["Despite the bad weather, we had a good time.", "We had a good time despite the bad weather.", "Despite the weather being bad, we had a good time.", "Despite the weather, we had a good time.", "We had a good time despite the weather."], "warum": "Aus dem ganzen Satz wird ein Nomen: „the bad weather“." },
+    { "t": "ordnen", "de": "Ich bin mir nicht sicher, ob das eine gute Idee ist.", "satz": "I am not sure whether this is a good idea.", "warum": "Ein höflicher Weg, Nein zu sagen." },
+    { "t": "uebersetzen", "de": "Es hat mehr Nachteile als Vorteile.", "en": ["It has more disadvantages than advantages.", "It has more drawbacks than benefits.", "It has more drawbacks than advantages.", "It has more disadvantages than benefits.", "There are more disadvantages than advantages.", "There are more drawbacks than benefits.", "There are more drawbacks than advantages.", "There are more disadvantages than benefits.", "It has more downsides than upsides.", "It has more cons than pros."] },
+    { "t": "uebersetzen", "de": "Trotz des Regens sind wir zu Fuß gegangen.", "en": ["Despite the rain we walked.", "We walked despite the rain.", "In spite of the rain we walked.", "We walked in spite of the rain.", "Despite the rain we went on foot.", "We went on foot despite the rain.", "In spite of the rain we went on foot.", "We went on foot in spite of the rain."] }
+  ],
+  "dialog": {
+    "titel": "Autumn or spring?",
+    "ort": "Besprechungsraum bei Tidewell. Es geht um das neue Modell. Von Toms Plänen weiß Priya noch nichts.",
+    "zeilen": [
+      { "wer": "priya", "en": "Right, the new model. Do we launch it this autumn or next spring? Mia, you first.", "de": "So, das neue Modell. Bringen wir es diesen Herbst heraus oder nächstes Frühjahr? Mia, du zuerst." },
+      { "wer": "mia", "en": "I'd say autumn. Although the recall was expensive, our customers trust us more than ever.", "de": "Ich wäre für den Herbst. Obwohl der Rückruf teuer war, vertrauen uns die Kunden mehr denn je." },
+      { "wer": "tom", "en": "I see your point, but I tend to see it differently. I'd like to test the bike through a whole winter first.", "de": "Ich verstehe dich, sehe es aber eher anders. Ich möchte das Rad erst einen ganzen Winter lang testen." },
+      { "wer": "mia", "en": "Despite all the tests in the world, you'll never find every single fault.", "de": "Trotz aller Tests der Welt findet man nie jeden einzelnen Fehler." },
+      { "wer": "tom", "en": "With respect, that's exactly what we said about the brackets.", "de": "Bei allem Respekt, genau das haben wir über die Halterungen auch gesagt." },
+      { "wer": "priya", "en": "That's a fair point, Mia.", "de": "Da ist was dran, Mia." },
+      { "wer": "mia", "en": "Perhaps. But the others are launching theirs in September, whereas we'll be sitting here with a thermometer.", "de": "Vielleicht. Aber die anderen bringen ihres im September heraus, während wir hier mit einem Thermometer sitzen." },
+      { "wer": "tom", "en": "They'll be selling bikes in September and recalling them in January.", "de": "Die verkaufen im September Räder und rufen sie im Januar zurück." },
+      { "wer": "priya", "en": "What about a compromise? Thirty bikes in autumn for customers who are happy to test them, and the rest in spring?", "de": "Wie wäre es mit einem Kompromiss? Dreißig Räder im Herbst für Kunden, die sie gern testen, und der Rest im Frühjahr?" },
+      { "wer": "tom", "en": "That sounds reasonable to me.", "de": "Das klingt für mich vernünftig." },
+      { "wer": "mia", "en": "Of course it does! Why do you even care, Tom? You'll be making omelettes in Cornwall by then!", "de": "Natürlich tut es das! Warum interessiert dich das überhaupt, Tom? Bis dahin machst du doch Omeletts in Cornwall!" },
+      { "wer": "priya", "en": "Omelettes? In Cornwall?", "de": "Omeletts? In Cornwall?" },
+      { "wer": "tom", "en": "Thank you, Mia. That was a secret.", "de": "Danke, Mia. Das war ein Geheimnis." },
+      { "wer": "priya", "en": "I think we all need a break. And then, Tom, I think you and I need a cup of tea.", "de": "Ich glaube, wir brauchen alle eine Pause. Und danach, Tom, trinken wir beide wohl einen Tee." }
+    ],
+    "fragen": [
+      { "frage": "Why does Tom want to wait?", "optionen": ["He thinks the bike is too expensive.", "He wants to test the bike in cold weather.", "He is planning a holiday in autumn."], "richtig": 1 },
+      { "frage": "What does Priya suggest?", "optionen": ["selling a few bikes in autumn and the others in spring", "launching all the bikes in September", "stopping the whole project"], "richtig": 0 },
+      { "frage": "What does Tom think of Priya's idea?", "optionen": ["He thinks it's too risky.", "He doesn't say.", "He likes it."], "richtig": 2 },
+      { "frage": "What does Priya learn by accident?", "optionen": ["that Tom might be leaving", "that Mia wants to resign", "that the brackets are faulty again"], "richtig": 0 }
+    ]
+  },
+  "lesen": {
+    "titel": "Should Castle Street be closed to cars?",
+    "art": "Leserbriefe in einer Lokalzeitung",
+    "absaetze": [
+      "The council wants to close Castle Street to cars on Saturdays. The plan is controversial, so we asked for your views. More than two hundred of you wrote to us. Here are three of the letters.",
+      "\"I have to admit that I love my car. Nevertheless, I'm in favour of the plan. Although the street is only four hundred metres long, it often takes me fifteen minutes to drive through it. Last Saturday I was overtaken by a man with a shopping trolley. Some people claim that shops need drivers, but nobody stops in that traffic to buy a lamp. People on foot do.\" Howard Finch",
+      "\"I've been running a furniture shop in Castle Street for twenty years. I understand the concerns about noise, and to some extent I share them. However, nobody carries a sofa home on the bus. Cafés would benefit from the plan, whereas shops like mine might have to close. A reasonable compromise would be to close the street from eleven to four. Then our customers could collect large items in the morning.\" Anita Rowe",
+      "\"Both sides are forgetting something. I'm eighty-one, and despite my bad knee I love walking through the town centre. I'd be delighted to see Castle Street without cars, but not without benches. Regardless of what you decide, please give us somewhere to sit. Otherwise it won't be a meeting place, it'll be a corridor.\" Edith Lamb",
+      "The council will be weighing up all the arguments next month. If you would like to have your say, come to the town hall on 12 May at seven o'clock. There will be tea, and, after Mrs Lamb's letter, there will certainly be enough chairs."
+    ],
+    "hilfe": [
+      { "en": "in favour of", "de": "für, dafür" },
+      { "en": "overtake", "de": "überholen" },
+      { "en": "shopping trolley", "de": "Einkaufswagen" },
+      { "en": "furniture", "de": "Möbel" },
+      { "en": "bench", "de": "Bank zum Sitzen" },
+      { "en": "corridor", "de": "Flur" },
+      { "en": "have your say", "de": "seine Meinung sagen, mitreden" }
+    ],
+    "fragen": [
+      { "frage": "Why is Howard Finch in favour of the plan?", "optionen": ["He doesn't own a car.", "The traffic in the street hardly moves.", "He wants to open a shop there."], "richtig": 1 },
+      { "frage": "What does Anita Rowe suggest?", "optionen": ["closing the street for only part of the day", "delivering sofas by bus", "leaving everything as it is"], "richtig": 0 },
+      { "frage": "What does Edith Lamb want most?", "optionen": ["more cafés", "a new corridor in the town hall", "places to sit down"], "richtig": 2 },
+      { "frage": "What can readers do if they want to discuss the plan?", "optionen": ["come to a meeting in May", "ring the newspaper", "vote on the council's website"], "richtig": 0 }
+    ]
+  },
+  "aussprache": {
+    "titel": "though, thought, through: das harte th und „ough“",
+    "erklaerung": "„ough“ klingt jedes Mal anders: „though“ reimt sich auf „go“, „through“ auf „too“, „thought“ auf „sort“, „tough“ auf „stuff“. Beim harten th in „thought“ und „through“ bläst du Luft an der Zungenspitze vorbei, ohne Stimme. In „though“ summt es.",
+    "paare": [["thought", "taught"], ["through", "true"], ["though", "dough"], ["thought", "sought"]],
+    "saetze": ["Although it was tough, we got through it.", "I thought you were right, though.", "Have you thought it through?", "Even though I agree, I still have doubts."]
+  },
+  "sprechen": {
+    "situation": "In eurem Haus soll das Grillen auf den Balkonen verboten werden. In der Versammlung sitzt du neben dem Nachbarn, der das vorgeschlagen hat.",
+    "deineRolle": "Du bist gegen das Verbot, willst aber freundlich bleiben und einen Kompromiss finden.",
+    "rolleKi": "You are Gordon, a neighbour who wants to ban barbecues on the balconies because of the smoke. You are polite but firm. You have good reasons: your windows face the balconies and your wife has asthma. Only accept a compromise if the user shows that they understand your concerns. Disagree politely, using typical British understatement.",
+    "start": "Lovely evening, isn't it? So, I hear you're not entirely happy with my suggestion.",
+    "aufgaben": ["Zeig, dass du Gordons Standpunkt verstehst.", "Widersprich vorsichtig und nenn einen Grund.", "Schlag einen Kompromiss vor."],
+    "redemittel": [
+      { "en": "I see your point, but ...", "de": "Ich verstehe, was Sie meinen, aber ..." },
+      { "en": "That's a fair point.", "de": "Da ist was dran." },
+      { "en": "I tend to see it differently.", "de": "Ich sehe das eher anders." },
+      { "en": "Although I understand your concerns, ...", "de": "Obwohl ich Ihre Bedenken verstehe, ..." },
+      { "en": "What if we agreed on ...?", "de": "Was wäre, wenn wir uns auf ... einigen?" },
+      { "en": "Could we meet in the middle?", "de": "Können wir uns in der Mitte treffen?" },
+      { "en": "I'm not entirely convinced.", "de": "Ich bin nicht ganz überzeugt." }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Deine Stadt will das Freibad nur noch am Wochenende öffnen. Schreib einen Leserbrief an die Zeitung.",
+    "punkte": ["Sag klar, welchen Standpunkt du hast.", "Geh auf ein Argument der Gegenseite ein.", "Nenn mindestens zwei Gründe.", "Schlag einen Kompromiss vor."],
+    "woerter": 130,
+    "muster": "The council wants to open the outdoor pool only at weekends. Although I understand that the city has to save money, I'm not convinced that this is the right way. The council claims that hardly anybody swims during the week. That may be true for rainy days in May. In July, however, the pool is full every afternoon. Many families can't afford a holiday, whereas a day at the pool costs only four euros. Older people also need it, because they tend to come early, when it is quiet. Closing it from Monday to Friday might save money, but we would lose a meeting place. Why don't we look for a compromise? The pool could open later in the morning in May and September. Despite all the problems, a town without a pool is simply not the same. Petra Lang"
+  }
+}

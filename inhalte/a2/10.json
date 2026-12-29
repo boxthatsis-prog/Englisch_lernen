@@ -1,0 +1,147 @@
+{
+  "stufe": "a2",
+  "nr": 10,
+  "titel": "If it doesn't work, ...",
+  "thema": "Technik, Internet und Telefon",
+  "ziele": ["Du beschreibst ein Problem mit einem Gerät.", "Du verstehst und gibst einfache Anleitungen.", "Du sagst, was passiert, wenn man etwas tut."],
+  "woerter": [
+    { "en": "device", "de": "Gerät", "art": "n", "satz": "How many devices are on your Wi-Fi?", "satzDe": "Wie viele Geräte sind in deinem WLAN?", "tipp": "Für Handy, Tablet, Computer. Hinten betont: deVICE." },
+    { "en": "screen", "de": "Bildschirm", "auchDe": ["Display"], "auchEn": ["display", "monitor"], "art": "n", "satz": "The screen stays black.", "satzDe": "Der Bildschirm bleibt schwarz." },
+    { "en": "button", "de": "Knopf", "auchDe": ["Taste", "Schaltfläche"], "art": "n", "satz": "What happens if I press the red button?", "satzDe": "Was passiert, wenn ich auf den roten Knopf drücke?" },
+    { "en": "press", "de": "drücken", "auchDe": ["drücken auf"], "auchEn": ["push"], "art": "v", "satz": "Press any button to start.", "satzDe": "Drück einen beliebigen Knopf, um zu starten.", "tipp": "Ohne Wort für „auf“: „press the button“." },
+    { "en": "battery", "de": "Akku", "auchDe": ["Batterie"], "art": "n", "satz": "My battery is almost empty.", "satzDe": "Mein Akku ist fast leer.", "tipp": "Das Englische unterscheidet nicht zwischen Batterie und Akku.", "bild": "🔋" },
+    { "en": "charge", "de": "aufladen", "auchDe": ["laden"], "auchEn": ["recharge"], "art": "v", "satz": "If you charge it now, it'll be full tonight.", "satzDe": "Wenn du es jetzt auflädst, ist es heute Abend voll." },
+    { "en": "charger", "de": "Ladegerät", "auchDe": ["Ladekabel"], "art": "n", "satz": "Can I borrow your charger?", "satzDe": "Kann ich mir dein Ladegerät ausleihen?" },
+    { "en": "cable", "de": "Kabel", "art": "n", "satz": "Try a different cable first.", "satzDe": "Probier zuerst ein anderes Kabel." },
+    { "en": "connect", "de": "verbinden", "auchDe": ["anschließen"], "art": "v", "satz": "I can't connect my phone to the car.", "satzDe": "Ich kann mein Handy nicht mit dem Auto verbinden.", "tipp": "Immer mit „to“: „connect to“." },
+    { "en": "Wi-Fi", "de": "WLAN", "art": "n", "satz": "What's the Wi-Fi password, please?", "satzDe": "Wie ist bitte das WLAN-Passwort?", "tipp": "„WLAN“ sagt auf Englisch fast niemand. Gesprochen etwa „uai-fai“." },
+    { "en": "signal", "de": "Empfang", "auchDe": ["Signal", "Netz"], "auchEn": ["reception"], "art": "n", "satz": "There's no signal in the lift.", "satzDe": "Im Aufzug gibt es keinen Empfang.", "bild": "📶" },
+    { "en": "password", "de": "Passwort", "auchDe": ["Kennwort"], "art": "n", "satz": "I've forgotten my password again.", "satzDe": "Ich habe mein Passwort schon wieder vergessen.", "bild": "🔑" },
+    { "en": "account", "de": "Konto", "auchDe": ["Benutzerkonto"], "art": "n", "satz": "You need an account to use this app.", "satzDe": "Für diese App brauchst du ein Konto.", "tipp": "Auch das Konto bei der Bank: „bank account“." },
+    { "en": "download", "de": "herunterladen", "auchDe": ["runterladen", "downloaden"], "art": "v", "satz": "Download the app before your trip.", "satzDe": "Lade die App vor deiner Reise herunter." },
+    { "en": "install", "de": "installieren", "art": "v", "satz": "The computer has to install something.", "satzDe": "Der Computer muss etwas installieren." },
+    { "en": "update", "de": "aktualisieren", "auchDe": ["updaten"], "art": "v", "satz": "If you update the app, it'll work again.", "satzDe": "Wenn du die App aktualisierst, funktioniert sie wieder." },
+    { "en": "restart", "de": "neu starten", "auchEn": ["reboot"], "art": "v", "satz": "Did you restart the computer?", "satzDe": "Hast du den Computer neu gestartet?" },
+    { "en": "save", "de": "speichern", "auchDe": ["sparen", "retten"], "art": "v", "satz": "Don't forget to save your work.", "satzDe": "Vergiss nicht, deine Arbeit zu speichern.", "tipp": "Heißt auch „sparen“ und „retten“: „save money“, „save a life“." },
+    { "en": "delete", "de": "löschen", "art": "v", "satz": "If you delete the photo, it's gone.", "satzDe": "Wenn du das Foto löschst, ist es weg." },
+    { "en": "error message", "de": "Fehlermeldung", "art": "n", "satz": "I get an error message every time.", "satzDe": "Ich bekomme jedes Mal eine Fehlermeldung." },
+    { "en": "instructions", "de": "Anleitung", "auchDe": ["Anweisungen", "Gebrauchsanweisung"], "auchEn": ["manual"], "art": "n", "satz": "Tom never reads the instructions.", "satzDe": "Tom liest nie die Anleitung.", "tipp": "Fast immer in der Mehrzahl." },
+    { "en": "call back", "de": "zurückrufen", "auchEn": ["ring back", "phone back"], "art": "v", "satz": "Could you call me back in ten minutes?", "satzDe": "Könnten Sie mich in zehn Minuten zurückrufen?", "tipp": "„Me“ steht in der Mitte: „call me back“." },
+    { "en": "hang up", "de": "auflegen", "art": "v", "satz": "Please don't hang up, I'll be quick!", "satzDe": "Bitte legen Sie nicht auf, ich mache schnell!", "tipp": "hang, hung, hung" },
+    { "en": "work", "de": "funktionieren", "auchDe": ["arbeiten", "gehen"], "auchEn": ["function"], "art": "v", "satz": "The printer doesn't work.", "satzDe": "Der Drucker funktioniert nicht.", "tipp": "Bei Geräten heißt „work“ funktionieren. „Es geht nicht“ ist nie „it doesn't go“." },
+    { "en": "if", "de": "wenn (falls)", "auchDe": ["falls", "ob"], "art": "konj", "satz": "If you need help, call me.", "satzDe": "Wenn du Hilfe brauchst, ruf mich an.", "tipp": "Passt „falls“, dann nimm „if“. Bei etwas, das sicher kommt, nimm „when“." }
+  ],
+  "grammatik": {
+    "titel": "if: Was passiert, wenn ...?",
+    "erklaerung": [
+      "Gilt etwas immer, steht in beiden Teilen die Gegenwart: *If the battery is empty, the screen stays black.*",
+      "Geht es um eine mögliche Folge in der Zukunft, steht nach *if* die Gegenwart und im anderen Teil **will**: *If it rains, we'll take the bus.*",
+      "Direkt im *if*-Teil steht hier nie **will**, auch wenn du an morgen denkst.",
+      "Im anderen Teil passt auch eine Aufforderung: *If it doesn't work, call me.*",
+      "Beginnt der Satz mit *if*, trennt ein Komma die Teile. Steht *if* in der Mitte, fällt das Komma weg.",
+      "Das deutsche „wenn“ hat zwei Übersetzungen: **if** heißt „falls“, **when** heißt „sobald“ oder „immer wenn“: *When I get home, I'll call you.*"
+    ],
+    "tabelle": { "kopf": ["Wofür", "if-Teil", "anderer Teil"], "zeilen": [["immer so", "If you press this button,", "the light comes on."], ["möglich", "If we don't hurry,", "we'll miss the train."], ["Aufforderung", "If you have a problem,", "call this number."], ["Frage", "If the Wi-Fi doesn't work,", "what will you do?"]] },
+    "beispiele": [
+      { "en": "If you hold the button for five seconds, the phone restarts.", "de": "Wenn man den Knopf fünf Sekunden gedrückt hält, startet das Handy neu." },
+      { "en": "If I find your charger, I'll bring it to you.", "de": "Wenn ich dein Ladegerät finde, bringe ich es dir." },
+      { "en": "I won't hear you if the music is too loud.", "de": "Ich höre dich nicht, wenn die Musik zu laut ist." },
+      { "en": "What will you do if the train is late?", "de": "Was machst du, wenn der Zug Verspätung hat?" },
+      { "en": "If you don't know the password, ask Grace.", "de": "Wenn du das Passwort nicht weißt, frag Grace." }
+    ],
+    "fallen": [
+      { "falsch": "If it will rain, we'll stay at home.", "richtig": "If it rains, we'll stay at home.", "warum": "Nach „if“ steht die Gegenwart, nicht „will“." },
+      { "falsch": "When I win the lottery, I'll buy a boat.", "richtig": "If I win the lottery, I'll buy a boat.", "warum": "Es ist nicht sicher, dass du gewinnst. Dann heißt „wenn“ immer „if“." },
+      { "falsch": "My phone doesn't go.", "richtig": "My phone doesn't work.", "warum": "„Gehen“ im Sinn von funktionieren heißt „work“." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "If the battery ___ empty, the screen stays black.", "optionen": ["will be", "is", "be"], "richtig": 1, "warum": "Nach „if“ steht die Gegenwart." },
+    { "t": "wahl", "frage": "If you ___ me your number, I'll call you back.", "optionen": ["give", "will give", "gave"], "richtig": 0, "warum": "Die Folge steht mit „will“, nach „if“ bleibt die Gegenwart." },
+    { "t": "wahl", "frage": "Vielleicht ruft Jack an, vielleicht auch nicht: “___ Jack calls, please tell me.”", "optionen": ["When", "Than", "If"], "richtig": 2, "warum": "Es ist nicht sicher, also „if“. „When“ hieße: Er ruft ganz bestimmt an." },
+    { "t": "wahl", "frage": "Your phone is almost empty. What do you need?", "optionen": ["a password", "a charger", "a screen"], "richtig": 1 },
+    { "t": "luecke", "satz": "What will you do if your phone ___ tomorrow?", "loesung": ["breaks"], "hilfe": "break", "warum": "Nach „if“ steht die Gegenwart, bei „your phone“ mit „-s“." },
+    { "t": "luecke", "satz": "If it ___ work, try a different cable.", "loesung": ["doesn't", "does not"], "hilfe": "do, verneint" },
+    { "t": "luecke", "satz": "If we don't leave now, we ___ the bus.", "loesung": ["will miss", "'ll miss", "are going to miss", "'re going to miss"], "hilfe": "miss, mit will", "warum": "Den Bus verpasst ihr erst später, also „will“." },
+    { "t": "luecke", "satz": "I don't need these photos. I'll ___ them.", "loesung": ["delete"], "hilfe": "löschen" },
+    { "t": "ordnen", "de": "Was passiert, wenn ich auf diesen Knopf drücke?", "satz": "What happens if I press this button?", "stoerer": ["will"] },
+    { "t": "ordnen", "de": "Wenn es nicht funktioniert, ruf mich an.", "satz": "If it doesn't work, call me.", "auch": ["Call me if it doesn't work."], "stoerer": ["don't"] },
+    { "t": "ordnen", "de": "Wenn es morgen regnet, bleiben wir zu Hause.", "satz": "If it rains tomorrow, we'll stay at home.", "auch": ["We'll stay at home if it rains tomorrow."], "stoerer": ["rain"] },
+    { "t": "uebersetzen", "de": "Das WLAN funktioniert nicht.", "en": ["The Wi-Fi does not work.", "The Wi-Fi is not working.", "The wifi does not work.", "The wifi is not working."] },
+    { "t": "uebersetzen", "de": "Ich rufe dich zurück.", "en": ["I will call you back.", "I will ring you back.", "I will phone you back."], "warum": "Du entscheidest es gerade, also „I'll“. „You“ steht in der Mitte." },
+    { "t": "uebersetzen", "de": "Wenn du Hilfe brauchst, ruf mich an.", "en": ["If you need help, call me.", "Call me if you need help.", "If you need help, ring me.", "Ring me if you need help.", "If you need help, phone me.", "Phone me if you need help.", "If you need any help, call me.", "Call me if you need any help.", "If you need help, give me a call.", "Give me a call if you need help."] },
+    { "t": "uebersetzen", "de": "Wenn ich das Passwort vergesse, hilft mir Tom.", "en": ["If I forget the password, Tom will help me.", "Tom will help me if I forget the password.", "If I forget the password, Tom helps me.", "Tom helps me if I forget the password.", "When I forget the password, Tom helps me.", "Tom helps me when I forget the password."] },
+    { "t": "fehler", "satz": "If it will rain, we'll take the bus.", "richtig": ["If it rains, we'll take the bus."], "warum": "Nach „if“ steht die Gegenwart, nicht „will“." },
+    { "t": "fehler", "satz": "If you restart the computer, it will works.", "richtig": ["If you restart the computer, it will work.", "If you restart the computer, it works."], "warum": "Nach „will“ steht die Grundform ohne „-s“." },
+    { "t": "umformen", "aufgabe": "Verbinde die Sätze. Fang mit „if“ an.", "satz": "You press this button. The music stops.", "loesung": ["If you press this button, the music stops.", "If you press this button, the music will stop."] }
+  ],
+  "dialog": {
+    "titel": "A call from Chicago",
+    "ort": "Mia hat Dienst am Kundentelefon von Tidewell. Ein Anruf aus den USA.",
+    "zeilen": [
+      { "wer": "mia", "en": "Tidewell customer service, this is Mia. How can I help you?", "de": "Tidewell Kundendienst, Mia am Apparat. Wie kann ich Ihnen helfen?" },
+      { "wer": "jack", "en": "Hi, this is Jack Miller from Chicago. I bought one of your bikes on vacation, and it's dead.", "de": "Hallo, hier ist Jack Miller aus Chicago. Ich habe im Urlaub eins Ihrer Fahrräder gekauft, und es ist tot." },
+      { "wer": "mia", "en": "I'm sorry to hear that, Mr Miller. What happens if you press the green button?", "de": "Das tut mir leid, Mr Miller. Was passiert, wenn Sie auf den grünen Knopf drücken?" },
+      { "wer": "jack", "en": "Nothing. No light, no sound, nothing.", "de": "Nichts. Kein Licht, kein Ton, nichts." },
+      { "wer": "mia", "en": "If the battery is empty, the screen stays black. Did you charge it?", "de": "Wenn der Akku leer ist, bleibt das Display schwarz. Haben Sie ihn aufgeladen?" },
+      { "wer": "jack", "en": "Sure. All night, in my kitchen. I read the instructions!", "de": "Klar. Die ganze Nacht, in meiner Küche. Ich habe die Anleitung gelesen!" },
+      { "wer": "mia", "en": "Good. If you hold the button for five seconds, the bike will restart.", "de": "Gut. Wenn Sie den Knopf fünf Sekunden gedrückt halten, startet das Rad neu." },
+      { "wer": "jack", "en": "Five, four, three, two, one. Nope. Nothing.", "de": "Fünf, vier, drei, zwei, eins. Nee. Nichts." },
+      { "wer": "mia", "en": "Strange. Could you send me a photo of the bike?", "de": "Seltsam. Könnten Sie mir ein Foto vom Rad schicken?" },
+      { "wer": "jack", "en": "Hold on. I'm sending it from my cell phone.", "de": "Moment. Ich schicke es vom Handy." },
+      { "wer": "mia", "en": "Thank you, here it is. Mr Miller, I can see a hole under the saddle. Where's the battery now?", "de": "Danke, da ist es. Mr Miller, ich sehe ein Loch unter dem Sattel. Wo ist denn der Akku jetzt?" },
+      { "wer": "jack", "en": "The battery? It's in my kitchen. Oh.", "de": "Der Akku? In meiner Küche. Oh." },
+      { "wer": "mia", "en": "If you put it back in, everything will be fine.", "de": "Wenn Sie ihn wieder einsetzen, wird alles gut." },
+      { "wer": "jack", "en": "Mia, if you don't tell anyone about this, I'll buy ten more bikes!", "de": "Mia, wenn Sie niemandem davon erzählen, kaufe ich noch zehn Fahrräder!" }
+    ],
+    "fragen": [
+      { "frage": "Where did Jack buy the bike?", "optionen": ["in Chicago", "on holiday", "on the internet"], "richtig": 1 },
+      { "frage": "What happens when Jack presses the green button?", "optionen": ["A light comes on.", "The bike restarts.", "Nothing happens."], "richtig": 2 },
+      { "frage": "What does Mia ask for?", "optionen": ["a photo", "the instructions", "Jack's address"], "richtig": 0 },
+      { "frage": "Why doesn't the bike work?", "optionen": ["The battery is empty.", "The button is broken.", "The battery isn't in the bike."], "richtig": 2 }
+    ]
+  },
+  "lesen": {
+    "titel": "No internet? Try this first!",
+    "art": "Hilfeseite eines Internetanbieters",
+    "absaetze": [
+      "Your internet doesn't work? Don't worry. If you follow these steps, you'll be back online in a few minutes.",
+      "Step 1: Look at your router. If the light is green, there's no problem with the line. In this case, restart your phone or computer. If the light is red, go to step 2.",
+      "Step 2: Turn the router off, wait for thirty seconds and turn it on again. Please don't press the small button on the back. If you press it, you'll lose your password and all your settings!",
+      "Step 3: Is the light still red? Then something is wrong outside your home. Call us on 08081 570 111. We're there day and night. If you call before 8 am, you won't have to wait long. Please have your customer number ready."
+    ],
+    "hilfe": [{ "en": "follow", "de": "befolgen" }, { "en": "step", "de": "Schritt" }, { "en": "line", "de": "Leitung" }, { "en": "settings", "de": "Einstellungen" }, { "en": "outside", "de": "außerhalb" }, { "en": "customer number", "de": "Kundennummer" }],
+    "fragen": [
+      { "frage": "What should you do if the light is green?", "optionen": ["restart your phone or computer", "call the company", "turn off the router"], "richtig": 0 },
+      { "frage": "What happens if you press the small button?", "optionen": ["The light turns green.", "You lose your password.", "The router calls for help."], "richtig": 1 },
+      { "frage": "What does a red light after step 2 mean?", "optionen": ["Your computer is old.", "Your password is wrong.", "The problem is outside your home."], "richtig": 2 },
+      { "frage": "When is a good time to call?", "optionen": ["early in the morning", "at lunchtime", "in the evening"], "richtig": 0 }
+    ]
+  },
+  "aussprache": {
+    "titel": "Vorn oder hinten betont: PASSword und deVICE",
+    "erklaerung": "Viele Technikwörter kennst du aus dem Deutschen, aber die Betonung ist anders. Nomen betonst du meist vorn: PASSword, SIGnal, BATtery. Ausnahmen sind deVICE und acCOUNT. Verben betonst du oft hinten: conNECT, deLETE, inSTALL. Sprich die betonte Silbe länger und lauter.",
+    "saetze": ["I can't connect this device.", "Did you delete the message?", "The battery is empty.", "Please install the new version."]
+  },
+  "sprechen": {
+    "situation": "Dein Internet funktioniert seit gestern nicht. Du rufst die Hotline an.",
+    "deineRolle": "Du beschreibst das Problem und folgst den Anweisungen.",
+    "rolleKi": "You are Dev, a patient technician on an internet helpline. Ask what the customer sees on the router and what they have already done. Give three simple instructions, one at a time, and use “if”. In the end you find out that a cable is not connected.",
+    "start": "Hello, this is Dev from the internet helpline. What's the problem?",
+    "aufgaben": ["Beschreib, was nicht funktioniert.", "Sag, was du schon probiert hast.", "Frag, was passiert, wenn es weiter nicht geht."],
+    "redemittel": [
+      { "en": "My Wi-Fi doesn't work.", "de": "Mein WLAN funktioniert nicht." },
+      { "en": "The light on the router is red.", "de": "Das Licht am Router ist rot." },
+      { "en": "I restarted it twice.", "de": "Ich habe ihn zweimal neu gestartet." },
+      { "en": "What happens if I press this button?", "de": "Was passiert, wenn ich auf diesen Knopf drücke?" },
+      { "en": "What should I do if it doesn't help?", "de": "Was soll ich tun, wenn das nicht hilft?" },
+      { "en": "Could you call me back?", "de": "Könnten Sie mich zurückrufen?" }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Eine Freundin wohnt übers Wochenende in deiner Wohnung. Schreib ihr Hinweise zu Technik und Notfällen.",
+    "punkte": ["Schreib, wie sie ins WLAN kommt.", "Erklär, was sie tun soll, wenn ein Gerät nicht funktioniert.", "Schreib, wen sie bei einem Problem anrufen kann."],
+    "woerter": 65,
+    "muster": "Hi Anna, welcome to my flat! The Wi-Fi password is on the fridge. If the internet doesn't work, restart the router. If you want to watch TV, press the blue button first. The washing machine is old, so it's very noisy, but that's normal. If you have a problem with the water, my neighbour Tom will help you, or he'll call Grace. If you need me, send me a message and I'll call you back. Enjoy Bristol! Mia"
+  }
+}

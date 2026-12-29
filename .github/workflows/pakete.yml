@@ -1,0 +1,119 @@
+name: Tests und Pakete
+# Jeder Push wird geprüft und gebaut. Veröffentlicht wird nur, wenn jemand eine Fassung mit einem Tag wie v1.0.0 markiert.
+on:
+  push:
+    branches: ['**']
+    tags: ['v*']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ !startsWith(github.ref, 'refs/tags/') }}
+jobs:
+  pc:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { system: windows-latest, ziel: win, programm: ausgabe/pakete/win-unpacked/Englisch-Werkstatt.exe }
+          - { system: ubuntu-latest, ziel: linux, programm: ausgabe/pakete/linux-unpacked/englisch-werkstatt }
+          - { system: macos-latest, ziel: mac, programm: ausgabe/pakete/mac-arm64/Englisch-Werkstatt.app/Contents/MacOS/Englisch-Werkstatt }
+    runs-on: ${{ matrix.system }}
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 24, cache: npm }
+      # Ubuntu sperrt sonst die Sandbox von Chromium.
+      - if: runner.os == 'Linux'
+        run: sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+      - run: npm ci
+      - run: npm run typen
+      - run: npm test
+      - if: runner.os == 'Linux'
+        run: npx install-electron && xvfb-run -a npm run test:pc -- --trace off
+      - run: npm run paket:${{ matrix.ziel }}
+        env: { CSC_IDENTITY_AUTO_DISCOVERY: 'false' }
+      - name: Gepacktes Programm starten und prüfen
+        shell: bash
+        run: |
+          if [ "$RUNNER_OS" = Linux ]; then xvfb-run -a node werkzeuge/paket-pruefen.mjs "${{ matrix.programm }}"
+          else node werkzeuge/paket-pruefen.mjs "${{ matrix.programm }}"; fi
+      - uses: actions/upload-artifact@v7
+        with:
+          name: PC-${{ matrix.ziel }}
+          path: |
+            ausgabe/pakete/*.exe
+            ausgabe/pakete/*.AppImage
+            ausgabe/pakete/*.dmg
+          if-no-files-found: error
+
+  handy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      ENGLISCH_KEYSTORE_PASSWORT: ${{ secrets.ENGLISCH_KEYSTORE_PASSWORT }}
+      KEYSTORE_BASE64: ${{ secrets.ENGLISCH_KEYSTORE_BASE64 }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 24, cache: npm }
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npm run inhalte
+      - run: npm run test:web -- --trace off
+      - name: Android vorbereiten
+        run: |
+          echo "JAVA_HOME=$JAVA_HOME_21_X64" >> "$GITHUB_ENV"
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-37.0" "build-tools;37.0.0" "platform-tools" "emulator" "system-images;android-35;google_apis;x86_64" > /dev/null
+          if [ -n "$KEYSTORE_BASE64" ]; then
+            echo "$KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/englisch.jks"
+            echo "ENGLISCH_KEYSTORE=$RUNNER_TEMP/englisch.jks" >> "$GITHUB_ENV"
+          fi
+      - name: Android-App bauen
+        run: |
+          npm run apk
+          (cd android && ./gradlew assembleDebug --console=plain)
+          mkdir -p ausgabe/android
+          cp android/app/build/outputs/apk/release/app-release.apk "ausgabe/android/Englisch-Werkstatt-Android-$(node -p "require('./package.json').version").apk"
+      - name: Android-App im Emulator prüfen
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules > /dev/null
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+          export PATH="$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$ANDROID_HOME/cmdline-tools/latest/bin:$PATH"
+          export ANDROID_AVD_HOME="$RUNNER_TEMP/avd"; mkdir -p "$ANDROID_AVD_HOME"
+          echo no | avdmanager create avd -n handy -k "system-images;android-35;google_apis;x86_64" -d pixel_7 > /dev/null
+          emulator -avd handy -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect > "$RUNNER_TEMP/emulator.log" 2>&1 &
+          timeout 600 sh -c 'adb wait-for-device; until [ "$(adb shell getprop sys.boot_completed | tr -d "\r")" = 1 ]; do sleep 3; done'
+          node werkzeuge/apk-pruefen.mjs android/app/build/outputs/apk/debug/app-debug.apk
+          adb emu kill || true
+      - if: always()
+        uses: actions/upload-artifact@v7
+        with: { name: Android-Bilder, path: ausgabe/android-bilder, if-no-files-found: ignore }
+      - uses: actions/upload-artifact@v7
+        with: { name: Android, path: ausgabe/android/*.apk, if-no-files-found: error }
+      - if: startsWith(github.ref, 'refs/tags/')
+        uses: actions/upload-pages-artifact@v4
+        with: { path: ausgabe/web }
+
+  veroeffentlichen:
+    if: startsWith(github.ref, 'refs/tags/')
+    needs: [pc, handy]
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      contents: write
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.seite.outputs.page_url }}
+    steps:
+      - run: |
+          gh run download "$GITHUB_RUN_ID" --dir pakete -n PC-win -n PC-linux -n PC-mac -n Android
+          gh release create "$GITHUB_REF_NAME" pakete/*/* --title "Englisch-Werkstatt $GITHUB_REF_NAME"
+        env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}' }
+      - id: seite
+        uses: actions/deploy-pages@v4

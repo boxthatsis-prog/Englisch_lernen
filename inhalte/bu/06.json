@@ -1,0 +1,151 @@
+{
+  "stufe": "bu",
+  "nr": 6,
+  "titel": "The numbers",
+  "thema": "Zahlen, Diagramme, Entwicklungen",
+  "ziele": ["Du beschreibst, wie sich Zahlen entwickeln.", "Du erklärst ein Diagramm und nennst Gründe.", "Du liest und schreibst englische Zahlen ohne Missverständnisse."],
+  "woerter": [
+    { "en": "figures", "de": "Zahlen", "auchEn": ["numbers"], "art": "n", "satz": "The figures for May look much better.", "satzDe": "Die Zahlen für Mai sehen viel besser aus.", "tipp": "In der Einzahl heißt „figure“ Zahl, Ziffer oder Figur." },
+    { "en": "turnover", "de": "Umsatz", "auchEn": ["revenue", "sales"], "art": "n", "satz": "Our turnover is higher than last year.", "satzDe": "Unser Umsatz ist höher als letztes Jahr.", "tipp": "In den USA sagt man „revenue“." },
+    { "en": "profit", "de": "Gewinn", "auchDe": ["Profit"], "art": "n", "satz": "We made a small profit in our first year.", "satzDe": "Wir haben im ersten Jahr einen kleinen Gewinn gemacht." },
+    { "en": "loss", "de": "Verlust", "art": "n", "satz": "The restaurant makes a loss every January.", "satzDe": "Das Restaurant macht jeden Januar Verlust." },
+    { "en": "growth", "de": "Wachstum", "art": "n", "satz": "Fast growth isn't always healthy.", "satzDe": "Schnelles Wachstum ist nicht immer gesund." },
+    { "en": "market share", "de": "Marktanteil", "art": "n", "satz": "Their market share is about fifteen per cent.", "satzDe": "Ihr Marktanteil liegt bei etwa fünfzehn Prozent." },
+    { "en": "quarter", "de": "Quartal", "auchDe": ["Vierteljahr", "Viertel"], "art": "n", "satz": "The first quarter is always the quietest.", "satzDe": "Das erste Quartal ist immer das ruhigste." },
+    { "en": "forecast", "de": "Prognose", "auchDe": ["Vorhersage", "Voraussage"], "auchEn": ["prediction", "projection"], "art": "n", "satz": "The forecast for the summer is very good.", "satzDe": "Die Prognose für den Sommer ist sehr gut." },
+    { "en": "overheads", "de": "laufende Betriebskosten", "auchDe": ["Gemeinkosten", "Fixkosten", "laufende Kosten", "Betriebskosten"], "auchEn": ["running costs", "operating costs", "fixed costs", "overhead costs"], "art": "n", "satz": "We moved to a smaller office to reduce our overheads.", "satzDe": "Wir sind in ein kleineres Büro gezogen, um die laufenden Betriebskosten zu senken.", "tipp": "Alles, was immer anfällt: Miete, Strom, Versicherung. In den USA „overhead“ ohne s." },
+    { "en": "average", "de": "Durchschnitt", "auchDe": ["Mittelwert"], "art": "n", "satz": "On average, a repair takes two hours.", "satzDe": "Im Durchschnitt dauert eine Reparatur zwei Stunden." },
+    { "en": "percentage", "de": "Prozentsatz", "auchDe": ["Anteil", "prozentualer Anteil"], "art": "n", "satz": "A large percentage of our guests come back.", "satzDe": "Ein großer Prozentsatz unserer Gäste kommt wieder.", "tipp": "Nach einer Zahl steht „per cent“: „ten per cent“." },
+    { "en": "bar chart", "de": "Balkendiagramm", "auchDe": ["Säulendiagramm"], "auchEn": ["bar graph"], "art": "n", "satz": "The bar chart compares our four branches.", "satzDe": "Das Balkendiagramm vergleicht unsere vier Filialen.", "bild": "📊", "tipp": "Das Kreisdiagramm heißt „pie chart“." },
+    { "en": "increase", "de": "steigen", "auchDe": ["zunehmen", "sich erhöhen", "erhöhen", "steigern"], "auchEn": ["rise", "go up", "grow"], "art": "v", "satz": "The number of visitors has increased every year.", "satzDe": "Die Zahl der Besucher ist jedes Jahr gestiegen." },
+    { "en": "decline", "de": "zurückgehen", "auchDe": ["sinken", "abnehmen", "fallen"], "auchEn": ["decrease", "fall", "go down", "drop"], "art": "v", "satz": "Sales of printed newspapers are still declining.", "satzDe": "Die Verkäufe gedruckter Zeitungen gehen immer noch zurück." },
+    { "en": "peak", "de": "den Höchststand erreichen", "auchDe": ["den Höhepunkt erreichen", "seinen Höchststand erreichen", "seinen Höhepunkt erreichen"], "auchEn": ["reach a peak"], "art": "v", "satz": "Demand usually peaks in the week before Christmas.", "satzDe": "Die Nachfrage erreicht meist in der Woche vor Weihnachten ihren Höchststand." },
+    { "en": "level off", "de": "sich einpendeln", "auchDe": ["sich stabilisieren", "abflachen"], "auchEn": ["stabilise", "flatten out"], "art": "v", "satz": "Prices rose until May and then levelled off.", "satzDe": "Die Preise stiegen bis Mai und haben sich dann eingependelt." },
+    { "en": "recover", "de": "sich erholen", "auchEn": ["bounce back"], "art": "v", "satz": "The industry has recovered from the crisis.", "satzDe": "Die Branche hat sich von der Krise erholt." },
+    { "en": "double", "de": "sich verdoppeln", "auchDe": ["verdoppeln"], "art": "v", "satz": "Our electricity bill has doubled since last year.", "satzDe": "Unsere Stromrechnung hat sich seit letztem Jahr verdoppelt." },
+    { "en": "fluctuate", "de": "schwanken", "auchEn": ["vary", "go up and down"], "art": "v", "satz": "The price of coffee fluctuates from month to month.", "satzDe": "Der Kaffeepreis schwankt von Monat zu Monat." },
+    { "en": "account for", "de": "ausmachen", "auchDe": ["einen Anteil haben von"], "auchEn": ["make up"], "art": "v", "satz": "Regular customers account for half of our income.", "satzDe": "Stammkunden machen die Hälfte unserer Einnahmen aus." },
+    { "en": "break even", "de": "kostendeckend arbeiten", "auchDe": ["die Gewinnschwelle erreichen", "kostendeckend sein", "weder Gewinn noch Verlust machen"], "art": "wendung", "satz": "We need sixty guests a day to break even.", "satzDe": "Wir brauchen sechzig Gäste am Tag, um kostendeckend zu arbeiten.", "tipp": "break, broke, broken" },
+    { "en": "steady", "de": "stetig", "auchDe": ["gleichmäßig", "beständig", "konstant"], "auchEn": ["constant", "continuous"], "art": "adj", "satz": "There has been a steady rise in online orders.", "satzDe": "Die Onlinebestellungen sind stetig gestiegen." },
+    { "en": "sharp", "de": "stark", "auchDe": ["deutlich", "steil", "scharf"], "auchEn": ["steep", "dramatic"], "art": "adj", "satz": "We saw a sharp fall in demand after the holidays.", "satzDe": "Nach den Feiertagen gab es einen starken Rückgang der Nachfrage.", "tipp": "Beim Verb wird daraus „sharply“: „Demand fell sharply.“" },
+    { "en": "slight", "de": "leicht", "auchDe": ["gering", "geringfügig"], "auchEn": ["small", "minor"], "art": "adj", "satz": "Expect a slight delay because of the snow.", "satzDe": "Rechnen Sie wegen des Schnees mit einer leichten Verspätung." },
+    { "en": "roughly", "de": "ungefähr", "auchDe": ["etwa", "circa", "rund", "grob"], "auchEn": ["approximately", "about", "around"], "art": "adv", "satz": "The work will cost roughly two thousand euros.", "satzDe": "Die Arbeiten kosten ungefähr zweitausend Euro." }
+  ],
+  "grammatik": {
+    "titel": "Zahlen in Bewegung: by, to, in, of",
+    "erklaerung": [
+      "„Um“ heißt **by**, „auf“ heißt **to**, „von“ heißt **from**: *Prices rose by 5 per cent, from £100 to £105.* Verwechselst du „by“ und „to“, ist die Zahl falsch.",
+      "Mit Nomen heißt es: Was steigt, steht mit **in**, wie viel, steht mit **of**: *a rise in sales*, *a rise of 5 per cent*.",
+      "Verb und Adverb gehören zusammen, Nomen und Adjektiv auch: *Sales rose sharply. There was a sharp rise in sales.*",
+      "**rise** passiert von allein, **raise** macht jemand: *Prices rose. We raised our prices.*",
+      "Punkt und Komma sind vertauscht. *1,200* heißt tausendzweihundert, *1.2* heißt eins Komma zwei und wird *one point two* gesprochen. Eine Milliarde ist *a billion*."
+    ],
+    "tabelle": { "kopf": ["Deutsch", "mit Verb", "mit Nomen"], "zeilen": [["stark steigen", "Sales rose sharply.", "a sharp rise in sales"], ["leicht sinken", "Costs fell slightly.", "a slight fall in costs"], ["stetig wachsen", "Demand grew steadily.", "steady growth in demand"], ["um 5 % steigen", "Prices rose by 5%.", "a rise of 5%"], ["auf 500 sinken", "Orders fell to 500.", "a fall to 500"]] },
+    "beispiele": [
+      { "en": "Turnover increased by 8 per cent to £2 million.", "de": "Der Umsatz ist um 8 Prozent auf 2 Millionen Pfund gestiegen." },
+      { "en": "There was a slight decline in orders in August.", "de": "Im August gingen die Bestellungen leicht zurück." },
+      { "en": "Sales peaked in June and have been falling since then.", "de": "Die Verkäufe erreichten im Juni ihren Höchststand und sinken seitdem." },
+      { "en": "One in three customers pays by card.", "de": "Jeder dritte Kunde zahlt mit Karte." },
+      { "en": "The rate is currently 3.5 per cent.", "de": "Der Satz liegt derzeit bei 3,5 Prozent." }
+    ],
+    "fallen": [
+      { "falsch": "Sales increased with ten per cent.", "richtig": "Sales increased by ten per cent.", "warum": "„Um zehn Prozent“ heißt „by“." },
+      { "falsch": "We rose our prices.", "richtig": "We raised our prices.", "warum": "Wenn jemand etwas erhöht, heißt es „raise“. „Rise“ geht nur ohne Objekt." },
+      { "falsch": "The order is worth 1.500 pounds.", "richtig": "The order is worth 1,500 pounds.", "warum": "Im Englischen trennt das Komma die Tausender. 1.500 wäre eineinhalb." },
+      { "falsch": "The company made a profit of a milliard dollars.", "richtig": "The company made a profit of a billion dollars.", "warum": "Die Milliarde heißt „billion“, die Billion heißt „trillion“." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "„Der Umsatz ist um 8 Prozent gestiegen.“ Was stimmt?", "optionen": ["Turnover rose to 8 per cent.", "Turnover rose with 8 per cent.", "Turnover rose by 8 per cent."], "richtig": 2, "warum": "„By“ nennt den Unterschied, „to“ das Ergebnis." },
+    { "t": "wahl", "frage": "Du meinst tausendzweihundert Fahrräder. Was schreibst du?", "optionen": ["1.200 bikes", "1,200 bikes", "12,00 bikes"], "richtig": 1, "warum": "Tausender trennt man mit einem Komma. 1.200 läse man als „eins Komma zwei“." },
+    { "t": "wahl", "frage": "Was heißt „eine Milliarde Dollar“?", "optionen": ["a billion dollars", "a milliard dollars", "a trillion dollars"], "richtig": 0 },
+    { "t": "wahl", "frage": "Sales went up until June. Since then they have ___.", "optionen": ["levelled off", "accounted for", "set up"], "richtig": 0, "warum": "„Level off“ heißt: Die Kurve wird flach." },
+    { "t": "luecke", "satz": "There was a sharp rise ___ energy costs last winter.", "loesung": ["in"], "de": "Letzten Winter sind die Energiekosten stark gestiegen.", "warum": "Was steigt, steht mit „in“." },
+    { "t": "luecke", "satz": "Prices fell ___ last month.", "loesung": ["slightly"], "hilfe": "slight", "warum": "Beim Verb steht das Adverb mit -ly." },
+    { "t": "luecke", "satz": "Online orders account ___ half of our turnover.", "loesung": ["for"], "de": "Onlinebestellungen machen die Hälfte unseres Umsatzes aus." },
+    { "t": "luecke", "satz": "Our rent went up from £900 ___ £1,050.", "loesung": ["to"], "de": "Unsere Miete ist von 900 auf 1.050 Pfund gestiegen." },
+    { "t": "ordnen", "de": "Die Kosten sind stark gestiegen.", "satz": "Costs have risen sharply.", "auch": ["Costs have sharply risen."], "stoerer": ["sharp"] },
+    { "t": "ordnen", "de": "Im zweiten Quartal hat sich unser Gewinn verdoppelt.", "satz": "Our profit doubled in the second quarter.", "auch": ["In the second quarter our profit doubled."], "stoerer": ["at"] },
+    { "t": "ordnen", "de": "Wir erwarten einen leichten Rückgang der Nachfrage.", "satz": "We expect a slight decline in demand.", "stoerer": ["of"], "warum": "Was zurückgeht, steht mit „in“." },
+    { "t": "uebersetzen", "de": "Das ist nur eine Prognose.", "en": ["That is only a forecast.", "This is only a forecast.", "It is only a forecast.", "That is just a forecast.", "This is just a forecast.", "It is just a forecast.", "That is only a prediction.", "This is only a prediction.", "It is only a prediction.", "That is just a prediction.", "This is just a prediction.", "It is just a prediction."] },
+    { "t": "uebersetzen", "de": "Die Preise sind um zwei Euro gestiegen.", "en": ["Prices have risen by two euros.", "Prices rose by two euros.", "Prices have gone up by two euros.", "Prices went up by two euros.", "Prices have increased by two euros.", "Prices increased by two euros.", "The prices have risen by two euros.", "The prices rose by two euros.", "The prices have gone up by two euros.", "The prices went up by two euros.", "The prices have increased by two euros.", "The prices increased by two euros.", "Prices have gone up two euros.", "Prices went up two euros.", "The prices have gone up two euros.", "The prices went up two euros."], "warum": "„Um“ heißt bei Zahlen „by“." },
+    { "t": "uebersetzen", "de": "Wir haben letztes Jahr Verlust gemacht.", "en": ["We made a loss last year.", "Last year we made a loss.", "We made losses last year.", "We lost money last year."], "warum": "„Loss“ steht hier mit „a“." },
+    { "t": "uebersetzen", "de": "Im Durchschnitt verkaufen wir vierzig Räder im Monat.", "en": ["On average, we sell forty bikes a month.", "On average, we sell forty bikes per month.", "On average, we sell forty bikes every month.", "We sell forty bikes a month on average.", "We sell forty bikes per month on average.", "We sell an average of forty bikes a month.", "We sell an average of forty bikes per month.", "On average, we sell forty bicycles a month.", "On average, we sell forty bicycles per month."], "warum": "„Im Durchschnitt“ heißt „on average“, ohne Artikel." },
+    { "t": "fehler", "satz": "We rose our prices in January.", "richtig": ["We raised our prices in January.", "We increased our prices in January.", "We put up our prices in January.", "We put our prices up in January.", "Our prices rose in January."], "warum": "Wenn jemand die Preise erhöht, heißt es „raise“." },
+    { "t": "fehler", "satz": "There was a slight rise of sales in May.", "richtig": ["There was a slight rise in sales in May."], "warum": "Was steigt, steht mit „in“. Mit „of“ steht nur, wie viel." },
+    { "t": "umformen", "aufgabe": "Sag es mit einem Verb. Beginne mit „Demand“.", "satz": "There was a sharp fall in demand.", "loesung": ["Demand fell sharply.", "Demand has fallen sharply.", "Demand dropped sharply.", "Demand declined sharply.", "Demand decreased sharply.", "Demand went down sharply."], "warum": "Aus dem Adjektiv „sharp“ wird das Adverb „sharply“." }
+  ],
+  "dialog": {
+    "titel": "One point two bikes",
+    "ort": "Priyas Büro in Bristol. Mia ist aus Chicago zurück. Dev hat ihre Tabelle ausgedruckt.",
+    "namen": { "mann": "Dev Shah" },
+    "zeilen": [
+      { "wer": "mann", "en": "I've been through your figures, Mia, and I have one question. How do we sell one point two bikes?", "de": "Ich bin deine Zahlen durchgegangen, Mia, und habe eine Frage. Wie verkaufen wir eins Komma zwei Räder?" },
+      { "wer": "mia", "en": "One point two? It's one thousand two hundred! Over four years.", "de": "Eins Komma zwei? Das sind tausendzweihundert! Über vier Jahre." },
+      { "wer": "mann", "en": "You wrote it with a point.", "de": "Du hast es mit Punkt geschrieben." },
+      { "wer": "mia", "en": "Oh no. That's how we do it in Germany. A point for thousands and a comma for decimals.", "de": "Oh nein. In Deutschland macht man das so. Punkt bei den Tausendern und Komma bei den Nachkommastellen." },
+      { "wer": "priya", "en": "So our profit in the second year isn't twenty-five pounds?", "de": "Dann beträgt unser Gewinn im zweiten Jahr also nicht fünfundzwanzig Pfund?" },
+      { "wer": "mia", "en": "Twenty-five thousand!", "de": "Fünfundzwanzigtausend!" },
+      { "wer": "mann", "en": "That's a relief. I'd already cancelled the Christmas party.", "de": "Da bin ich erleichtert. Ich hatte schon die Weihnachtsfeier abgesagt." },
+      { "wer": "priya", "en": "Now, the bar chart. Why do sales grow slowly at first and then double in the third year?", "de": "Jetzt zum Balkendiagramm. Warum wachsen die Verkäufe anfangs langsam und verdoppeln sich dann im dritten Jahr?" },
+      { "wer": "mia", "en": "Because of the test. In the first year we sell only forty bikes and make a small loss. We break even at roughly three hundred.", "de": "Wegen des Tests. Im ersten Jahr verkaufen wir nur vierzig Räder und machen einen kleinen Verlust. Bei ungefähr dreihundert sind wir kostendeckend." },
+      { "wer": "mann", "en": "And demand falls by fifteen per cent every winter?", "de": "Und die Nachfrage sinkt jeden Winter um fünfzehn Prozent?" },
+      { "wer": "mia", "en": "That's the figure from Hamburg. In Chicago the drop could be sharper.", "de": "Das ist der Wert aus Hamburg. In Chicago könnte der Rückgang stärker ausfallen." },
+      { "wer": "priya", "en": "Dev, you're the careful one. What do you think?", "de": "Dev, du bist der Vorsichtige von uns. Was meinst du?" },
+      { "wer": "mann", "en": "The risk is high, but the growth is steady, and our overheads hardly change. I'd do it.", "de": "Das Risiko ist hoch, aber das Wachstum ist stetig, und unsere Betriebskosten ändern sich kaum. Ich würde es machen." },
+      { "wer": "priya", "en": "Then send Jack a price for forty bikes. And Mia? Commas!", "de": "Dann schick Jack einen Preis für vierzig Räder. Und Mia? Kommas!" }
+    ],
+    "fragen": [
+      { "frage": "What is wrong with Mia's figures?", "optionen": ["She has added them up wrongly.", "She has written large numbers the German way.", "She has used last year's prices."], "richtig": 1 },
+      { "frage": "Why will there be a loss in the first year?", "optionen": ["The office in Chicago will be expensive.", "The bikes will be too cheap.", "They will only sell bikes for the test."], "richtig": 2 },
+      { "frage": "What does Mia expect in Chicago in winter?", "optionen": ["a bigger fall in demand than in Hamburg", "steady demand", "higher prices"], "richtig": 0 },
+      { "frage": "What is Dev's opinion in the end?", "optionen": ["He wants to wait a year.", "He is in favour of the plan.", "He thinks the overheads are too high."], "richtig": 1 }
+    ]
+  },
+  "lesen": {
+    "titel": "The first quarter in figures",
+    "art": "Quartalsbericht an die Belegschaft",
+    "absaetze": [
+      "Sales. We sold 312 bikes between January and March, compared with 260 in the same quarter last year. That's an increase of 20 per cent. Turnover rose to £1.3 million. January was quiet, as usual. Sales recovered in February and peaked in the last week of March, just before our prices went up on 1 April.",
+      "Costs. Unfortunately, our costs have risen too. We're paying 12 per cent more for steel than a year ago, and our energy costs have doubled since October. As a result, profit grew by only 4 per cent, from £75,000 to £78,000.",
+      "Our customers. Delivery companies account for almost half of our turnover. Families make up another 30 per cent, and the rest comes from tradespeople and city councils. Orders from families have been declining slightly since last summer, probably because there are now more cheap bikes on the market.",
+      "Repairs. The average waiting time in the workshop fell from nine days to five. Thank you, Tom and team!",
+      "Forecast. We expect steady growth until the summer and a slight decline in the autumn. These figures don't include Chicago. If the test goes ahead, we'll probably make a small loss this year, because the costs come first and the income comes later.",
+      "If you'd like to see the detailed figures, you're welcome to visit me in my office. Bring a calculator and some cake. Dev Shah"
+    ],
+    "hilfe": [{ "en": "steel", "de": "Stahl" }, { "en": "as a result", "de": "infolgedessen" }, { "en": "income", "de": "Einnahmen" }, { "en": "go ahead", "de": "stattfinden, zustande kommen" }, { "en": "calculator", "de": "Taschenrechner" }],
+    "fragen": [
+      { "frage": "Why did so many people probably buy a bike in the last week of March?", "optionen": ["Prices were about to rise.", "The weather was good.", "There was a trade fair."], "richtig": 0 },
+      { "frage": "Why did profit grow more slowly than sales?", "optionen": ["There were too many repairs.", "The company paid higher wages.", "Steel and energy became more expensive."], "richtig": 2 },
+      { "frage": "Which customers are buying less than before?", "optionen": ["delivery companies", "families", "city councils"], "richtig": 1 },
+      { "frage": "Why could Tidewell make a loss this year?", "optionen": ["Demand will fall sharply in the autumn.", "The test in Chicago costs money before it brings any in.", "The energy costs will double again."], "richtig": 1 }
+    ]
+  },
+  "aussprache": {
+    "titel": "Fifteen oder fifty?",
+    "erklaerung": "Bei Zahlen auf „-teen“ ist das Ende lang und betont: fif-TEEN. Bei den Zehnern liegt das Gewicht vorn, und das Ende ist ganz kurz: FIF-ty. Frag bei Preisen und Mengen lieber nach: „One five or five oh?“",
+    "paare": [["thirteen", "thirty"], ["fourteen", "forty"], ["fifteen", "fifty"], ["sixteen", "sixty"], ["eighteen", "eighty"]],
+    "saetze": ["We need fifteen, not fifty.", "Sales rose by thirteen per cent.", "It costs one point five million.", "Is that sixteen or sixty?"]
+  },
+  "sprechen": {
+    "situation": "Du leitest ein Café am See und zeigst deiner Geschäftspartnerin die Gästezahlen: Januar 200, April 450, Juli 900, Oktober 420, Dezember 450.",
+    "deineRolle": "Du beschreibst die Entwicklung, erklärst sie und wagst eine Prognose.",
+    "rolleKi": "You are Ruth, the business partner of the person who runs a small café by a lake. You cannot see the chart, so you ask for exact numbers and reasons. Repeat one number wrongly so that your partner has to correct you.",
+    "start": "I can't open the chart on my phone. Could you just tell me how the year went?",
+    "aufgaben": ["Beschreib die Entwicklung von Januar bis Dezember mit drei verschiedenen Verben.", "Nenn einen Grund für den Höchststand und einen für den Rückgang.", "Korrigier eine falsch verstandene Zahl und gib eine Prognose fürs nächste Jahr."],
+    "redemittel": [
+      { "en": "We started the year with ...", "de": "Wir sind mit ... ins Jahr gestartet." },
+      { "en": "The number of guests rose from ... to ...", "de": "Die Zahl der Gäste stieg von ... auf ..." },
+      { "en": "It peaked in July.", "de": "Der Höchststand war im Juli." },
+      { "en": "That's because ...", "de": "Das liegt daran, dass ..." },
+      { "en": "Not quite. I said fifty, not fifteen.", "de": "Nicht ganz. Ich habe fünfzig gesagt, nicht fünfzehn." },
+      { "en": "I expect a slight increase next year.", "de": "Ich erwarte nächstes Jahr einen leichten Anstieg." }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Fass für deine Chefin die Umsätze eines kleinen Fahrradladens zusammen: 1. Quartal 20.000 €, 2. Quartal 45.000 €, 3. Quartal 48.000 €, 4. Quartal 30.000 €.",
+    "punkte": ["Beschreib die Entwicklung übers Jahr mit genauen Zahlen.", "Nenn für den Anstieg und den Rückgang je einen Grund.", "Gib eine vorsichtige Prognose oder mach einen Vorschlag."],
+    "woerter": 110,
+    "muster": "Here is a short summary of last year's turnover. We started slowly, with only €20,000 in the first quarter. In the second quarter there was a sharp increase, and turnover more than doubled to €45,000. The main reason was the warm spring. In the summer, sales rose slightly and peaked at €48,000. In the last quarter, they fell by €18,000 to €30,000, because fewer people buy bikes in winter. Repairs, however, remained steady all year. On average, we made roughly €36,000 a quarter. I expect a similar pattern next year. To balance the quiet months, I suggest offering a winter service at a lower price. I'm happy to go through the figures with you."
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "stufe": "bu",
+  "nr": 10,
+  "titel": "Tell me about yourself",
+  "thema": "Lebenslauf und Vorstellungsgespräch",
+  "ziele": ["Du stellst deinen beruflichen Weg kurz und klar vor.", "Du belegst Stärken mit Beispielen und sprichst offen über Schwächen.", "Du verstehst eine Stellenanzeige und schreibst ein passendes Anschreiben."],
+  "woerter": [
+    { "en": "CV", "de": "Lebenslauf", "auchEn": ["résumé", "resume", "curriculum vitae"], "art": "n", "satz": "Your CV shouldn't be longer than two pages.", "satzDe": "Dein Lebenslauf sollte nicht länger als zwei Seiten sein.", "tipp": "In den USA sagt man „résumé“. Ein Foto gehört in beiden Ländern nicht hinein." },
+    { "en": "cover letter", "de": "Anschreiben", "auchDe": ["Bewerbungsschreiben", "Begleitschreiben"], "auchEn": ["covering letter"], "art": "n", "satz": "In your cover letter, say why you want this job.", "satzDe": "Sag im Anschreiben, warum du diese Stelle möchtest." },
+    { "en": "applicant", "de": "Bewerber", "auchDe": ["Bewerberin"], "auchEn": ["candidate"], "art": "n", "satz": "We had forty applicants for one job.", "satzDe": "Wir hatten vierzig Bewerber für eine Stelle." },
+    { "en": "vacancy", "de": "offene Stelle", "auchDe": ["freie Stelle", "Stelle"], "auchEn": ["job opening", "opening"], "art": "n", "satz": "There's a vacancy for a cook at the hospital.", "satzDe": "Im Krankenhaus gibt es eine offene Stelle für einen Koch.", "tipp": "Steht am Hotel „no vacancies“, sind alle Zimmer belegt." },
+    { "en": "apprenticeship", "de": "Ausbildung", "auchDe": ["Lehre"], "auchEn": ["training"], "art": "n", "satz": "She did an apprenticeship as a baker.", "satzDe": "Sie hat eine Ausbildung als Bäckerin gemacht.", "tipp": "Eine Ausbildung „macht“ man mit „do“, nicht mit „make“." },
+    { "en": "reference", "de": "Referenz", "auchDe": ["Empfehlungsschreiben", "Arbeitszeugnis", "Zeugnis"], "art": "n", "satz": "My last boss gave me a very good reference.", "satzDe": "Mein letzter Chef hat mir eine sehr gute Referenz gegeben.", "tipp": "Arbeitszeugnisse wie bei uns sind unüblich. Man nennt Personen, die Auskunft geben." },
+    { "en": "strength", "de": "Stärke", "auchEn": ["strong point"], "art": "n", "satz": "Listening is one of her greatest strengths.", "satzDe": "Zuhören ist eine ihrer größten Stärken." },
+    { "en": "weakness", "de": "Schwäche", "auchEn": ["weak point"], "art": "n", "satz": "My weakness is that I find it hard to say no.", "satzDe": "Meine Schwäche ist, dass ich schlecht Nein sagen kann." },
+    { "en": "achievement", "de": "Erfolg", "auchDe": ["Leistung", "Errungenschaft"], "auchEn": ["success", "accomplishment"], "art": "n", "satz": "What achievement are you most proud of?", "satzDe": "Auf welchen Erfolg sind Sie am meisten stolz?" },
+    { "en": "background", "de": "Werdegang", "auchDe": ["Hintergrund", "beruflicher Hintergrund"], "art": "n", "satz": "Tell us a little about your professional background.", "satzDe": "Erzählen Sie uns etwas über Ihren beruflichen Werdegang." },
+    { "en": "salary", "de": "Gehalt", "auchEn": ["pay"], "art": "n", "satz": "Don't ask about the salary in the first five minutes.", "satzDe": "Frag nicht in den ersten fünf Minuten nach dem Gehalt.", "tipp": "„Salary“ ist ein festes Gehalt und wird meist pro Jahr angegeben. „Wages“ ist Lohn nach Stunden." },
+    { "en": "notice period", "de": "Kündigungsfrist", "auchEn": ["period of notice"], "art": "n", "satz": "I have a notice period of three months.", "satzDe": "Ich habe eine Kündigungsfrist von drei Monaten." },
+    { "en": "probation period", "de": "Probezeit", "auchEn": ["trial period", "probationary period"], "art": "n", "satz": "The probation period lasts six months.", "satzDe": "Die Probezeit dauert sechs Monate." },
+    { "en": "career", "de": "Laufbahn", "auchDe": ["Karriere", "Berufslaufbahn"], "art": "n", "satz": "He started his career as a bus driver.", "satzDe": "Er hat seine Laufbahn als Busfahrer begonnen.", "tipp": "Hinten betont: ca-REER. „Carrier“ ist ein Träger oder Transportunternehmen." },
+    { "en": "challenge", "de": "Herausforderung", "art": "n", "satz": "The biggest challenge was learning the new software.", "satzDe": "Die größte Herausforderung war, die neue Software zu lernen." },
+    { "en": "hire", "de": "einstellen", "auchDe": ["anstellen", "mieten"], "auchEn": ["employ", "recruit", "take on"], "art": "v", "satz": "The hotel is hiring extra staff for the summer.", "satzDe": "Das Hotel stellt für den Sommer zusätzliches Personal ein." },
+    { "en": "resign", "de": "die eigene Stelle kündigen", "auchDe": ["kündigen", "zurücktreten"], "auchEn": ["quit", "hand in one's notice", "give notice"], "art": "v", "satz": "He resigned because he wanted to travel.", "satzDe": "Er hat gekündigt, weil er reisen wollte.", "tipp": "Nur wenn man selbst geht. Kündigt der Chef, heißt es „he was dismissed“." },
+    { "en": "take on", "de": "übernehmen", "auchDe": ["annehmen", "einstellen"], "auchEn": ["assume"], "art": "v", "satz": "I'd like to take on more responsibility.", "satzDe": "Ich würde gern mehr Verantwortung übernehmen.", "tipp": "take, took, taken" },
+    { "en": "be keen to", "de": "etwas sehr gern tun wollen", "auchDe": ["sehr gern wollen", "darauf brennen", "unbedingt wollen"], "auchEn": ["be eager to"], "art": "wendung", "satz": "I'm keen to use my French at work.", "satzDe": "Ich möchte mein Französisch sehr gern bei der Arbeit einsetzen." },
+    { "en": "work under pressure", "de": "unter Druck arbeiten", "art": "wendung", "satz": "In a kitchen, you have to work under pressure.", "satzDe": "In einer Küche muss man unter Druck arbeiten." },
+    { "en": "permanent", "de": "unbefristet", "auchDe": ["dauerhaft", "fest"], "art": "adj", "satz": "After two years, I finally got a permanent job.", "satzDe": "Nach zwei Jahren habe ich endlich eine unbefristete Stelle bekommen." },
+    { "en": "fixed-term", "de": "befristet", "auchDe": ["zeitlich befristet"], "auchEn": ["temporary"], "art": "adj", "satz": "It's a fixed-term position until December.", "satzDe": "Es ist eine befristete Stelle bis Dezember." },
+    { "en": "hands-on", "de": "praktisch veranlagt", "auchDe": ["praktisch", "praxisnah", "zupackend"], "auchEn": ["practical"], "art": "adj", "satz": "We're looking for a hands-on person who likes fixing things.", "satzDe": "Wir suchen einen praktisch veranlagten Menschen, der gern Dinge repariert." },
+    { "en": "demanding", "de": "anspruchsvoll", "auchDe": ["fordernd", "anstrengend"], "auchEn": ["challenging"], "art": "adj", "satz": "Nursing is a demanding but rewarding job.", "satzDe": "Pflege ist ein anspruchsvoller, aber erfüllender Beruf." },
+    { "en": "suitable", "de": "geeignet", "auchDe": ["passend"], "auchEn": ["appropriate", "right"], "art": "adj", "satz": "The job is also suitable for beginners.", "satzDe": "Die Stelle ist auch für Anfänger geeignet." }
+  ],
+  "grammatik": {
+    "titel": "Erfahrung belegen: did, have done, have been doing",
+    "erklaerung": [
+      "Eine **abgeschlossene Station mit Zeitangabe** steht in der Vergangenheit: *I finished my apprenticeship in 2015. I worked in Leeds for two years* (und dort bist du nicht mehr).",
+      "Was **bis heute läuft**, steht mit **have been doing** oder **have done**: *I've been working here for eight years.* Im Deutschen reicht „ich arbeite seit“, im Englischen ist die Gegenwart hier falsch.",
+      "**for** nennt die Dauer (*for eight years*), **since** den Anfang (*since 2018*).",
+      "**Ergebnisse ohne Zeitangabe** stehen mit **have done**: *I've trained six apprentices.* Wichtig ist, was du vorweisen kannst, nicht wann es war.",
+      "Im Lebenslauf fällt das „I“ weg, und das Verb steht vorn: *Trained six apprentices. Reduced waiting times by half.* Zahlen überzeugen mehr als Adjektive."
+    ],
+    "tabelle": { "kopf": ["Du willst sagen", "Form", "Beispiel"], "zeilen": [["vorbei, mit Datum", "did", "I managed a shop from 2015 to 2019."], ["läuft noch", "have been doing", "I've been managing a team since 2020."], ["Ergebnis bis heute", "have done", "I've opened three new branches."], ["im Lebenslauf", "Verb ohne I", "Opened three new branches."]] },
+    "beispiele": [
+      { "en": "I did my apprenticeship in a small bakery.", "de": "Ich habe meine Ausbildung in einer kleinen Bäckerei gemacht." },
+      { "en": "I've been in charge of the kitchen since May.", "de": "Ich leite die Küche seit Mai." },
+      { "en": "I've dealt with a lot of difficult customers.", "de": "Ich hatte schon mit vielen schwierigen Kunden zu tun." },
+      { "en": "I'm good at explaining technical things simply.", "de": "Ich kann technische Dinge gut einfach erklären." },
+      { "en": "I'm looking forward to working with you.", "de": "Ich freue mich auf die Zusammenarbeit." }
+    ],
+    "fallen": [
+      { "falsch": "I work here since 2018.", "richtig": "I've been working here since 2018.", "warum": "Was in der Vergangenheit begann und noch läuft, braucht „have been“." },
+      { "falsch": "I have finished school in 2012.", "richtig": "I finished school in 2012.", "warum": "Mit einem festen Zeitpunkt steht die einfache Vergangenheit." },
+      { "falsch": "I made an apprenticeship as a cook.", "richtig": "I did an apprenticeship as a cook.", "warum": "Eine Ausbildung „macht“ man mit „do“." },
+      { "falsch": "My last chef was very strict.", "richtig": "My last boss was very strict.", "warum": "„Chef“ ist im Englischen ein Koch." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "I ___ here since 2019.", "optionen": ["work", "am working", "have been working"], "richtig": 2, "warum": "Es begann 2019 und läuft noch, also „have been working“." },
+    { "t": "wahl", "frage": "I ___ my apprenticeship in 2015.", "optionen": ["finished", "have finished", "was finishing"], "richtig": 0, "warum": "Mit einem festen Datum steht die einfache Vergangenheit." },
+    { "t": "wahl", "frage": "Du hast einen unbefristeten Vertrag. Was hast du?", "optionen": ["a fixed-term job", "a permanent job", "a temporary job"], "richtig": 1 },
+    { "t": "wahl", "frage": "Du musst nach deiner Kündigung noch drei Monate bleiben. Was sagst du?", "optionen": ["I have a three-month notice period.", "I have a three-month probation period.", "I have a three-month vacancy."], "richtig": 0, "warum": "„Probation“ ist die Probezeit, „vacancy“ die offene Stelle." },
+    { "t": "luecke", "satz": "I've been a nurse ___ twelve years.", "loesung": ["for"], "de": "Ich bin seit zwölf Jahren Krankenschwester.", "warum": "Zwölf Jahre sind eine Dauer, also „for“." },
+    { "t": "luecke", "satz": "I'm keen ___ learn more about your company.", "loesung": ["to"], "de": "Ich möchte sehr gern mehr über Ihre Firma erfahren." },
+    { "t": "luecke", "satz": "I look forward to ___ with your team.", "loesung": ["working"], "hilfe": "work", "warum": "Nach „look forward to“ steht -ing." },
+    { "t": "luecke", "satz": "So far, I have ___ six apprentices.", "loesung": ["trained"], "hilfe": "train" },
+    { "t": "ordnen", "de": "Wie lange arbeiten Sie schon dort?", "satz": "How long have you been working there?", "stoerer": ["are"], "warum": "Es läuft noch, also „have been working“." },
+    { "t": "ordnen", "de": "Ich suche eine neue Herausforderung.", "satz": "I'm looking for a new challenge.", "stoerer": ["search"] },
+    { "t": "ordnen", "de": "Ich arbeite gern unter Druck.", "satz": "I enjoy working under pressure.", "stoerer": ["to"] },
+    { "t": "uebersetzen", "de": "Was sind Ihre Stärken?", "en": ["What are your strengths?", "What are your strong points?"] },
+    { "t": "uebersetzen", "de": "Erzählen Sie mir etwas über sich.", "en": ["Tell me about yourself.", "Tell me something about yourself.", "Please tell me about yourself.", "Please tell me something about yourself.", "Tell me a little about yourself.", "Tell me a bit about yourself.", "Could you tell me about yourself?", "Could you tell me something about yourself?", "Can you tell me something about yourself?", "Can you tell me about yourself?", "Could you tell me a little about yourself?", "Could you tell me a bit about yourself?", "Can you tell me a little about yourself?", "Can you tell me a bit about yourself?"] },
+    { "t": "uebersetzen", "de": "Ich arbeite seit acht Jahren hier.", "en": ["I have been working here for eight years.", "I have worked here for eight years."], "warum": "„Seit“ mit einer Dauer heißt „for“, und das Verb steht mit „have“." },
+    { "t": "uebersetzen", "de": "Ich habe 2018 gekündigt.", "en": ["I resigned in 2018.", "In 2018 I resigned.", "I quit in 2018.", "In 2018 I quit.", "I quit my job in 2018.", "I resigned from my job in 2018.", "I handed in my notice in 2018.", "In 2018 I handed in my notice.", "I gave notice in 2018.", "In 2018 I quit my job.", "In 2018 I resigned from my job.", "I handed in my resignation in 2018."], "warum": "Ein festes Jahr verlangt die einfache Vergangenheit." },
+    { "t": "fehler", "satz": "I have started my career in 2012.", "richtig": ["I started my career in 2012."], "warum": "Mit einem festen Jahr steht die einfache Vergangenheit." },
+    { "t": "fehler", "satz": "I'm good at to solve problems.", "richtig": ["I'm good at solving problems.", "I'm good at problem solving."], "warum": "Nach „good at“ steht das Verb mit -ing." },
+    { "t": "umformen", "aufgabe": "Mach daraus eine Zeile für den Lebenslauf, also ohne „I“.", "satz": "I opened two new branches.", "loesung": ["Opened two new branches."], "warum": "Im Lebenslauf steht das Verb vorn." }
+  ],
+  "dialog": {
+    "titel": "The man with the tie",
+    "ort": "Besprechungsraum bei Tidewell, Anfang Januar. Für die neue Werkstatt in Chicago wird eine Leitung gesucht. Tom leitet die Werkstatt in Bristol und hat sich beworben.",
+    "zeilen": [
+      { "wer": "priya", "en": "Good morning, Mr Ellis. Please take a seat. Did you find us all right?", "de": "Guten Morgen, Herr Ellis. Bitte nehmen Sie Platz. Haben Sie gut hergefunden?" },
+      { "wer": "tom", "en": "I work downstairs, Priya.", "de": "Ich arbeite unten, Priya." },
+      { "wer": "mia", "en": "We have to ask every applicant the same questions. So, tell us about yourself.", "de": "Wir müssen allen Bewerbern dieselben Fragen stellen. Also, erzählen Sie uns etwas über sich." },
+      { "wer": "tom", "en": "I'm the workshop manager here in Bristol. I've been working at Tidewell for eight years, and now I'd like to move to Chicago. You both came to my birthday party.", "de": "Ich bin Werkstattleiter hier in Bristol. Ich arbeite seit acht Jahren bei Tidewell und möchte jetzt nach Chicago wechseln. Ihr wart beide auf meiner Geburtstagsfeier." },
+      { "wer": "priya", "en": "And what would you say is your greatest strength?", "de": "Und was würden Sie als Ihre größte Stärke bezeichnen?" },
+      { "wer": "tom", "en": "I'm hands-on, and I work well under pressure. Last September I solved a problem with forty plugs for two hundred and twenty-eight dollars.", "de": "Ich packe an, und ich arbeite gut unter Druck. Letzten September habe ich ein Problem mit vierzig Steckern für zweihundertachtundzwanzig Dollar gelöst." },
+      { "wer": "mia", "en": "That's true. And your biggest weakness?", "de": "Das stimmt. Und Ihre größte Schwäche?" },
+      { "wer": "tom", "en": "Cooking. Ask anybody who has tried my pasta.", "de": "Kochen. Fragen Sie alle, die schon mal meine Nudeln probiert haben." },
+      { "wer": "priya", "en": "I think she meant at work, Tom.", "de": "Ich glaube, sie meinte bei der Arbeit, Tom." },
+      { "wer": "tom", "en": "Then it's paperwork. I've been trying to get better at it since the beginning of the year.", "de": "Dann ist es der Papierkram. Ich versuche seit Jahresanfang, darin besser zu werden." },
+      { "wer": "mia", "en": "It's the fifth of January.", "de": "Heute ist der fünfte Januar." },
+      { "wer": "priya", "en": "One last question. Why should we choose you and not the other applicants?", "de": "Eine letzte Frage. Warum sollten wir uns für Sie entscheiden und nicht für die anderen Bewerber?" },
+      { "wer": "tom", "en": "Are there any other applicants?", "de": "Gibt es denn andere Bewerber?" },
+      { "wer": "priya", "en": "No. You fly in March. And please burn that tie.", "de": "Nein. Sie fliegen im März. Und bitte verbrennen Sie diese Krawatte." }
+    ],
+    "fragen": [
+      { "frage": "Why is this interview unusual?", "optionen": ["It takes place in Chicago.", "The people in the room already know each other.", "Tom has never worked in a workshop."], "richtig": 1 },
+      { "frage": "Which example does Tom give of his strength?", "optionen": ["He sold forty bikes.", "He organised a birthday party.", "He solved the problem with the plugs."], "richtig": 2 },
+      { "frage": "How long has Tom been working on his paperwork?", "optionen": ["for a few days", "since last September", "for eight years"], "richtig": 0 },
+      { "frage": "How many people have applied for the job?", "optionen": ["only Tom", "two", "about ten"], "richtig": 0 }
+    ]
+  },
+  "lesen": {
+    "titel": "Workshop manager, Chicago",
+    "art": "Stellenanzeige",
+    "absaetze": [
+      "Tidewell, Bristol. Fixed-term for two years, full-time. Salary: between $68,000 and $75,000 a year, plus two flights home a year.",
+      "The job. From March, you'll set up and run our first workshop outside Europe. You'll be in charge of two local mechanics and help us to hire them. Together you'll look after 300 cargo bikes for our partner Lakeshore Delivery, train new riders and order spare parts. You'll report to our project manager in Bristol, so you can't be afraid of video calls at seven in the morning.",
+      "About you. You've finished an apprenticeship as a bicycle or car mechanic, or you have similar experience. You've worked in a busy workshop for at least five years and have trained other people. You're hands-on, you work well under pressure, and you can explain a technical problem to somebody who isn't interested in technology. You need a driving licence. Experience with electric motors would be an advantage, but we can teach you that.",
+      "What we offer. A demanding job with a lot of freedom, five weeks' holiday and private health insurance. We'll help you to find a flat and take care of the paperwork for your visa. The probation period is three months. After two years, there's a permanent job waiting for you in Bristol if you'd like to come back.",
+      "How to apply. Please send your CV and a short cover letter to Mia Brandt by 20 December, with the names of two people who can give you a reference. In your letter, tell us about something you've repaired after everybody else had given up. Interviews will take place in the first week of January."
+    ],
+    "hilfe": [{ "en": "full-time", "de": "Vollzeit" }, { "en": "be an advantage", "de": "von Vorteil sein" }, { "en": "health insurance", "de": "Krankenversicherung" }, { "en": "driving licence", "de": "Führerschein" }, { "en": "give up", "de": "aufgeben" }],
+    "fragen": [
+      { "frage": "What can the new manager do after two years?", "optionen": ["take over the company in Chicago", "start the probation period", "work in Bristol permanently"], "richtig": 2 },
+      { "frage": "Which of these is helpful but not necessary?", "optionen": ["having a driving licence", "knowing about electric motors", "having trained other people"], "richtig": 1 },
+      { "frage": "What will the company help with?", "optionen": ["finding a flat and getting a visa", "learning English", "the driving test"], "richtig": 0 },
+      { "frage": "What does Mia want to read in the letter?", "optionen": ["a plan for the workshop", "a list of all former jobs", "a story about a difficult repair"], "richtig": 2 }
+    ]
+  },
+  "aussprache": {
+    "titel": "bad oder bed: das offene æ",
+    "erklaerung": "Für „man“ oder „background“ machst du den Mund weit auf, weiter als für ein deutsches ä, fast in Richtung a. Für „men“ bleibt der Mund halb geschlossen, wie bei „Bett“. Leg zwei Finger übereinander zwischen die Zähne: So weit muss „bad“ offen sein.",
+    "paare": [["bad", "bed"], ["man", "men"], ["had", "head"], ["sat", "set"], ["pan", "pen"]],
+    "saetze": ["I have a background in management.", "Ten applicants handed in a CV.", "The manager had a bad day.", "My last job ended in January."]
+  },
+  "sprechen": {
+    "situation": "Vorstellungsgespräch bei einer Firma in Dublin. Es geht um eine Stelle, die zu deinem echten Beruf passt.",
+    "deineRolle": "Du bewirbst dich. Du überzeugst mit Beispielen statt mit großen Worten.",
+    "rolleKi": "You are Rachel Kent, head of a medium-sized company in Dublin. First ask what job the applicant is applying for. Then lead a friendly but thorough job interview: background, one strength with an example, one weakness, notice period. Ask one question at a time and follow up when an answer is too general.",
+    "start": "Thank you for coming in today. Which job are you applying for, and could you tell me a bit about yourself?",
+    "aufgaben": ["Stell deinen Werdegang in vier bis fünf Sätzen vor.", "Nenn eine Stärke mit Beispiel und eine ehrliche Schwäche.", "Stell am Ende selbst zwei Fragen zur Stelle."],
+    "redemittel": [
+      { "en": "I've been working as a ... for ... years.", "de": "Ich arbeite seit ... Jahren als ..." },
+      { "en": "Before that, I worked for ...", "de": "Davor habe ich bei ... gearbeitet." },
+      { "en": "For example, last year I ...", "de": "Letztes Jahr habe ich zum Beispiel ..." },
+      { "en": "I sometimes find it hard to ..., so I ...", "de": "Es fällt mir manchmal schwer, ..., deshalb ..." },
+      { "en": "My notice period is ...", "de": "Meine Kündigungsfrist beträgt ..." },
+      { "en": "What does a typical day look like?", "de": "Wie sieht ein typischer Tag aus?" },
+      { "en": "What are the next steps?", "de": "Wie geht es jetzt weiter?" }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Ein kleines Hotel in Schottland sucht jemanden für Empfang und Buchungen. Schreib ein kurzes Anschreiben, gern mit deinem eigenen Werdegang.",
+    "punkte": ["Sag, um welche Stelle es geht.", "Beschreib deine Erfahrung mit den richtigen Zeitformen.", "Nenn einen Erfolg mit einem Beispiel.", "Sag, warum du genau dorthin willst und wann du anfangen kannst."],
+    "woerter": 140,
+    "muster": "Dear Ms Reid, I'm writing to apply for the job at the reception desk that you advertised on your website. I did my apprenticeship in a hotel in Dresden and finished it in 2016. After that, I worked for a travel agency for three years. Since 2019, I've been in charge of bookings at a family-run hotel with forty rooms. I enjoy working with guests, and I stay friendly under pressure. Last summer our booking system stopped working in the middle of August. I sorted out 120 bookings by hand, and nobody had to sleep in the car park. I'm keen to work in a small team by the sea, and I've always wanted to improve my English in daily life. My notice period is two months, so I could start in June. I look forward to hearing from you. Kind regards, Jana Weber"
+  }
+}

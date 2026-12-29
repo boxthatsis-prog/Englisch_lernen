@@ -1,0 +1,148 @@
+{
+  "stufe": "a2",
+  "nr": 4,
+  "titel": "On the way",
+  "thema": "Mit Bahn und Flugzeug reisen, im Hotel ankommen",
+  "ziele": ["Du kaufst eine Fahrkarte und verstehst Durchsagen.", "Du checkst in einem Hotel ein.", "Du bietest spontan Hilfe an und sagst, was passieren wird."],
+  "woerter": [
+    { "en": "journey", "de": "Reise", "auchDe": ["Fahrt"], "auchEn": ["trip"], "art": "n", "satz": "The journey takes six hours.", "satzDe": "Die Fahrt dauert sechs Stunden.", "tipp": "„Journey“ ist der Weg von A nach B. Für eine ganze Reise mit Aufenthalt sagt man „trip“." },
+    { "en": "platform", "de": "Bahnsteig", "auchDe": ["Gleis"], "auchEn": ["track"], "art": "n", "satz": "The train to York leaves from platform nine.", "satzDe": "Der Zug nach York fährt von Gleis neun ab.", "tipp": "In den USA sagt man auch „track“." },
+    { "en": "departure", "de": "Abfahrt", "auchDe": ["Abflug"], "art": "n", "satz": "The departure time is 9.15.", "satzDe": "Die Abfahrtszeit ist 9.15 Uhr.", "bild": "🛫" },
+    { "en": "arrival", "de": "Ankunft", "art": "n", "satz": "Please call the hotel after your arrival.", "satzDe": "Bitte rufen Sie nach Ihrer Ankunft das Hotel an.", "bild": "🛬" },
+    { "en": "delay", "de": "Verspätung", "auchDe": ["Verzögerung"], "art": "n", "satz": "There will be a delay of ten minutes.", "satzDe": "Es wird eine Verspätung von zehn Minuten geben." },
+    { "en": "single ticket", "de": "einfache Fahrkarte", "auchDe": ["einfache Fahrt", "Einzelfahrkarte"], "auchEn": ["one-way ticket", "single"], "art": "n", "satz": "I'll take a single ticket to Bath.", "satzDe": "Ich nehme eine einfache Fahrkarte nach Bath.", "tipp": "In den USA: „one-way ticket“." },
+    { "en": "return ticket", "de": "Rückfahrkarte", "auchDe": ["Hin- und Rückfahrkarte"], "auchEn": ["round-trip ticket", "return"], "art": "n", "satz": "A return ticket is cheaper than two singles.", "satzDe": "Eine Rückfahrkarte ist billiger als zwei einfache.", "tipp": "Gemeint sind Hinfahrt und Rückfahrt zusammen. In den USA: „round-trip ticket“." },
+    { "en": "change", "de": "umsteigen", "auchDe": ["wechseln", "ändern", "sich umziehen"], "auchEn": ["change trains"], "art": "v", "satz": "You need to change in Birmingham.", "satzDe": "Du musst in Birmingham umsteigen." },
+    { "en": "connection", "de": "Anschluss", "auchDe": ["Verbindung"], "art": "n", "satz": "We missed our connection in London.", "satzDe": "Wir haben unseren Anschluss in London verpasst." },
+    { "en": "announcement", "de": "Durchsage", "auchDe": ["Ankündigung", "Ansage"], "art": "n", "satz": "I didn't understand the announcement.", "satzDe": "Ich habe die Durchsage nicht verstanden.", "bild": "📢" },
+    { "en": "luggage", "de": "Gepäck", "auchEn": ["baggage"], "art": "n", "satz": "You can leave your luggage here.", "satzDe": "Sie können Ihr Gepäck hierlassen.", "tipp": "Keine Mehrzahl. Ein Gepäckstück heißt „a piece of luggage“." },
+    { "en": "suitcase", "de": "Koffer", "art": "n", "satz": "Your suitcase is heavier than my bike!", "satzDe": "Dein Koffer ist schwerer als mein Fahrrad!", "bild": "🧳" },
+    { "en": "passport", "de": "Reisepass", "auchDe": ["Pass"], "art": "n", "satz": "Don't forget your passport!", "satzDe": "Vergiss deinen Reisepass nicht!" },
+    { "en": "flight", "de": "Flug", "art": "n", "satz": "Our flight leaves at six in the morning.", "satzDe": "Unser Flug geht um sechs Uhr morgens." },
+    { "en": "boarding pass", "de": "Bordkarte", "art": "n", "satz": "My boarding pass is on my phone.", "satzDe": "Meine Bordkarte ist auf meinem Handy." },
+    { "en": "take off", "de": "abheben", "auchDe": ["starten", "ausziehen"], "art": "v", "satz": "The plane will take off in ten minutes.", "satzDe": "Das Flugzeug hebt in zehn Minuten ab.", "tipp": "take off, took off. Heißt bei Kleidung „ausziehen“." },
+    { "en": "land", "de": "landen", "art": "v", "satz": "We'll land in Berlin at noon.", "satzDe": "Wir landen mittags in Berlin." },
+    { "en": "seat", "de": "Sitzplatz", "auchDe": ["Platz", "Sitz"], "art": "n", "satz": "I'll take the window seat.", "satzDe": "Ich nehme den Fensterplatz.", "tipp": "Der Platz am Gang heißt „aisle seat“, gesprochen „eil“." },
+    { "en": "book", "de": "buchen", "auchDe": ["reservieren"], "art": "v", "satz": "I'll book the tickets tonight.", "satzDe": "Ich buche die Karten heute Abend." },
+    { "en": "booking", "de": "Buchung", "auchDe": ["Reservierung"], "auchEn": ["reservation"], "art": "n", "satz": "I have a booking for two nights.", "satzDe": "Ich habe eine Buchung für zwei Nächte." },
+    { "en": "reception", "de": "Rezeption", "auchDe": ["Empfang"], "auchEn": ["front desk"], "art": "n", "satz": "Please leave your key at reception.", "satzDe": "Bitte geben Sie Ihren Schlüssel an der Rezeption ab." },
+    { "en": "double room", "de": "Doppelzimmer", "art": "n", "satz": "How much is a double room with breakfast?", "satzDe": "Wie viel kostet ein Doppelzimmer mit Frühstück?", "tipp": "Ein Einzelzimmer ist ein „single room“. Zwei getrennte Betten: „twin room“." },
+    { "en": "check in", "de": "einchecken", "art": "v", "satz": "You can check in after two o'clock.", "satzDe": "Sie können ab zwei Uhr einchecken.", "tipp": "Das Gegenteil ist „check out“." },
+    { "en": "stay", "de": "übernachten", "auchDe": ["bleiben", "wohnen"], "auchEn": ["stay overnight", "stay the night", "spend the night"], "art": "v", "satz": "We're going to stay at a small hotel.", "satzDe": "Wir übernachten in einem kleinen Hotel." },
+    { "en": "included", "de": "inbegriffen", "auchDe": ["inklusive", "enthalten"], "art": "adj", "satz": "Is breakfast included?", "satzDe": "Ist das Frühstück inbegriffen?" }
+  ],
+  "grammatik": {
+    "titel": "will: spontan entscheiden und vorhersagen",
+    "erklaerung": [
+      "**will** + Grundform nimmst du, wenn du dich genau in diesem Moment entscheidest oder Hilfe anbietest: *I'll carry your suitcase.*",
+      "Auch was du für die Zukunft vermutest oder erwartest, steht mit *will*: *You'll love Edinburgh.* Oft steht *I think* davor.",
+      "*Will* ist für alle Personen gleich. Beim Sprechen sagt man fast immer kurz **'ll**. Verneint heißt es **won't**.",
+      "Hattest du den Plan schon vorher, nimmst du *going to*: *I'm going to visit Scotland in May.*",
+      "Achtung: *will* heißt nicht „wollen“. „Ich will ein Zimmer“ heißt *I want a room*, höflicher *I'd like a room*."
+    ],
+    "tabelle": { "kopf": ["Satzart", "Beispiel", "Deutsch"], "zeilen": [["Aussage", "It'll be cold.", "Es wird kalt sein."], ["Verneinung", "We won't be late.", "Wir kommen nicht zu spät."], ["Frage", "Will the train be on time?", "Wird der Zug pünktlich sein?"], ["kurze Antwort", "Yes, it will. / No, it won't.", "Ja. / Nein."]] },
+    "beispiele": [
+      { "en": "Wait, I'll help you!", "de": "Warte, ich helfe dir!" },
+      { "en": "I think it'll rain tomorrow.", "de": "Ich glaube, morgen regnet es." },
+      { "en": "We'll take the room.", "de": "Wir nehmen das Zimmer." },
+      { "en": "Don't worry, you won't miss your flight.", "de": "Keine Sorge, du verpasst deinen Flug nicht." },
+      { "en": "What time will we arrive?", "de": "Wann kommen wir an?" }
+    ],
+    "fallen": [
+      { "falsch": "I will a window seat.", "richtig": "I want a window seat.", "warum": "„Ich will“ heißt „I want“. „I will“ blickt in die Zukunft und braucht noch ein Verb." },
+      { "falsch": "The bag is heavy. I help you.", "richtig": "The bag is heavy. I'll help you.", "warum": "Bietest du spontan Hilfe an, brauchst du „I'll“." },
+      { "falsch": "It will to rain.", "richtig": "It will rain.", "warum": "Nach „will“ steht die Grundform ohne „to“." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "“This suitcase is so heavy!” “Wait, I ___ you.”", "optionen": ["help", "'ll help", "'m help"], "richtig": 1, "warum": "Du bietest gerade in diesem Moment Hilfe an." },
+    { "t": "wahl", "frage": "Wie sagst du „Ich will ein Zimmer mit Frühstück“?", "optionen": ["I want a room with breakfast.", "I will a room with breakfast.", "I'll a room with breakfast."], "richtig": 0, "warum": "„Wollen“ heißt „want“." },
+    { "t": "wahl", "frage": "Don't worry, we ___ our connection.", "optionen": ["not will miss", "won't missing", "won't miss"], "richtig": 2, "warum": "Nach „won't“ steht die Grundform." },
+    { "t": "wahl", "frage": "You need this to get on the plane.", "optionen": ["a boarding pass", "a platform", "a double room"], "richtig": 0 },
+    { "t": "luecke", "satz": "It's cold in here. I ___ close the window.", "loesung": ["will", "'ll"], "hilfe": "spontaner Entschluss", "warum": "Du entscheidest dich genau jetzt, also „will“ oder kurz „I'll“." },
+    { "t": "luecke", "satz": "It's sunny, so you ___ need an umbrella today.", "loesung": ["won't", "will not"], "hilfe": "will, verneint" },
+    { "t": "luecke", "satz": "The train isn't on time. There's a ___ of twenty minutes.", "loesung": ["delay"], "hilfe": "Verspätung" },
+    { "t": "luecke", "satz": "The plane will ___ off at half past ten.", "loesung": ["take"], "hilfe": "abheben", "warum": "„Abheben“ heißt „take off“. Nach „will“ steht die Grundform." },
+    { "t": "ordnen", "de": "Du wirst die Stadt lieben.", "satz": "You will love the city.", "stoerer": ["to"] },
+    { "t": "ordnen", "de": "Wird der Zug pünktlich sein?", "satz": "Will the train be on time?", "stoerer": ["is"] },
+    { "t": "ordnen", "de": "Ich trage deinen Koffer nach oben.", "satz": "I'll carry your suitcase upstairs.", "stoerer": ["carrying"], "warum": "Ein spontanes Angebot steht mit „I'll“." },
+    { "t": "uebersetzen", "de": "Eine Rückfahrkarte nach Edinburgh, bitte.", "en": ["A return ticket to Edinburgh, please.", "A return to Edinburgh, please.", "One return ticket to Edinburgh, please.", "One return to Edinburgh, please.", "A round-trip ticket to Edinburgh, please."] },
+    { "t": "uebersetzen", "de": "Morgen wird es regnen.", "en": ["It will rain tomorrow.", "Tomorrow it will rain.", "It is going to rain tomorrow.", "Tomorrow it is going to rain."] },
+    { "t": "uebersetzen", "de": "Ist das Frühstück inbegriffen?", "en": ["Is breakfast included?", "Is the breakfast included?", "Does it include breakfast?"], "warum": "Mahlzeiten stehen meist ohne „the“." },
+    { "t": "uebersetzen", "de": "Ich glaube, wir werden den Flug verpassen.", "en": ["I think we will miss the flight.", "I think that we will miss the flight.", "I think we are going to miss the flight.", "I think that we are going to miss the flight.", "I think we will miss the plane.", "I think we are going to miss the plane.", "I think that we will miss the plane.", "I think that we are going to miss the plane."] },
+    { "t": "fehler", "satz": "I will to call the hotel.", "richtig": ["I will call the hotel."], "warum": "Nach „will“ steht kein „to“." },
+    { "t": "fehler", "satz": "Sit down, I make you a cup of tea!", "richtig": ["Sit down, I'll make you a cup of tea!", "Sit down, I can make you a cup of tea!"], "warum": "Ein spontanes Angebot steht mit „I'll“." },
+    { "t": "umformen", "aufgabe": "Verneine den Satz.", "satz": "The hotel will be expensive.", "loesung": ["The hotel won't be expensive."], "warum": "„Will not“ wird zu „won't“." }
+  ],
+  "dialog": {
+    "titel": "Two nights in Edinburgh",
+    "ort": "Freitagabend in Edinburgh. Mia und Grace kommen nach sieben Stunden Zugfahrt müde im Hotel an.",
+    "namen": { "mann": "Callum von der Rezeption" },
+    "zeilen": [
+      { "wer": "mann", "en": "Good evening and welcome! Do you have a booking?", "de": "Guten Abend und willkommen! Haben Sie eine Buchung?" },
+      { "wer": "grace", "en": "Yes, a double room for two nights. My name is Okafor.", "de": "Ja, ein Doppelzimmer für zwei Nächte. Mein Name ist Okafor." },
+      { "wer": "mann", "en": "One moment. I'm sorry, I can't find an Okafor for today.", "de": "Einen Moment. Tut mir leid, ich finde für heute keine Okafor." },
+      { "wer": "grace", "en": "But I booked it online! Wait, I'll show you the email.", "de": "Aber ich habe online gebucht! Warten Sie, ich zeige Ihnen die E-Mail." },
+      { "wer": "mann", "en": "Ah, I see. Your booking is for the tenth of May.", "de": "Ah, ich verstehe. Ihre Buchung ist für den zehnten Mai." },
+      { "wer": "grace", "en": "That's right. The tenth.", "de": "Genau. Der zehnte." },
+      { "wer": "mann", "en": "But today is the tenth of April.", "de": "Aber heute ist der zehnte April." },
+      { "wer": "grace", "en": "Oh no. I'm so sorry, Mia! What are we going to do now?", "de": "Oh nein. Es tut mir so leid, Mia! Was machen wir jetzt?" },
+      { "wer": "mia", "en": "It'll be fine. I'll look for another hotel on my phone.", "de": "Das wird schon. Ich suche auf meinem Handy ein anderes Hotel." },
+      { "wer": "mann", "en": "That won't be easy. There's a big rugby match tomorrow and every hotel is full.", "de": "Das wird nicht leicht. Morgen ist ein großes Rugbyspiel und alle Hotels sind voll." },
+      { "wer": "grace", "en": "Then I'll sleep at the station. It was my mistake.", "de": "Dann schlafe ich am Bahnhof. Es war mein Fehler." },
+      { "wer": "mann", "en": "Wait, I'll look again. We have one very small room. It's next to the lift.", "de": "Warten Sie, ich schaue noch mal nach. Wir haben ein sehr kleines Zimmer. Es liegt neben dem Aufzug." },
+      { "wer": "mia", "en": "We'll take it! Is breakfast included?", "de": "Wir nehmen es! Ist das Frühstück inbegriffen?" },
+      { "wer": "mann", "en": "Yes, it is. And you won't be late for it. The lift is very noisy and it starts at five!", "de": "Ja. Und Sie werden es nicht verpassen. Der Aufzug ist sehr laut und er fährt ab fünf!" }
+    ],
+    "fragen": [
+      { "frage": "What was Grace's mistake?", "optionen": ["She booked the wrong month.", "She booked the wrong city.", "She forgot her passport."], "richtig": 0 },
+      { "frage": "Why are the other hotels full?", "optionen": ["It's a holiday.", "There's a concert.", "There's a rugby match."], "richtig": 2 },
+      { "frage": "Where is the small room?", "optionen": ["next to reception", "next to the lift", "next to the kitchen"], "richtig": 1 },
+      { "frage": "Why will Mia and Grace wake up early?", "optionen": ["Their train leaves at five.", "Breakfast is at five.", "The lift will be noisy."], "richtig": 2 }
+    ]
+  },
+  "lesen": {
+    "titel": "Your journey on Friday",
+    "art": "E-Mail von der Bahn",
+    "absaetze": [
+      "Dear Ms Brandt, thank you for your booking. We have some important information about your journey on Friday 10 April.",
+      "There will be work on the line between Bristol and Birmingham, so your 12.15 train won't run. A bus will take you to Birmingham instead. It will leave at 11.30 from bus stop C in front of the station. In Birmingham, you'll change to the 13.45 train to Edinburgh. It leaves from platform 7.",
+      "Your seats won't change: you have numbers 21 and 22 in coach B. Please be at the bus stop early, because the bus will be full. There will be no space for bikes.",
+      "Would you like to travel on a different day? Call us before Thursday evening and we'll change your ticket for free. We're sorry for the delay. Western Trains"
+    ],
+    "hilfe": [{ "en": "line", "de": "Bahnstrecke" }, { "en": "run", "de": "hier: fahren" }, { "en": "bus stop", "de": "Bushaltestelle" }, { "en": "coach", "de": "hier: Wagen" }, { "en": "space", "de": "Platz" }, { "en": "for free", "de": "kostenlos" }],
+    "fragen": [
+      { "frage": "How will Mia travel to Birmingham?", "optionen": ["by train", "by bus", "by car"], "richtig": 1 },
+      { "frage": "What time does the bus leave?", "optionen": ["at 11.30", "at 12.15", "at 13.45"], "richtig": 0 },
+      { "frage": "What will stay the same?", "optionen": ["the departure time", "the platform in Bristol", "the seat numbers"], "richtig": 2 },
+      { "frage": "What can Mia change for free?", "optionen": ["her seat", "her ticket", "her hotel"], "richtig": 1 }
+    ]
+  },
+  "aussprache": {
+    "titel": "Kurzes i und langes i: „ship“ und „sheep“",
+    "erklaerung": "Das kurze i ist locker und klingt fast wie ein „e“, die Lippen bleiben entspannt. Beim langen i ziehst du die Lippen breit und hältst den Laut. Verwechselst du sie, wird aus „leave“ schnell „live“.",
+    "paare": [["ship", "sheep"], ["live", "leave"], ["sit", "seat"], ["it", "eat"], ["fill", "feel"], ["bin", "bean"]],
+    "saetze": ["Is this your seat?", "The ticket is cheap.", "We'll leave in six minutes.", "Please keep this in your suitcase."]
+  },
+  "sprechen": {
+    "situation": "Du stehst am Fahrkartenschalter in Bristol und willst heute noch nach London. Der direkte Zug fällt aus.",
+    "deineRolle": "Du kaufst eine Fahrkarte und findest eine andere Verbindung.",
+    "rolleKi": "You are a helpful ticket clerk at Bristol station. The next direct train to London is cancelled. Offer two other ways: a train at 11.05 with a change in Reading, or a slow coach at 11.30 that is cheaper. Ask if the customer wants a single or a return.",
+    "start": "Good morning! Where would you like to go?",
+    "aufgaben": ["Sag, wohin du willst und welche Fahrkarte du brauchst.", "Frag nach Abfahrt, Gleis und Umsteigen.", "Entscheide dich für eine Verbindung."],
+    "redemittel": [
+      { "en": "A return ticket to London, please.", "de": "Eine Rückfahrkarte nach London, bitte." },
+      { "en": "What time does it leave?", "de": "Wann fährt er ab?" },
+      { "en": "Which platform is it?", "de": "Welches Gleis ist es?" },
+      { "en": "Do I need to change?", "de": "Muss ich umsteigen?" },
+      { "en": "Will it be on time?", "de": "Wird er pünktlich sein?" },
+      { "en": "I'll take the train at 11.05.", "de": "Ich nehme den Zug um 11.05 Uhr." }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Dein Zug hat Verspätung. Schreib dem Hotel, dass du später ankommst.",
+    "punkte": ["Schreib, welche Buchung du hast.", "Sag, warum und wann du später ankommst.", "Stell eine Frage zum Zimmer oder zum Frühstück.", "Bedank dich."],
+    "woerter": 55,
+    "muster": "Hello, I have a booking for a double room for two nights. My name is Mia Brandt. Unfortunately, there's a delay and I missed my connection in Birmingham. The next train will arrive at eleven, so I'll be at the hotel at about half past eleven. Will reception be open? And is breakfast included? Thank you for your help. Mia Brandt"
+  }
+}

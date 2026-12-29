@@ -1,0 +1,148 @@
+{
+  "stufe": "a1",
+  "nr": 4,
+  "titel": "At home",
+  "thema": "Zimmer und Möbel",
+  "ziele": ["Du beschreibst eine Wohnung.", "Du sagst, was es gibt und was nicht.", "Du sagst, wo etwas steht oder liegt."],
+  "woerter": [
+    { "en": "room", "de": "Zimmer", "auchDe": ["Raum"], "art": "n", "satz": "There are three rooms in the flat.", "satzDe": "In der Wohnung gibt es drei Zimmer." },
+    { "en": "kitchen", "de": "Küche", "art": "n", "satz": "The kitchen is very small.", "satzDe": "Die Küche ist sehr klein.", "tipp": "Nicht verwechseln: „chicken“ ist das Huhn." },
+    { "en": "bathroom", "de": "Badezimmer", "auchDe": ["Bad"], "art": "n", "satz": "The bathroom is next to the bedroom.", "satzDe": "Das Bad ist neben dem Schlafzimmer." },
+    { "en": "bedroom", "de": "Schlafzimmer", "art": "n", "satz": "There's a big window in the bedroom.", "satzDe": "Im Schlafzimmer ist ein großes Fenster." },
+    { "en": "living room", "de": "Wohnzimmer", "auchEn": ["sitting room", "lounge"], "art": "n", "satz": "Our living room is small.", "satzDe": "Unser Wohnzimmer ist klein." },
+    { "en": "garden", "de": "Garten", "auchEn": ["yard"], "art": "n", "satz": "Is there a garden?", "satzDe": "Gibt es einen Garten?", "tipp": "In den USA sagt man „yard“." },
+    { "en": "door", "de": "Tür", "art": "n", "satz": "There's a dog at the door.", "satzDe": "An der Tür ist ein Hund.", "bild": "🚪" },
+    { "en": "window", "de": "Fenster", "art": "n", "satz": "There are two windows in this room.", "satzDe": "In diesem Zimmer gibt es zwei Fenster.", "bild": "🪟" },
+    { "en": "table", "de": "Tisch", "art": "n", "satz": "Your glasses are on the table.", "satzDe": "Deine Brille liegt auf dem Tisch." },
+    { "en": "chair", "de": "Stuhl", "art": "n", "satz": "There are four chairs in the kitchen.", "satzDe": "In der Küche stehen vier Stühle.", "bild": "🪑" },
+    { "en": "bed", "de": "Bett", "art": "n", "satz": "My bed is old, but it's nice.", "satzDe": "Mein Bett ist alt, aber schön.", "bild": "🛏️" },
+    { "en": "wardrobe", "de": "Kleiderschrank", "auchDe": ["Schrank"], "auchEn": ["closet"], "art": "n", "satz": "Is there a wardrobe in your bedroom?", "satzDe": "Gibt es in deinem Schlafzimmer einen Kleiderschrank?", "tipp": "In den USA sagt man „closet“." },
+    { "en": "lamp", "de": "Lampe", "art": "n", "satz": "The lamp is on the floor.", "satzDe": "Die Lampe steht auf dem Boden." },
+    { "en": "fridge", "de": "Kühlschrank", "auchEn": ["refrigerator"], "art": "n", "satz": "There are ten eggs in the fridge.", "satzDe": "Im Kühlschrank sind zehn Eier." },
+    { "en": "cooker", "de": "Herd", "auchEn": ["stove"], "art": "n", "satz": "The cooker is new.", "satzDe": "Der Herd ist neu.", "tipp": "Falscher Freund: „cooker“ ist kein Mensch. Wer kocht, ist „a cook“. In den USA heißt der Herd „stove“." },
+    { "en": "shower", "de": "Dusche", "art": "n", "satz": "There's a shower in the bathroom.", "satzDe": "Im Bad gibt es eine Dusche.", "bild": "🚿" },
+    { "en": "key", "de": "Schlüssel", "auchDe": ["Taste"], "art": "n", "satz": "The key is in the door.", "satzDe": "Der Schlüssel steckt in der Tür.", "bild": "🔑" },
+    { "en": "box", "de": "Kiste", "auchDe": ["Karton", "Schachtel", "Kasten"], "art": "n", "satz": "There are ten boxes in my flat.", "satzDe": "In meiner Wohnung stehen zehn Kisten.", "tipp": "Mehrzahl: boxes.", "bild": "📦" },
+    { "en": "floor", "de": "Boden", "auchDe": ["Fußboden", "Stockwerk", "Etage"], "auchEn": ["ground"], "art": "n", "satz": "The boxes are on the floor.", "satzDe": "Die Kisten stehen auf dem Boden.", "tipp": "Heißt auch „Stockwerk“. Das Erdgeschoss ist „the ground floor“." },
+    { "en": "big", "de": "groß", "auchEn": ["large", "tall"], "art": "adj", "satz": "My parents have got a big garden.", "satzDe": "Meine Eltern haben einen großen Garten." },
+    { "en": "small", "de": "klein", "auchEn": ["little", "short"], "art": "adj", "satz": "It's a small flat with a big kitchen.", "satzDe": "Es ist eine kleine Wohnung mit einer großen Küche." },
+    { "en": "on", "de": "auf", "auchDe": ["an"], "art": "präp", "satz": "There's a photo on the fridge.", "satzDe": "Am Kühlschrank hängt ein Foto.", "tipp": "„An der Wand“ heißt „on the wall“." },
+    { "en": "under", "de": "unter", "auchEn": ["below", "beneath"], "art": "präp", "satz": "The cat is under the bed.", "satzDe": "Die Katze ist unter dem Bett." },
+    { "en": "next to", "de": "neben", "auchEn": ["beside"], "art": "präp", "satz": "Tom's flat is next to my flat.", "satzDe": "Toms Wohnung ist neben meiner Wohnung." },
+    { "en": "upstairs", "de": "oben (im Haus)", "auchDe": ["oben", "nach oben"], "art": "adv", "satz": "The bedrooms are upstairs.", "satzDe": "Die Schlafzimmer sind oben.", "tipp": "Nur im Haus, ein Stockwerk höher. Das Gegenteil ist „downstairs“." }
+  ],
+  "grammatik": {
+    "titel": "there is und there are, Mehrzahl, wo etwas ist",
+    "erklaerung": [
+      "**there is** heißt „es gibt“ oder „da ist“ und steht bei einem Ding. **there are** steht bei mehreren. *There's a lamp in the room. There are two lamps in the room.*",
+      "Auf Deutsch sagst du „steht“, „liegt“ oder „hängt“. Auf Englisch reicht *there is* oder *there are*.",
+      "**Frage:** *Is there a garden?* **Verneinung:** *There isn't a garden.* Oder mit *no*: *There are no chairs.*",
+      "**Mehrzahl:** Meist kommt ein *s* dazu: *two chairs*. Nach s, x, ch und sh kommt *es*: *two boxes*. Einige Wörter haben eine eigene Form, zum Beispiel *children*.",
+      "**Wo?** *in the box* (in), *on the table* (auf), *under the bed* (unter), *next to the door* (neben). *The* bleibt immer gleich."
+    ],
+    "tabelle": { "kopf": ["Einzahl", "Mehrzahl", "Regel"], "zeilen": [["a key", "two keys", "+ s"], ["a box", "two boxes", "+ es nach s, x, ch, sh"], ["a city", "two cities", "y wird zu ies"], ["a wife", "two wives", "fe wird zu ves"], ["a man", "two men", "eigene Form"], ["a woman", "two women", "eigene Form"], ["a child", "two children", "eigene Form"]] },
+    "beispiele": [
+      { "en": "There's a table in the kitchen.", "de": "In der Küche steht ein Tisch." },
+      { "en": "There are two bedrooms upstairs.", "de": "Oben gibt es zwei Schlafzimmer." },
+      { "en": "Is there a shower? Yes, there is.", "de": "Gibt es eine Dusche? Ja." },
+      { "en": "There isn't a lamp in the bathroom.", "de": "Im Bad ist keine Lampe." },
+      { "en": "The keys are next to the fridge.", "de": "Die Schlüssel liegen neben dem Kühlschrank." }
+    ],
+    "fallen": [
+      { "falsch": "It gives a garden.", "richtig": "There is a garden.", "warum": "„Es gibt“ kann man nicht Wort für Wort übersetzen." },
+      { "falsch": "There is two chairs in the room.", "richtig": "There are two chairs in the room.", "warum": "Zwei Stühle sind Mehrzahl, also „are“." },
+      { "falsch": "The photo is at the wall.", "richtig": "The photo is on the wall.", "warum": "An der Wand heißt „on the wall“." },
+      { "falsch": "The bed is next the door.", "richtig": "The bed is next to the door.", "warum": "„Neben“ besteht aus zwei Wörtern: „next to“." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "There ___ a big window in the kitchen.", "optionen": ["is", "are", "has"], "richtig": 0, "warum": "Es ist ein Fenster, also „is“." },
+    { "t": "wahl", "frage": "Die Katze ist unter dem Bett. The cat is ___ the bed.", "optionen": ["on", "next to", "under"], "richtig": 2 },
+    { "t": "wahl", "frage": "Was ist die Mehrzahl von „child“?", "optionen": ["childs", "children", "childrens"], "richtig": 1, "warum": "„Child“ hat eine eigene Form ohne s." },
+    { "t": "luecke", "satz": "There ___ three chairs in the kitchen.", "loesung": ["are"], "hilfe": "be", "warum": "Drei Stühle sind Mehrzahl." },
+    { "t": "luecke", "satz": "There are two ___ on the floor.", "loesung": ["boxes"], "hilfe": "box", "warum": "Nach x kommt in der Mehrzahl „es“." },
+    { "t": "luecke", "satz": "___ there a shower in the bathroom?", "loesung": ["Is"], "hilfe": "be" },
+    { "t": "luecke", "satz": "The lamp is ___ to the bed.", "loesung": ["next"], "hilfe": "neben" },
+    { "t": "ordnen", "de": "Im Garten ist eine Katze.", "satz": "There is a cat in the garden.", "auch": ["In the garden there is a cat."], "stoerer": ["are"], "warum": "Meist steht „there is“ vorn und der Ort am Ende." },
+    { "t": "ordnen", "de": "Gibt es zwei Badezimmer?", "satz": "Are there two bathrooms?", "stoerer": ["bathroom"] },
+    { "t": "ordnen", "de": "Der Kühlschrank steht neben der Tür.", "satz": "The fridge is next to the door.", "stoerer": ["on"] },
+    { "t": "uebersetzen", "de": "Die Schlüssel sind auf dem Tisch.", "en": ["The keys are on the table."] },
+    { "t": "uebersetzen", "de": "Gibt es einen Garten?", "en": ["Is there a garden?", "Is there a yard?"] },
+    { "t": "uebersetzen", "de": "In der Küche stehen vier Stühle.", "en": ["There are four chairs in the kitchen.", "In the kitchen there are four chairs.", "Four chairs are in the kitchen."], "warum": "Für „stehen“ sagt man hier „there are“." },
+    { "t": "uebersetzen", "de": "Oben gibt es zwei Schlafzimmer.", "en": ["There are two bedrooms upstairs.", "Upstairs there are two bedrooms."] },
+    { "t": "fehler", "satz": "There is two lamps in the room.", "richtig": ["There are two lamps in the room."], "warum": "Zwei Lampen sind Mehrzahl, also „are“." },
+    { "t": "fehler", "satz": "My photo is at the wall.", "richtig": ["My photo is on the wall."], "warum": "An der Wand heißt „on the wall“." },
+    { "t": "umformen", "aufgabe": "Mach eine Frage daraus.", "satz": "There is a wardrobe in the bedroom.", "loesung": ["Is there a wardrobe in the bedroom?"] },
+    { "t": "umformen", "aufgabe": "Sag, dass es zwei sind. Benutze „two“.", "satz": "There is a woman in the garden.", "loesung": ["There are two women in the garden."], "warum": "Aus „is“ wird „are“ und aus „woman“ wird „women“." }
+  ],
+  "dialog": {
+    "titel": "Box number seven",
+    "ort": "Mias Kisten aus Dresden sind da. Tom hilft und möchte Tee kochen.",
+    "zeilen": [
+      { "wer": "tom", "en": "Wow, there are ten boxes in this room!", "de": "Mensch, in diesem Zimmer stehen zehn Kisten!" },
+      { "wer": "mia", "en": "Eleven. There's one in the bathroom.", "de": "Elf. Eine steht im Bad." },
+      { "wer": "tom", "en": "Is there a chair?", "de": "Gibt es einen Stuhl?" },
+      { "wer": "mia", "en": "Sorry, no. I've got four chairs, but they're in Dresden.", "de": "Leider nicht. Ich habe vier Stühle, aber die sind in Dresden." },
+      { "wer": "tom", "en": "Very good. And where's the kettle?", "de": "Sehr gut. Und wo ist der Wasserkocher?" },
+      { "wer": "mia", "en": "It's in box number seven, next to the fridge.", "de": "In Kiste Nummer sieben, neben dem Kühlschrank." },
+      { "wer": "tom", "en": "Mia? There's a tail in this box.", "de": "Mia? In dieser Kiste ist ein Schwanz." },
+      { "wer": "mia", "en": "A what?", "de": "Ein was?" },
+      { "wer": "tom", "en": "A long brown tail. And two green eyes.", "de": "Ein langer brauner Schwanz. Und zwei grüne Augen." },
+      { "wer": "mia", "en": "That's Biscuit! Grace, your cat is here!", "de": "Das ist Biscuit! Grace, dein Kater ist hier!" },
+      { "wer": "grace", "en": "Biscuit! He's got a bed and three rooms, and he's in a box!", "de": "Biscuit! Er hat ein Bett und drei Zimmer, und er sitzt in einer Kiste!" },
+      { "wer": "tom", "en": "It's a very nice box.", "de": "Es ist eben eine sehr schöne Kiste." },
+      { "wer": "mia", "en": "And the kettle?", "de": "Und der Wasserkocher?" },
+      { "wer": "tom", "en": "It's under the cat.", "de": "Der ist unter dem Kater." }
+    ],
+    "fragen": [
+      { "frage": "What is in the bathroom?", "optionen": ["a chair", "the cat", "a box"], "richtig": 2 },
+      { "frage": "Where are Mia's chairs?", "optionen": ["in Dresden", "in the kitchen", "in a box"], "richtig": 0 },
+      { "frage": "What is next to the fridge?", "optionen": ["a table", "box number seven", "Biscuit's bed"], "richtig": 1 },
+      { "frage": "Where is the kettle?", "optionen": ["under the cat", "in the bathroom", "in Grace's flat"], "richtig": 0 }
+    ]
+  },
+  "lesen": {
+    "titel": "Flat in Park Street",
+    "art": "Wohnungsanzeige",
+    "absaetze": [
+      "There's a nice flat in our house. It's upstairs, on the second floor. There are two rooms: a small bedroom and a big living room.",
+      "The kitchen is new. There's a cooker and a fridge, but there isn't a washing machine. The bathroom is small. There's a shower, but no bath.",
+      "The garden is for all the neighbours. There are two apple trees and a table with six chairs.",
+      "Questions? My phone number is 07700 900127. Helen Brown"
+    ],
+    "hilfe": [{ "en": "house", "de": "Haus" }, { "en": "second floor", "de": "zweiter Stock" }, { "en": "washing machine", "de": "Waschmaschine" }, { "en": "bath", "de": "Badewanne" }, { "en": "all", "de": "alle" }, { "en": "apple tree", "de": "Apfelbaum" }],
+    "fragen": [
+      { "frage": "What is big?", "optionen": ["the bedroom", "the bathroom", "the living room"], "richtig": 2 },
+      { "frage": "What is new?", "optionen": ["the kitchen", "the shower", "the garden"], "richtig": 0 },
+      { "frage": "What is not in the flat?", "optionen": ["a fridge", "a washing machine", "a shower"], "richtig": 1 },
+      { "frage": "What is in the garden?", "optionen": ["a table and six chairs", "a table and two chairs", "six apple trees"], "richtig": 0 }
+    ]
+  },
+  "aussprache": {
+    "titel": "Das s am Wortende: keys, lamps, boxes",
+    "erklaerung": "Das s am Ende summt meistens wie eine Biene: „keys“, „beds“, „chairs“. Nach p, t und k bleibt es scharf: „lamps“, „cats“. Nach s, x, ch und sh kommt eine Silbe dazu: „boxes“.",
+    "paare": [["eyes", "ice"], ["knees", "niece"], ["peas", "peace"], ["plays", "place"]],
+    "saetze": ["There are two beds and three chairs.", "The keys are in the boxes.", "The cats are next to the lamps."]
+  },
+  "sprechen": {
+    "situation": "Du suchst eine Wohnung in Bristol und rufst wegen einer Anzeige an.",
+    "deineRolle": "Du fragst, wie die Wohnung ist und was es dort gibt.",
+    "rolleKi": "You are Martin Reed. You have got a flat in Bristol for a new tenant. It has got two bedrooms, a small kitchen, a bathroom with a shower and no garden. Answer the learner's questions on the phone. Use short sentences with there is and there are.",
+    "start": "Hello, Martin Reed here. Have you got questions about the flat?",
+    "aufgaben": ["Frag, ob es einen Garten gibt.", "Frag, was in der Küche ist.", "Beschreib kurz deine Wohnung in Deutschland."],
+    "redemittel": [
+      { "en": "Is there a ...?", "de": "Gibt es einen ..., eine ...?" },
+      { "en": "Are there two ...?", "de": "Gibt es zwei ...?" },
+      { "en": "What's in the kitchen?", "de": "Was ist in der Küche?" },
+      { "en": "Is it big or small?", "de": "Ist es groß oder klein?" },
+      { "en": "In my flat there's a ...", "de": "In meiner Wohnung gibt es ..." },
+      { "en": "Thank you. Goodbye!", "de": "Danke. Auf Wiederhören!" }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Eine Freundin fragt, wie dein Wohnzimmer aussieht. Schreib ihr eine Nachricht.",
+    "punkte": ["Schreib, ob das Zimmer groß oder klein ist.", "Nenn drei Dinge im Zimmer.", "Schreib, wo sie sind."],
+    "woerter": 35,
+    "muster": "Hi Anna! My living room is small, but it's nice. There's a big window next to the door. There are two chairs and a table. My old lamp is on the floor. There's a photo of you on the wall! Mia"
+  }
+}

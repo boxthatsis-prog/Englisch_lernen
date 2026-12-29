@@ -1,0 +1,12 @@
+[
+  { "frage": "Excuse me, could you tell me ___?", "optionen": ["where is the station", "where the station is", "where does the station", "where is it the station"], "richtig": 1, "kann": "höflich und indirekt fragen" },
+  { "frage": "When we got to the cinema, we were too late. The film ___.", "optionen": ["has already started", "already starts", "is already starting", "had already started"], "richtig": 3, "kann": "sagen, was vorher schon passiert war" },
+  { "frage": "Take an umbrella. It ___ later, but I'm not sure.", "optionen": ["might rain", "might to rain", "is likely rain", "might rains"], "richtig": 0, "kann": "ausdrücken, wie sicher etwas ist" },
+  { "frage": "The plumber ___ come yesterday, but he forgot.", "optionen": ["is supposed to", "supposed to", "was supposed to", "was suppose"], "richtig": 2, "kann": "sagen, was vereinbart war" },
+  { "frage": "If I ___ more money, I would buy a small boat.", "optionen": ["would have", "had", "will have", "am having"], "richtig": 1, "kann": "über Wünsche und Gedachtes sprechen" },
+  { "frage": "My bike ___ last night, so I had to walk to work.", "optionen": ["was stolen", "stole", "became stolen", "has stolen"], "richtig": 0, "kann": "das Passiv benutzen" },
+  { "frage": "Grace ___ that she was too tired to come.", "optionen": ["said me", "told", "told to me", "told me"], "richtig": 3, "kann": "weitergeben, was jemand gesagt hat" },
+  { "frage": "I'm really looking forward to ___ you next week.", "optionen": ["see", "saw", "seeing", "be seeing"], "richtig": 2, "kann": "-ing oder to nach einem Verb" },
+  { "frage": "You look cold! How long ___ out here?", "optionen": ["are you waiting", "do you wait", "have you been waiting", "were you wait"], "richtig": 2, "kann": "sagen, was bis jetzt andauert" },
+  { "frage": "My brother, ___ lives in Rome, is getting married in May.", "optionen": ["who", "that", "which", "he"], "richtig": 0, "kann": "Zusatzinfos in einen Satz einbauen" }
+]

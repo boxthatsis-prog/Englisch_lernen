@@ -1,0 +1,146 @@
+{
+  "stufe": "a1",
+  "nr": 3,
+  "titel": "My people",
+  "thema": "Familie und Aussehen",
+  "ziele": ["Du stellst deine Familie vor.", "Du beschreibst, wie jemand aussieht.", "Du sagst, was jemand hat und wem etwas gehört."],
+  "woerter": [
+    { "en": "family", "de": "Familie", "art": "n", "satz": "My family is in Germany.", "satzDe": "Meine Familie ist in Deutschland.", "tipp": "Mehrzahl: families.", "bild": "👨‍👩‍👧" },
+    { "en": "mother", "de": "Mutter", "auchDe": ["Mama"], "auchEn": ["mum", "mom"], "art": "n", "satz": "My mother's name is Sabine.", "satzDe": "Meine Mutter heißt Sabine.", "tipp": "Beim Sprechen sagt man meist „mum“, in den USA „mom“." },
+    { "en": "father", "de": "Vater", "auchDe": ["Papa"], "auchEn": ["dad"], "art": "n", "satz": "Her father is sixty-two.", "satzDe": "Ihr Vater ist zweiundsechzig.", "tipp": "Beim Sprechen sagt man meist „dad“." },
+    { "en": "parents", "de": "Eltern", "art": "n", "satz": "My parents are in Dresden.", "satzDe": "Meine Eltern sind in Dresden." },
+    { "en": "brother", "de": "Bruder", "art": "n", "satz": "Have you got a brother?", "satzDe": "Hast du einen Bruder?" },
+    { "en": "sister", "de": "Schwester", "art": "n", "satz": "Mia's sister is twenty-eight.", "satzDe": "Mias Schwester ist achtundzwanzig." },
+    { "en": "son", "de": "Sohn", "art": "n", "satz": "Their son is a teacher.", "satzDe": "Ihr Sohn ist Lehrer.", "tipp": "Klingt genau wie „sun“ (Sonne)." },
+    { "en": "daughter", "de": "Tochter", "art": "n", "satz": "Lena's daughter is four.", "satzDe": "Lenas Tochter ist vier.", "tipp": "Das gh ist stumm." },
+    { "en": "child", "de": "Kind", "auchEn": ["kid"], "art": "n", "satz": "They've got one child.", "satzDe": "Sie haben ein Kind.", "tipp": "Mehrzahl: children." },
+    { "en": "husband", "de": "Ehemann", "auchDe": ["Mann"], "art": "n", "satz": "Her husband is from Spain.", "satzDe": "Ihr Mann ist aus Spanien.", "tipp": "„My man“ sagt man nicht. Der Ehemann ist immer „my husband“." },
+    { "en": "wife", "de": "Ehefrau", "auchDe": ["Frau"], "art": "n", "satz": "His wife is my colleague.", "satzDe": "Seine Frau ist meine Kollegin.", "tipp": "Mehrzahl: wives." },
+    { "en": "grandmother", "de": "Großmutter", "auchDe": ["Oma"], "auchEn": ["grandma", "gran"], "art": "n", "satz": "My grandmother is ninety.", "satzDe": "Meine Großmutter ist neunzig.", "bild": "👵" },
+    { "en": "grandfather", "de": "Großvater", "auchDe": ["Opa"], "auchEn": ["grandpa", "grandad"], "art": "n", "satz": "Is this your grandfather?", "satzDe": "Ist das dein Großvater?", "bild": "👴" },
+    { "en": "people", "de": "Leute", "auchDe": ["Menschen"], "art": "n", "satz": "My neighbours are nice people.", "satzDe": "Meine Nachbarn sind nette Leute.", "tipp": "Immer Mehrzahl: people are." },
+    { "en": "photo", "de": "Foto", "auchDe": ["Bild"], "auchEn": ["picture", "photograph"], "art": "n", "satz": "This is a photo of my family.", "satzDe": "Das ist ein Foto von meiner Familie." },
+    { "en": "dog", "de": "Hund", "art": "n", "satz": "Our dog is very old.", "satzDe": "Unser Hund ist sehr alt.", "bild": "🐶" },
+    { "en": "cat", "de": "Katze", "auchDe": ["Kater"], "art": "n", "satz": "Grace has got a cat.", "satzDe": "Grace hat eine Katze.", "bild": "🐱" },
+    { "en": "hair", "de": "Haare", "auchDe": ["Haar"], "art": "n", "satz": "Her hair is brown.", "satzDe": "Ihre Haare sind braun.", "tipp": "Immer Einzahl: my hair is." },
+    { "en": "eye", "de": "Auge", "art": "n", "satz": "He's got blue eyes.", "satzDe": "Er hat blaue Augen.", "bild": "👁️" },
+    { "en": "glasses", "de": "Brille", "art": "n", "satz": "My father has got new glasses.", "satzDe": "Mein Vater hat eine neue Brille.", "tipp": "Immer Mehrzahl: my glasses are.", "bild": "👓" },
+    { "en": "beard", "de": "Bart", "art": "n", "satz": "Has your brother got a beard?", "satzDe": "Hat dein Bruder einen Bart?", "bild": "🧔" },
+    { "en": "tall", "de": "groß", "auchEn": ["big"], "art": "adj", "satz": "Her brothers are very tall.", "satzDe": "Ihre Brüder sind sehr groß.", "tipp": "Für Menschen, Bäume und Häuser. Sonst heißt „groß“ meist „big“." },
+    { "en": "short", "de": "kurz", "auchDe": ["klein"], "art": "adj", "satz": "His hair is short.", "satzDe": "Seine Haare sind kurz.", "tipp": "Bei Menschen heißt „short“ klein." },
+    { "en": "long", "de": "lang", "art": "adj", "satz": "Lena has got long hair.", "satzDe": "Lena hat lange Haare." },
+    { "en": "young", "de": "jung", "art": "adj", "satz": "Your mother is very young!", "satzDe": "Deine Mutter ist sehr jung!" }
+  ],
+  "grammatik": {
+    "titel": "have got und have, my und your, das 's",
+    "erklaerung": [
+      "**have got** heißt „haben“: *I have got a dog*, kurz *I've got a dog*. Bei *he, she, it* wird daraus **has got**: *She's got a dog*.",
+      "**have** ohne *got* bedeutet dasselbe: *I have a dog*, *she has a dog*. In Großbritannien hörst du beides, in den USA fast nur *have*.",
+      "Frage und Verneinung mit *got*: *Have you got a brother?* *No, I haven't got a brother.*",
+      "**his** heißt „sein“, **her** heißt „ihr“. Es kommt darauf an, wem etwas gehört: *Tom and his sister*, *Grace and her brother*. Die Wörter ändern sich nie, auch nicht vor einer Mehrzahl.",
+      "**'s** zeigt, wem etwas gehört: *Mia's sister* ist Mias Schwester. Der Apostroph muss sein. Bei einer Mehrzahl auf s steht nur der Apostroph: *my parents' flat*."
+    ],
+    "tabelle": { "kopf": ["Person", "haben", "Besitz"], "zeilen": [["ich", "I've got", "my"], ["du, ihr, Sie", "you've got", "your"], ["er", "he's got", "his"], ["sie (eine)", "she's got", "her"], ["es", "it's got", "its"], ["wir", "we've got", "our"], ["sie (mehrere)", "they've got", "their"]] },
+    "beispiele": [
+      { "en": "I've got two sisters.", "de": "Ich habe zwei Schwestern." },
+      { "en": "Has he got a beard?", "de": "Hat er einen Bart?" },
+      { "en": "We haven't got a cat.", "de": "Wir haben keine Katze." },
+      { "en": "Her husband is very tall.", "de": "Ihr Mann ist sehr groß." },
+      { "en": "Tom's parents are from London.", "de": "Toms Eltern sind aus London." }
+    ],
+    "fallen": [
+      { "falsch": "She have got a dog.", "richtig": "She has got a dog.", "warum": "Bei he, she und it heißt es „has“." },
+      { "falsch": "This is the dog of my sister.", "richtig": "This is my sister's dog.", "warum": "Bei Menschen sagt man nicht „of“, sondern hängt 's an." },
+      { "falsch": "Mias sister is nice.", "richtig": "Mia's sister is nice.", "warum": "Anders als im Deutschen steht vor dem s ein Apostroph." },
+      { "falsch": "Her hairs are long.", "richtig": "Her hair is long.", "warum": "Die Haare auf dem Kopf sind im Englischen Einzahl." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "My sister ___ got two children.", "optionen": ["have", "has", "is"], "richtig": 1, "warum": "„My sister“ ist „she“, also „has“." },
+    { "t": "wahl", "frage": "Tom has got a sister. ___ name is Kate.", "optionen": ["Her", "She", "His"], "richtig": 0, "warum": "Es geht um den Namen der Schwester, also „her“." },
+    { "t": "wahl", "frage": "Welcher Satz ist richtig?", "optionen": ["Graces cat is old.", "Grace cat is old.", "Grace's cat is old."], "richtig": 2, "warum": "Der Besitz wird mit Apostroph und s gezeigt." },
+    { "t": "luecke", "satz": "___ you got a brother?", "loesung": ["Have"], "hilfe": "have got", "warum": "In der Frage steht „have“ vorn." },
+    { "t": "luecke", "satz": "This is my husband. ___ name is Peter.", "loesung": ["His"], "hilfe": "sein" },
+    { "t": "luecke", "satz": "We ___ got a dog. We've got a cat.", "loesung": ["have not"], "hilfe": "have + not", "warum": "Verneint heißt es „have not got“, kurz „haven't got“." },
+    { "t": "luecke", "satz": "Lena has got a daughter. ___ name is Emma.", "loesung": ["Her"], "hilfe": "ihr" },
+    { "t": "ordnen", "de": "Meine Mutter hat kurze Haare.", "satz": "My mother has short hair.", "stoerer": ["hairs"], "warum": "Die Haare sind im Englischen Einzahl: hair." },
+    { "t": "ordnen", "de": "Hast du Kinder?", "satz": "Have you got children?", "stoerer": ["has"] },
+    { "t": "ordnen", "de": "Der Hund meiner Schwester ist sehr jung.", "satz": "My sister's dog is very young.", "stoerer": ["sister"] },
+    { "t": "uebersetzen", "de": "Ich habe einen Bruder.", "en": ["I have got a brother.", "I have a brother.", "I have got one brother.", "I have one brother."] },
+    { "t": "uebersetzen", "de": "Seine Schwester ist verheiratet.", "en": ["His sister is married."] },
+    { "t": "uebersetzen", "de": "Toms Eltern sind aus London.", "en": ["Tom's parents are from London.", "Tom's parents come from London."] },
+    { "t": "uebersetzen", "de": "Wir haben keine Katze.", "en": ["We have not got a cat.", "We do not have a cat.", "We have no cat.", "We have got no cat."], "warum": "„Kein“ sagt man mit „not ... a“." },
+    { "t": "fehler", "satz": "Grace have got a cat.", "richtig": ["Grace has got a cat.", "Grace has a cat."], "warum": "Grace ist „she“, also „has“." },
+    { "t": "fehler", "satz": "Toms sister is very nice.", "richtig": ["Tom's sister is very nice."], "warum": "Vor dem s fehlt der Apostroph." },
+    { "t": "umformen", "aufgabe": "Mach eine Frage daraus.", "satz": "She has got a daughter.", "loesung": ["Has she got a daughter?", "Does she have a daughter?"], "warum": "„Has“ rückt nach vorn, „got“ bleibt stehen." },
+    { "t": "umformen", "aufgabe": "Sag es kürzer, mit 's.", "satz": "The brother of Grace is tall.", "loesung": ["Grace's brother is tall."] }
+  ],
+  "dialog": {
+    "titel": "Who's Otto?",
+    "ort": "Grace besucht Mia. Auf Mias Telefon sind viele Familienfotos.",
+    "zeilen": [
+      { "wer": "grace", "en": "Is this a photo of your family?", "de": "Ist das ein Foto von deiner Familie?" },
+      { "wer": "mia", "en": "Yes. This is my sister Lena. She's twenty-eight.", "de": "Ja. Das ist meine Schwester Lena. Sie ist achtundzwanzig." },
+      { "wer": "grace", "en": "She's got your eyes!", "de": "Sie hat deine Augen!" },
+      { "wer": "mia", "en": "And this is her daughter, Emma. She's four.", "de": "Und das ist ihre Tochter Emma. Sie ist vier." },
+      { "wer": "grace", "en": "And the man with the beard? Is he your grandfather?", "de": "Und der Mann mit dem Bart? Ist das dein Großvater?" },
+      { "wer": "mia", "en": "No! That's my father. He's sixty-two.", "de": "Nein! Das ist mein Vater. Er ist zweiundsechzig." },
+      { "wer": "grace", "en": "Oh no, I'm so sorry! It's the beard. It's very long.", "de": "Oje, das tut mir leid! Das liegt am Bart. Der ist sehr lang." },
+      { "wer": "mia", "en": "That's true. Have you got a big family?", "de": "Das stimmt. Hast du eine große Familie?" },
+      { "wer": "grace", "en": "Yes, I've got three brothers. And who's Otto? His name is here.", "de": "Ja, ich habe drei Brüder. Und wer ist Otto? Hier steht sein Name." },
+      { "wer": "mia", "en": "Oh, Otto! He's very short and he's got brown hair.", "de": "Ach, Otto! Er ist sehr klein und hat braune Haare." },
+      { "wer": "grace", "en": "Is he your uncle?", "de": "Ist er dein Onkel?" },
+      { "wer": "mia", "en": "No, he's our dog.", "de": "Nein, er ist unser Hund." },
+      { "wer": "grace", "en": "Oh, good! In this photo he's under the table.", "de": "Zum Glück! Auf diesem Foto liegt er nämlich unter dem Tisch." }
+    ],
+    "fragen": [
+      { "frage": "Who is Emma?", "optionen": ["Mia's sister", "Lena's daughter", "Grace's sister"], "richtig": 1 },
+      { "frage": "Who has got a long beard?", "optionen": ["Mia's father", "Mia's grandfather", "Grace's brother"], "richtig": 0 },
+      { "frage": "Who has got three brothers?", "optionen": ["Mia", "Lena", "Grace"], "richtig": 2 },
+      { "frage": "Who is Otto?", "optionen": ["Mia's uncle", "the family's dog", "Lena's husband"], "richtig": 1 }
+    ]
+  },
+  "lesen": {
+    "titel": "Where is Biscuit?",
+    "art": "Aushang im Treppenhaus",
+    "absaetze": [
+      "Hello neighbours! My name is Grace Okafor. I'm in flat 3. I've got a cat, but he isn't at home and I'm very sad.",
+      "His name is Biscuit. He's six years old. He's got short brown hair, green eyes and a very long tail. He's a bit fat, but he's friendly.",
+      "Is Biscuit in your flat? My phone number is 07700 900118. Thank you! Grace"
+    ],
+    "hilfe": [{ "en": "at home", "de": "zu Hause" }, { "en": "sad", "de": "traurig" }, { "en": "tail", "de": "Schwanz" }, { "en": "a bit", "de": "ein bisschen" }, { "en": "fat", "de": "dick" }, { "en": "friendly", "de": "freundlich" }],
+    "fragen": [
+      { "frage": "What is the number of Grace's flat?", "optionen": ["three", "six", "eighteen"], "richtig": 0 },
+      { "frage": "How old is Biscuit?", "optionen": ["three years old", "sixteen years old", "six years old"], "richtig": 2 },
+      { "frage": "What has Biscuit got?", "optionen": ["long hair", "green eyes", "a short tail"], "richtig": 1 },
+      { "frage": "What is true?", "optionen": ["Biscuit is friendly.", "Biscuit is at home.", "Biscuit is very young."], "richtig": 0 }
+    ]
+  },
+  "aussprache": {
+    "titel": "Das offene a in „family“ und „cat“",
+    "erklaerung": "Diesen Laut gibt es im Deutschen nicht. Sag „ä“ und mach den Mund dabei weit auf, fast wie beim „a“. Bei „men“ bleibt der Mund fast zu, bei „man“ geht er weit auf.",
+    "paare": [["man", "men"], ["bad", "bed"], ["sad", "said"], ["dad", "dead"], ["pan", "pen"]],
+    "saetze": ["My dad has got a black cat.", "The man has got ten cats.", "My family is very sad."]
+  },
+  "sprechen": {
+    "situation": "Du bist bei Nachbarn eingeladen. Ein anderer Gast sieht das Familienfoto auf deinem Telefon.",
+    "deineRolle": "Du zeigst das Foto und erzählst von deiner Familie. Du darfst auch eine Familie erfinden.",
+    "rolleKi": "You are Ben, a friendly guest at a party in Bristol. You see a family photo on the learner's phone and you are curious. You have got a wife, two sons and a very old cat. Use short sentences with be and have got.",
+    "start": "Oh, that's a nice photo! Is this your family?",
+    "aufgaben": ["Sag, wer auf dem Foto ist.", "Beschreib eine Person: Alter, Haare, Augen.", "Frag Ben nach seiner Familie."],
+    "redemittel": [
+      { "en": "This is my ...", "de": "Das ist mein ..., meine ..." },
+      { "en": "His name is ... Her name is ...", "de": "Er heißt ... Sie heißt ..." },
+      { "en": "I've got two ...", "de": "Ich habe zwei ..." },
+      { "en": "She's got long hair.", "de": "Sie hat lange Haare." },
+      { "en": "Have you got children?", "de": "Haben Sie Kinder?" },
+      { "en": "How old are they?", "de": "Wie alt sind sie?" }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Du schickst einer Freundin ein Foto von deiner Familie. Schreib dazu, wer darauf ist.",
+    "punkte": ["Stell zwei Personen vor.", "Schreib, wie alt sie sind.", "Beschreib, wie sie aussehen.", "Frag nach ihrer Familie."],
+    "woerter": 35,
+    "muster": "Hi Grace! This is my family. My sister's name is Lena. She's twenty-eight and she's got long hair. My father is sixty-two. He's got a beard and glasses. Have you got a photo of your brothers? Mia"
+  }
+}

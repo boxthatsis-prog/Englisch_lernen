@@ -1,0 +1,55 @@
+# Messungen
+
+Hier steht, woher die Schwellen im Programm kommen und wie gut die eingebaute Technik arbeitet. Gemessen im Dezember 2026 in einem Linux-Container mit vier Prozessorkernen. Zum Teil lief nebenher die Tonerzeugung, dann steht es dabei.
+
+## Aussprache beurteilen
+
+Modell: `Peacockery/hubert-base-phoneme-en` (Apache-2.0), auf 63 MB verkleinert (`oeffentlich/laute/laute.onnx`). Zu jedem Laut entsteht ein Wert: Wie viel wahrscheinlicher ist die Aufnahme mit dem erwarteten Laut als mit dem besten anderen? Je tiefer unter null, desto eher war es ein anderer Laut (`src/laute/gop.ts`).
+
+**Echte Aufnahmen von Lernenden.** Grundlage ist speechocean762 (https://www.openslr.org/101/), ein Datensatz, in dem Fachleute jeden Laut bewertet haben. Die Sprecher haben Mandarin als Muttersprache. Ob die Zahlen für Deutsche genauso gelten, ist damit nicht belegt.
+
+| Schwelle | gemeldete Laute | davon wirklich falsch bewertet | gefundene Fehler |
+| --- | --- | --- | --- |
+| unter -5 | 13,4 % | 52 % | 76 % |
+| unter -7 | 6 % | 59 % | 51 % |
+
+Trennschärfe über alle Schwellen (AUC): 0,922. Eins wäre fehlerfrei, 0,5 wäre Raten.
+
+**Richtige Sätze aus dem Kurs** (2.112 Laute, Computerstimme): Unter -3 lagen 4,2 %, unter -5 noch 2,4 %, unter -7 noch 1,5 %. So oft würde ein richtiger Laut zu Unrecht gemeldet.
+
+**Typisch deutsche Fehler**, mit der Computerstimme nachgestellt (104 Laute, zum Beispiel „sink“ statt „think“): Unter -3 lagen 58 davon.
+
+Folgen im Programm (`src/laute/regeln.ts`):
+
+- Die Schwelle ist -5.
+- Etwa jede zweite Meldung ist falscher Alarm. Deshalb nennt das Programm nur Laute, die Deutschen bekanntermaßen schwerfallen (th, w, v, j, g am Wortende), höchstens zwei je Satz, und schreibt „Achte auf …“ statt „falsch“.
+- Wer weiterlernen will, kann das jederzeit. Ein gemeldeter Laut kommt nicht ins Fehlerheft.
+
+**Umsetzung geprüft:** Die Fassung im Programm und die Vergleichsfassung in Python weichen bei 2.660 Lauten um höchstens 0,00015 voneinander ab. Ein kleiner Teil davon liegt als dauerhafter Test in `tests/einheit/lautprobe.json`.
+
+**Falscher Satz gesprochen:** Bei 90 richtigen Kurssätzen galt immer jedes Wort als erkannt. Mit 90 vertauschten Sätzen waren es höchstens 67 % der Wörter, bei 95 % dieser Sätze höchstens 60 %.
+
+## Spracherkennung am PC
+
+Modell: Parakeet TDT 0.6B v3 von NVIDIA, verkleinert (660 MB, CC-BY-4.0). Gemessen mit 125 Aufnahmen aus speechocean762. Die Zahl ist die Wortfehlerrate: falsche, fehlende und erfundene Wörter je 100 gesprochene.
+
+| | alle 125 | gut gesprochen (86) | mittel (27) | schwach (12) |
+| --- | --- | --- | --- | --- |
+| Parakeet | 25,3 % | 17,9 % | 37,4 % | 46 % |
+| Moonshine Base (zum Vergleich) | 33,6 % | 19,3 % | 55,3 % | 77 % |
+
+Bei starkem Akzent wird also fast jedes zweite Wort falsch aufgeschrieben. Darum zeigt die App in Gesprächen den erkannten Text zum Ändern an, und die KI weiß, dass Verhörer vorkommen.
+
+Tempo: 6,4-mal so schnell wie das Gesprochene mit zwei Kernen. Im fertigen Programm dauerten Sätze von 2 bis 2,6 Sekunden 1,5 bis 2,5 Sekunden, während die Tonerzeugung nebenher zwei Kerne belegte.
+
+Ohne Stille am Ende erfand das Modell manchmal ein Satzende. Mit 0,8 Sekunden angehängter Stille wichen von 40 Kurssätzen 7 statt 12 vom Text ab, meist weil Ziffern statt Zahlwörtern dastanden.
+
+## Vorlesestimme am PC
+
+Modell: Pocket TTS von Kyutai (138 MB, CC-BY-4.0). Vier Testsätze hat die Spracherkennung alle richtig zurückerkannt. Der erste Ton kam nach 1,4 bis 4,2 Sekunden, ein Satz von 3,5 bis 4,4 Sekunden war nach 8 bis 12 Sekunden fertig, beides mit der Tonerzeugung nebenher.
+
+## Nicht gemessen
+
+- Klang auf echten Handys, Kopfhörern und Mikrofonen
+- Aussprachebewertung mit deutschen Sprechern
+- Wie schnell jemand mit diesem Kurs lernt

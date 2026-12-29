@@ -1,0 +1,165 @@
+{
+  "stufe": "b2",
+  "nr": 12,
+  "titel": "The right word",
+  "thema": "Wortverbindungen, Redewendungen und der richtige Stil",
+  "ziele": ["Du wechselst zwischen förmlichem und lockerem Englisch.", "Du bildest aus einem bekannten Wort neue Wörter.", "Du verstehst und benutzt gängige Redewendungen."],
+  "woerter": [
+    { "en": "do me a favour", "de": "tu mir einen Gefallen", "auchDe": ["mir einen Gefallen tun"], "art": "wendung", "satz": "Could you do me a favour and hold this?", "satzDe": "Kannst du mir einen Gefallen tun und das halten?", "tipp": "Immer „do“, nie „make“." },
+    { "en": "pay attention", "de": "aufpassen", "auchDe": ["Aufmerksamkeit schenken", "zuhören"], "art": "wendung", "satz": "Pay attention, this part is important.", "satzDe": "Pass auf, dieser Teil ist wichtig.", "tipp": "Mit „to“: pay attention to the signs." },
+    { "en": "have a word with", "de": "kurz sprechen mit", "auchDe": ["ein Wörtchen reden mit", "mal reden mit"], "art": "wendung", "satz": "Can I have a word with you after lunch?", "satzDe": "Kann ich nach dem Essen kurz mit dir sprechen?" },
+    { "en": "on the tip of my tongue", "de": "mir auf der Zunge", "auchDe": ["auf der Zunge"], "art": "wendung", "satz": "Her name is on the tip of my tongue.", "satzDe": "Ihr Name liegt mir auf der Zunge." },
+    { "en": "hit the nail on the head", "de": "den Nagel auf den Kopf treffen", "auchDe": ["ins Schwarze treffen"], "art": "wendung", "satz": "You've hit the nail on the head.", "satzDe": "Du hast den Nagel auf den Kopf getroffen." },
+    { "en": "get the hang of it", "de": "den Dreh rausbekommen", "auchDe": ["den Bogen rausbekommen", "den Dreh raushaben"], "art": "wendung", "satz": "You'll soon get the hang of it.", "satzDe": "Du bekommst den Dreh bald raus." },
+    { "en": "call it a day", "de": "Feierabend machen", "auchDe": ["Schluss machen für heute", "es für heute gut sein lassen"], "auchEn": ["finish work"], "art": "wendung", "satz": "It's getting late, let's call it a day.", "satzDe": "Es wird spät, machen wir Feierabend." },
+    { "en": "once in a blue moon", "de": "alle Jubeljahre", "auchDe": ["äußerst selten", "sehr selten"], "art": "wendung", "satz": "We only see each other once in a blue moon.", "satzDe": "Wir sehen uns nur alle Jubeljahre." },
+    { "en": "under the weather", "de": "angeschlagen", "auchDe": ["nicht ganz fit", "kränklich"], "art": "wendung", "satz": "I'm feeling a bit under the weather today.", "satzDe": "Ich fühle mich heute etwas angeschlagen." },
+    { "en": "the last straw", "de": "der Tropfen, der das Fass zum Überlaufen bringt", "auchDe": ["das hat gerade noch gefehlt"], "auchEn": ["the final straw"], "art": "wendung", "satz": "His third excuse was the last straw.", "satzDe": "Seine dritte Ausrede brachte das Fass zum Überlaufen." },
+    { "en": "informal", "de": "umgangssprachlich", "auchDe": ["locker", "zwanglos", "informell"], "auchEn": ["colloquial"], "art": "adj", "satz": "This word is too informal for a letter.", "satzDe": "Dieses Wort ist zu umgangssprachlich für einen Brief." },
+    { "en": "mate", "de": "Kumpel", "auchDe": ["Freund"], "auchEn": ["buddy", "pal"], "art": "n", "satz": "Cheers, mate, see you tomorrow!", "satzDe": "Danke, Kumpel, bis morgen!", "tipp": "Britisch und locker, auch unter Fremden. Nicht in Briefen." },
+    { "en": "quid", "de": "Pfund", "auchEn": ["pound", "pounds"], "art": "n", "satz": "Have you got five quid for the bus?", "satzDe": "Hast du fünf Pfund für den Bus?", "tipp": "Britisch, locker und ohne Mehrzahl: ten quid." },
+    { "en": "knackered", "de": "fix und fertig", "auchDe": ["völlig erschöpft", "kaputt", "todmüde"], "auchEn": ["exhausted", "worn out"], "art": "adj", "satz": "I'm knackered, I'm going to bed.", "satzDe": "Ich bin fix und fertig, ich gehe ins Bett.", "tipp": "Britisch und sehr locker. Neutral heißt es „exhausted“." },
+    { "en": "reckon", "de": "glauben", "auchDe": ["meinen", "schätzen", "denken"], "auchEn": ["think", "believe"], "art": "v", "satz": "Do you reckon she'll win?", "satzDe": "Glaubst du, dass sie gewinnt?", "tipp": "Locker für „think“." },
+    { "en": "enquire", "de": "sich erkundigen", "auchDe": ["anfragen", "nachfragen"], "auchEn": ["inquire", "ask"], "art": "v", "satz": "I am writing to enquire about your courses.", "satzDe": "Ich möchte mich nach Ihren Kursen erkundigen.", "tipp": "Förmlich für „ask“." },
+    { "en": "require", "de": "benötigen", "auchDe": ["erfordern", "verlangen"], "auchEn": ["need"], "art": "v", "satz": "Please let us know if you require assistance.", "satzDe": "Bitte sagen Sie uns, wenn Sie Unterstützung benötigen.", "tipp": "Förmlich für „need“." },
+    { "en": "obtain", "de": "erhalten", "auchDe": ["bekommen", "beschaffen", "sich besorgen"], "auchEn": ["get", "receive"], "art": "v", "satz": "Tickets can be obtained at the front desk.", "satzDe": "Karten sind am Empfang erhältlich.", "tipp": "Förmlich für „get“." },
+    { "en": "purchase", "de": "erwerben", "auchDe": ["kaufen"], "auchEn": ["buy"], "art": "v", "satz": "You can purchase your ticket online.", "satzDe": "Sie können Ihre Karte online erwerben.", "tipp": "Förmlich für „buy“. Betont wird die erste Silbe." },
+    { "en": "assist", "de": "unterstützen", "auchDe": ["helfen", "behilflich sein"], "auchEn": ["help", "support"], "art": "v", "satz": "Our staff will be happy to assist you.", "satzDe": "Unser Personal unterstützt Sie gern.", "tipp": "Förmlich für „help“." },
+    { "en": "regarding", "de": "bezüglich", "auchDe": ["hinsichtlich", "betreffend"], "auchEn": ["concerning", "with regard to"], "art": "präp", "satz": "I have a question regarding your invoice.", "satzDe": "Ich habe eine Frage bezüglich Ihrer Rechnung." },
+    { "en": "achievement", "de": "Leistung", "auchDe": ["Errungenschaft", "Erfolg"], "art": "n", "satz": "Learning a language is a great achievement.", "satzDe": "Eine Sprache zu lernen ist eine große Leistung.", "tipp": "Aus dem Verb „achieve“ (erreichen) und der Endung „ment“." },
+    { "en": "strength", "de": "Stärke", "auchDe": ["Kraft"], "art": "n", "satz": "Listening is one of her strengths.", "satzDe": "Zuhören ist eine ihrer Stärken.", "tipp": "Nomen zu „strong“. Das Gegenteil ist „weakness“." },
+    { "en": "willingness", "de": "Bereitschaft", "auchEn": ["readiness"], "art": "n", "satz": "We value your willingness to learn.", "satzDe": "Wir schätzen Ihre Lernbereitschaft." },
+    { "en": "promotion", "de": "Beförderung", "auchDe": ["Werbung", "Werbeaktion"], "art": "n", "satz": "After her promotion she got her own office.", "satzDe": "Nach ihrer Beförderung bekam sie ein eigenes Büro.", "tipp": "Falscher Freund: Die Promotion an der Uni heißt „doctorate“." }
+  ],
+  "grammatik": {
+    "titel": "Aus einem Wort viele machen",
+    "erklaerung": [
+      "Mit **Vorsilben** drehst du die Bedeutung um: *happy, unhappy*. Die Vorsilbe *in* passt sich an: **im** vor p und m (*impossible*), **ir** vor r (*irregular*), **il** vor l (*illegal*). *mis* heißt „falsch“, *over* „zu viel“, *re* „noch einmal“.",
+      "**Endungen** verraten die Wortart. Nomen enden oft auf **ment, ness, ity, tion**. Adjektive enden oft auf **ful** (mit), **less** (ohne) oder **able** (kann man machen).",
+      "Welche Vorsilbe passt, folgt keiner festen Regel. Lern deshalb das Gegenteil gleich mit: *patient, impatient; honest, dishonest*.",
+      "Auch Wörter haben feste **Partner**. Eine Entscheidung *trifft* man auf Deutsch, auf Englisch *macht* man sie: *make a decision*. Regen ist nicht „strong“, sondern *heavy*.",
+      "Kurze Alltagswörter klingen locker (*get, buy, ask*), lange Wörter lateinischer Herkunft förmlich (*obtain, purchase, enquire*). Misch beides nicht im selben Brief."
+    ],
+    "tabelle": {
+      "kopf": ["Baustein", "Bedeutung", "Beispiel"],
+      "zeilen": [
+        ["un, in, im, il, ir, dis", "nicht", "unfair, incorrect, impatient, illegal, irregular, dishonest"],
+        ["mis", "falsch", "misunderstand"],
+        ["over", "zu viel", "overcooked"],
+        ["re", "noch einmal", "rewrite"],
+        ["ment, ness, ity", "macht Nomen", "achievement, kindness, reality"],
+        ["ful", "mit, voller", "careful"],
+        ["less", "ohne", "careless"],
+        ["able", "kann man machen", "readable"]
+      ]
+    },
+    "beispiele": [
+      { "en": "I misunderstood the question.", "de": "Ich habe die Frage falsch verstanden." },
+      { "en": "Your kindness was unforgettable.", "de": "Deine Freundlichkeit war unvergesslich." },
+      { "en": "The traffic was heavy, so we made a quick decision and took the train.", "de": "Es war viel Verkehr, also haben wir uns schnell entschieden und den Zug genommen." },
+      { "en": "I would like to enquire about the position.", "de": "Ich möchte mich nach der Stelle erkundigen." }
+    ],
+    "fallen": [
+      { "falsch": "He is very unpatient.", "richtig": "He is very impatient.", "warum": "Zu „patient“ gehört die Vorsilbe „in“, und vor p wird sie zu „im“." },
+      { "falsch": "I made my homework.", "richtig": "I did my homework.", "warum": "Aufgaben und Gefallen „tut“ man: do your homework, do a favour." },
+      { "falsch": "We had strong rain.", "richtig": "We had heavy rain.", "warum": "Starker Regen und starker Verkehr heißen „heavy rain“ und „heavy traffic“." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "The instructions were so ___ that nobody understood them.", "optionen": ["inclear", "unclear", "disclear"], "richtig": 1, "warum": "Das Gegenteil von „clear“ bildet man mit „un“." },
+    { "t": "wahl", "frage": "There was ___ rain all night.", "optionen": ["heavy", "strong", "big"], "richtig": 0, "warum": "Starker Regen heißt immer „heavy rain“." },
+    { "t": "luecke", "satz": "Thank you for your ___. You were all so friendly to me.", "loesung": ["kindness"], "hilfe": "Nomen zu „kind“", "warum": "Aus vielen Adjektiven macht „ness“ ein Nomen." },
+    { "t": "ordnen", "de": "Machen wir für heute Schluss.", "satz": "Let's call it a day.", "stoerer": ["make"] },
+    { "t": "wahl", "frage": "„I'm a bit under the weather.“ Was heißt das?", "optionen": ["Ich stehe draußen im Regen.", "Ich mag dieses Wetter nicht.", "Ich fühle mich nicht ganz wohl."], "richtig": 2, "warum": "Die Wendung hat mit dem Wetter nichts zu tun." },
+    { "t": "fehler", "satz": "It was unhonest of him to hide the letter.", "richtig": ["It was dishonest of him to hide the letter."], "warum": "Zu „honest“ gehört die Vorsilbe „dis“." },
+    { "t": "luecke", "satz": "You can't park here. It's ___.", "loesung": ["illegal"], "hilfe": "Gegenteil von „legal“", "warum": "Vor l wird aus „in“ die Vorsilbe „il“." },
+    { "t": "uebersetzen", "de": "Kannst du mir einen Gefallen tun?", "en": ["Can you do me a favour?", "Could you do me a favour?", "Will you do me a favour?", "Would you do me a favour?", "Can you do a favour for me?", "Could you do a favour for me?"], "warum": "Einen Gefallen „tut“ man auch auf Englisch: do." },
+    { "t": "wahl", "frage": "Welcher Satz passt in einen förmlichen Brief?", "optionen": ["I'm just asking about the job.", "Any news on the job, mate?", "I am writing to enquire about the position."], "richtig": 2, "warum": "„Enquire“ und die Langform „I am“ klingen förmlich." },
+    { "t": "ordnen", "de": "Das Wort liegt mir auf der Zunge.", "satz": "The word is on the tip of my tongue.", "stoerer": ["lies"] },
+    { "t": "luecke", "satz": "I completely ___ the question and gave the wrong answer.", "loesung": ["misunderstood"], "hilfe": "understand, aber falsch", "warum": "„Mis“ heißt „falsch“, und es ist schon passiert." },
+    { "t": "umformen", "aufgabe": "Ersetze „no use“ durch ein Adjektiv auf „less“.", "satz": "This map is no use.", "loesung": ["This map is useless."] },
+    { "t": "fehler", "satz": "We made a party for Grace last night.", "richtig": ["We had a party for Grace last night.", "We threw a party for Grace last night.", "We gave a party for Grace last night.", "We held a party for Grace last night.", "We organised a party for Grace last night."], "warum": "Eine Party „hat“ oder „wirft“ man auf Englisch, „make“ passt nicht." },
+    { "t": "uebersetzen", "de": "Ich treffe morgen eine Entscheidung.", "en": ["I will make a decision tomorrow.", "Tomorrow I will make a decision.", "I am going to make a decision tomorrow.", "Tomorrow I am going to make a decision.", "I am making a decision tomorrow.", "Tomorrow I am making a decision.", "I will decide tomorrow.", "Tomorrow I will decide.", "I am going to decide tomorrow.", "Tomorrow I am going to decide.", "I will take a decision tomorrow.", "Tomorrow I will take a decision.", "I will make my decision tomorrow.", "Tomorrow I will make my decision.", "I will be making a decision tomorrow.", "Tomorrow I will be making a decision."], "warum": "Entscheidungen „macht“ man: make a decision." },
+    { "t": "umformen", "aufgabe": "Mach den Satz förmlicher: Ersetze „asked“ durch ein Verb aus dieser Lektion.", "satz": "She asked about the price.", "loesung": ["She enquired about the price.", "She inquired about the price."] },
+    { "t": "ordnen", "de": "Du hast den Nagel auf den Kopf getroffen.", "satz": "You have hit the nail on the head.", "stoerer": ["met"] },
+    { "t": "uebersetzen", "de": "Das war der Tropfen, der das Fass zum Überlaufen brachte.", "en": ["That was the last straw.", "That was the final straw.", "It was the last straw.", "It was the final straw.", "That was the straw that broke the camel's back.", "It was the straw that broke the camel's back."], "warum": "Im Englischen ist es kein Tropfen, sondern der letzte Strohhalm." },
+    { "t": "uebersetzen", "de": "Sie hat den Dreh raus.", "en": ["She has got the hang of it.", "She has the hang of it.", "She has gotten the hang of it.", "She has got the knack of it.", "She has the knack of it."] }
+  ],
+  "dialog": {
+    "titel": "A formal letter",
+    "ort": "Der Abend nach der Wahl im Tide Bell. Grace wartet im Rathaus auf das Ergebnis. Tom legt einen Umschlag auf den Tisch.",
+    "zeilen": [
+      { "wer": "tom", "en": "Mia, could you do me a favour? I've written a formal letter, and I can't find the right words.", "de": "Mia, kannst du mir einen Gefallen tun? Ich habe einen förmlichen Brief geschrieben und finde nicht die richtigen Worte." },
+      { "wer": "mia", "en": "A letter? To Priya? Oh no. So you've made your decision.", "de": "Einen Brief? An Priya? O nein. Du hast dich also entschieden." },
+      { "wer": "tom", "en": "I have. Just read it, will you?", "de": "Ja. Lies ihn einfach, ja?" },
+      { "wer": "mia", "en": "\"Dear Ms Shah, I am writing regarding my position in the workshop ...\" I can't read this, Tom.", "de": "„Sehr geehrte Frau Shah, ich schreibe Ihnen bezüglich meiner Stelle in der Werkstatt ...“ Ich kann das nicht lesen, Tom." },
+      { "wer": "tom", "en": "Why? Is my handwriting that bad?", "de": "Warum? Ist meine Handschrift so schlimm?" },
+      { "wer": "mia", "en": "It's just ... after all these years! And now you'll be selling sandwiches in the rain.", "de": "Es ist nur ... nach all den Jahren! Und jetzt verkaufst du belegte Brote im Regen." },
+      { "wer": "tom", "en": "Pay attention, mate. Second paragraph.", "de": "Pass auf, Kumpel. Zweiter Absatz." },
+      { "wer": "mia", "en": "\"... and I would therefore like to apply for the post of workshop manager.\" Apply? You're not resigning?", "de": "„... und möchte mich daher um die Stelle des Werkstattleiters bewerben.“ Bewerben? Du kündigst nicht?" },
+      { "wer": "tom", "en": "Priya created the job after our talk. It wasn't a café that I needed. I just wanted a say in things.", "de": "Priya hat die Stelle nach unserem Gespräch geschaffen. Ein Café habe ich gar nicht gebraucht. Ich wollte nur mitreden können." },
+      { "wer": "mia", "en": "And you're telling me now? I've been worried sick for weeks!", "de": "Und das sagst du mir jetzt? Ich mache mir seit Wochen furchtbare Sorgen!" },
+      { "wer": "tom", "en": "You did promise not to ask. So, is \"Cheers, Tom\" all right at the end?", "de": "Du hast ja versprochen, nicht zu fragen. Also, geht am Ende „Cheers, Tom“?" },
+      { "wer": "mia", "en": "Definitely not. \"Yours sincerely.\" Oh, there's Grace! Well?", "de": "Auf keinen Fall. „Mit freundlichen Grüßen“. Oh, da ist Grace! Und?" },
+      { "wer": "grace", "en": "They had to count twice. I won by nineteen votes! And Mr Harding was the first to congratulate me.", "de": "Sie mussten zweimal zählen. Ich habe mit neunzehn Stimmen Vorsprung gewonnen! Und Herr Harding hat mir als Erster gratuliert." },
+      { "wer": "tom", "en": "Nineteen votes? Not bad. Not bad at all.", "de": "Neunzehn Stimmen? Nicht schlecht. Gar nicht schlecht." }
+    ],
+    "fragen": [
+      { "frage": "What does Tom want Mia to do?", "optionen": ["take a letter to Priya", "check a letter for him", "write a letter for him"], "richtig": 1 },
+      { "frage": "What does Mia think at first?", "optionen": ["that Tom is leaving Tidewell", "that Tom is ill", "that Grace has lost"], "richtig": 0 },
+      { "frage": "What is Tom's letter really about?", "optionen": ["He wants more money.", "He is inviting Priya to his café.", "He is applying for a new job in the same company."], "richtig": 2 },
+      { "frage": "How did the election end?", "optionen": ["Mr Harding won again.", "Grace won by a small number of votes.", "They have to vote again."], "richtig": 1 }
+    ]
+  },
+  "lesen": {
+    "titel": "Hello again from Bristol",
+    "art": "E-Mail an eine alte Freundin",
+    "absaetze": [
+      "Hi Anna! Sorry for the long silence. It's been a mad few months, to put it mildly, and I'm only just getting back to normal.",
+      "You asked what a project manager does all day. Mostly, I look for the right word. In the morning I write to a supplier that we \"would be grateful for an early reply\". At eleven I tell Tom that I need the thing by lunch, mate, or there'll be trouble. In the afternoon I assure our American customer that his idea is unforgettable, which is true. It had flames on it. By six I'm so knackered that I can't speak any language at all.",
+      "The big news is that Tom is staying! He had almost decided to take over a café in Cornwall. Then I said something unforgivable in a meeting, and I was afraid it would be the last straw. We've made up since then, and he's already got the hang of his new job. His cooking hasn't improved. And Grace is on the council now! The first thing she did was to open the office on Saturdays. The first person in the queue was me. I needed a stamp.",
+      "Do you remember my very first message from Bristol? I found it yesterday. \"My flat is small, but it's very nice.\" \"I'm tired today, but I'm happy.\" I had to laugh. Back then I translated every sentence in my head. Now I dream in English, and even in my dreams I say sorry when somebody steps on my foot.",
+      "I'm still tired, and I'm still happy. But there's something else as well, and I've been searching for the word for days. It isn't quite \"home\", and it isn't quite \"pride\". It's on the tip of my tongue. Come and visit me, and we'll look for it together. Love, Mia"
+    ],
+    "hilfe": [
+      { "en": "mad", "de": "verrückt" },
+      { "en": "assure", "de": "versichern" },
+      { "en": "unforgivable", "de": "unverzeihlich" },
+      { "en": "improve", "de": "besser werden" },
+      { "en": "step on", "de": "treten auf" },
+      { "en": "search for", "de": "suchen nach" }
+    ],
+    "fragen": [
+      { "frage": "How does Mia use English during the day?", "optionen": ["She changes her style for different people.", "She only writes formal emails.", "She translates everything from German."], "richtig": 0 },
+      { "frage": "Why did Mia go to the council office on a Saturday?", "optionen": ["to congratulate Grace", "to make a complaint", "to have something stamped"], "richtig": 2 },
+      { "frage": "What did Mia find the day before?", "optionen": ["a photo of her first flat", "her first message from Bristol", "a letter from Anna"], "richtig": 1 },
+      { "frage": "What word is Mia looking for?", "optionen": ["a word for what she feels", "a word for a letter to a supplier", "the English word for her job"], "richtig": 0 }
+    ]
+  },
+  "aussprache": {
+    "titel": "Die Betonung wandert: responsible, responsibility",
+    "erklaerung": "Hängst du eine Endung an, kann die Betonung springen. Bei Wörtern auf „ity“, „ic“ und „tion“ liegt sie auf der Silbe direkt vor der Endung: ability, economic, promotion. Die Endungen „ness“, „ment“ und „ful“ ändern dagegen nichts: willing, willingness.",
+    "saetze": ["She's responsible, and she likes responsibility.", "He studied photography and became a photographer.", "It's an economic problem, so ask an economist.", "Her promotion was a great achievement."]
+  },
+  "sprechen": {
+    "situation": "Du sitzt mit Dave, einem Kollegen aus Bristol, nach der Arbeit im Pub. Er spricht in lauter Redewendungen.",
+    "deineRolle": "Du unterhältst dich mit ihm, fragst nach, wenn du etwas nicht verstehst, und probierst selbst Wendungen aus.",
+    "rolleKi": "You are Dave, a cheerful colleague from Bristol. You use lots of common British idioms and informal words such as \"knackered\", \"mate\", \"quid\", \"I reckon\", \"a piece of cake\" and \"once in a blue moon\". Use one or two in each answer. When the user asks what something means, explain it in simple words. Praise the user when they use an idiom correctly, and ask how you would say it in German.",
+    "start": "All right, mate? I'm absolutely knackered. Shall we call it a day and get a drink?",
+    "aufgaben": ["Erzähl, wie dein Tag war, und benutz dabei eine Redewendung.", "Frag nach, was eine von Daves Wendungen bedeutet.", "Erklär ihm eine deutsche Redewendung auf Englisch."],
+    "redemittel": [
+      { "en": "What does ... mean?", "de": "Was bedeutet ...?" },
+      { "en": "Is that formal or informal?", "de": "Ist das förmlich oder locker?" },
+      { "en": "I reckon ...", "de": "Ich glaube ..." },
+      { "en": "In German we say ...", "de": "Auf Deutsch sagen wir ..." },
+      { "en": "Literally, it means ...", "de": "Wörtlich heißt das ..." },
+      { "en": "I'm getting the hang of it.", "de": "Langsam bekomme ich den Dreh raus." }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Ein Buchladen in York sucht für den Sommer eine Aushilfe. Bewirb dich mit einer förmlichen E-Mail.",
+    "punkte": ["Sag, worum es geht und woher du von der Stelle weißt.", "Nenn deine Stärken und passende Erfahrungen.", "Stell eine Frage zur Stelle.", "Schließ förmlich ab."],
+    "woerter": 120,
+    "muster": "Dear Ms Whitfield, I am writing regarding the summer position in your bookshop, which I saw on your website. I would like to apply for the job. For the past four years I have worked in a library in Kassel, where I assist readers and organise events for children. My greatest strength is my patience. I have also gained a good knowledge of English literature, and our visitors appreciate my willingness to look for books that seem impossible to find. I would be grateful if you could tell me whether the position requires work at weekends. I would also like to enquire about the possibility of starting on 1 July. I have attached my CV and look forward to hearing from you. Yours sincerely, Claudia Neumann"
+  }
+}

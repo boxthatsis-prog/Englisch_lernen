@@ -1,0 +1,148 @@
+{
+  "stufe": "a1",
+  "nr": 9,
+  "titel": "How much is it?",
+  "thema": "Einkaufen, Kleidung, Farben und Preise",
+  "ziele": ["Du fragst nach Preis, Größe und Farbe.", "Du zeigst mit Worten auf Dinge, die nah oder weiter weg sind.", "Du sagst, was dir gefällt und was du kaufen möchtest."],
+  "woerter": [
+    { "en": "shop", "de": "Geschäft", "auchDe": ["Laden"], "auchEn": ["store"], "art": "n", "satz": "There's a small shop on the corner.", "satzDe": "An der Ecke ist ein kleiner Laden.", "tipp": "In den USA sagt man „store“." },
+    { "en": "buy", "de": "kaufen", "art": "v", "satz": "I'd like to buy a new bike.", "satzDe": "Ich möchte ein neues Fahrrad kaufen." },
+    { "en": "cost", "de": "kosten", "art": "v", "satz": "How much does this lamp cost?", "satzDe": "Wie viel kostet diese Lampe?" },
+    { "en": "price", "de": "Preis", "art": "n", "satz": "What's the price of this table?", "satzDe": "Was kostet dieser Tisch?", "tipp": "Ein Preis, den man gewinnt, heißt „prize“." },
+    { "en": "money", "de": "Geld", "art": "n", "satz": "How much money have you got?", "satzDe": "Wie viel Geld hast du?", "tipp": "Nicht zählbar: how much money." },
+    { "en": "card", "de": "Karte (zum Bezahlen)", "auchDe": ["Karte", "Bankkarte", "Kreditkarte"], "art": "n", "satz": "I'd like to pay by card.", "satzDe": "Ich möchte mit Karte zahlen.", "tipp": "Bar zahlen heißt „pay in cash“.", "bild": "💳" },
+    { "en": "cheap", "de": "billig", "auchDe": ["günstig"], "art": "adj", "satz": "These chairs are very cheap.", "satzDe": "Diese Stühle sind sehr billig." },
+    { "en": "expensive", "de": "teuer", "art": "adj", "satz": "London is an expensive city.", "satzDe": "London ist eine teure Stadt." },
+    { "en": "jacket", "de": "Jacke", "art": "n", "satz": "Is this your jacket?", "satzDe": "Ist das deine Jacke?", "bild": "🧥" },
+    { "en": "shirt", "de": "Hemd", "art": "n", "satz": "Tom has got three shirts.", "satzDe": "Tom hat drei Hemden.", "bild": "👔" },
+    { "en": "trousers", "de": "Hose", "auchEn": ["pants"], "art": "n", "satz": "These trousers are very long.", "satzDe": "Diese Hose ist sehr lang.", "tipp": "Immer Mehrzahl. In den USA „pants“, das ist in Großbritannien aber die Unterhose.", "bild": "👖" },
+    { "en": "shoe", "de": "Schuh", "art": "n", "satz": "How many shoes have you got?", "satzDe": "Wie viele Schuhe hast du?", "bild": "👟" },
+    { "en": "dress", "de": "Kleid", "art": "n", "satz": "Is that dress new?", "satzDe": "Ist das Kleid da neu?", "bild": "👗" },
+    { "en": "jumper", "de": "Pullover", "auchEn": ["sweater", "pullover"], "art": "n", "satz": "My grandmother makes these jumpers.", "satzDe": "Diese Pullover macht meine Großmutter.", "tipp": "In den USA sagt man „sweater“." },
+    { "en": "bag", "de": "Tasche", "auchDe": ["Tüte"], "auchEn": ["pocket"], "art": "n", "satz": "My keys are in that bag.", "satzDe": "Meine Schlüssel sind in der Tasche da.", "bild": "👜" },
+    { "en": "size", "de": "Größe", "art": "n", "satz": "What size are you?", "satzDe": "Welche Größe hast du?" },
+    { "en": "colour", "de": "Farbe", "auchEn": ["color"], "art": "n", "satz": "What colour is your bike?", "satzDe": "Welche Farbe hat dein Fahrrad?", "tipp": "Man fragt mit „is“, nicht mit „has“. In den USA schreibt man „color“." },
+    { "en": "red", "de": "rot", "art": "adj", "satz": "Do you like those red shoes?", "satzDe": "Gefallen dir die roten Schuhe da?", "bild": "🔴" },
+    { "en": "blue", "de": "blau", "art": "adj", "satz": "I like the blue one.", "satzDe": "Mir gefällt der blaue.", "bild": "🔵" },
+    { "en": "green", "de": "grün", "art": "adj", "satz": "The green door is our door.", "satzDe": "Die grüne Tür ist unsere Tür.", "bild": "🟢" },
+    { "en": "black", "de": "schwarz", "art": "adj", "satz": "He drinks black coffee.", "satzDe": "Er trinkt schwarzen Kaffee.", "bild": "⚫" },
+    { "en": "white", "de": "weiß", "art": "adj", "satz": "There's a white cat in the garden.", "satzDe": "Im Garten ist eine weiße Katze.", "bild": "⚪" },
+    { "en": "pound", "de": "Pfund", "art": "n", "satz": "This book costs five pounds.", "satzDe": "Dieses Buch kostet fünf Pfund.", "tipp": "Das Zeichen steht vor der Zahl: £5." },
+    { "en": "try on", "de": "anprobieren", "art": "v", "satz": "I'd like to try on this dress.", "satzDe": "Ich möchte dieses Kleid anprobieren." },
+    { "en": "wear", "de": "anhaben", "auchDe": ["tragen"], "art": "v", "satz": "Why do you always wear black?", "satzDe": "Warum trägst du immer Schwarz?", "tipp": "Nur für Kleidung, Brille und Schmuck. Eine Kiste tragen heißt „carry“." }
+  ],
+  "grammatik": {
+    "titel": "this, that, these, those und how much, how many",
+    "erklaerung": [
+      "**this** zeigt auf ein Ding hier bei dir: *this bag*. **that** zeigt auf ein Ding weiter weg: *that bag*, „die Tasche da“.",
+      "Bei mehreren wird aus *this* **these** und aus *that* **those**: *these bags, those bags*.",
+      "Eine Hose ist im Englischen immer Mehrzahl, weil sie zwei Beine hat: *These trousers are nice.* Das gilt auch für *jeans* und *glasses*.",
+      "**how much** fragt nach nicht Zählbarem und nach dem Preis: *How much money? How much is it?* **how many** fragt nach Zählbarem: *How many shoes?*",
+      "Der Preis geht auf zwei Arten: *How much is this bag?* oder *How much does this bag cost?*",
+      "**one** steht für ein Ding, das schon klar ist: *Do you like the red jacket or the blue one?* In der Mehrzahl sagt man *ones*."
+    ],
+    "tabelle": { "kopf": ["Wo?", "ein Ding", "mehrere Dinge"], "zeilen": [["hier, nah", "this shirt", "these shirts"], ["da, weiter weg", "that shirt", "those shirts"], ["Preis", "How much is it?", "How much are they?"]] },
+    "beispiele": [
+      { "en": "How much are these shoes?", "de": "Wie viel kosten diese Schuhe?" },
+      { "en": "That jacket is very expensive.", "de": "Die Jacke da ist sehr teuer." },
+      { "en": "How many people work here?", "de": "Wie viele Leute arbeiten hier?" },
+      { "en": "I don't like this shirt. I like the white one.", "de": "Dieses Hemd gefällt mir nicht. Mir gefällt das weiße." },
+      { "en": "It's nine pounds ninety-nine.", "de": "Es kostet neun Pfund neunundneunzig." }
+    ],
+    "fallen": [
+      { "falsch": "How much costs this bag?", "richtig": "How much does this bag cost?", "warum": "Die Frage braucht „does“. Kürzer geht: How much is this bag?" },
+      { "falsch": "This shoes are nice.", "richtig": "These shoes are nice.", "warum": "Mehrere Schuhe, also „these“." },
+      { "falsch": "This trouser is black.", "richtig": "These trousers are black.", "warum": "Eine Hose ist im Englischen Mehrzahl." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "I like ___ shoes here.", "optionen": ["this", "these", "that"], "richtig": 1, "warum": "Mehrere Schuhe, ganz nah: these." },
+    { "t": "wahl", "frage": "How ___ people work here?", "optionen": ["much", "any", "many"], "richtig": 2, "warum": "Leute kann man zählen, also „many“." },
+    { "t": "wahl", "frage": "Welche Frage nach dem Preis ist richtig?", "optionen": ["How much does it cost?", "How much costs it?", "How many is it?"], "richtig": 0, "warum": "Nach dem Preis fragt man mit „how much“ und „does“." },
+    { "t": "luecke", "satz": "How ___ is this bag?", "loesung": ["much"], "hilfe": "much oder many" },
+    { "t": "luecke", "satz": "How much ___ these trousers?", "loesung": ["are"], "hilfe": "be", "warum": "„Trousers“ ist Mehrzahl." },
+    { "t": "luecke", "satz": "Do you see ___ bikes at the station?", "loesung": ["those"], "hilfe": "weit weg, mehrere", "warum": "Weiter weg und Mehrzahl: those." },
+    { "t": "luecke", "satz": "I don't like the red jacket. I like the blue ___.", "loesung": ["one", "jacket"], "hilfe": "steht für „jacket“", "warum": "„One“ erspart dir, das Wort zu wiederholen." },
+    { "t": "ordnen", "de": "Wie viel kosten diese Schuhe?", "satz": "How much do these shoes cost?", "stoerer": ["does"], "warum": "Mehrere Schuhe, also „do“." },
+    { "t": "ordnen", "de": "Welche Farbe hat dein neues Kleid?", "satz": "What colour is your new dress?", "stoerer": ["has"], "warum": "Nach der Farbe fragt man mit „is“." },
+    { "t": "ordnen", "de": "Ich möchte diese Hose anprobieren.", "satz": "I'd like to try on these trousers.", "auch": ["I'd like to try these trousers on."], "stoerer": ["this"] },
+    { "t": "uebersetzen", "de": "Dieser Pullover ist sehr teuer.", "en": ["This jumper is very expensive.", "This sweater is very expensive.", "This pullover is very expensive."] },
+    { "t": "uebersetzen", "de": "Wie viel kostet diese Tasche?", "en": ["How much is this bag?", "How much does this bag cost?", "What does this bag cost?"] },
+    { "t": "uebersetzen", "de": "Wie viele Schuhe hast du?", "en": ["How many shoes have you got?", "How many shoes do you have?"] },
+    { "t": "uebersetzen", "de": "Haben Sie dieses Hemd in Blau?", "en": ["Have you got this shirt in blue?", "Do you have this shirt in blue?"] },
+    { "t": "fehler", "satz": "This trousers are cheap.", "richtig": ["These trousers are cheap.", "Those trousers are cheap."], "warum": "„Trousers“ ist Mehrzahl, also „these“." },
+    { "t": "fehler", "satz": "How many money have you got?", "richtig": ["How much money have you got?"], "warum": "Geld ist nicht zählbar, also „much“." },
+    { "t": "umformen", "aufgabe": "Setz den ganzen Satz in die Mehrzahl.", "satz": "This bag is expensive.", "loesung": ["These bags are expensive."] },
+    { "t": "umformen", "aufgabe": "Frag nach dem Preis. Benutze „How much“ und „cost“.", "satz": "The jacket costs eighty pounds.", "loesung": ["How much does the jacket cost?", "How much does it cost?"] }
+  ],
+  "dialog": {
+    "titel": "The blue jacket",
+    "ort": "Mia braucht eine Regenjacke. Grace geht mit ihr einkaufen.",
+    "namen": { "frau": "Kelly" },
+    "zeilen": [
+      { "wer": "grace", "en": "Mia, this jacket is perfect for the rain!", "de": "Mia, diese Jacke ist perfekt für den Regen!" },
+      { "wer": "mia", "en": "It's nice. How much is it?", "de": "Sie ist schön. Wie viel kostet sie?" },
+      { "wer": "grace", "en": "A hundred and eighty pounds.", "de": "Hundertachtzig Pfund." },
+      { "wer": "mia", "en": "For one jacket? How many people is it for?", "de": "Für eine Jacke? Für wie viele Leute ist die denn?" },
+      { "wer": "frau", "en": "Hello! Would you like some help?", "de": "Hallo! Brauchen Sie Hilfe?" },
+      { "wer": "mia", "en": "Yes, please. I'd like a jacket, but those are very expensive.", "de": "Ja, bitte. Ich möchte eine Jacke, aber die da sind sehr teuer." },
+      { "wer": "frau", "en": "These jackets here are cheap. They're only forty pounds.", "de": "Diese Jacken hier sind günstig. Sie kosten nur vierzig Pfund." },
+      { "wer": "mia", "en": "Orange and pink? No, thank you. But I love that blue one!", "de": "Orange und Rosa? Nein, danke. Aber die blaue da ist toll!" },
+      { "wer": "frau", "en": "The blue one?", "de": "Die blaue?" },
+      { "wer": "mia", "en": "Yes, on that chair. Is it my size?", "de": "Ja, auf dem Stuhl da. Ist das meine Größe?" },
+      { "wer": "frau", "en": "Sorry, that's my jacket.", "de": "Tut mir leid, das ist meine Jacke." },
+      { "wer": "mia", "en": "Oh no! I'm so sorry!", "de": "Oh nein! Das tut mir so leid!" },
+      { "wer": "frau", "en": "No problem. It's from the shop next door.", "de": "Kein Problem. Die ist aus dem Laden nebenan." },
+      { "wer": "frau", "en": "Go there. Their jackets only cost thirty pounds!", "de": "Gehen Sie dorthin. Deren Jacken kosten nur dreißig Pfund!" }
+    ],
+    "fragen": [
+      { "frage": "How much is the first jacket?", "optionen": ["£80", "£118", "£180"], "richtig": 2 },
+      { "frage": "What colour are the cheap jackets?", "optionen": ["orange and pink", "blue and white", "black and red"], "richtig": 0 },
+      { "frage": "Where is the blue jacket?", "optionen": ["in a bag", "on a chair", "next to the door"], "richtig": 1 },
+      { "frage": "What does Kelly say at the end?", "optionen": ["Buy the blue jacket here.", "Try on the pink jacket.", "Go to the shop next door."], "richtig": 2 }
+    ]
+  },
+  "lesen": {
+    "titel": "For sale!",
+    "art": "Kleinanzeige in einer Nachbarschafts-App",
+    "absaetze": [
+      "For sale: one winter jacket. It's dark blue, size 12 and very warm. I've got two and I only wear one. This jacket is one year old. The price is £35.",
+      "Also for sale: black shoes, size 6. These shoes are new and they're beautiful. But they're very small, and my feet are not! They're £20.",
+      "Would you like the jacket and the shoes? Together they only cost £50. Please pay in cash, I don't take cards. Sam, flat 9"
+    ],
+    "hilfe": [{ "en": "for sale", "de": "zu verkaufen" }, { "en": "dark blue", "de": "dunkelblau" }, { "en": "warm", "de": "warm" }, { "en": "also", "de": "auch" }, { "en": "feet", "de": "Füße" }, { "en": "in cash", "de": "bar" }],
+    "fragen": [
+      { "frage": "How much is the jacket?", "optionen": ["£20", "£35", "£50"], "richtig": 1 },
+      { "frage": "Why doesn't Sam wear the shoes?", "optionen": ["because they're old", "because they're black", "because they're small"], "richtig": 2 },
+      { "frage": "You buy the jacket and the shoes. How much do you pay?", "optionen": ["£50", "£55", "£60"], "richtig": 0 },
+      { "frage": "How do you pay?", "optionen": ["by card", "in cash", "by phone"], "richtig": 1 }
+    ]
+  },
+  "aussprache": {
+    "titel": "Das englische r: „right“ ist nicht „white“",
+    "erklaerung": "Zieh die Zunge nach hinten und lass sie frei im Mund schweben, ohne etwas zu berühren. Die Lippen werden dabei etwas rund. Im Hals darf nichts kratzen. Ist die Zunge ganz unten, wird aus dem r ein w.",
+    "paare": [["right", "white"], ["red", "wed"], ["ring", "wing"], ["rest", "west"], ["run", "one"]],
+    "saetze": ["That red dress is very pretty.", "Try on the green trousers.", "Is this the right price?"]
+  },
+  "sprechen": {
+    "situation": "Du bist in einem Kleidergeschäft in Bristol und möchtest etwas zum Anziehen kaufen.",
+    "deineRolle": "Du bist Kunde oder Kundin und lässt dir etwas zeigen.",
+    "rolleKi": "You are Nadia, a shop assistant in a small clothes shop in Bristol. You have got jumpers (£25), jackets (£60), trousers (£40) and shoes (£55) in black, blue and green. Help the learner with size, colour and price. Use short sentences with this, that, these and those.",
+    "start": "Good afternoon! What would you like to buy today?",
+    "aufgaben": ["Sag, was du kaufen möchtest.", "Frag nach einer anderen Farbe oder Größe.", "Frag nach dem Preis und sag, ob du es nimmst."],
+    "redemittel": [
+      { "en": "I'd like to buy a ...", "de": "Ich möchte ... kaufen." },
+      { "en": "Have you got this in blue?", "de": "Haben Sie das in Blau?" },
+      { "en": "I'd like to try this on.", "de": "Ich möchte das anprobieren." },
+      { "en": "How much is this?", "de": "Wie viel kostet das?" },
+      { "en": "It's very expensive.", "de": "Es ist sehr teuer." },
+      { "en": "Great, I'd like this one.", "de": "Super, ich nehme das hier." }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Du möchtest Kleidung verkaufen. Schreib eine Kleinanzeige für deine Nachbarn.",
+    "punkte": ["Schreib, was du verkaufst.", "Nenn Farbe, Größe und Preis.", "Schreib, warum du es nicht trägst."],
+    "woerter": 35,
+    "muster": "For sale: one green jumper, size 14. It's only one year old. I don't wear it because I don't like the colour. It costs £12. I've also got two white shirts. These shirts are new. They're £8 together. Mia, flat 4"
+  }
+}

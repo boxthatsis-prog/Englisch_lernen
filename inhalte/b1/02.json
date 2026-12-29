@@ -1,0 +1,146 @@
+{
+  "stufe": "b1",
+  "nr": 2,
+  "titel": "A long story",
+  "thema": "Lebenswege und Anekdoten",
+  "ziele": ["Du erzählst eine Geschichte aus deinem Leben spannend und in der richtigen Reihenfolge.", "Du erklärst, was vorher schon passiert war.", "Du sprichst über Ausbildung, Beruf und Wendepunkte."],
+  "woerter": [
+    { "en": "graduate", "de": "das Studium abschließen", "auchDe": ["einen Abschluss machen"], "art": "v", "satz": "She graduated in 2015 and moved to Spain.", "satzDe": "Sie schloss 2015 ihr Studium ab und zog nach Spanien." },
+    { "en": "university degree", "de": "Hochschulabschluss", "auchDe": ["Studienabschluss", "Universitätsabschluss"], "auchEn": ["degree"], "art": "n", "satz": "You don't need a university degree for this job.", "satzDe": "Für diese Stelle brauchst du keinen Hochschulabschluss.", "tipp": "Kurz reicht „degree“: a degree in history." },
+    { "en": "apprenticeship", "de": "Lehre", "auchDe": ["Ausbildung", "Berufsausbildung"], "art": "n", "satz": "Tom did an apprenticeship as a mechanic.", "satzDe": "Tom hat eine Lehre als Mechaniker gemacht." },
+    { "en": "career", "de": "berufliche Laufbahn", "auchDe": ["Laufbahn", "Karriere"], "art": "n", "satz": "She started her career in a small shop.", "satzDe": "Sie begann ihre berufliche Laufbahn in einem kleinen Laden.", "tipp": "Meint alle Berufsjahre, nicht nur den Aufstieg." },
+    { "en": "apply for", "de": "sich bewerben um", "auchDe": ["sich bewerben für", "sich bewerben auf", "beantragen"], "art": "v", "satz": "I applied for ten jobs last year.", "satzDe": "Ich habe mich letztes Jahr um zehn Stellen beworben.", "tipp": "Bei Ämtern heißt es „beantragen“: apply for a passport." },
+    { "en": "quit", "de": "kündigen", "auchDe": ["aufhören", "hinschmeißen"], "auchEn": ["resign", "give notice", "hand in your notice"], "art": "v", "satz": "He quit his job and bought a van.", "satzDe": "Er kündigte und kaufte sich einen Lieferwagen.", "tipp": "quit, quit, quit" },
+    { "en": "retire", "de": "in Rente gehen", "auchDe": ["in den Ruhestand gehen"], "art": "v", "satz": "My dad retired last spring.", "satzDe": "Mein Vater ist letztes Frühjahr in Rente gegangen." },
+    { "en": "hometown", "de": "Heimatstadt", "auchDe": ["Heimatort"], "auchEn": ["home town"], "art": "n", "satz": "I still love my hometown.", "satzDe": "Ich liebe meine Heimatstadt immer noch." },
+    { "en": "get divorced", "de": "sich scheiden lassen", "art": "wendung", "satz": "They got divorced after ten years.", "satzDe": "Sie ließen sich nach zehn Jahren scheiden." },
+    { "en": "settle down", "de": "sesshaft werden", "auchDe": ["sich niederlassen", "zur Ruhe kommen"], "art": "v", "satz": "After years of travel, she settled down in Wales.", "satzDe": "Nach Jahren auf Reisen wurde sie in Wales sesshaft." },
+    { "en": "end up", "de": "am Ende landen", "auchDe": ["landen", "schließlich landen"], "art": "v", "satz": "We missed the bus and ended up in a pub.", "satzDe": "Wir verpassten den Bus und landeten am Ende in einem Pub." },
+    { "en": "turn out", "de": "sich herausstellen", "auchDe": ["sich erweisen"], "art": "v", "satz": "It turned out that he was my new boss.", "satzDe": "Es stellte sich heraus, dass er mein neuer Chef war." },
+    { "en": "realise", "de": "merken", "auchDe": ["erkennen", "begreifen", "klar werden"], "auchEn": ["notice"], "art": "v", "satz": "I realised that my phone was at home.", "satzDe": "Ich merkte, dass mein Handy zu Hause war.", "tipp": "Falscher Freund: Einen Plan realisieren heißt „carry out a plan“." },
+    { "en": "notice", "de": "bemerken", "auchDe": ["merken", "auffallen"], "auchEn": ["realise"], "art": "v", "satz": "Nobody noticed my new glasses.", "satzDe": "Niemand hat meine neue Brille bemerkt.", "tipp": "Eine Notiz ist „a note“." },
+    { "en": "recognise", "de": "wiedererkennen", "auchDe": ["erkennen"], "art": "v", "satz": "I didn't recognise him without his beard.", "satzDe": "Ohne Bart habe ich ihn nicht wiedererkannt." },
+    { "en": "by mistake", "de": "aus Versehen", "auchDe": ["versehentlich"], "auchEn": ["by accident", "accidentally"], "art": "wendung", "satz": "I took her coat by mistake.", "satzDe": "Ich habe aus Versehen ihren Mantel genommen." },
+    { "en": "coincidence", "de": "Zufall", "art": "n", "satz": "What a coincidence! I live there too.", "satzDe": "So ein Zufall! Ich wohne auch dort." },
+    { "en": "turning point", "de": "Wendepunkt", "art": "n", "satz": "That summer was a turning point in my life.", "satzDe": "Dieser Sommer war ein Wendepunkt in meinem Leben." },
+    { "en": "eventually", "de": "schließlich", "auchDe": ["am Ende", "endlich"], "auchEn": ["finally", "in the end"], "art": "adv", "satz": "We waited for two hours. Eventually, the train came.", "satzDe": "Wir warteten zwei Stunden. Schließlich kam der Zug.", "tipp": "Falscher Freund: „eventuell“ heißt „possibly“ oder „perhaps“." },
+    { "en": "at first", "de": "anfangs", "auchDe": ["zuerst", "am Anfang", "zunächst"], "auchEn": ["in the beginning", "at the beginning", "initially"], "art": "adv", "satz": "At first, I didn't understand anybody.", "satzDe": "Anfangs habe ich niemanden verstanden." },
+    { "en": "afterwards", "de": "danach", "auchDe": ["hinterher", "anschließend", "nachher"], "auchEn": ["after that", "then"], "art": "adv", "satz": "We had dinner and went dancing afterwards.", "satzDe": "Wir haben gegessen und sind danach tanzen gegangen." },
+    { "en": "as soon as", "de": "sobald", "art": "konj", "satz": "I'll call you as soon as I arrive.", "satzDe": "Ich rufe dich an, sobald ich ankomme.", "tipp": "Auch für die Zukunft steht danach die Gegenwart, nie „will“." },
+    { "en": "be about to", "de": "gerade etwas tun wollen", "auchDe": ["kurz davor sein", "im Begriff sein"], "art": "wendung", "satz": "I was about to leave when you called.", "satzDe": "Ich wollte gerade gehen, als du anriefst." },
+    { "en": "meanwhile", "de": "inzwischen", "auchDe": ["in der Zwischenzeit", "währenddessen", "unterdessen"], "auchEn": ["in the meantime"], "art": "adv", "satz": "I cooked. Meanwhile, Tom slept on the sofa.", "satzDe": "Ich kochte. Inzwischen schlief Tom auf dem Sofa." },
+    { "en": "go wrong", "de": "schiefgehen", "art": "wendung", "satz": "Everything went wrong that day.", "satzDe": "An diesem Tag ging alles schief.", "tipp": "go wrong, went wrong, gone wrong" }
+  ],
+  "grammatik": {
+    "titel": "had done: die Vorvergangenheit (past perfect)",
+    "erklaerung": [
+      "Das **past perfect** zeigt, dass etwas schon passiert war, bevor etwas anderes in der Vergangenheit geschah. Du bildest es mit *had* und der dritten Form des Verbs: *I had lost my key.*",
+      "**had** gilt für alle Personen und alle Verben. Im Deutschen wechselst du zwischen „hatte“ und „war“, im Englischen nie: *She had gone home* heißt „Sie war nach Hause gegangen“.",
+      "Beim Erzählen hat jede Zeitform ihre Aufgabe. Das **past simple** bringt die Geschichte voran: *I opened the door.* Das **past continuous** zeigt den Hintergrund: *It was raining.* Das **past perfect** blickt zurück: *Somebody had taken my bike.*",
+      "Erzählst du einfach der Reihe nach, reicht das *past simple*: *I got up, had breakfast and left.* Das *past perfect* brauchst du nur für den Blick zurück.",
+      "Die Kurzform ist *I'd*, *she'd*, *they'd*. Vorsicht: *I'd* kann auch *I would* heißen. Folgt die dritte Form, ist *had* gemeint."
+    ],
+    "tabelle": { "kopf": ["Zeitform", "Aufgabe", "Beispiel"], "zeilen": [["past simple", "ein Schritt nach dem anderen", "I arrived at nine."], ["past continuous", "lief gerade im Hintergrund", "Everybody was waiting."], ["past perfect", "war vorher schon passiert", "The meeting had started."]] },
+    "beispiele": [
+      { "en": "When I got to the station, the train had left.", "de": "Als ich am Bahnhof ankam, war der Zug abgefahren." },
+      { "en": "I was tired because I hadn't slept.", "de": "Ich war müde, weil ich nicht geschlafen hatte." },
+      { "en": "Had you met him before the party?", "de": "Hattest du ihn vor der Feier schon einmal getroffen?" },
+      { "en": "She'd never seen the sea before.", "de": "Sie hatte noch nie das Meer gesehen." },
+      { "en": "By the time we arrived, they'd eaten everything.", "de": "Bis wir ankamen, hatten sie alles aufgegessen." }
+    ],
+    "fallen": [
+      { "falsch": "She was already gone home when I called.", "richtig": "She had already gone home when I called.", "warum": "Auch bei „gehen“ und „kommen“ steht im Englischen „had“, nie „was“." },
+      { "falsch": "I had went to the wrong house.", "richtig": "I had gone to the wrong house.", "warum": "Nach „had“ kommt die dritte Form: go, went, gone." },
+      { "falsch": "Eventually we can meet tomorrow.", "richtig": "Perhaps we can meet tomorrow.", "warum": "„Eventually“ heißt „schließlich“, nicht „eventuell“." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "When we got to the cinema, the film ___ already started.", "optionen": ["was", "has", "had"], "richtig": 2, "warum": "Der Film begann vor eurer Ankunft, also „had started“." },
+    { "t": "wahl", "frage": "Was heißt „Eventually, he found a job“?", "optionen": ["Vielleicht findet er eine Arbeit.", "Schließlich fand er eine Arbeit.", "Er fand sofort eine Arbeit."], "richtig": 1 },
+    { "t": "wahl", "frage": "I couldn't get in because I ___ my key at work.", "optionen": ["had left", "have left", "was leaving"], "richtig": 0, "warum": "Den Schlüssel hast du vorher vergessen, also „had left“." },
+    { "t": "wahl", "frage": "It ___ when I left the house, so I took an umbrella.", "optionen": ["has rained", "was raining", "is raining"], "richtig": 1, "warum": "Der Regen lief gerade im Hintergrund." },
+    { "t": "luecke", "satz": "She had never ___ abroad before she moved to Spain.", "loesung": ["lived"], "hilfe": "live", "warum": "Nach „had“ steht die dritte Form." },
+    { "t": "luecke", "satz": "I took the wrong suitcase by ___.", "loesung": ["mistake", "accident"], "hilfe": "aus Versehen" },
+    { "t": "luecke", "satz": "The house was dark because everybody ___ to bed.", "loesung": ["had gone"], "hilfe": "go, war vorher passiert", "warum": "Erst gingen alle ins Bett, dann war das Haus dunkel." },
+    { "t": "luecke", "satz": "We were very hungry because we ___ anything since breakfast.", "loesung": ["had not eaten"], "hilfe": "not eat, Blick zurück" },
+    { "t": "ordnen", "de": "Als ich ankam, war der Zug schon abgefahren.", "satz": "When I arrived, the train had already left.", "auch": ["The train had already left when I arrived.", "When I arrived, the train had left already.", "The train had left already when I arrived."], "stoerer": ["was"], "warum": "„War abgefahren“ heißt „had left“." },
+    { "t": "ordnen", "de": "Es stellte sich heraus, dass wir Nachbarn waren.", "satz": "It turned out that we were neighbours.", "stoerer": ["itself"], "warum": "Das deutsche „sich“ fällt weg." },
+    { "t": "ordnen", "de": "Ich wollte gerade gehen, als das Telefon klingelte.", "satz": "I was about to leave when the phone rang.", "auch": ["When the phone rang, I was about to leave."], "stoerer": ["will"] },
+    { "t": "uebersetzen", "de": "Ich hatte meine Schlüssel vergessen.", "en": ["I had forgotten my keys."], "warum": "forget, forgot, forgotten" },
+    { "t": "uebersetzen", "de": "Er hat sich um zehn Stellen beworben.", "en": ["He applied for ten jobs.", "He has applied for ten jobs.", "He applied for ten positions.", "He has applied for ten positions.", "He applied for 10 jobs.", "He has applied for 10 jobs."] },
+    { "t": "uebersetzen", "de": "Anfangs kannte ich niemanden.", "en": ["At first, I did not know anybody.", "At first, I did not know anyone.", "At first, I knew nobody.", "At first, I knew no one.", "I did not know anybody at first.", "I did not know anyone at first.", "I knew nobody at first.", "I knew no one at first.", "In the beginning, I did not know anybody.", "In the beginning, I did not know anyone.", "In the beginning, I knew nobody.", "In the beginning, I knew no one.", "At the beginning, I did not know anybody.", "At the beginning, I did not know anyone.", "Initially, I did not know anybody.", "Initially, I did not know anyone.", "At the beginning, I knew nobody.", "At the beginning, I knew no one.", "Initially, I knew nobody.", "Initially, I knew no one.", "I did not know anybody at the beginning.", "I did not know anyone at the beginning.", "I did not know anybody in the beginning.", "I did not know anyone in the beginning."] },
+    { "t": "uebersetzen", "de": "Als wir ankamen, waren sie schon gegangen.", "en": ["When we arrived, they had already left.", "When we arrived, they had already gone.", "They had already left when we arrived.", "They had already gone when we arrived.", "When we got there, they had already left.", "When we got there, they had already gone.", "They had already left when we got there.", "They had already gone when we got there.", "When we arrived, they had left already.", "When we arrived, they had gone already.", "When we arrived, they were already gone."] },
+    { "t": "fehler", "satz": "I was tired because I had not sleep well.", "richtig": ["I was tired because I had not slept well.", "I was tired because I did not sleep well."], "warum": "Nach „had not“ steht die dritte Form: sleep, slept, slept." },
+    { "t": "fehler", "satz": "When we arrived, she was already gone home.", "richtig": ["When we arrived, she had already gone home.", "When we arrived, she had gone home already."], "warum": "„War gegangen“ heißt „had gone“." },
+    { "t": "umformen", "aufgabe": "Verbinde die beiden Sätze. Beginne mit „When I got home,“ und benutze „already“.", "satz": "My flatmate cooked dinner. Then I got home.", "loesung": ["When I got home, my flatmate had already cooked dinner.", "When I got home, my flatmate had cooked dinner already."], "warum": "Das Kochen war vorher passiert, also „had cooked“." }
+  ],
+  "dialog": {
+    "titel": "How Tom got his job",
+    "ort": "Im Pub. Grace will endlich wissen, wie Tom zu Tidewell gekommen ist.",
+    "zeilen": [
+      { "wer": "grace", "en": "Tom, how did you end up at Tidewell? You've never told us.", "de": "Tom, wie bist du eigentlich bei Tidewell gelandet? Das hast du uns nie erzählt." },
+      { "wer": "tom", "en": "It's a long story. And a bit embarrassing.", "de": "Das ist eine lange Geschichte. Und ein bisschen peinlich." },
+      { "wer": "mia", "en": "Perfect. We've got all evening.", "de": "Perfekt. Wir haben den ganzen Abend Zeit." },
+      { "wer": "tom", "en": "Well, I'd applied for a job as a mechanic, but at a different company. The interview was at nine.", "de": "Also, ich hatte mich als Mechaniker beworben, aber bei einer anderen Firma. Das Vorstellungsgespräch war um neun." },
+      { "wer": "grace", "en": "And you were late?", "de": "Und du bist zu spät gekommen?" },
+      { "wer": "tom", "en": "No, I was early! On the way, I noticed a woman at the side of the road. Her bike had broken down.", "de": "Nein, ich war zu früh dran! Unterwegs fiel mir eine Frau am Straßenrand auf. Ihr Fahrrad war kaputtgegangen." },
+      { "wer": "mia", "en": "So you stopped and helped her.", "de": "Also hast du angehalten und ihr geholfen." },
+      { "wer": "tom", "en": "Yes, but it took an hour, because I'd left my good tools at home.", "de": "Ja, aber es dauerte eine Stunde, weil ich mein gutes Werkzeug zu Hause gelassen hatte." },
+      { "wer": "grace", "en": "And by then you'd missed your interview.", "de": "Und da hattest du dein Vorstellungsgespräch schon verpasst." },
+      { "wer": "tom", "en": "Completely. I said a few words that I can't repeat here. She just laughed and gave me her card.", "de": "Komplett. Ich sagte ein paar Wörter, die ich hier nicht wiederholen kann. Sie lachte nur und gab mir ihre Karte." },
+      { "wer": "mia", "en": "And it turned out that she was Priya!", "de": "Und es stellte sich heraus, dass sie Priya war!" },
+      { "wer": "grace", "en": "What a coincidence! She was happy with your work, then?", "de": "So ein Zufall! Dann war sie also zufrieden mit deiner Arbeit?" },
+      { "wer": "tom", "en": "Not exactly. By lunchtime, the bike had broken down again. So she needed a mechanic who already knew the problem.", "de": "Nicht ganz. Bis zum Mittag war das Fahrrad schon wieder kaputt. Also brauchte sie einen Mechaniker, der das Problem schon kannte." }
+    ],
+    "fragen": [
+      { "frage": "Why did Tom stop on his way?", "optionen": ["He was lost.", "A woman had a problem with her bike.", "His own bike was broken."], "richtig": 1 },
+      { "frage": "Why did the repair take so long?", "optionen": ["He didn't have his good tools with him.", "It was raining hard.", "The woman wanted to talk."], "richtig": 0 },
+      { "frage": "What happened to his interview?", "optionen": ["It went very well.", "They moved it to the next day.", "He missed it."], "richtig": 2 },
+      { "frage": "Why did Priya need a mechanic in the end?", "optionen": ["Her old mechanic had quit.", "The bike broke down again.", "She had bought a new bike."], "richtig": 1 }
+    ]
+  },
+  "lesen": {
+    "titel": "The wrong room",
+    "art": "Wahre Geschichte aus einer Zeitschrift",
+    "absaetze": [
+      "In 2014, I was thirty-two and bored. I had studied economics, I had found a good job in a bank, and I had bought a flat. On paper, everything was perfect.",
+      "One evening, I went to the local college for a computer course. The bus had broken down, and I was twenty minutes late. I ran up the stairs, opened the door of room 12 and sat down at the back. At first, I didn't notice anything. Then I realised that nobody had brought a laptop. The other people were wearing aprons.",
+      "I had walked into a baking class by mistake. The computer course was in room 21. I was about to leave when the teacher put a bowl in my hands. “You're late,” she said. “Start with the butter.”",
+      "I was terrible. My first bread looked like a shoe. But on the way home, I noticed that I hadn't looked at my phone for two hours. I went back the next week, and the week after that.",
+      "Three years later, I quit my job at the bank. Today I run a small bakery in Cardiff. I still can't use a spreadsheet. Luckily, my wife can. We met in room 12, and she still tells me when I'm late."
+    ],
+    "hilfe": [{ "en": "economics", "de": "Wirtschaftswissenschaften" }, { "en": "on paper", "de": "auf dem Papier" }, { "en": "college", "de": "Volkshochschule, Berufsschule" }, { "en": "apron", "de": "Schürze" }, { "en": "bowl", "de": "Schüssel" }, { "en": "bakery", "de": "Bäckerei" }, { "en": "spreadsheet", "de": "Tabelle am Computer" }],
+    "fragen": [
+      { "frage": "Why was the writer late for his course?", "optionen": ["He had to work longer.", "The bus had broken down.", "He had gone to the wrong college."], "richtig": 1 },
+      { "frage": "How did he notice his mistake?", "optionen": ["Nobody had a laptop.", "The teacher sent him away.", "He read the number on the door."], "richtig": 0 },
+      { "frage": "What did he notice on the way home?", "optionen": ["He had lost his key.", "The rain had stopped.", "He hadn't looked at his phone for two hours."], "richtig": 2 },
+      { "frage": "Who did he marry?", "optionen": ["a customer from the bank", "the baking teacher", "the computer teacher"], "richtig": 1, "warum": "Sie sagte im Kurs „You're late“, und das sagt sie noch heute." }
+    ]
+  },
+  "aussprache": {
+    "titel": "Drei Klänge für die Endung -ed",
+    "erklaerung": "Nach t und d sprichst du eine eigene Silbe: „wanted“, „needed“. Nach p, k, s, sh, ch und f klingt die Endung wie ein t: „stopped“, „worked“. Nach allen anderen Lauten ist sie ein weiches d: „lived“, „called“. „Worked“ und „lived“ haben also nur eine Silbe.",
+    "saetze": ["She worked and lived abroad.", "He wanted a new job, so he applied for one.", "I noticed that the bus had stopped.", "They waited, talked and laughed."]
+  },
+  "sprechen": {
+    "situation": "Beim Abendessen mit Freunden erzählen alle eine Geschichte, bei der etwas schiefgegangen ist. Jetzt bist du dran.",
+    "deineRolle": "Du erzählst von einem peinlichen oder lustigen Erlebnis.",
+    "rolleKi": "You are Owen, a good listener who loves funny stories. You ask short questions about what had happened before and what happened next. At the end, you tell a very short embarrassing story of your own.",
+    "start": "Okay, your turn! What's the most embarrassing thing that has ever happened to you?",
+    "aufgaben": ["Sag, wann und wo die Geschichte spielt.", "Erklär, was vorher passiert war.", "Erzähl, wie es ausging und wie du dich gefühlt hast."],
+    "redemittel": [
+      { "en": "It all happened when I ...", "de": "Das Ganze passierte, als ich ..." },
+      { "en": "I was about to ... when ...", "de": "Ich wollte gerade ..., als ..." },
+      { "en": "At first, I didn't notice that ...", "de": "Anfangs merkte ich nicht, dass ..." },
+      { "en": "I had forgotten to ...", "de": "Ich hatte vergessen, ... zu ..." },
+      { "en": "It turned out that ...", "de": "Es stellte sich heraus, dass ..." },
+      { "en": "It was so embarrassing!", "de": "Das war so peinlich!" }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Eine Zeitschrift sammelt kurze wahre Geschichten über Zufälle. Schreib deine auf.",
+    "punkte": ["Wo und wann war das?", "Was war vorher passiert?", "Was geschah dann?", "Wie ging es aus?"],
+    "woerter": 100,
+    "muster": "Last summer, I was on holiday in a small village in Portugal. On the second day, I wanted to buy some bread, but I had left my wallet at the hotel. The woman behind me in the queue paid for me. She was speaking German on the phone, so I thanked her in German, and we had a coffee together. It turned out that she had lived in my street in Leipzig. We had even gone to the same school, but we had never met before! Today we're good friends. She still tells everybody that I never paid for the bread."
+  }
+}

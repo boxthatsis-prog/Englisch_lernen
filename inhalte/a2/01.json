@@ -1,0 +1,147 @@
+{
+  "stufe": "a2",
+  "nr": 1,
+  "titel": "What happened?",
+  "thema": "Von Missgeschicken erzählen",
+  "ziele": ["Du fragst, was passiert ist.", "Du erzählst von einem Missgeschick.", "Du sagst, was du nicht getan hast."],
+  "woerter": [
+    { "en": "happen", "de": "passieren", "auchDe": ["geschehen"], "art": "v", "satz": "What happened to your bike?", "satzDe": "Was ist mit deinem Fahrrad passiert?" },
+    { "en": "accident", "de": "Unfall", "art": "n", "satz": "There was an accident in our street.", "satzDe": "In unserer Straße war ein Unfall.", "tipp": "„By accident“ heißt „aus Versehen“." },
+    { "en": "fall", "de": "fallen", "auchDe": ["hinfallen", "stürzen"], "art": "v", "satz": "Did you fall on the stairs?", "satzDe": "Bist du auf der Treppe gefallen?", "tipp": "fall, fell, fallen. In den USA heißt „fall“ auch „Herbst“." },
+    { "en": "break", "de": "kaputt machen", "auchDe": ["brechen", "zerbrechen", "kaputtgehen", "Pause"], "art": "v", "satz": "I didn't break the window.", "satzDe": "Ich habe das Fenster nicht kaputt gemacht.", "tipp": "break, broke, broken. Als Nomen heißt „a break“ Pause." },
+    { "en": "drop", "de": "fallen lassen", "art": "v", "satz": "He dropped his phone on the floor.", "satzDe": "Er hat sein Handy auf den Boden fallen lassen." },
+    { "en": "lose", "de": "verlieren", "art": "v", "satz": "Where did you lose your gloves?", "satzDe": "Wo hast du deine Handschuhe verloren?", "tipp": "lose, lost, lost. Nur ein „o“: „loose“ heißt „locker“." },
+    { "en": "look for", "de": "suchen", "auchDe": ["suchen nach"], "auchEn": ["search for"], "art": "v", "satz": "What are you looking for?", "satzDe": "Was suchst du?", "tipp": "Finden heißt „find“: find, found, found." },
+    { "en": "forget", "de": "vergessen", "art": "v", "satz": "Don't forget your umbrella!", "satzDe": "Vergiss deinen Regenschirm nicht!", "tipp": "forget, forgot, forgotten" },
+    { "en": "hurt", "de": "verletzen", "auchDe": ["wehtun", "sich verletzen"], "auchEn": ["injure"], "art": "v", "satz": "Did he hurt his hand?", "satzDe": "Hat er sich die Hand verletzt?", "tipp": "Alle drei Formen sind gleich: hurt, hurt, hurt. „My hand hurts“ heißt „Meine Hand tut weh“." },
+    { "en": "spill", "de": "verschütten", "auchDe": ["verkleckern"], "art": "v", "satz": "Tom spilled tea on my book.", "satzDe": "Tom hat Tee auf meinem Buch verschüttet.", "tipp": "Statt „spilled“ schreibt man in Großbritannien auch „spilt“." },
+    { "en": "burn", "de": "verbrennen", "auchDe": ["anbrennen", "anbrennen lassen", "brennen"], "art": "v", "satz": "Tom burned the toast again.", "satzDe": "Tom hat den Toast wieder verbrannt.", "tipp": "In Großbritannien auch „burnt“.", "bild": "🔥" },
+    { "en": "steal", "de": "stehlen", "auchDe": ["klauen"], "art": "v", "satz": "Did they steal your bag?", "satzDe": "Haben sie deine Tasche gestohlen?", "tipp": "steal, stole, stolen" },
+    { "en": "miss", "de": "verpassen", "auchDe": ["vermissen"], "art": "v", "satz": "We missed the last bus.", "satzDe": "Wir haben den letzten Bus verpasst.", "tipp": "Heißt auch „vermissen“: „I miss you.“" },
+    { "en": "leave", "de": "liegen lassen", "auchDe": ["vergessen", "zurücklassen", "verlassen", "weggehen", "abfahren"], "art": "v", "satz": "Did you leave your jacket at the café?", "satzDe": "Hast du deine Jacke im Café liegen lassen?", "tipp": "leave, left, left. Nennst du den Ort, sag „left“, nicht „forgot“: „I left it on the bus.“" },
+    { "en": "wallet", "de": "Geldbeutel", "auchDe": ["Portemonnaie", "Brieftasche", "Geldbörse"], "auchEn": ["purse"], "art": "n", "satz": "My wallet isn't in my bag.", "satzDe": "Mein Geldbeutel ist nicht in meiner Tasche.", "tipp": "Ein größerer Geldbeutel für Frauen heißt in Großbritannien „purse“." },
+    { "en": "mistake", "de": "Fehler", "auchEn": ["error"], "art": "n", "satz": "Sorry, that was my mistake.", "satzDe": "Entschuldigung, das war mein Fehler.", "tipp": "Einen Fehler machen: „make a mistake“, nicht „do“." },
+    { "en": "slip", "de": "ausrutschen", "auchDe": ["rutschen"], "art": "v", "satz": "He slipped on the wet floor.", "satzDe": "Er ist auf dem nassen Boden ausgerutscht." },
+    { "en": "broken", "de": "kaputt", "auchDe": ["gebrochen"], "art": "adj", "satz": "The lift is broken again.", "satzDe": "Der Aufzug ist wieder kaputt." },
+    { "en": "worried", "de": "besorgt", "auchDe": ["beunruhigt"], "art": "adj", "satz": "Mia was worried about her phone.", "satzDe": "Mia war besorgt wegen ihres Handys." },
+    { "en": "embarrassing", "de": "peinlich", "art": "adj", "satz": "I forgot his name. It was so embarrassing!", "satzDe": "Ich habe seinen Namen vergessen. Das war so peinlich!", "tipp": "Doppeltes „r“ und doppeltes „s“." },
+    { "en": "careful", "de": "vorsichtig", "art": "adj", "satz": "Be careful, the plate is very hot!", "satzDe": "Sei vorsichtig, der Teller ist sehr heiß!" },
+    { "en": "suddenly", "de": "plötzlich", "auchDe": ["auf einmal"], "art": "adv", "satz": "Suddenly, a dog ran into the road.", "satzDe": "Plötzlich lief ein Hund auf die Straße." },
+    { "en": "luckily", "de": "zum Glück", "auchDe": ["glücklicherweise"], "auchEn": ["fortunately"], "art": "adv", "satz": "Luckily, the phone wasn't broken.", "satzDe": "Zum Glück war das Handy nicht kaputt." },
+    { "en": "unfortunately", "de": "leider", "auchDe": ["unglücklicherweise"], "auchEn": ["sadly"], "art": "adv", "satz": "Unfortunately, we didn't see the accident.", "satzDe": "Leider haben wir den Unfall nicht gesehen." },
+    { "en": "lost property", "de": "Fundbüro", "auchDe": ["Fundsachen"], "auchEn": ["lost property office", "lost and found"], "art": "n", "satz": "I called lost property at the station.", "satzDe": "Ich habe beim Fundbüro am Bahnhof angerufen.", "tipp": "In den USA sagt man „lost and found“." }
+  ],
+  "grammatik": {
+    "titel": "did und didn't: Fragen und Verneinung in der Vergangenheit",
+    "erklaerung": [
+      "Für Fragen über gestern oder früher stellst du **did** vor die Person: *Did you lose your key?* Es ist für alle Personen gleich.",
+      "Bei Verneinungen nimmst du **didn't** (did not): *I didn't see the dog.*",
+      "Weil *did* schon die Vergangenheit zeigt, steht das andere Verb in der **Grundform**: *Did you find it?*, nicht *Did you found it?*",
+      "Bei **was** und **were** brauchst du kein *did*: *Were you worried?*, *It wasn't my mistake.*",
+      "Fragst du mit *what* oder *who* nach dem, der oder das etwas getan hat, fällt *did* weg: *What happened?*, *Who called?*"
+    ],
+    "tabelle": { "kopf": ["Satzart", "mit did", "mit was und were"], "zeilen": [["Aussage", "She broke the cup.", "They were late."], ["Verneinung", "She didn't break the cup.", "They weren't late."], ["Frage", "Did she break the cup?", "Were they late?"], ["Frage mit Fragewort", "When did she break it?", "Why were they late?"], ["kurze Antwort", "Yes, she did. / No, she didn't.", "Yes, they were. / No, they weren't."]] },
+    "beispiele": [
+      { "en": "What did you do then?", "de": "Was hast du dann gemacht?" },
+      { "en": "I didn't hurt my leg.", "de": "Ich habe mir das Bein nicht verletzt." },
+      { "en": "Did Tom call the police?", "de": "Hat Tom die Polizei gerufen?" },
+      { "en": "Where were you yesterday?", "de": "Wo warst du gestern?" },
+      { "en": "Who found the wallet?", "de": "Wer hat den Geldbeutel gefunden?" }
+    ],
+    "fallen": [
+      { "falsch": "Did you saw the accident?", "richtig": "Did you see the accident?", "warum": "Nach „did“ steht die Grundform. Die Vergangenheit steckt schon in „did“." },
+      { "falsch": "I lost not my key.", "richtig": "I didn't lose my key.", "warum": "„Nicht“ allein reicht im Englischen nicht. Du brauchst „didn't“ vor dem Verb." },
+      { "falsch": "What did happen?", "richtig": "What happened?", "warum": "„What“ ist hier selbst das, was passiert. Dann steht kein „did“." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "Did you ___ your keys?", "optionen": ["found", "find", "finding"], "richtig": 1, "warum": "Nach „did“ steht immer die Grundform." },
+    { "t": "wahl", "frage": "“___ did you lose your wallet?” “On the bus.”", "optionen": ["Where", "Who", "Why"], "richtig": 0, "warum": "Die Antwort nennt einen Ort." },
+    { "t": "wahl", "frage": "“Did Tom burn the toast?” “Yes, he ___.”", "optionen": ["was", "burned", "did"], "richtig": 2, "warum": "Die kurze Antwort wiederholt „did“." },
+    { "t": "wahl", "frage": "What ___ to your arm?", "optionen": ["happened", "happen", "was happen"], "richtig": 0, "warum": "Bei „What happened?“ steht kein „did“, also braucht das Verb selbst die Vergangenheit." },
+    { "t": "luecke", "satz": "___ you forget your umbrella yesterday?", "loesung": ["Did"], "hilfe": "do", "de": "Hast du gestern deinen Regenschirm vergessen?", "warum": "„Yesterday“ zeigt: Es geht um die Vergangenheit." },
+    { "t": "luecke", "satz": "She dropped the cup, but she ___ break it.", "loesung": ["didn't", "did not"], "hilfe": "do, verneint", "de": "Sie hat die Tasse fallen lassen, aber nicht kaputt gemacht." },
+    { "t": "luecke", "satz": "Where ___ you at six yesterday? I called you.", "loesung": ["were"], "hilfe": "be", "warum": "Bei „be“ fragst du ohne „did“: Where were you?" },
+    { "t": "luecke", "satz": "Tom didn't ___ his wallet. It was in his jacket.", "loesung": ["lose"], "hilfe": "verlieren", "warum": "Nach „didn't“ steht die Grundform: lose, nicht lost." },
+    { "t": "ordnen", "de": "Was ist mit deinem Fahrrad passiert?", "satz": "What happened to your bike?", "stoerer": ["did"] },
+    { "t": "ordnen", "de": "Hast du dein Handy im Café liegen lassen?", "satz": "Did you leave your phone at the café?", "stoerer": ["left"] },
+    { "t": "ordnen", "de": "Leider habe ich den Schlüssel nicht gefunden.", "satz": "Unfortunately, I didn't find the key.", "auch": ["I didn't find the key, unfortunately.", "I unfortunately didn't find the key."], "stoerer": ["found"] },
+    { "t": "uebersetzen", "de": "Was ist passiert?", "en": ["What happened?", "What has happened?"] },
+    { "t": "uebersetzen", "de": "Hast du deinen Geldbeutel gefunden?", "en": ["Did you find your wallet?", "Did you find your purse?", "Have you found your wallet?", "Have you found your purse?"] },
+    { "t": "uebersetzen", "de": "Wir haben den Bus nicht verpasst.", "en": ["We did not miss the bus.", "We have not missed the bus."] },
+    { "t": "uebersetzen", "de": "Wann hast du deine Jacke verloren?", "en": ["When did you lose your jacket?"], "warum": "Erst das Fragewort, dann „did“, dann die Person." },
+    { "t": "fehler", "satz": "Did you saw the accident?", "richtig": ["Did you see the accident?"], "warum": "Nach „did“ steht die Grundform „see“." },
+    { "t": "fehler", "satz": "I didn't was at work yesterday.", "richtig": ["I wasn't at work yesterday."], "warum": "„Was“ und „were“ verneinst du direkt mit „not“, ohne „did“." },
+    { "t": "umformen", "aufgabe": "Mach daraus eine Frage.", "satz": "She hurt her hand.", "loesung": ["Did she hurt her hand?"], "warum": "„Did“ kommt an den Anfang. „Hurt“ sieht in beiden Formen gleich aus." }
+  ],
+  "dialog": {
+    "titel": "Where's my phone?",
+    "ort": "Montagmorgen in der Werkstatt von Tidewell. Mia kommt zu spät und ist ganz nass.",
+    "namen": { "frau": "Rosa vom Harbour Café" },
+    "zeilen": [
+      { "wer": "tom", "en": "Morning, Mia. You're late. And you're very wet. Did you swim to work?", "de": "Morgen, Mia. Du bist spät dran. Und du bist ganz nass. Bist du zur Arbeit geschwommen?" },
+      { "wer": "mia", "en": "Very funny. I fell off my bike.", "de": "Sehr witzig. Ich bin vom Fahrrad gefallen." },
+      { "wer": "tom", "en": "Oh no! What happened?", "de": "Oh nein! Was ist passiert?" },
+      { "wer": "mia", "en": "A dog ran into the road. I didn't hit it, but I fell into a big puddle.", "de": "Ein Hund lief auf die Straße. Ich habe ihn nicht erwischt, aber ich bin in eine große Pfütze gefallen." },
+      { "wer": "tom", "en": "Did you hurt your hand?", "de": "Hast du dir die Hand verletzt?" },
+      { "wer": "mia", "en": "No, I didn't. But I can't find my phone! I think it's in the puddle.", "de": "Nein. Aber ich finde mein Handy nicht! Ich glaube, es liegt in der Pfütze." },
+      { "wer": "tom", "en": "Did you look in your bag?", "de": "Hast du in deiner Tasche nachgesehen?" },
+      { "wer": "mia", "en": "Of course! In my bag and in my jacket. It wasn't there.", "de": "Natürlich! In der Tasche und in der Jacke. Es war nicht da." },
+      { "wer": "tom", "en": "Don't worry. I can call your number. Listen, it's ringing!", "de": "Keine Sorge. Ich kann deine Nummer anrufen. Hör mal, es klingelt!" },
+      { "wer": "frau", "en": "Hello? This is the Harbour Café.", "de": "Hallo? Hier ist das Harbour Café." },
+      { "wer": "tom", "en": "Hello! Did you find a phone this morning?", "de": "Hallo! Haben Sie heute Morgen ein Handy gefunden?" },
+      { "wer": "frau", "en": "Yes, I did. A young woman left it next to her coffee. And she didn't pay!", "de": "Ja. Eine junge Frau hat es neben ihrem Kaffee liegen lassen. Und bezahlt hat sie auch nicht!" },
+      { "wer": "tom", "en": "Mia, did you stop for a coffee before work?", "de": "Mia, hast du vor der Arbeit noch einen Kaffee getrunken?" },
+      { "wer": "mia", "en": "Oh. Yes, I did. That's why I was late. How embarrassing!", "de": "Oh. Ja. Deshalb war ich zu spät. Wie peinlich!" }
+    ],
+    "fragen": [
+      { "frage": "Why is Mia wet?", "optionen": ["It rained all morning.", "She fell into a puddle.", "She swam in the harbour."], "richtig": 1 },
+      { "frage": "Where did Mia look for her phone?", "optionen": ["in her bag and jacket", "in the workshop", "under her bike"], "richtig": 0 },
+      { "frage": "Who finds the phone?", "optionen": ["Tom", "a man with a dog", "a woman at a café"], "richtig": 2 },
+      { "frage": "What didn't Mia do at the café?", "optionen": ["She didn't drink a coffee.", "She didn't pay.", "She didn't take out her phone."], "richtig": 1 }
+    ]
+  },
+  "lesen": {
+    "titel": "Did you see a blue bag?",
+    "art": "Nachricht in einer Nachbarschaftsgruppe",
+    "absaetze": [
+      "Hello neighbours! I lost my blue bag yesterday afternoon. I think I left it on the number 76 bus. I got on at the hospital at half past four and got off at the park. Suddenly, it started to rain and I ran home. I didn't think about my bag!",
+      "Luckily, my wallet wasn't in the bag. But my keys were in it, and my daughter's favourite toy, a small grey elephant. She didn't sleep last night, so we didn't sleep either.",
+      "I called lost property this morning, but they didn't have it. Were you on the 76 yesterday? Did you see my bag? Please call me on 07700 900145. You can keep the chocolate, but we need the elephant!",
+      "Thank you! Ruth from Park Street"
+    ],
+    "hilfe": [{ "en": "get on, got on", "de": "einsteigen, stieg ein" }, { "en": "get off, got off", "de": "aussteigen, stieg aus" }, { "en": "favourite toy", "de": "Lieblingsspielzeug" }, { "en": "so", "de": "deshalb, also" }, { "en": "not ... either", "de": "auch nicht" }, { "en": "keep", "de": "behalten" }],
+    "fragen": [
+      { "frage": "Where did Ruth leave her bag?", "optionen": ["at the hospital", "in the park", "on the bus"], "richtig": 2 },
+      { "frage": "What wasn't in the bag?", "optionen": ["her wallet", "her keys", "a toy"], "richtig": 0 },
+      { "frage": "Why did the family sleep badly?", "optionen": ["The rain was very loud.", "Ruth's daughter wanted her elephant.", "They had no keys for the flat."], "richtig": 1 },
+      { "frage": "What can the finder keep?", "optionen": ["the bag", "the elephant", "the chocolate"], "richtig": 2 }
+    ]
+  },
+  "aussprache": {
+    "titel": "„did you“ und „didn't“ im Gespräch",
+    "erklaerung": "Schnell gesprochen verschmelzen „did“ und „you“ und klingen wie „didscha“. Die beiden Wörter sind unbetont. Betont wird das Verb danach: „did you SEE it“. Bei „didn't“ hört man das „t“ am Ende kaum.",
+    "saetze": ["Did you see it?", "Where did you lose your key?", "What did you do then?", "I didn't hear you."]
+  },
+  "sprechen": {
+    "situation": "Du hast gestern im Zug deine Tasche liegen lassen und rufst beim Fundbüro an.",
+    "deineRolle": "Du beschreibst, was passiert ist, und willst deine Tasche zurück.",
+    "rolleKi": "You are Alan, a calm and friendly clerk at the lost property office of Bristol station. Ask when and where the caller lost the bag, what it looks like and what was in it. First you describe the wrong bag, then you find the right one.",
+    "start": "Lost property, good morning. What did you lose?",
+    "aufgaben": ["Sag, was du verloren hast und wann das war.", "Beschreib die Tasche und was darin war.", "Frag, wann das Fundbüro geöffnet ist."],
+    "redemittel": [
+      { "en": "I left my bag on the train.", "de": "Ich habe meine Tasche im Zug liegen lassen." },
+      { "en": "It was yesterday at about five.", "de": "Das war gestern gegen fünf." },
+      { "en": "It's small and black.", "de": "Sie ist klein und schwarz." },
+      { "en": "Did you find it?", "de": "Haben Sie sie gefunden?" },
+      { "en": "My keys were in it.", "de": "Meine Schlüssel waren darin." },
+      { "en": "What time do you close?", "de": "Wann schließen Sie?" }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Heute Morgen ging alles schief und du bist zu spät zur Arbeit gekommen. Schreib einer Freundin, was passiert ist.",
+    "punkte": ["Schreib, was passiert ist.", "Schreib, was du nicht gemacht hast oder nicht hattest.", "Sag, wie du dich gefühlt hast.", "Frag nach ihrem Tag."],
+    "woerter": 60,
+    "muster": "Hi Anna, what a terrible morning! I didn't hear my alarm, so I got up at half past eight. Then I spilled coffee on my shirt and missed the bus. I ran to work, but I forgot my wallet and didn't have any money for lunch. I was very late and it was so embarrassing. Luckily, my boss just laughed. How was your day? Did you see Peter? Love, Mia"
+  }
+}

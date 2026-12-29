@@ -1,0 +1,165 @@
+{
+  "stufe": "b2",
+  "nr": 11,
+  "titel": "Whose problem is it?",
+  "thema": "Gesellschaft und Verantwortung",
+  "ziele": ["Du sprichst über Probleme in deiner Stadt und wer sie lösen soll.", "Du kürzt Sätze mit ing-Formen und dritten Formen.", "Du forderst andere auf, etwas beizutragen."],
+  "woerter": [
+    { "en": "society", "de": "Gesellschaft", "art": "n", "satz": "Every society needs people who help.", "satzDe": "Jede Gesellschaft braucht Menschen, die helfen.", "tipp": "Allgemein immer ohne „the“." },
+    { "en": "community", "de": "Gemeinschaft", "auchDe": ["Gemeinde"], "art": "n", "satz": "The community saved the little cinema.", "satzDe": "Die Gemeinschaft hat das kleine Kino gerettet." },
+    { "en": "resident", "de": "Anwohner", "auchDe": ["Anwohnerin", "Bewohner", "Einwohner"], "auchEn": ["local resident"], "art": "n", "satz": "Residents have complained about the noise.", "satzDe": "Anwohner haben sich über den Lärm beschwert." },
+    { "en": "authority", "de": "Behörde", "auchDe": ["Autorität", "Amt"], "art": "n", "satz": "Please contact the local authority.", "satzDe": "Bitte wenden Sie sich an die örtliche Behörde.", "tipp": "„The authorities“ sind die Behörden allgemein." },
+    { "en": "responsibility", "de": "Verantwortung", "auchDe": ["Zuständigkeit"], "art": "n", "satz": "Nobody wants to take responsibility.", "satzDe": "Niemand will die Verantwortung übernehmen." },
+    { "en": "tax", "de": "Steuer", "art": "n", "satz": "We pay tax, and we expect clean streets.", "satzDe": "Wir zahlen Steuern und erwarten saubere Straßen." },
+    { "en": "funding", "de": "Finanzierung", "auchDe": ["Fördermittel", "Fördergelder"], "auchEn": ["financing"], "art": "n", "satz": "The project lost its funding last year.", "satzDe": "Das Projekt hat letztes Jahr seine Finanzierung verloren." },
+    { "en": "fair share", "de": "gerechter Anteil", "auchDe": ["fairer Anteil"], "art": "n", "satz": "Everyone should pay their fair share.", "satzDe": "Alle sollten ihren gerechten Anteil zahlen." },
+    { "en": "charity", "de": "Hilfsorganisation", "auchDe": ["wohltätige Organisation", "Wohltätigkeit"], "auchEn": ["charitable organisation"], "art": "n", "satz": "She works for a charity that helps refugees.", "satzDe": "Sie arbeitet für eine Hilfsorganisation, die Flüchtlinge unterstützt.", "tipp": "Ein „charity shop“ verkauft Gespendetes für einen guten Zweck." },
+    { "en": "housing", "de": "Wohnraum", "auchDe": ["Wohnungen", "Unterbringung"], "art": "n", "satz": "The city needs more housing for families.", "satzDe": "Die Stadt braucht mehr Wohnraum für Familien.", "tipp": "Ohne Mehrzahl." },
+    { "en": "affordable", "de": "bezahlbar", "auchDe": ["erschwinglich"], "art": "adj", "satz": "Is there anything affordable near the centre?", "satzDe": "Gibt es in Zentrumsnähe etwas Bezahlbares?" },
+    { "en": "homeless", "de": "obdachlos", "auchDe": ["wohnungslos"], "art": "adj", "satz": "Losing your job can make you homeless.", "satzDe": "Wer seine Arbeit verliert, kann obdachlos werden." },
+    { "en": "poverty", "de": "Armut", "art": "n", "satz": "Too many children grow up in poverty.", "satzDe": "Zu viele Kinder wachsen in Armut auf." },
+    { "en": "inequality", "de": "Ungleichheit", "art": "n", "satz": "The report shows growing inequality.", "satzDe": "Der Bericht zeigt eine wachsende Ungleichheit." },
+    { "en": "vulnerable", "de": "schutzbedürftig", "auchDe": ["verletzlich", "gefährdet", "verwundbar"], "art": "adj", "satz": "Cold winters are dangerous for vulnerable people.", "satzDe": "Kalte Winter sind für schutzbedürftige Menschen gefährlich." },
+    { "en": "lack", "de": "Mangel", "auchDe": ["Fehlen"], "auchEn": ["shortage"], "art": "n", "satz": "There's a lack of trained staff.", "satzDe": "Es herrscht ein Mangel an ausgebildetem Personal.", "tipp": "Immer „a lack of“." },
+    { "en": "litter", "de": "Abfall", "auchDe": ["Müll"], "auchEn": ["rubbish", "trash", "garbage"], "art": "n", "satz": "Someone has to pick up all this litter.", "satzDe": "Jemand muss diesen ganzen Abfall aufsammeln.", "tipp": "Das, was herumliegt. Müll in der Tonne ist „rubbish“." },
+    { "en": "neglect", "de": "vernachlässigen", "art": "v", "satz": "The council has neglected this area for years.", "satzDe": "Die Stadt hat diese Gegend jahrelang vernachlässigt." },
+    { "en": "turn a blind eye", "de": "wegsehen", "auchDe": ["ein Auge zudrücken", "die Augen verschließen"], "auchEn": ["look the other way", "look away"], "art": "wendung", "satz": "We can't just turn a blind eye to it.", "satzDe": "Wir können da nicht einfach wegsehen.", "tipp": "Mit „to“: turn a blind eye to something." },
+    { "en": "raise awareness", "de": "Bewusstsein schaffen", "auchDe": ["aufmerksam machen", "aufklären"], "art": "wendung", "satz": "The posters are meant to raise awareness.", "satzDe": "Die Plakate sollen Bewusstsein schaffen.", "tipp": "raise, raised, raised. Mit „of“: raise awareness of poverty." },
+    { "en": "demand", "de": "fordern", "auchDe": ["verlangen"], "art": "v", "satz": "Parents are demanding a safer crossing.", "satzDe": "Eltern fordern einen sichereren Übergang." },
+    { "en": "tackle", "de": "angehen", "auchDe": ["anpacken", "in Angriff nehmen"], "auchEn": ["deal with"], "art": "v", "satz": "Let's tackle the biggest problem first.", "satzDe": "Gehen wir das größte Problem zuerst an." },
+    { "en": "take action", "de": "handeln", "auchDe": ["etwas unternehmen", "aktiv werden"], "auchEn": ["act"], "art": "wendung", "satz": "If nobody takes action, nothing will change.", "satzDe": "Wenn niemand handelt, ändert sich nichts." },
+    { "en": "contribute", "de": "beitragen", "auchDe": ["einen Beitrag leisten", "beisteuern"], "art": "v", "satz": "Everybody can contribute something.", "satzDe": "Jeder kann etwas beitragen.", "tipp": "Mit „to“: contribute to a project." },
+    { "en": "rely on", "de": "angewiesen sein auf", "auchDe": ["sich verlassen auf"], "auchEn": ["depend on"], "art": "v", "satz": "Many older people rely on the bus.", "satzDe": "Viele ältere Menschen sind auf den Bus angewiesen." }
+  ],
+  "grammatik": {
+    "titel": "Kürzer mit Partizipien: walking home, built in 1890",
+    "erklaerung": [
+      "Relativsätze kannst du kürzen. Tut die Person selbst etwas, nimm die **ing-Form**: *the people who live here* wird zu *the people living here*. Geschieht etwas mit der Sache, nimm die **3. Form**: *the money that is spent on roads* wird zu *the money spent on roads*.",
+      "Passieren zwei Dinge gleichzeitig oder nennst du einen Grund, geht es genauso: *Walking home, I saw a fox. Not knowing the way, I asked a policeman.*",
+      "War das eine schon fertig, bevor das andere begann, nimm **having + 3. Form**: *Having finished the work, we went home*.",
+      "Wichtig: Beide Teile brauchen **dieselbe Person**. *Walking home, my phone rang* hieße, dein Handy ging spazieren.",
+      "Solche Sätze gehören vor allem in geschriebene Texte. Im Gespräch sagst du eher *because I didn't know* oder *when I was walking*."
+    ],
+    "tabelle": {
+      "kopf": ["Lang", "Kurz"],
+      "zeilen": [
+        ["the woman who is sitting next to Tom", "the woman sitting next to Tom"],
+        ["a sofa that was left in the street", "a sofa left in the street"],
+        ["When I was walking home, I ...", "Walking home, I ..."],
+        ["Because she felt tired, she ...", "Feeling tired, she ..."],
+        ["After he had read the letter, he ...", "Having read the letter, he ..."],
+        ["As it was built in 1890, the school ...", "Built in 1890, the school ..."]
+      ]
+    },
+    "beispiele": [
+      { "en": "The families living in these flats have no heating.", "de": "Die Familien, die in diesen Wohnungen leben, haben keine Heizung." },
+      { "en": "Knowing how busy you are, I'll be brief.", "de": "Da ich weiß, wie viel du zu tun hast, fasse ich mich kurz." },
+      { "en": "Having waited for three hours, she wrote a letter.", "de": "Nachdem sie drei Stunden gewartet hatte, schrieb sie einen Brief." },
+      { "en": "Founded by two nurses, the charity now helps thousands.", "de": "Die von zwei Krankenschwestern gegründete Organisation hilft heute Tausenden." }
+    ],
+    "fallen": [
+      { "falsch": "Walking through the park, my phone rang.", "richtig": "While I was walking through the park, my phone rang.", "warum": "Die ing-Form bezieht sich auf das, was nach dem Komma steht, hier also auf das Handy." },
+      { "falsch": "The on the street living people need help.", "richtig": "The people living on the street need help.", "warum": "Hat die ing-Form eine Ergänzung, steht alles hinter dem Nomen, nicht davor." },
+      { "falsch": "Don't knowing the way, I asked.", "richtig": "Not knowing the way, I asked.", "warum": "Die ing-Form verneinst du einfach mit „not“ davor." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "The people ___ next door are very friendly.", "optionen": ["live", "lived", "living"], "richtig": 2, "warum": "Kurz für „who live next door“: ing-Form." },
+    { "t": "wahl", "frage": "___ home last night, I saw a fox.", "optionen": ["Walking", "Walked", "To walk"], "richtig": 0, "warum": "Beides passierte gleichzeitig, und beide Male bist du es." },
+    { "t": "luecke", "satz": "Not ___ what to say, I said nothing.", "loesung": ["knowing"], "hilfe": "know", "warum": "Nach „not“ steht hier die ing-Form: weil ich nicht wusste." },
+    { "t": "ordnen", "de": "Die Frau, die neben Tom sitzt, ist meine Chefin.", "satz": "The woman sitting next to Tom is my boss.", "auch": ["My boss is the woman sitting next to Tom."], "stoerer": ["who"] },
+    { "t": "umformen", "aufgabe": "Kürze den Satz. Beginne mit „Feeling“.", "satz": "Because she felt tired, she went to bed.", "loesung": ["Feeling tired, she went to bed."] },
+    { "t": "luecke", "satz": "___ in 1890, the school needs a new roof.", "loesung": ["Built", "Having been built"], "hilfe": "build", "warum": "Die Schule wurde gebaut, also die dritte Form." },
+    { "t": "fehler", "satz": "Having finish the work, we went home.", "richtig": ["Having finished the work, we went home."], "warum": "Nach „having“ steht die dritte Form." },
+    { "t": "uebersetzen", "de": "Wer ist dafür verantwortlich?", "en": ["Who is responsible for that?", "Who is responsible for it?", "Who is responsible for this?", "Who is in charge of that?", "Who is in charge of it?", "Who is in charge of this?"] },
+    { "t": "wahl", "frage": "Welcher Satz klingt, als ginge ein Handy spazieren?", "optionen": ["While I was walking through the park, my phone rang.", "Walking through the park, my phone rang.", "Walking through the park, I heard my phone ring."], "richtig": 1, "warum": "Die ing-Form gehört immer zu dem, was nach dem Komma zuerst steht." },
+    { "t": "ordnen", "de": "Da ich den Weg nicht kannte, fragte ich eine Anwohnerin.", "satz": "Not knowing the way, I asked a resident.", "auch": ["I asked a resident, not knowing the way."], "stoerer": ["knew"] },
+    { "t": "uebersetzen", "de": "Es fehlt an bezahlbarem Wohnraum.", "en": ["There is a lack of affordable housing.", "There is not enough affordable housing.", "There is a shortage of affordable housing.", "There is a lack of affordable accommodation.", "There is not enough affordable accommodation.", "There is a shortage of affordable accommodation.", "There is too little affordable housing.", "We lack affordable housing."], "warum": "„Es fehlt an“ heißt „there is a lack of“." },
+    { "t": "luecke", "satz": "The charity gives warm meals to ___ people.", "loesung": ["homeless"], "hilfe": "obdachlos" },
+    { "t": "umformen", "aufgabe": "Kürze den Satz. Beginne mit „Having“.", "satz": "After he had read the letter, he called his lawyer.", "loesung": ["Having read the letter, he called his lawyer."], "warum": "Das Lesen war fertig, bevor er anrief: „having“ und dritte Form." },
+    { "t": "fehler", "satz": "The money spending on roads every year is not enough.", "richtig": ["The money spent on roads every year is not enough.", "The money that is spent on roads every year is not enough.", "The money which is spent on roads every year is not enough."], "warum": "Das Geld gibt nichts aus, es wird ausgegeben: dritte Form." },
+    { "t": "wahl", "frage": "Nobody should pay too much. We just want everyone to pay their ___ share.", "optionen": ["blind", "fair", "vulnerable"], "richtig": 1, "warum": "„Fair share“ ist der gerechte Anteil." },
+    { "t": "ordnen", "de": "Wir können nicht länger wegsehen.", "satz": "We can't turn a blind eye any longer.", "auch": ["We can't any longer turn a blind eye."], "stoerer": ["look"] },
+    { "t": "uebersetzen", "de": "Die Leute, die hier wohnen, sind wütend.", "en": ["The people living here are angry.", "The people who live here are angry.", "The people that live here are angry.", "The people living here are furious.", "The people who live here are furious.", "The people that live here are furious.", "People living here are angry.", "People who live here are angry."], "warum": "„Living here“ ist kurz für „who live here“." },
+    { "t": "uebersetzen", "de": "Jemand muss etwas unternehmen.", "en": ["Somebody has to do something.", "Someone has to do something.", "Somebody must do something.", "Someone must do something.", "Somebody needs to do something.", "Someone needs to do something.", "Somebody has to take action.", "Someone has to take action.", "Somebody must take action.", "Someone must take action.", "Somebody needs to take action.", "Someone needs to take action.", "Somebody has to act.", "Someone has to act.", "Somebody has got to do something.", "Someone has got to do something."] }
+  ],
+  "dialog": {
+    "titel": "The sofa in Mill Lane",
+    "ort": "Samstagmorgen in der Mill Lane, eine Woche vor der Wahl. Mitten auf dem Gehweg steht ein altes Sofa.",
+    "zeilen": [
+      { "wer": "mia", "en": "Is that sofa still here? It's been blocking the pavement for three weeks.", "de": "Ist das Sofa immer noch da? Es blockiert den Gehweg seit drei Wochen." },
+      { "wer": "grace", "en": "I've called everyone. The council says it's the landlord's problem, and the landlord says it's the council's.", "de": "Ich habe alle angerufen. Die Stadt sagt, das ist Sache des Vermieters, und der Vermieter sagt, es ist Sache der Stadt." },
+      { "wer": "tom", "en": "And everyone walking past thinks that somebody else will take care of it.", "de": "Und alle, die vorbeigehen, denken, dass sich jemand anderes darum kümmert." },
+      { "wer": "mann", "en": "Good morning. Ms Okafor, isn't it? I see you've found the perfect place for my campaign photo.", "de": "Guten Morgen. Frau Okafor, nicht wahr? Wie ich sehe, haben Sie den perfekten Ort für mein Wahlkampffoto gefunden." },
+      { "wer": "grace", "en": "Mr Harding! Your photo? I was here first.", "de": "Herr Harding! Ihr Foto? Ich war zuerst hier." },
+      { "wer": "mann", "en": "Having been on the council for sixteen years, I can tell you that there's a form for this.", "de": "Nach sechzehn Jahren im Stadtrat kann ich Ihnen sagen, dass es dafür ein Formular gibt." },
+      { "wer": "grace", "en": "Of course there is. Signed by hand and stamped in room twelve?", "de": "Natürlich gibt es das. Von Hand unterschrieben und in Zimmer zwölf gestempelt?" },
+      { "wer": "mann", "en": "Room fourteen, actually.", "de": "Zimmer vierzehn, um genau zu sein." },
+      { "wer": "mia", "en": "Excuse me. How many people does it take to carry a sofa?", "de": "Entschuldigung. Wie viele Leute braucht man, um ein Sofa zu tragen?" },
+      { "wer": "tom", "en": "Four. And the charity shop round the corner is looking for furniture.", "de": "Vier. Und der Secondhandladen um die Ecke sucht Möbel." },
+      { "wer": "mann", "en": "Four? Oh. You mean ... But I'm wearing my good suit!", "de": "Vier? Oh. Sie meinen ... Aber ich habe meinen guten Anzug an!" },
+      { "wer": "grace", "en": "Then take off your jacket, Mr Harding. Nobody's looking.", "de": "Dann ziehen Sie die Jacke aus, Herr Harding. Es sieht ja keiner." },
+      { "wer": "mann", "en": "Do you know, this is the first useful thing I've done since Tuesday.", "de": "Wissen Sie, das ist das erste Nützliche, das ich seit Dienstag getan habe." },
+      { "wer": "grace", "en": "Careful, Mr Harding. If people hear that, they'll vote for me.", "de": "Vorsicht, Herr Harding. Wenn die Leute das hören, wählen sie mich." }
+    ],
+    "namen": { "mann": "Mr Harding" },
+    "fragen": [
+      { "frage": "Why is the sofa still there after three weeks?", "optionen": ["Nobody has noticed it.", "Nobody feels responsible for it.", "It's too heavy to move."], "richtig": 1 },
+      { "frage": "Why has Mr Harding come to Mill Lane?", "optionen": ["to have his picture taken", "to buy the sofa", "to fill in a form"], "richtig": 0 },
+      { "frage": "Where do they want to take the sofa?", "optionen": ["to the council office", "to Mr Harding's house", "to a charity shop"], "richtig": 2 },
+      { "frage": "What does Mr Harding admit in the end?", "optionen": ["that he hasn't done much that was useful this week", "that he is going to vote for Grace", "that he put the sofa there"], "richtig": 0 }
+    ]
+  },
+  "lesen": {
+    "titel": "The fridge that belongs to everybody",
+    "art": "Zeitungsartikel",
+    "absaetze": [
+      "Painted bright yellow, the fridge outside the library in Carlton Road is impossible to miss. Anyone can put food in, and anyone can take food out. Nobody asks any questions.",
+      "The idea came from Farida Aziz, a nurse working nights at the local hospital. \"Walking home at six in the morning, I saw a supermarket throwing away boxes of fresh bread,\" she says. \"Two streets further on, people were already queuing outside a charity. I thought: whose problem is this? And then I thought: well, mine, apparently.\"",
+      "For the first few months everything went well. Then the complaints began. Not knowing who was responsible, people left dirty dishes, half-eaten pizzas and, on one occasion, a live lobster. Some residents demanded that the fridge should disappear. The council, having no funding for it, agreed with them.",
+      "Farida refused to give up. She put up a list with thirty-one empty lines, one for each day of the month, and wrote above it: \"This fridge has no owner. It has you.\" By the evening there was a name on every line. One of them was Gordon Pryce, who had been the first to complain. \"Having cleaned it once, I somehow felt it was mine,\" he admits. \"Now I get angry if somebody puts the milk in the wrong place.\"",
+      "The fridge won't end poverty, and Farida is the first to say so. \"That's a job for politicians, and I'm not going to let them forget it.\" But roughly forty people a day take something home. And the lobster? Two volunteers carried it down to the harbour. Since then, it has been nobody's responsibility but its own."
+    ],
+    "hilfe": [
+      { "en": "impossible to miss", "de": "nicht zu übersehen" },
+      { "en": "further on", "de": "weiter" },
+      { "en": "on one occasion", "de": "einmal" },
+      { "en": "live lobster", "de": "lebender Hummer" },
+      { "en": "owner", "de": "Besitzer" },
+      { "en": "somehow", "de": "irgendwie" }
+    ],
+    "fragen": [
+      { "frage": "What gave Farida the idea?", "optionen": ["a complaint from residents", "a supermarket wasting good food", "a talk at the hospital"], "richtig": 1 },
+      { "frage": "Why did the problems with the fridge begin?", "optionen": ["It wasn't clear who should look after it.", "It was too small.", "The supermarket stopped giving bread."], "richtig": 0 },
+      { "frage": "How did Farida solve the problem?", "optionen": ["She asked the council for money.", "She moved the fridge into the library.", "She got one person to help on each day."], "richtig": 2 },
+      { "frage": "How has Gordon Pryce changed?", "optionen": ["He now cares about the fridge.", "He has stopped using the fridge.", "He complains to the council every day."], "richtig": 0 }
+    ]
+  },
+  "aussprache": {
+    "titel": "Stimmhafte Enden: belief und believe",
+    "erklaerung": "Im Deutschen wird jedes Wort am Ende hart, im Englischen nicht. „Believe“ endet mit einem summenden v, „belief“ mit einem hörbaren f. Der Vokal davor hilft: Vor dem weichen Laut ist er länger. Halt ihn ruhig übertrieben lang.",
+    "paare": [["belief", "believe"], ["proof", "prove"], ["safe", "save"], ["price", "prize"], ["leaf", "leave"], ["half", "halve"]],
+    "saetze": ["I believe we can prove it.", "Whose job is it to save these houses?", "They live in cold flats and have no choice.", "Half of the prize goes to a charity."]
+  },
+  "sprechen": {
+    "situation": "Der Spielplatz in eurem Viertel ist kaputt und voller Müll. Auf einer Bürgerversammlung sprichst du mit einer Mitarbeiterin der Stadt.",
+    "deineRolle": "Du willst, dass etwas geschieht, und bietest selbst Hilfe an.",
+    "rolleKi": "You are Ms Palmer from the city council. You are friendly but tired. You say that there is no money for playgrounds this year and that residents leave the litter there themselves. If the user only complains, repeat that politely. If the user suggests something that residents can contribute, become interested and offer something in return, such as tools, a new bin or a small budget.",
+    "start": "Thank you for coming. I hear you're not very happy with the playground in your area.",
+    "aufgaben": ["Beschreib das Problem und wer darunter leidet.", "Sag, wer deiner Meinung nach verantwortlich ist.", "Schlag vor, was Anwohner und Stadt gemeinsam tun können."],
+    "redemittel": [
+      { "en": "The families living here ...", "de": "Die Familien, die hier wohnen, ..." },
+      { "en": "It has been neglected for years.", "de": "Er wird seit Jahren vernachlässigt." },
+      { "en": "Whose responsibility is it to ...?", "de": "Wer ist dafür zuständig, zu ...?" },
+      { "en": "We can't just turn a blind eye to this.", "de": "Wir können da nicht einfach wegsehen." },
+      { "en": "We'd be willing to contribute ...", "de": "Wir wären bereit, ... beizutragen." },
+      { "en": "What can the council offer in return?", "de": "Was kann die Stadt im Gegenzug anbieten?" }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "In eurer Straße liegt überall Müll. Schreib einen Aushang an die Nachbarschaft und bitte um Mithilfe.",
+    "punkte": ["Beschreib, was dich stört, ohne jemanden anzugreifen.", "Erklär, warum Warten nichts bringt.", "Lade zu einer gemeinsamen Aktion ein, mit Tag und Uhrzeit.", "Sag, was jeder beitragen kann."],
+    "woerter": 110,
+    "muster": "Dear neighbours, Walking to the bus stop this morning, I counted fourteen bottles, three pizza boxes and one shoe. I'm not writing this to blame anybody. The council says there is a lack of staff, and the landlord says it isn't his responsibility. Having waited for two months, I don't think anyone is going to do it for us. So let's tackle it ourselves! On Saturday, 14 June, at ten o'clock, we'll meet in front of number 12. Everybody can contribute something: gloves, bags, music or a cake. The children living in our street deserve a clean place to play. And if you've lost a shoe, brown, left foot, please ring my bell. Many thanks, Sabine Kern, number 9"
+  }
+}

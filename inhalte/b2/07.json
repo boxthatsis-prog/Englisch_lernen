@@ -1,0 +1,163 @@
+{
+  "stufe": "b2",
+  "nr": 7,
+  "titel": "How it works",
+  "thema": "Technik und Wissenschaft erklären",
+  "ziele": ["Du erklärst einfach, wie ein Gerät funktioniert.", "Du setzt „the“, „a“ oder gar nichts richtig ein.", "Du beschreibst Ursache und Wirkung knapp und sachlich."],
+  "woerter": [
+    { "en": "device", "de": "Gerät", "auchDe": ["Vorrichtung"], "auchEn": ["gadget", "appliance"], "art": "n", "satz": "This little device measures your heart rate.", "satzDe": "Dieses kleine Gerät misst deinen Puls." },
+    { "en": "measure", "de": "messen", "art": "v", "satz": "How do you measure the temperature inside?", "satzDe": "Wie misst man die Temperatur im Inneren?" },
+    { "en": "detect", "de": "erkennen", "auchDe": ["feststellen", "wahrnehmen", "entdecken"], "auchEn": ["recognise"], "art": "v", "satz": "The alarm detects smoke within seconds.", "satzDe": "Der Melder erkennt Rauch in wenigen Sekunden." },
+    { "en": "convert", "de": "umwandeln", "auchDe": ["umrechnen", "umbauen"], "auchEn": ["turn into", "transform"], "art": "v", "satz": "Solar panels convert sunlight into electricity.", "satzDe": "Solarzellen wandeln Sonnenlicht in Strom um." },
+    { "en": "generate", "de": "erzeugen", "auchDe": ["hervorbringen"], "auchEn": ["produce"], "art": "v", "satz": "The river generates power for the whole village.", "satzDe": "Der Fluss erzeugt Strom für das ganze Dorf." },
+    { "en": "store", "de": "speichern", "auchDe": ["lagern", "aufbewahren"], "auchEn": ["save"], "art": "v", "satz": "Where does the camera store the pictures?", "satzDe": "Wo speichert die Kamera die Bilder?" },
+    { "en": "release", "de": "freisetzen", "auchDe": ["abgeben", "loslassen", "veröffentlichen"], "art": "v", "satz": "Trees release oxygen into the air.", "satzDe": "Bäume geben Sauerstoff an die Luft ab." },
+    { "en": "charge", "de": "laden", "auchDe": ["aufladen", "berechnen"], "art": "v", "satz": "Don't forget to charge your phone tonight.", "satzDe": "Vergiss nicht, heute Abend dein Handy zu laden.", "tipp": "Heißt auch „Geld verlangen“: They charged me ten pounds." },
+    { "en": "current", "de": "Strom", "auchDe": ["Strömung"], "auchEn": ["electricity"], "art": "n", "satz": "The current flows through this wire.", "satzDe": "Der Strom fließt durch diesen Draht.", "tipp": "Als Adjektiv heißt „current“ „aktuell“. Strom aus der Steckdose ist „electricity“." },
+    { "en": "pressure", "de": "Druck", "art": "n", "satz": "Check the pressure in the tyres.", "satzDe": "Prüf den Druck in den Reifen." },
+    { "en": "surface", "de": "Oberfläche", "art": "n", "satz": "The surface of the moon is covered in dust.", "satzDe": "Die Oberfläche des Mondes ist mit Staub bedeckt.", "tipp": "Die zweite Silbe klingt wie „fis“, nicht wie „face“." },
+    { "en": "heat", "de": "Wärme", "auchDe": ["Hitze"], "auchEn": ["warmth"], "art": "n", "satz": "The machine loses a lot of heat.", "satzDe": "Die Maschine verliert viel Wärme." },
+    { "en": "capacity", "de": "Kapazität", "auchDe": ["Fassungsvermögen"], "art": "n", "satz": "The old battery has lost half its capacity.", "satzDe": "Der alte Akku hat die Hälfte seiner Kapazität verloren." },
+    { "en": "lifespan", "de": "Lebensdauer", "auchDe": ["Lebenserwartung"], "auchEn": ["service life"], "art": "n", "satz": "The average lifespan of a fridge is twelve years.", "satzDe": "Die durchschnittliche Lebensdauer eines Kühlschranks beträgt zwölf Jahre." },
+    { "en": "wear out", "de": "verschleißen", "auchDe": ["abnutzen", "sich abnutzen", "erschöpfen"], "art": "v", "satz": "Cheap tyres wear out quickly.", "satzDe": "Billige Reifen nutzen sich schnell ab.", "tipp": "wear, wore, worn. „I'm worn out“ heißt: Ich bin völlig erschöpft." },
+    { "en": "efficient", "de": "effizient", "auchDe": ["sparsam", "leistungsfähig"], "art": "adj", "satz": "Modern lamps are far more efficient.", "satzDe": "Moderne Lampen sind viel sparsamer." },
+    { "en": "consist of", "de": "bestehen aus", "auchEn": ["be made up of"], "art": "v", "satz": "The team consists of four people.", "satzDe": "Das Team besteht aus vier Personen.", "tipp": "Immer „of“, nie „from“." },
+    { "en": "research", "de": "Forschung", "auchDe": ["Recherche"], "art": "n", "satz": "Research takes time and money.", "satzDe": "Forschung braucht Zeit und Geld.", "tipp": "Keine Mehrzahl: a lot of research, a piece of research." },
+    { "en": "cause", "de": "Ursache", "auchDe": ["Grund", "Auslöser"], "art": "n", "satz": "Nobody knows the cause of the fire.", "satzDe": "Niemand kennt die Ursache des Feuers." },
+    { "en": "effect", "de": "Wirkung", "auchDe": ["Auswirkung", "Effekt"], "auchEn": ["impact"], "art": "n", "satz": "Coffee has no effect on me.", "satzDe": "Kaffee hat bei mir keine Wirkung.", "tipp": "Das Verb schreibt man mit a: affect, beeinflussen." },
+    { "en": "due to", "de": "aufgrund", "auchDe": ["wegen", "aufgrund von"], "auchEn": ["because of", "owing to"], "art": "präp", "satz": "The delay was due to a technical problem.", "satzDe": "Die Verspätung kam durch ein technisches Problem." },
+    { "en": "reduction", "de": "Verringerung", "auchDe": ["Reduzierung", "Rückgang", "Ermäßigung"], "auchEn": ["decrease"], "art": "n", "satz": "We noticed a clear reduction in noise.", "satzDe": "Wir bemerkten eine deutliche Verringerung des Lärms." },
+    { "en": "roughly", "de": "ungefähr", "auchDe": ["etwa", "grob"], "auchEn": ["approximately", "about", "around"], "art": "adv", "satz": "It weighs roughly thirty kilos.", "satzDe": "Es wiegt ungefähr dreißig Kilo." },
+    { "en": "trial and error", "de": "Ausprobieren", "auchDe": ["Versuch und Irrtum", "Herumprobieren"], "art": "wendung", "satz": "We found the best recipe by trial and error.", "satzDe": "Wir haben das beste Rezept durch Ausprobieren gefunden." },
+    { "en": "in other words", "de": "mit anderen Worten", "auchDe": ["anders gesagt"], "art": "wendung", "satz": "In other words, it doesn't work.", "satzDe": "Mit anderen Worten: Es funktioniert nicht." }
+  ],
+  "grammatik": {
+    "titel": "the, a oder nichts, und Verben als Nomen",
+    "erklaerung": [
+      "Sprichst du **allgemein**, steht im Englischen **kein Artikel**: *Batteries store energy*, *Nature is amazing*. Auf Deutsch sagst du oft „die“: die Natur, das Leben, die Forschung.",
+      "**the** steht, wenn klar ist, welche Sache du meinst: *The battery in my bike is old*. Es steht auch, wenn du eine **Erfindung** oder Tierart als Ganzes meinst: *The bicycle changed the world*.",
+      "**a** steht bei Erklärungen und Berufen: *A sensor is a device that measures something*. *She's an engineer*.",
+      "In sachlichen Texten wird aus dem Verb oft ein **Nomen**. Statt *the price rose* steht dort *a rise in the price*. Nach *rise, fall, increase, reduction* folgt **in**.",
+      "Gründe nennst du knapp mit **due to** und einem Nomen: *due to the cold*. Folgen nennst du mit **lead to** oder **result in**: *Heat leads to damage*."
+    ],
+    "tabelle": {
+      "kopf": ["Was meinst du?", "Artikel", "Beispiel"],
+      "zeilen": [
+        ["allgemein, nicht zählbar", "keiner", "Water boils at 100 degrees."],
+        ["allgemein, Mehrzahl", "keiner", "Cats sleep a lot."],
+        ["etwas Bestimmtes", "the", "The water in the pot is boiling."],
+        ["eine Erfindung als Ganzes", "the", "The telephone made life faster."],
+        ["Erklärung oder Beruf", "a, an", "He's a plumber."]
+      ]
+    },
+    "beispiele": [
+      { "en": "Research shows that sleep improves memory.", "de": "Die Forschung zeigt, dass Schlaf das Gedächtnis verbessert." },
+      { "en": "The computer has changed the way we work.", "de": "Der Computer hat unsere Art zu arbeiten verändert." },
+      { "en": "The accident was due to a lack of light.", "de": "Der Unfall lag an fehlendem Licht." },
+      { "en": "A small change led to a huge reduction in costs.", "de": "Eine kleine Änderung führte zu einer riesigen Kostensenkung." }
+    ],
+    "fallen": [
+      { "falsch": "The life is short.", "richtig": "Life is short.", "warum": "Allgemeine Begriffe wie Leben, Natur und Gesellschaft stehen ohne „the“." },
+      { "falsch": "She is engineer.", "richtig": "She is an engineer.", "warum": "Vor Berufen steht immer „a“ oder „an“." },
+      { "falsch": "The motor consists from fifty parts.", "richtig": "The motor consists of fifty parts.", "warum": "„Bestehen aus“ heißt „consist of“." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "___ is important for every plant on earth.", "optionen": ["The water", "Water", "A water"], "richtig": 1, "warum": "Hier geht es um Wasser allgemein, also ohne Artikel." },
+    { "t": "wahl", "frage": "___ in this bottle tastes strange.", "optionen": ["The water", "Water", "A water"], "richtig": 0, "warum": "Gemeint ist genau dieses Wasser, also „the“." },
+    { "t": "luecke", "satz": "A battery is ___ device that stores energy.", "loesung": ["a"], "hilfe": "Artikel", "warum": "So erklärt man, was etwas ist: „a device that“." },
+    { "t": "fehler", "satz": "The life is full of surprises.", "richtig": ["Life is full of surprises."], "warum": "„Life“ allgemein steht ohne „the“." },
+    { "t": "ordnen", "de": "Der Motor besteht aus über fünfzig Teilen.", "satz": "The motor consists of over fifty parts.", "stoerer": ["from"] },
+    { "t": "uebersetzen", "de": "Die Natur braucht uns nicht.", "en": ["Nature does not need us."], "warum": "„Nature“ steht ohne „the“." },
+    { "t": "luecke", "satz": "There has been a sharp increase ___ energy prices.", "loesung": ["in"], "hilfe": "Präposition", "warum": "Nach „increase“, „rise“ und „reduction“ steht „in“." },
+    { "t": "wahl", "frage": "Nobody told us the right temperature. We found it by trial and ___.", "optionen": ["mistake", "fault", "error"], "richtig": 2, "warum": "Die feste Wendung heißt „trial and error“." },
+    { "t": "fehler", "satz": "She works as engineer for a car company.", "richtig": ["She works as an engineer for a car company.", "She works for a car company as an engineer."], "warum": "Vor Berufen steht „a“ oder „an“." },
+    { "t": "uebersetzen", "de": "Ein Sensor misst den Druck.", "en": ["A sensor measures the pressure.", "A sensor measures pressure."] },
+    { "t": "ordnen", "de": "Das Fahrrad wurde im neunzehnten Jahrhundert erfunden.", "satz": "The bicycle was invented in the nineteenth century.", "auch": ["In the nineteenth century the bicycle was invented."], "stoerer": ["at"], "warum": "Eine Erfindung als Ganzes steht mit „the“." },
+    { "t": "wahl", "frage": "It's a thermal process. ___, it needs heat.", "optionen": ["In other words", "Due to", "Despite"], "richtig": 0, "warum": "„In other words“ leitet eine einfachere Erklärung ein." },
+    { "t": "luecke", "satz": "These brakes are ten years old and completely worn ___.", "loesung": ["out", "down"], "hilfe": "verschlissen" },
+    { "t": "umformen", "aufgabe": "Benutz „due to“ statt „because“.", "satz": "The train was late because the weather was bad.", "loesung": ["The train was late due to the bad weather.", "The train was late due to bad weather.", "Due to the bad weather, the train was late.", "Due to bad weather, the train was late.", "The train was late due to the weather being bad."], "warum": "Nach „due to“ steht ein Nomen, kein ganzer Satz." },
+    { "t": "ordnen", "de": "Die Forschung zeigt, dass Kälte Akkus schwächer macht.", "satz": "Research shows that cold weather makes batteries weaker.", "stoerer": ["researches"], "warum": "„Research“ hat keine Mehrzahl und steht hier ohne „the“." },
+    { "t": "uebersetzen", "de": "Ich interessiere mich für Geschichte.", "en": ["I am interested in history.", "History interests me.", "I have an interest in history."], "warum": "Es geht um Geschichte allgemein, also kein Artikel." },
+    { "t": "umformen", "aufgabe": "Mach aus dem Verb ein Nomen. Beginne mit „There was a reduction“.", "satz": "The noise was reduced.", "loesung": ["There was a reduction in noise.", "There was a reduction in the noise.", "There was a reduction in the noise level."] },
+    { "t": "uebersetzen", "de": "Der Motor wandelt Energie in Bewegung um.", "en": ["The motor converts energy into movement.", "The motor converts energy into motion.", "The motor turns energy into movement.", "The motor turns energy into motion.", "The motor transforms energy into movement.", "The motor transforms energy into motion.", "The engine converts energy into movement.", "The engine converts energy into motion.", "The engine turns energy into movement.", "The engine turns energy into motion.", "The engine transforms energy into movement.", "The engine transforms energy into motion.", "The motor changes energy into movement.", "The engine changes energy into movement."] }
+  ],
+  "dialog": {
+    "titel": "The harder you push",
+    "ort": "Physikraum in Graces Schule. Tom hat ein Lastenrad mitgebracht und steht zum ersten Mal vor einer Klasse. Zoe ist 14.",
+    "zeilen": [
+      { "wer": "grace", "en": "Good morning, everyone. This is Tom, and he's going to explain how an electric bike works.", "de": "Guten Morgen zusammen. Das ist Tom, und er erklärt euch, wie ein E-Bike funktioniert." },
+      { "wer": "tom", "en": "Morning. Let's start with the battery. Who knows what a battery does?", "de": "Morgen. Fangen wir mit dem Akku an. Wer weiß, was ein Akku macht?" },
+      { "wer": "frau", "en": "It makes electricity.", "de": "Er macht Strom." },
+      { "wer": "tom", "en": "Not quite. It stores energy, and the motor converts that energy into movement.", "de": "Nicht ganz. Er speichert Energie, und der Motor wandelt diese Energie in Bewegung um." },
+      { "wer": "frau", "en": "So why do you still have to pedal?", "de": "Und warum muss man dann trotzdem treten?" },
+      { "wer": "tom", "en": "Because that's the law. A sensor measures the pressure on the pedals. The harder you push, the more help you get.", "de": "Weil es das Gesetz so will. Ein Sensor misst den Druck auf die Pedale. Je fester du trittst, desto mehr Hilfe bekommst du." },
+      { "wer": "frau", "en": "But that's unfair! People who are tired get less help.", "de": "Das ist aber unfair! Wer müde ist, bekommt weniger Hilfe." },
+      { "wer": "tom", "en": "I've been working with bikes for twelve years, and nobody has ever pointed that out.", "de": "Ich arbeite seit zwölf Jahren mit Rädern, und darauf hat mich noch nie jemand hingewiesen." },
+      { "wer": "grace", "en": "Zoe asks good questions. What happens when you brake, Tom?", "de": "Zoe stellt gute Fragen. Was passiert, wenn man bremst, Tom?" },
+      { "wer": "tom", "en": "On this model the motor works the other way round. It generates a little electricity and sends it back.", "de": "Bei diesem Modell arbeitet der Motor dann andersherum. Er erzeugt ein bisschen Strom und schickt ihn zurück." },
+      { "wer": "frau", "en": "Then why don't we just ride downhill all the time?", "de": "Warum fahren wir dann nicht einfach immer bergab?" },
+      { "wer": "tom", "en": "Because somebody has to go up the hill first. That's true of life in general.", "de": "Weil vorher jemand den Berg hinaufmuss. Das gilt überhaupt fürs Leben." },
+      { "wer": "grace", "en": "You're a natural teacher, Tom. By the way, have you talked to Mia yet?", "de": "Du bist ein geborener Lehrer, Tom. Hast du eigentlich schon mit Mia geredet?" },
+      { "wer": "tom", "en": "Not yet. My own battery is still a bit low.", "de": "Noch nicht. Mein eigener Akku ist noch etwas schwach." }
+    ],
+    "namen": { "frau": "Zoe" },
+    "fragen": [
+      { "frage": "What does a battery do, according to Tom?", "optionen": ["It makes electricity.", "It measures pressure.", "It stores energy."], "richtig": 2 },
+      { "frage": "What does Zoe think is unfair?", "optionen": ["Tired people get less help from the motor.", "Electric bikes are too expensive.", "Pupils aren't allowed to ride the bike."], "richtig": 0 },
+      { "frage": "What happens on this model when you brake?", "optionen": ["The battery switches off.", "The motor produces some electricity.", "The pedals get harder to push."], "richtig": 1 },
+      { "frage": "What do we learn about Tom and Mia?", "optionen": ["They have already made up.", "They haven't talked yet.", "They are teaching the class together."], "richtig": 1 }
+    ]
+  },
+  "lesen": {
+    "titel": "Why batteries hate winter",
+    "art": "Erklärtext auf der Website von Tidewell",
+    "absaetze": [
+      "Every December our workshop gets the same phone call. \"My battery has died,\" says a worried customer. We tell them to carry it into the living room, make a cup of tea and try again in two hours. In most cases, the battery comes back to life. So what has happened?",
+      "The explanation is simple chemistry. A battery consists of two sides with a liquid between them. When you ride, tiny particles travel through the liquid from one side to the other, and this produces the current that drives the motor. Cold makes the liquid thicker. The particles slow down, like people who are walking through deep snow. The result is a reduction in power and range. At minus ten degrees, a battery may lose roughly a quarter of its capacity.",
+      "The good news is that this loss isn't permanent. As soon as the temperature rises, the capacity returns. Real damage has a different cause: charging a battery while it is frozen. This can shorten its lifespan by years.",
+      "Heat, by the way, is even worse than cold in the long run. A battery that spends every summer in a hot car wears out faster than one that is used in the snow.",
+      "What can you do? Keep the battery indoors overnight and put it on the bike just before you leave. Let it warm up before you charge it. And if you don't ride in winter, don't store it completely empty. Half full is ideal. In other words, treat your battery like a cat: it likes room temperature, regular meals and no surprises."
+    ],
+    "hilfe": [
+      { "en": "liquid", "de": "Flüssigkeit" },
+      { "en": "tiny", "de": "winzig" },
+      { "en": "particle", "de": "Teilchen" },
+      { "en": "range", "de": "Reichweite" },
+      { "en": "permanent", "de": "dauerhaft" },
+      { "en": "treat", "de": "behandeln" }
+    ],
+    "fragen": [
+      { "frage": "What does the workshop tell customers to do first?", "optionen": ["buy a new battery", "let the battery warm up", "charge the battery straight away"], "richtig": 1 },
+      { "frage": "What effect does cold have inside the battery?", "optionen": ["The particles move more slowly.", "The liquid disappears.", "The two sides break."], "richtig": 0 },
+      { "frage": "What can really damage a battery in winter?", "optionen": ["riding in the snow", "keeping it indoors", "charging it while it is frozen"], "richtig": 2 },
+      { "frage": "How should you store a battery that you don't use in winter?", "optionen": ["half full", "completely full", "completely empty"], "richtig": 0 }
+    ]
+  },
+  "aussprache": {
+    "titel": "Nomen vorn, Verb hinten: record und increase",
+    "erklaerung": "Einige Wörter gibt es als Nomen und als Verb. Das Nomen betonst du auf der ersten Silbe (an INcrease), das Verb auf der zweiten (to inCREASE). Ebenso funktionieren record, permit, export, import, present und suspect.",
+    "saetze": ["Prices increase every year, and this increase is huge.", "She hopes to record her next record in May.", "The office won't permit it without a permit.", "We import more than we export."]
+  },
+  "sprechen": {
+    "situation": "Dein Onkel Walter hat einen Saugroboter geschenkt bekommen und traut dem Ding nicht. Er ruft dich an.",
+    "deineRolle": "Du erklärst ihm ruhig, wie das Gerät funktioniert und was er tun muss.",
+    "rolleKi": "You are Walter, 78, a retired sailor. Someone gave you a robot vacuum cleaner and you find it suspicious. You think it is watching you. Ask simple, funny, but logical questions about how it works: how it finds its way, how it is charged, what happens on the stairs. If an explanation is too technical, say that you don't understand and ask for simpler words.",
+    "start": "Hello? It's me, Walter. Listen, that thing is moving again, and I haven't touched it!",
+    "aufgaben": ["Erklär, was das Gerät ist und wozu es dient.", "Erklär, wie es seinen Weg findet und wie es geladen wird.", "Gib ihm einen Tipp, damit es lange hält."],
+    "redemittel": [
+      { "en": "It's a device that ...", "de": "Das ist ein Gerät, das ..." },
+      { "en": "A sensor detects ...", "de": "Ein Sensor erkennt ..." },
+      { "en": "It works a bit like ...", "de": "Es funktioniert ein bisschen wie ..." },
+      { "en": "In other words, ...", "de": "Mit anderen Worten ..." },
+      { "en": "As soon as it's empty, ...", "de": "Sobald es leer ist, ..." },
+      { "en": "All you have to do is ...", "de": "Du musst nur ..." }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Eine Freundin wohnt zwei Wochen in deiner Wohnung. Erklär ihr in einer Nachricht, wie ein Gerät funktioniert, das ihr Probleme machen könnte.",
+    "punkte": ["Sag, um welches Gerät es geht und was es tut.", "Beschreib Schritt für Schritt, was sie tun muss.", "Warn sie vor einem typischen Fehler und nenn die Folge.", "Sag, wo sie Hilfe bekommt."],
+    "woerter": 120,
+    "muster": "Hi Ellie, just a few words about the coffee machine, because it has a character of its own. It consists of a water tank, a small heater and far too many buttons. First, fill the tank with cold water. Then press the round button and wait for roughly two minutes. During this time the machine builds up pressure, which makes a frightening noise. Don't worry, that's normal. When the light turns green, put a cup under it and press \"start\". Please never open the lid while the light is red. The release of steam is quite impressive, but it hurts. If nothing works, it's usually due to an empty tank. In other words, check the water first and then call my neighbour Karim. He fixed it by trial and error last year. Enjoy your stay! Nina"
+  }
+}

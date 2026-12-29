@@ -1,0 +1,148 @@
+{
+  "stufe": "bu",
+  "nr": 8,
+  "titel": "We're sorry to hear that",
+  "thema": "Beschwerden und Kundendienst",
+  "ziele": ["Du reagierst ruhig und verständnisvoll auf eine Beschwerde.", "Du entschuldigst dich klar und ohne Ausreden.", "Du bietest eine Lösung an und versprichst nur, was du halten kannst."],
+  "woerter": [
+    { "en": "complaint", "de": "Beschwerde", "auchDe": ["Reklamation"], "art": "n", "satz": "We answer every complaint within 24 hours.", "satzDe": "Wir beantworten jede Beschwerde innerhalb von 24 Stunden." },
+    { "en": "refund", "de": "Rückerstattung", "auchDe": ["Erstattung"], "art": "n", "satz": "You can choose between a refund and a repair.", "satzDe": "Sie können zwischen einer Rückerstattung und einer Reparatur wählen." },
+    { "en": "replacement", "de": "Ersatz", "auchDe": ["Ersatzteil", "Ersatzgerät", "Ersatzlieferung"], "art": "n", "satz": "We'll send you a replacement tomorrow morning.", "satzDe": "Wir schicken Ihnen morgen früh einen Ersatz." },
+    { "en": "warranty", "de": "Garantie", "auchDe": ["Gewährleistung"], "auchEn": ["guarantee"], "art": "n", "satz": "The dishwasher is still under warranty.", "satzDe": "Auf dem Geschirrspüler ist noch Garantie." },
+    { "en": "credit note", "de": "Gutschrift", "auchDe": ["Gutschein"], "art": "n", "satz": "We can't give you cash, but we can offer a credit note.", "satzDe": "Bargeld können wir Ihnen nicht geben, aber eine Gutschrift anbieten." },
+    { "en": "mix-up", "de": "Verwechslung", "auchDe": ["Durcheinander"], "art": "n", "satz": "There was a mix-up with the room keys.", "satzDe": "Es gab eine Verwechslung bei den Zimmerschlüsseln." },
+    { "en": "oversight", "de": "Versehen", "auchDe": ["Flüchtigkeitsfehler", "Unachtsamkeit"], "auchEn": ["slip"], "art": "n", "satz": "That was an oversight on our part.", "satzDe": "Das war ein Versehen unsererseits.", "tipp": "Falscher Freund: Die Übersicht heißt „overview“." },
+    { "en": "delay", "de": "Verzögerung", "auchDe": ["Verspätung"], "art": "n", "satz": "The snow is causing delays of up to two days.", "satzDe": "Der Schnee führt zu Verzögerungen von bis zu zwei Tagen." },
+    { "en": "inconvenience", "de": "Unannehmlichkeiten", "auchDe": ["Unannehmlichkeit", "Umstände"], "art": "n", "satz": "The lift is out of order. We apologise for any inconvenience.", "satzDe": "Der Aufzug ist außer Betrieb. Wir entschuldigen uns für die Unannehmlichkeiten.", "tipp": "Im Englischen Einzahl." },
+    { "en": "compensation", "de": "Entschädigung", "auchDe": ["Schadenersatz", "Ausgleich"], "art": "n", "satz": "Passengers are asking for compensation for the cancelled flight.", "satzDe": "Die Fluggäste verlangen eine Entschädigung für den gestrichenen Flug." },
+    { "en": "goodwill gesture", "de": "Kulanz", "auchDe": ["Geste des guten Willens", "Kulanzleistung"], "auchEn": ["gesture of goodwill"], "art": "n", "satz": "As a goodwill gesture, the first repair is free.", "satzDe": "Aus Kulanz ist die erste Reparatur kostenlos." },
+    { "en": "reputation", "de": "Ruf", "auchDe": ["Ansehen", "Reputation"], "art": "n", "satz": "One bad review can damage a good reputation.", "satzDe": "Eine schlechte Bewertung kann einem guten Ruf schaden." },
+    { "en": "root cause", "de": "eigentliche Ursache", "auchDe": ["Ursache", "Grundursache"], "auchEn": ["underlying cause"], "art": "n", "satz": "The root cause was a broken seal, not the pump.", "satzDe": "Die eigentliche Ursache war eine kaputte Dichtung, nicht die Pumpe." },
+    { "en": "faulty", "de": "defekt", "auchDe": ["fehlerhaft", "schadhaft"], "auchEn": ["defective"], "art": "adj", "satz": "The new coffee machine is faulty.", "satzDe": "Die neue Kaffeemaschine ist defekt." },
+    { "en": "dissatisfied", "de": "unzufrieden", "auchEn": ["unhappy", "unsatisfied"], "art": "adj", "satz": "A dissatisfied customer tells ten other people.", "satzDe": "Ein unzufriedener Kunde erzählt es zehn anderen Leuten." },
+    { "en": "apologise", "de": "sich entschuldigen", "auchEn": ["say sorry"], "art": "v", "satz": "The manager apologised to us in person.", "satzDe": "Die Leiterin hat sich persönlich bei uns entschuldigt.", "tipp": "Bei wem? „to“. Wofür? „for“." },
+    { "en": "resolve", "de": "beheben", "auchDe": ["lösen", "klären", "beilegen"], "auchEn": ["solve", "fix"], "art": "v", "satz": "The technician resolved the problem in five minutes.", "satzDe": "Der Techniker hat das Problem in fünf Minuten behoben." },
+    { "en": "sort out", "de": "in Ordnung bringen", "auchDe": ["klären", "regeln", "lösen"], "auchEn": ["put right", "fix", "solve"], "art": "v", "satz": "Don't worry, we'll sort it out today.", "satzDe": "Keine Sorge, wir bringen das heute in Ordnung." },
+    { "en": "handle", "de": "umgehen mit", "auchDe": ["bearbeiten", "handhaben"], "auchEn": ["deal with"], "art": "v", "satz": "She handles difficult guests very well.", "satzDe": "Sie kann sehr gut mit schwierigen Gästen umgehen." },
+    { "en": "reassure", "de": "beruhigen", "auchDe": ["versichern"], "auchEn": ["calm", "calm down"], "art": "v", "satz": "I called the customer to reassure her.", "satzDe": "Ich habe die Kundin angerufen, um sie zu beruhigen." },
+    { "en": "let down", "de": "im Stich lassen", "auchDe": ["enttäuschen", "hängen lassen"], "auchEn": ["disappoint"], "art": "v", "satz": "We feel that your company has let us down.", "satzDe": "Wir fühlen uns von Ihrer Firma im Stich gelassen.", "tipp": "let, let, let" },
+    { "en": "make up for", "de": "wiedergutmachen", "auchDe": ["ausgleichen"], "auchEn": ["compensate for"], "art": "v", "satz": "Free tickets don't make up for a ruined evening.", "satzDe": "Freikarten machen einen verdorbenen Abend nicht wieder gut." },
+    { "en": "make sure", "de": "dafür sorgen", "auchDe": ["sicherstellen", "sich vergewissern", "darauf achten"], "auchEn": ["ensure"], "art": "wendung", "satz": "I'll make sure the right parts arrive on time.", "satzDe": "Ich sorge dafür, dass die richtigen Teile rechtzeitig ankommen.", "tipp": "Danach steht die Gegenwart, auch wenn du die Zukunft meinst." },
+    { "en": "get to the bottom of", "de": "auf den Grund gehen", "auchDe": ["einer Sache auf den Grund gehen", "aufklären"], "art": "wendung", "satz": "We want to get to the bottom of this problem.", "satzDe": "Wir wollen diesem Problem auf den Grund gehen." },
+    { "en": "I'm sorry to hear that.", "de": "Das tut mir leid.", "auchDe": ["Es tut mir leid, das zu hören."], "auchEn": ["I am sorry about that.", "I'm so sorry to hear that."], "art": "wendung", "satz": "Your parcel is damaged? I'm sorry to hear that.", "satzDe": "Ihr Paket ist beschädigt? Das tut mir leid.", "tipp": "Zeigt Mitgefühl, ohne schon eine Schuld zuzugeben." }
+  ],
+  "grammatik": {
+    "titel": "Sich richtig entschuldigen: sorry about, apologise for, make sure",
+    "erklaerung": [
+      "**sorry** hat mehrere Begleiter. Für eine Sache: *I'm sorry about the delay.* Für etwas, das du getan hast: *I'm sorry for shouting.* Für Mitgefühl: *I'm sorry to hear that.* Oder einfach ein Satz: *I'm sorry you had to wait.*",
+      "**apologise** ist förmlicher. Es braucht kein „mich“ oder „uns“: *We apologise for the mistake.* Die Person steht mit **to**, der Grund mit **for**.",
+      "*Excuse me* sagst du nur, wenn du jemanden ansprichst oder vorbeimöchtest. Für einen Fehler reicht es nicht.",
+      "Mit dem Passiv bleibst du sachlich: *The wrong parts were sent.* Übernimmst du Verantwortung, sag **we**: *We sent the wrong parts.* Das wirkt ehrlicher.",
+      "Beim Versprechen hilft **make sure**. Danach steht die Gegenwart: *I'll make sure it doesn't happen again.*"
+    ],
+    "tabelle": { "kopf": ["Du willst", "Englisch", "Danach"], "zeilen": [["Sache bedauern", "I'm sorry about", "the noise."], ["Tat bedauern", "I'm sorry for", "replying so late."], ["Mitgefühl zeigen", "I'm sorry to", "hear that."], ["förmlich entschuldigen", "We apologise for", "the inconvenience."], ["etwas zusagen", "I'll make sure", "you get a new one."]] },
+    "beispiele": [
+      { "en": "I'm sorry about the mix-up with your order.", "de": "Das Durcheinander mit Ihrer Bestellung tut mir leid." },
+      { "en": "We apologise for not calling you back sooner.", "de": "Wir entschuldigen uns, dass wir Sie nicht früher zurückgerufen haben." },
+      { "en": "You're right, that shouldn't have happened.", "de": "Sie haben recht, das hätte nicht passieren dürfen." },
+      { "en": "I'll take care of it right away.", "de": "Ich kümmere mich sofort darum." },
+      { "en": "I'll make sure you receive the money by Friday.", "de": "Ich sorge dafür, dass Sie das Geld bis Freitag bekommen." }
+    ],
+    "fallen": [
+      { "falsch": "I apologise me for the delay.", "richtig": "I apologise for the delay.", "warum": "„Apologise“ steht ohne „me“ oder „us“." },
+      { "falsch": "We excuse us for the mistake.", "richtig": "We apologise for the mistake.", "warum": "„Sich entschuldigen“ heißt „apologise“. „Excuse“ geht so nicht." },
+      { "falsch": "We'll care about your problem.", "richtig": "We'll take care of your problem.", "warum": "„Care about“ heißt „etwas ist mir wichtig“. „Sich kümmern“ heißt „take care of“." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "Deine Firma hat einen Fehler gemacht. Was schreibst du?", "optionen": ["We excuse us for the mistake.", "We apologise for the mistake.", "We are excused for the mistake."], "richtig": 1, "warum": "„Sich entschuldigen“ heißt „apologise“, ohne „us“." },
+    { "t": "wahl", "frage": "Eine Kundin sagt: „My new lamp arrived broken.“ Was sagst du zuerst?", "optionen": ["That's not my fault.", "It worked when we sent it.", "I'm sorry to hear that."], "richtig": 2, "warum": "Erst Verständnis zeigen, dann den Fall klären." },
+    { "t": "wahl", "frage": "Du bekommst kein Bargeld zurück, sondern kannst den Betrag beim nächsten Kauf einlösen. Was hast du bekommen?", "optionen": ["a credit note", "a refund", "a warranty"], "richtig": 0 },
+    { "t": "wahl", "frage": "I'll make sure it ___ again.", "optionen": ["won't to happen", "not happens", "doesn't happen"], "richtig": 2, "warum": "Nach „make sure“ steht die Gegenwart." },
+    { "t": "luecke", "satz": "I'm sorry for ___ so late.", "loesung": ["replying"], "hilfe": "reply", "warum": "Nach „for“ steht das Verb mit -ing." },
+    { "t": "luecke", "satz": "I'd like to apologise ___ you for my colleague's behaviour.", "loesung": ["to"], "de": "Ich möchte mich bei Ihnen für das Verhalten meines Kollegen entschuldigen.", "warum": "Die Person steht mit „to“, der Grund mit „for“." },
+    { "t": "luecke", "satz": "I'll make ___ that you get a new one today.", "loesung": ["sure", "certain"], "de": "Ich sorge dafür, dass Sie heute ein neues bekommen." },
+    { "t": "luecke", "satz": "How can we make ___ for this mistake?", "loesung": ["up", "amends"], "de": "Wie können wir diesen Fehler wiedergutmachen?" },
+    { "t": "ordnen", "de": "Wir entschuldigen uns für die Unannehmlichkeiten.", "satz": "We apologise for the inconvenience.", "stoerer": ["us"], "warum": "Das deutsche „uns“ fällt weg." },
+    { "t": "ordnen", "de": "Die Ursache wurde noch nicht gefunden.", "satz": "The root cause hasn't been found yet.", "auch": ["The root cause hasn't yet been found."], "stoerer": ["already"] },
+    { "t": "ordnen", "de": "Es tut mir leid, dass Sie warten mussten.", "satz": "I'm sorry you had to wait.", "stoerer": ["waiting"] },
+    { "t": "uebersetzen", "de": "Möchten Sie einen Ersatz oder eine Rückerstattung?", "en": ["Would you like a replacement or a refund?", "Do you want a replacement or a refund?", "Would you prefer a replacement or a refund?", "Would you like to have a replacement or a refund?"] },
+    { "t": "uebersetzen", "de": "Das hätte nicht passieren dürfen.", "en": ["That should not have happened.", "This should not have happened.", "It should not have happened.", "That should never have happened.", "This should never have happened.", "It should never have happened."] },
+    { "t": "uebersetzen", "de": "Ich kümmere mich sofort darum. (mit „take care“)", "en": ["I will take care of it right away.", "I will take care of it immediately.", "I will take care of it straight away.", "I will take care of it at once.", "I will take care of that right away.", "I will take care of that immediately.", "I will take care of that straight away.", "I will take care of this right away.", "I will take care of this immediately.", "I will take care of this straight away.", "I will immediately take care of it.", "I will take care of it right now."] },
+    { "t": "uebersetzen", "de": "Wir gehen der Sache auf den Grund.", "en": ["We will get to the bottom of it.", "We will get to the bottom of this.", "We will get to the bottom of the matter.", "We are going to get to the bottom of it.", "We are going to get to the bottom of this.", "We are getting to the bottom of it.", "We are getting to the bottom of this."] },
+    { "t": "fehler", "satz": "I apologise me for the misunderstanding.", "richtig": ["I apologise for the misunderstanding.", "I'm sorry for the misunderstanding.", "I'm sorry about the misunderstanding."], "warum": "„Apologise“ steht ohne „me“." },
+    { "t": "fehler", "satz": "Don't worry, we will care about your order today.", "richtig": ["Don't worry, we will take care of your order today.", "Don't worry, we will look after your order today.", "Don't worry, we will deal with your order today.", "Don't worry, we will see to your order today.", "Don't worry, we will handle your order today."], "warum": "„Sich um etwas kümmern“ heißt „take care of“." },
+    { "t": "umformen", "aufgabe": "Schreib es förmlicher: Ersetze „I'm sorry“ durch „I apologise“.", "satz": "I'm sorry for forgetting your appointment.", "loesung": ["I apologise for forgetting your appointment."] }
+  ],
+  "dialog": {
+    "titel": "Three big, square pins",
+    "ort": "Montagnachmittag in Bristol. Die vierzig Räder sind in Chicago angekommen, und Tom auch. Mias Telefon klingelt.",
+    "zeilen": [
+      { "wer": "jack", "en": "Mia, we have a problem. Forty bikes, forty chargers, and not one of them fits our outlets.", "de": "Mia, wir haben ein Problem. Vierzig Räder, vierzig Ladegeräte, und keins davon passt in unsere Steckdosen." },
+      { "wer": "mia", "en": "What do you mean, they don't fit?", "de": "Was meinen Sie damit, sie passen nicht?" },
+      { "wer": "jack", "en": "They have British plugs. Three big, square pins. This is Illinois!", "de": "Die haben britische Stecker. Drei dicke, eckige Stifte. Wir sind hier in Illinois!" },
+      { "wer": "mia", "en": "Oh no. Jack, I'm so sorry. That's our mistake, not yours.", "de": "Oh nein. Jack, das tut mir furchtbar leid. Das ist unser Fehler, nicht Ihrer." },
+      { "wer": "tom", "en": "Hi, Mia. Remember when I wanted to ask you about the plugs?", "de": "Hallo, Mia. Weißt du noch, als ich dich etwas zu den Steckern fragen wollte?" },
+      { "wer": "mia", "en": "I do now, Tom. Thank you.", "de": "Jetzt schon, Tom. Danke." },
+      { "wer": "jack", "en": "My riders start on Wednesday, and the local TV station is coming. I feel a little let down here.", "de": "Meine Fahrer fangen am Mittwoch an, und der Lokalsender kommt. Ich fühle mich gerade ein bisschen im Stich gelassen." },
+      { "wer": "mia", "en": "I understand, and I'm going to sort this out. We'll dispatch the right chargers tonight, by express.", "de": "Das verstehe ich, und ich bringe das in Ordnung. Wir verschicken heute Abend die richtigen Ladegeräte per Express." },
+      { "wer": "jack", "en": "And when will they get here?", "de": "Und wann sind die hier?" },
+      { "wer": "mia", "en": "On Thursday. I know that's a day too late, so let me think ...", "de": "Am Donnerstag. Ich weiß, das ist ein Tag zu spät, also lassen Sie mich überlegen ..." },
+      { "wer": "tom", "en": "There's a hardware store across the street. Adapters, six dollars each.", "de": "Gegenüber ist ein Baumarkt. Adapter, sechs Dollar das Stück." },
+      { "wer": "jack", "en": "You mean we can fix this for two hundred and forty bucks?", "de": "Sie meinen, wir können das für zweihundertvierzig Dollar lösen?" },
+      { "wer": "tom", "en": "Two hundred and twenty-eight. I got a bulk discount.", "de": "Zweihundertachtundzwanzig. Ich habe Mengenrabatt bekommen." },
+      { "wer": "mia", "en": "Tom, you're a genius. Jack, we'll pay for the adapters, and lunch for your whole team is on us.", "de": "Tom, du bist genial. Jack, wir bezahlen die Adapter, und das Mittagessen für Ihr ganzes Team geht auf uns." }
+    ],
+    "fragen": [
+      { "frage": "Why can't Jack use the chargers?", "optionen": ["They were damaged on the way.", "Their plugs are British.", "There are not enough of them."], "richtig": 1 },
+      { "frage": "Why is Jack under pressure?", "optionen": ["He has to pay the invoice on Wednesday.", "The riders start and TV people come on Wednesday.", "Tom is flying home on Wednesday."], "richtig": 1 },
+      { "frage": "Why isn't Mia's first solution good enough?", "optionen": ["It is too expensive.", "Customs won't allow it.", "The chargers will arrive too late."], "richtig": 2 },
+      { "frage": "How do they solve the problem for Wednesday?", "optionen": ["with adapters from a shop nearby", "with batteries from another company", "by postponing the start"], "richtig": 0 }
+    ]
+  },
+  "lesen": {
+    "titel": "The wrong chargers: what happened and what we're doing",
+    "art": "Entschuldigung an einen Kunden",
+    "absaetze": [
+      "Dear Jack, dear Lauren, I'm writing to apologise for the problem with the chargers on Monday. You ordered bikes that were ready to use, and that isn't what you received. I'm sorry for the trouble this caused you and your riders.",
+      "What happened. We pack all chargers two weeks before the bikes are dispatched. In your case, the American chargers arrived late from our supplier, so somebody put forty British ones in the boxes to save time and left a note. Nobody read the note. Our mechanic noticed the plugs and tried to tell me, and I didn't listen. So this wasn't just a mix-up in the warehouse. It was also my mistake.",
+      "What we've done. The correct chargers left Bristol on Monday evening and should reach you on Thursday. Please keep the adapters. You don't need to return the British chargers either. As a goodwill gesture, we're extending the warranty on all forty bikes from two years to three.",
+      "What we're changing. From now on, two people will check every order that leaves Europe, and one of them has to plug something in. We've also started a list of differences between countries, from plugs to paper sizes.",
+      "Lauren, you asked whether the adapters are safe. Yes, they are, because the chargers work with both British and American electricity. However, please don't use them outdoors.",
+      "I hope we can make up for this difficult start. If there's anything else you're dissatisfied with, please ring me directly. Kind regards, Mia"
+    ],
+    "hilfe": [{ "en": "cause", "de": "verursachen" }, { "en": "notice", "de": "bemerken" }, { "en": "extend", "de": "verlängern" }, { "en": "plug in", "de": "einstecken" }, { "en": "outdoors", "de": "im Freien" }],
+    "fragen": [
+      { "frage": "Why were British chargers put in the boxes?", "optionen": ["The right ones came late.", "They were cheaper.", "Somebody read the order wrongly."], "richtig": 0 },
+      { "frage": "What does Mia say about her own part in this?", "optionen": ["She wrote an unclear note.", "She didn't listen to a colleague.", "She was on holiday."], "richtig": 1 },
+      { "frage": "What does the customer get as a goodwill gesture?", "optionen": ["a refund", "forty new batteries", "a longer warranty"], "richtig": 2 },
+      { "frage": "What is new for orders outside Europe?", "optionen": ["They are dispatched two weeks earlier.", "Two people check them.", "The customer has to test the plugs."], "richtig": 1 }
+    ]
+  },
+  "aussprache": {
+    "titel": "Drei Klänge für -ed",
+    "erklaerung": "Nach harten Lauten wie p, k, s oder sh klingt „-ed“ wie ein kurzes t: packed, promised. Nach weichen Lauten und Vokalen wie d: delayed, apologised. Nur nach t und d hörst du eine ganze Silbe „id“: refunded, wanted. Das e selbst sprichst du sonst nie.",
+    "saetze": ["We apologised and refunded the money.", "The goods were damaged and arrived late.", "I checked the box and called the driver.", "She wanted a new one, so we replaced it."]
+  },
+  "sprechen": {
+    "situation": "Du arbeitest im Kundendienst eines Möbelhauses. Ein verärgerter Kunde ruft an: Statt eines Esstischs wurden sechs Stühle geliefert, und am Samstag kommen Gäste.",
+    "deineRolle": "Du bleibst ruhig, entschuldigst dich und findest eine Lösung. Die Lieferung geht frühestens am Montag, du kannst aber einen Leihtisch anbieten.",
+    "rolleKi": "You are Mr Grant, an angry but reasonable customer. You ordered a dining table and received six chairs. Eight guests are coming on Saturday. Calm down only when the other person apologises properly and offers a concrete solution.",
+    "start": "I've got six chairs in my hall and no table! What kind of company is this?",
+    "aufgaben": ["Zeig Verständnis und entschuldige dich ohne Ausrede.", "Stell zwei Fragen, um den Fall zu klären.", "Biete eine Lösung für Samstag an und fass zusammen, was als Nächstes passiert."],
+    "redemittel": [
+      { "en": "I'm really sorry about that.", "de": "Das tut mir wirklich leid." },
+      { "en": "I can understand why you're upset.", "de": "Ich kann verstehen, dass Sie verärgert sind." },
+      { "en": "Could you give me your order number, please?", "de": "Könnten Sie mir bitte Ihre Bestellnummer geben?" },
+      { "en": "Here's what I can do for you.", "de": "Folgendes kann ich für Sie tun." },
+      { "en": "Would that work for you?", "de": "Wäre das in Ordnung für Sie?" },
+      { "en": "I'll make sure ...", "de": "Ich sorge dafür, dass ..." }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Eine Kundin schreibt: Ihr Team kam zwei Stunden zu spät zum Fensterputzen, und ein Blumentopf ging kaputt. Antworte ihr im Namen deiner Firma.",
+    "punkte": ["Bedank dich für die Nachricht und entschuldige dich.", "Erklär kurz, was passiert ist, ohne Ausrede.", "Biete eine Wiedergutmachung an.", "Sag, was ihr künftig anders macht."],
+    "woerter": 120,
+    "muster": "Dear Mrs Lloyd, thank you for telling us about your experience on Tuesday. I'm very sorry that our team arrived two hours late and that your flowerpot was broken. That shouldn't have happened. One of our vans had broken down, but we should have called you immediately. We didn't, and I apologise for that. Of course we'll pay for a new flowerpot. Please just send us the price. As a goodwill gesture, your next window cleaning will be free of charge. We've also changed the way we work: from now on, our teams have to call the customer if they are more than fifteen minutes late. I hope we can make up for this bad experience. Kind regards, Jana Weber"
+  }
+}

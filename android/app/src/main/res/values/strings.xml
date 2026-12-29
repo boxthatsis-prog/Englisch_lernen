@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Englisch-Werkstatt</string>
+    <string name="title_activity_main">Englisch-Werkstatt</string>
+    <string name="package_name">de.englischwerkstatt.app</string>
+    <string name="custom_url_scheme">de.englischwerkstatt.app</string>
+</resources>

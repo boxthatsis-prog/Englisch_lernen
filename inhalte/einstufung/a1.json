@@ -1,0 +1,12 @@
+[
+  { "frage": "Tom and Grace ___ my neighbours.", "optionen": ["is", "are", "am", "be"], "richtig": 1, "kann": "am, is und are richtig verwenden" },
+  { "frage": "This is my sister. ___ name is Kate.", "optionen": ["His", "She", "Her", "Hers"], "richtig": 2, "kann": "sagen, wem etwas gehört" },
+  { "frage": "There ___ two bedrooms in the flat.", "optionen": ["are", "is", "has", "gives"], "richtig": 0, "kann": "sagen, was es irgendwo gibt" },
+  { "frage": "My brother ___ in a hospital in London.", "optionen": ["work", "is work", "working", "works"], "richtig": 3, "kann": "über den Alltag sprechen, mit dem s bei he und she" },
+  { "frage": "___ your parents like football?", "optionen": ["Are", "Does", "Do", "Is"], "richtig": 2, "kann": "Fragen mit do und does stellen" },
+  { "frage": "You are in a café and you want some tea. What do you say?", "optionen": ["I'd like a cup of tea, please.", "I become a cup of tea, please.", "I like a cup of tea, please.", "I'd like a cup tea, please."], "richtig": 0, "kann": "höflich etwas bestellen" },
+  { "frage": "How much ___ these shoes?", "optionen": ["is", "cost", "does", "are"], "richtig": 3, "kann": "nach dem Preis fragen" },
+  { "frage": "Where's Tom? I can't see ___.", "optionen": ["he", "him", "his", "he's"], "richtig": 1, "kann": "mich, ihn, sie und uns auf Englisch sagen" },
+  { "frage": "Please be quiet. The baby ___.", "optionen": ["sleep", "sleeping", "is sleeping", "is sleep"], "richtig": 2, "kann": "sagen, was gerade passiert" },
+  { "frage": "I ___ Grace at the station two days ago.", "optionen": ["met", "meet", "have met", "meeted"], "richtig": 0, "kann": "von gestern und früher erzählen" }
+]

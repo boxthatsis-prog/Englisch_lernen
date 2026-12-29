@@ -1,0 +1,23 @@
+{
+  "id": "./",
+  "name": "Englisch-Werkstatt",
+  "short_name": "Englisch",
+  "description": "Englisch lernen von Null bis Business English",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eef1f3",
+  "theme_color": "#16232d",
+  "categories": ["education"],
+  "icons": [
+    { "src": "symbol.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "symbol-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "symbol-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "symbol-voll-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Wörter wiederholen", "url": "./#/ueben/wiederholen" },
+    { "name": "Mit dem Lehrer sprechen", "url": "./#/lehrer/gespraech" }
+  ]
+}

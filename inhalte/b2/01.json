@@ -1,0 +1,164 @@
+{
+  "stufe": "b2",
+  "nr": 1,
+  "titel": "Reading the room",
+  "thema": "Gesprächston und Zwischentöne",
+  "ziele": ["Du erkennst, was jemand andeutet, aber nicht sagt.", "Du sprichst Stimmungen vorsichtig an.", "Du wählst die Zeitform, die zu deiner Sicht auf die Sache passt."],
+  "woerter": [
+    { "en": "tone", "de": "Tonfall", "auchDe": ["Ton"], "auchEn": ["tone of voice"], "art": "n", "satz": "It wasn't what she said, it was her tone.", "satzDe": "Es war nicht das, was sie sagte, es war ihr Tonfall." },
+    { "en": "sense", "de": "spüren", "auchDe": ["wahrnehmen", "merken"], "auchEn": ["feel"], "art": "v", "satz": "I sensed that something was wrong.", "satzDe": "Ich spürte, dass etwas nicht stimmte." },
+    { "en": "hint", "de": "Andeutung", "auchDe": ["Wink", "Hinweis"], "auchEn": ["suggestion"], "art": "n", "satz": "I dropped a hint, but he didn't notice.", "satzDe": "Ich habe eine Andeutung gemacht, aber er hat es nicht gemerkt.", "tipp": "Meistens mit „drop“: drop a hint, eine Andeutung machen." },
+    { "en": "tension", "de": "Anspannung", "auchDe": ["Spannung"], "art": "n", "satz": "There was a lot of tension in the room.", "satzDe": "Es lag viel Anspannung in der Luft." },
+    { "en": "awkward", "de": "peinlich", "auchDe": ["unangenehm", "unbeholfen"], "auchEn": ["embarrassing", "uncomfortable"], "art": "adj", "satz": "After his joke there was an awkward silence.", "satzDe": "Nach seinem Witz gab es eine peinliche Stille.", "tipp": "Die Situation ist „awkward“. Wem etwas peinlich ist, der ist „embarrassed“." },
+    { "en": "blunt", "de": "unverblümt", "auchDe": ["direkt", "schonungslos", "schroff"], "auchEn": ["frank"], "art": "adj", "satz": "Let me be blunt: the plan won't work.", "satzDe": "Ich sage es ganz direkt: Der Plan wird nicht funktionieren." },
+    { "en": "sarcastic", "de": "sarkastisch", "art": "adj", "satz": "Was that sarcastic, or do you really like my hat?", "satzDe": "War das sarkastisch oder magst du meinen Hut wirklich?" },
+    { "en": "sincere", "de": "aufrichtig", "auchDe": ["ehrlich"], "auchEn": ["genuine", "honest"], "art": "adj", "satz": "Her thanks sounded sincere.", "satzDe": "Ihr Dank klang aufrichtig." },
+    { "en": "casual", "de": "beiläufig", "auchDe": ["lässig", "zwanglos", "locker"], "art": "adj", "satz": "He made a casual remark about moving house.", "satzDe": "Er machte eine beiläufige Bemerkung über einen Umzug." },
+    { "en": "tactful", "de": "taktvoll", "art": "adj", "satz": "Be tactful when you talk to him about his cooking.", "satzDe": "Sei taktvoll, wenn du mit ihm über sein Essen sprichst." },
+    { "en": "reluctant", "de": "zögerlich", "auchDe": ["widerwillig"], "auchEn": ["hesitant"], "art": "adj", "satz": "She was reluctant to answer my question.", "satzDe": "Sie wollte meine Frage nur ungern beantworten.", "tipp": "„I'm reluctant to go“ heißt: Ich gehe nur ungern." },
+    { "en": "imply", "de": "andeuten", "auchDe": ["durchblicken lassen"], "auchEn": ["suggest", "hint"], "art": "v", "satz": "Are you implying that this is my fault?", "satzDe": "Willst du damit andeuten, dass das meine Schuld ist?" },
+    { "en": "misread", "de": "falsch deuten", "auchDe": ["falsch einschätzen", "falsch lesen"], "auchEn": ["misinterpret", "misjudge"], "art": "v", "satz": "I completely misread the situation.", "satzDe": "Ich habe die Situation völlig falsch gedeutet.", "tipp": "misread, misread, misread. Die zweite und dritte Form spricht man „missred“." },
+    { "en": "assume", "de": "annehmen", "auchDe": ["davon ausgehen", "vermuten"], "auchEn": ["suppose", "presume"], "art": "v", "satz": "I assumed you were joking.", "satzDe": "Ich habe angenommen, dass du Spaß machst." },
+    { "en": "doubt", "de": "bezweifeln", "auchDe": ["zweifeln"], "art": "v", "satz": "I doubt that he meant it seriously.", "satzDe": "Ich bezweifle, dass er es ernst gemeint hat.", "tipp": "Das b ist stumm." },
+    { "en": "appreciate", "de": "zu schätzen wissen", "auchDe": ["schätzen", "dankbar sein für"], "auchEn": ["value"], "art": "v", "satz": "I really appreciate your honesty.", "satzDe": "Ich weiß deine Ehrlichkeit wirklich zu schätzen." },
+    { "en": "resent", "de": "übel nehmen", "auchDe": ["sich ärgern über"], "art": "v", "satz": "He resents the fact that nobody asked him.", "satzDe": "Er nimmt es übel, dass ihn niemand gefragt hat." },
+    { "en": "frown", "de": "die Stirn runzeln", "auchDe": ["böse gucken"], "art": "v", "satz": "Why are you frowning at me?", "satzDe": "Warum siehst du mich mit gerunzelter Stirn an?" },
+    { "en": "raise an eyebrow", "de": "eine Augenbraue hochziehen", "auchDe": ["die Augenbraue hochziehen"], "art": "wendung", "satz": "She raised an eyebrow, but said nothing.", "satzDe": "Sie zog eine Augenbraue hoch, sagte aber nichts." },
+    { "en": "body language", "de": "Körpersprache", "art": "n", "satz": "His body language told me he was bored.", "satzDe": "Seine Körpersprache verriet mir, dass er sich langweilte." },
+    { "en": "gut feeling", "de": "Bauchgefühl", "auchEn": ["gut instinct"], "art": "n", "satz": "My gut feeling says we should wait.", "satzDe": "Mein Bauchgefühl sagt, wir sollten warten." },
+    { "en": "come across as", "de": "wirken", "auchDe": ["rüberkommen", "herüberkommen als"], "auchEn": ["seem", "appear", "come across"], "art": "v", "satz": "He comes across as arrogant, but he's just shy.", "satzDe": "Er wirkt arrogant, ist aber nur schüchtern." },
+    { "en": "pick up on", "de": "bemerken", "auchDe": ["mitbekommen", "wahrnehmen"], "auchEn": ["notice"], "art": "v", "satz": "She picks up on every little change of mood.", "satzDe": "Sie bemerkt jede kleine Stimmungsänderung." },
+    { "en": "take offence", "de": "beleidigt sein", "auchDe": ["gekränkt sein", "Anstoß nehmen", "sich beleidigt fühlen"], "auchEn": ["take offense", "be offended"], "art": "wendung", "satz": "Please don't take offence, but I disagree.", "satzDe": "Sei bitte nicht beleidigt, aber ich sehe das anders.", "tipp": "In den USA schreibt man „offense“." },
+    { "en": "read between the lines", "de": "zwischen den Zeilen lesen", "art": "wendung", "satz": "If you read between the lines, she isn't happy.", "satzDe": "Zwischen den Zeilen liest man, dass sie nicht glücklich ist." }
+  ],
+  "grammatik": {
+    "titel": "Zeitformen im Vergleich und Verben für Zustände",
+    "erklaerung": [
+      "Die Zeitform zeigt im Englischen, **wie du eine Sache siehst**. *I work here* ist der normale Zustand. *I'm working here* gilt nur zurzeit. *I've worked here* reicht bis heute. *I worked here* ist vorbei.",
+      "Manche Verben beschreiben einen **Zustand** im Kopf oder im Leben: *know, believe, doubt, mean, want, resent, seem, own, belong*. Sie stehen nicht in der ing-Form, auch wenn etwas gerade jetzt gilt: *I don't believe you*.",
+      "Einige Verben haben **zwei Bedeutungen**. *I think* heißt „ich meine“, *I'm thinking* heißt „ich denke gerade nach“. *He's rude* beschreibt den Charakter, *he's being rude* nur das Verhalten in diesem Moment.",
+      "Achte auf „seit“. Was früher begann und noch gilt, steht nicht in der Gegenwart: *I've known her for years*. Auf Deutsch sagst du „Ich kenne sie seit Jahren“."
+    ],
+    "tabelle": {
+      "kopf": ["Verb", "Zustand", "Vorgang, gerade jetzt"],
+      "zeilen": [
+        ["think", "I think you're right. (meinen)", "I'm thinking about it. (nachdenken)"],
+        ["be", "He's rude. (immer)", "He's being rude. (gerade)"],
+        ["have", "I have a question. (besitzen)", "I'm having lunch. (essen)"],
+        ["see", "I see what you mean. (verstehen)", "I'm seeing her on Friday. (treffen)"],
+        ["look", "He looks tired. (aussehen)", "He's looking at you. (ansehen)"]
+      ]
+    },
+    "beispiele": [
+      { "en": "You're being very quiet today. What are you thinking about?", "de": "Du bist heute sehr still. Worüber denkst du nach?" },
+      { "en": "I've known him for ten years and I still can't read him.", "de": "Ich kenne ihn seit zehn Jahren und werde immer noch nicht schlau aus ihm." },
+      { "en": "She seemed relaxed, but she was worrying the whole time.", "de": "Sie wirkte entspannt, machte sich aber die ganze Zeit Sorgen." },
+      { "en": "I've been thinking about what you said, and I think you're right.", "de": "Ich habe über deine Worte nachgedacht und glaube, du hast recht." }
+    ],
+    "fallen": [
+      { "falsch": "I'm not understanding what you mean.", "richtig": "I don't understand what you mean.", "warum": "„Understand“ beschreibt einen Zustand und steht deshalb nicht in der ing-Form." },
+      { "falsch": "How long do you know Priya?", "richtig": "How long have you known Priya?", "warum": "Es begann früher und gilt noch, also braucht es „have you known“." },
+      { "falsch": "What do you mean with that?", "richtig": "What do you mean by that?", "warum": "„Was meinst du damit?“ heißt immer „mean by“." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "I ___ what you mean, but I don't agree.", "optionen": ["see", "am seeing", "was seeing"], "richtig": 0, "warum": "„See“ heißt hier „verstehen“ und ist ein Zustand." },
+    { "t": "luecke", "satz": "I ___ you the email yesterday. Didn't you get it?", "loesung": ["sent"], "hilfe": "send", "warum": "„Yesterday“ nennt einen abgeschlossenen Zeitpunkt." },
+    { "t": "wahl", "frage": "Normally he's very polite, but today he ___ really rude.", "optionen": ["is been", "has being", "is being"], "richtig": 2, "warum": "„Is being“ beschreibt, wie sich jemand gerade verhält." },
+    { "t": "luecke", "satz": "I ___ Grace since I moved to Bristol.", "loesung": ["have known"], "hilfe": "know", "warum": "Es begann früher und gilt noch, und „know“ hat keine ing-Form." },
+    { "t": "wahl", "frage": "She didn't say it directly, but she ___ that we were late.", "optionen": ["frowned", "implied", "misread"], "richtig": 1, "warum": "„Imply“ heißt: etwas sagen, ohne es auszusprechen." },
+    { "t": "ordnen", "de": "Was genau meinst du damit?", "satz": "What exactly do you mean by that?", "auch": ["What do you mean by that exactly?", "What do you mean exactly by that?"], "stoerer": ["with"], "warum": "„Damit“ heißt bei „mean“ immer „by that“." },
+    { "t": "fehler", "satz": "I am not believing a word of it.", "richtig": ["I do not believe a word of it."], "warum": "„Believe“ ist ein Zustand und steht nicht in der ing-Form." },
+    { "t": "uebersetzen", "de": "Ich kenne ihn seit zehn Jahren.", "en": ["I have known him for ten years.", "I have known him for 10 years."], "warum": "Was seit Jahren gilt, steht im present perfect." },
+    { "t": "luecke", "satz": "Ignore him, he ___ silly. He isn't normally like that.", "loesung": ["is being"], "hilfe": "be, nur gerade jetzt", "warum": "Es geht um sein Verhalten im Moment, nicht um seinen Charakter." },
+    { "t": "ordnen", "de": "Am Telefon wirkt sie etwas schroff.", "satz": "She comes across as a bit blunt on the phone.", "auch": ["On the phone she comes across as a bit blunt.", "She comes across on the phone as a bit blunt."], "stoerer": ["coming"] },
+    { "t": "uebersetzen", "de": "Man muss zwischen den Zeilen lesen.", "en": ["You have to read between the lines.", "You need to read between the lines.", "You must read between the lines.", "You have got to read between the lines.", "One has to read between the lines.", "One must read between the lines.", "One needs to read between the lines."], "warum": "„Man“ ist im Alltag meistens „you“." },
+    { "t": "wahl", "frage": "How long ___ each other?", "optionen": ["do you know", "are you knowing", "have you been knowing", "have you known"], "richtig": 3, "warum": "Der Zustand reicht bis heute, und „know“ hat keine ing-Form." },
+    { "t": "fehler", "satz": "This bike is belonging to my neighbour.", "richtig": ["This bike belongs to my neighbour."], "warum": "„Belong“ ist ein Zustand, kein Vorgang." },
+    { "t": "luecke", "satz": "We ___ about moving the meeting, but nothing is decided yet.", "loesung": ["are thinking", "have been thinking", "were thinking"], "hilfe": "think, ein Vorgang", "warum": "Hier heißt „think“ „überlegen“, und das ist ein Vorgang." },
+    { "t": "ordnen", "de": "Ich habe die Anspannung im Raum sofort gespürt.", "satz": "I immediately sensed the tension in the room.", "auch": ["I sensed the tension in the room immediately.", "Immediately I sensed the tension in the room."], "stoerer": ["sensing"] },
+    { "t": "umformen", "aufgabe": "Sag, dass Tom sich nur gerade so verhält.", "satz": "Tom is very difficult.", "loesung": ["Tom is being very difficult.", "Tom is being very difficult today.", "Tom is being very difficult right now.", "Tom is being very difficult at the moment."], "warum": "„Is being“ macht aus dem Charakter ein Verhalten im Moment." },
+    { "t": "uebersetzen", "de": "Woran denkst du gerade?", "en": ["What are you thinking about?", "What are you thinking of?", "What are you thinking about right now?", "What are you thinking of right now?", "What are you thinking about at the moment?", "What are you thinking of at the moment?", "What are you thinking?", "What are you thinking right now?"], "warum": "Nachdenken ist ein Vorgang, also ing-Form." },
+    { "t": "uebersetzen", "de": "Ich bezweifle, dass sie kommt.", "en": ["I doubt that she will come.", "I doubt she will come.", "I doubt that she is coming.", "I doubt she is coming.", "I doubt whether she will come.", "I doubt whether she is coming.", "I doubt if she will come.", "I doubt if she is coming.", "I doubt that she is going to come.", "I doubt she is going to come."], "warum": "„Doubt“ bleibt in der einfachen Form, der zweite Teil liegt in der Zukunft." }
+  ],
+  "dialog": {
+    "titel": "Interesting",
+    "ort": "Montag bei Tidewell. Mia hat zum ersten Mal einen eigenen Plan als Projektleiterin vorgestellt. Danach steht sie mit Tom in der Küche.",
+    "zeilen": [
+      { "wer": "mia", "en": "Did you see Priya's face? She was frowning the whole time.", "de": "Hast du Priyas Gesicht gesehen? Sie hat die ganze Zeit die Stirn gerunzelt." },
+      { "wer": "tom", "en": "I noticed. She even raised an eyebrow. For Priya, that's practically shouting.", "de": "Ist mir aufgefallen. Sie hat sogar eine Augenbraue hochgezogen. Bei Priya ist das praktisch Schreien." },
+      { "wer": "mia", "en": "And when I asked what she thought, she just said, \"Interesting.\" What does that mean?", "de": "Und als ich gefragt habe, was sie davon hält, hat sie nur „Interessant“ gesagt. Was heißt das?" },
+      { "wer": "tom", "en": "It depends on the tone. It can mean anything from \"brilliant\" to \"please stop\".", "de": "Kommt auf den Tonfall an. Das kann alles heißen, von „großartig“ bis „bitte hör auf“." },
+      { "wer": "mia", "en": "That's not helping. I've known her for years and I still can't read her.", "de": "Das hilft mir nicht. Ich kenne sie seit Jahren und werde immer noch nicht schlau aus ihr." },
+      { "wer": "tom", "en": "Well, now's your chance. She's coming over.", "de": "Na, jetzt hast du die Gelegenheit. Sie kommt rüber." },
+      { "wer": "priya", "en": "Mia, have you got a minute? You seem a bit tense.", "de": "Mia, hast du kurz Zeit? Du wirkst ein bisschen angespannt." },
+      { "wer": "mia", "en": "To be honest, I'm wondering whether you hated my plan. You didn't look convinced.", "de": "Ehrlich gesagt frage ich mich, ob du meinen Plan furchtbar fandest. Du hast nicht überzeugt ausgesehen." },
+      { "wer": "priya", "en": "Oh dear, no. I left my glasses at home. I couldn't read a single number on that screen!", "de": "Oje, nein. Ich habe meine Brille zu Hause vergessen. Ich konnte auf dem Bildschirm keine einzige Zahl lesen!" },
+      { "wer": "mia", "en": "So the frown had nothing to do with the budget?", "de": "Die gerunzelte Stirn hatte also nichts mit dem Budget zu tun?" },
+      { "wer": "priya", "en": "I was trying to work out whether it said thirty or eighty thousand.", "de": "Ich wollte herausfinden, ob da dreißig- oder achtzigtausend stand." },
+      { "wer": "tom", "en": "Thirty. If it said eighty, we'd all be frowning.", "de": "Dreißig. Wenn da achtzig stünde, würden wir alle die Stirn runzeln." },
+      { "wer": "priya", "en": "Then I like it even more. And you, Tom? You're being very quiet today.", "de": "Dann gefällt er mir noch besser. Und du, Tom? Du bist heute so still." },
+      { "wer": "tom", "en": "I'm just thinking about something. It can wait.", "de": "Ich denke nur über etwas nach. Das hat Zeit." }
+    ],
+    "fragen": [
+      { "frage": "Why was Priya frowning during the meeting?", "optionen": ["She thought the budget was too high.", "She couldn't read the screen.", "She was annoyed with Tom."], "richtig": 1 },
+      { "frage": "What did Priya say when Mia asked for her opinion?", "optionen": ["that it was interesting", "that it was brilliant", "that Mia should stop"], "richtig": 0 },
+      { "frage": "How big is Mia's budget?", "optionen": ["eighty thousand", "Nobody knows yet.", "thirty thousand"], "richtig": 2 },
+      { "frage": "What does Priya notice about Tom?", "optionen": ["He is talking less than usual.", "He doesn't like Mia's plan.", "He has forgotten his glasses."], "richtig": 0 }
+    ]
+  },
+  "lesen": {
+    "titel": "How to read a room (without being a mind-reader)",
+    "art": "Artikel aus einem Magazin über das Arbeitsleben",
+    "absaetze": [
+      "You know the feeling. You walk into a meeting, say something perfectly harmless, and suddenly nobody is looking at you. You have said the wrong thing, but you have no idea what it was. Some people seem to sense these moments before they happen. The rest of us need a little practice.",
+      "Start by arriving early. In the first five minutes, while people are still pouring coffee, you can learn more than in the whole hour that follows. Who is chatting with whom? Who usually makes jokes, but is staring at a phone today? The interesting thing is not how people behave, but how their behaviour has changed.",
+      "Then listen to the tone, not just to the words. \"Fine\" is a good example. If somebody says it quickly and with a smile, it means yes. If it comes slowly, after a pause, it usually means the opposite. When you aren't sure, don't guess. A simple question works best: \"I get the feeling you have doubts. Am I right?\" Most people are relieved when somebody finally asks.",
+      "Be careful with body language, though. Magazines love to tell us that crossed arms mean anger. In our office, they mean that the heating has broken down again. One signal on its own proves nothing. Look for several, and think about what you already know about the person.",
+      "Finally, don't assume that everything is about you. A colleague who frowns while you are speaking may be thinking about a sick child, an unpaid bill or lunch. I once spent a whole weekend worrying because my boss hadn't laughed at my joke. On Monday I found out that she'd had terrible toothache."
+    ],
+    "hilfe": [
+      { "en": "harmless", "de": "harmlos" },
+      { "en": "stare at", "de": "starren auf" },
+      { "en": "behaviour", "de": "Verhalten" },
+      { "en": "opposite", "de": "Gegenteil" },
+      { "en": "relieved", "de": "erleichtert" },
+      { "en": "crossed arms", "de": "verschränkte Arme" },
+      { "en": "toothache", "de": "Zahnschmerzen" }
+    ],
+    "fragen": [
+      { "frage": "Why does the writer recommend arriving early?", "optionen": ["so that you can choose a good seat", "so that you can make coffee for everyone", "so that you can watch how people behave"], "richtig": 2 },
+      { "frage": "What does a slow \"fine\" usually mean?", "optionen": ["The person doesn't really agree.", "The person is happy with everything.", "The person wasn't listening."], "richtig": 0 },
+      { "frage": "Why do people cross their arms in the writer's office?", "optionen": ["They are angry.", "They are cold.", "They are bored."], "richtig": 1 },
+      { "frage": "Why didn't the boss laugh at the joke?", "optionen": ["She was in pain.", "She had heard it before.", "She was annoyed with the writer."], "richtig": 0 }
+    ]
+  },
+  "aussprache": {
+    "titel": "Das englische r in „read“ und „room“",
+    "erklaerung": "Zieh die Zunge zurück, ohne irgendwo anzustoßen, und runde die Lippen leicht. Nichts rollt und nichts kratzt im Hals. Bei „w“ runden sich nur die Lippen, die Zungenspitze bleibt unten.",
+    "paare": [["right", "white"], ["rest", "west"], ["ride", "wide"], ["rate", "wait"], ["ring", "wing"]],
+    "saetze": ["Read the room before you speak.", "I really misread the reaction.", "She raised an eyebrow, but she was relaxed."]
+  },
+  "sprechen": {
+    "situation": "Nach einer Besprechung wirkt deine Kollegin Claire verstimmt. Du hast dort eine Idee vorgestellt und triffst sie jetzt in der Küche.",
+    "deineRolle": "Du willst herausfinden, was los ist, ohne aufdringlich zu sein.",
+    "rolleKi": "You are Claire, a British colleague. You were quiet in the meeting because the user presented an idea that was partly yours, and nobody mentioned your name. At first you only say that everything is fine. When the user asks tactfully, you explain what is bothering you. You calm down if the user takes it seriously.",
+    "start": "Oh, hi. Nice presentation. Very ... confident.",
+    "aufgaben": ["Sprich vorsichtig an, dass Claire anders wirkt als sonst.", "Finde heraus, was sie stört.", "Zeig Verständnis und schlag vor, wie ihr es löst."],
+    "redemittel": [
+      { "en": "I get the feeling that ...", "de": "Ich habe das Gefühl, dass ..." },
+      { "en": "You seemed a bit quiet in the meeting.", "de": "Du hast in der Besprechung etwas still gewirkt." },
+      { "en": "Correct me if I'm wrong, but ...", "de": "Korrigier mich, wenn ich falschliege, aber ..." },
+      { "en": "What do you mean by that?", "de": "Was meinst du damit?" },
+      { "en": "I didn't mean to ...", "de": "Ich wollte nicht ..." },
+      { "en": "I appreciate your honesty.", "de": "Danke, dass du so ehrlich bist." },
+      { "en": "How can I put this right?", "de": "Wie kann ich das wieder in Ordnung bringen?" }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Dein Kollege Ben war in der Besprechung ungewöhnlich still und ist danach schnell gegangen. Schreib ihm eine taktvolle Nachricht.",
+    "punkte": ["Sag, was dir aufgefallen ist.", "Sag vorsichtig, was du vermutest.", "Entschuldige dich, falls du etwas falsch gemacht hast.", "Schlag ein Gespräch vor."],
+    "woerter": 110,
+    "muster": "Hi Ben, I hope you don't mind me asking, but is everything all right? You're usually the first person to say something in our meetings, and today you seemed very quiet. I may be misreading the situation, of course. But I got the feeling that you weren't happy with my idea about the new working hours. If I came across as too direct, I'm sorry. I didn't mean to make you feel that your opinion doesn't count. I really appreciate your experience, and I'd like to know what you think. Have you got time for a coffee tomorrow, perhaps around eleven? If I'm completely wrong and you were just tired, we can simply enjoy the cake. Mia"
+  }
+}

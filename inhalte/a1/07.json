@@ -1,0 +1,149 @@
+{
+  "stufe": "a1",
+  "nr": 7,
+  "titel": "A coffee, please",
+  "thema": "Im Café bestellen, Essen und Trinken",
+  "ziele": ["Du bestellst höflich etwas zu essen und zu trinken.", "Du sagst, was da ist und was fehlt.", "Du bittest um die Rechnung."],
+  "woerter": [
+    { "en": "coffee", "de": "Kaffee", "art": "n", "satz": "I'd like a coffee, please.", "satzDe": "Ich hätte gern einen Kaffee, bitte.", "bild": "☕" },
+    { "en": "tea", "de": "Tee", "art": "n", "satz": "There's some tea in the kitchen.", "satzDe": "In der Küche ist Tee.", "tipp": "In Großbritannien trinkt man ihn meist mit Milch." },
+    { "en": "water", "de": "Wasser", "art": "n", "satz": "I'd like some water, please.", "satzDe": "Ich hätte gern etwas Wasser, bitte.", "tipp": "Mit Kohlensäure: „sparkling“. Ohne: „still“.", "bild": "💧" },
+    { "en": "milk", "de": "Milch", "art": "n", "satz": "We haven't got any milk.", "satzDe": "Wir haben keine Milch.", "bild": "🥛" },
+    { "en": "sugar", "de": "Zucker", "art": "n", "satz": "Do you take sugar in your tea?", "satzDe": "Nimmst du Zucker in den Tee?" },
+    { "en": "juice", "de": "Saft", "art": "n", "satz": "The orange juice is in the fridge.", "satzDe": "Der Orangensaft ist im Kühlschrank.", "bild": "🧃" },
+    { "en": "bread", "de": "Brot", "art": "n", "satz": "The bread is on the table.", "satzDe": "Das Brot liegt auf dem Tisch.", "tipp": "Nicht zählbar. Ein ganzes Brot heißt „a loaf of bread“.", "bild": "🍞" },
+    { "en": "cheese", "de": "Käse", "art": "n", "satz": "Would you like some cheese?", "satzDe": "Möchtest du etwas Käse?", "bild": "🧀" },
+    { "en": "egg", "de": "Ei", "art": "n", "satz": "I always have an egg for breakfast.", "satzDe": "Zum Frühstück esse ich immer ein Ei.", "bild": "🥚" },
+    { "en": "apple", "de": "Apfel", "art": "n", "satz": "There are some apples in the box.", "satzDe": "In der Kiste sind ein paar Äpfel.", "bild": "🍎" },
+    { "en": "cake", "de": "Kuchen", "auchDe": ["Torte"], "art": "n", "satz": "This cake is very good.", "satzDe": "Dieser Kuchen ist sehr gut.", "bild": "🍰" },
+    { "en": "food", "de": "Essen", "auchDe": ["Lebensmittel"], "auchEn": ["meal"], "art": "n", "satz": "The food here is great.", "satzDe": "Das Essen hier ist super." },
+    { "en": "vegetable", "de": "Gemüse", "art": "n", "satz": "Biscuit doesn't eat any vegetables.", "satzDe": "Biscuit frisst kein Gemüse.", "tipp": "Meist Mehrzahl: vegetables. Gesprochen „wedsch-te-bl“, also mit nur drei Silben." },
+    { "en": "meat", "de": "Fleisch", "art": "n", "satz": "Grace doesn't eat meat.", "satzDe": "Grace isst kein Fleisch.", "tipp": "Klingt genau wie „meet“ (treffen).", "bild": "🥩" },
+    { "en": "menu", "de": "Speisekarte", "auchDe": ["Karte"], "art": "n", "satz": "Is there any soup on the menu?", "satzDe": "Steht Suppe auf der Karte?", "tipp": "Falscher Freund: Das deutsche Menü heißt „set menu“." },
+    { "en": "bill", "de": "Rechnung", "auchEn": ["check"], "art": "n", "satz": "The bill, please.", "satzDe": "Die Rechnung, bitte.", "tipp": "In den USA heißt die Rechnung im Restaurant „check“." },
+    { "en": "cup", "de": "Tasse", "art": "n", "satz": "I'd like a cup of tea.", "satzDe": "Ich hätte gern eine Tasse Tee." },
+    { "en": "glass", "de": "Glas", "art": "n", "satz": "Would you like a glass of juice?", "satzDe": "Möchtest du ein Glas Saft?", "tipp": "Mehrzahl: glasses. Das heißt auch „Brille“." },
+    { "en": "hungry", "de": "hungrig", "art": "adj", "satz": "Are you hungry?", "satzDe": "Hast du Hunger?", "tipp": "„Ich habe Hunger“ heißt „I'm hungry“." },
+    { "en": "thirsty", "de": "durstig", "art": "adj", "satz": "The children are thirsty.", "satzDe": "Die Kinder haben Durst." },
+    { "en": "eat", "de": "essen", "auchDe": ["fressen"], "art": "v", "satz": "We usually eat at seven.", "satzDe": "Wir essen normalerweise um sieben." },
+    { "en": "drink", "de": "trinken", "auchDe": ["Getränk"], "art": "v", "satz": "What would you like to drink?", "satzDe": "Was möchten Sie trinken?" },
+    { "en": "order", "de": "bestellen", "art": "v", "satz": "Would you like to order?", "satzDe": "Möchten Sie bestellen?" },
+    { "en": "pay", "de": "bezahlen", "auchDe": ["zahlen"], "art": "v", "satz": "I'd like to pay, please.", "satzDe": "Ich möchte bitte zahlen." },
+    { "en": "I'd like", "de": "ich hätte gern", "auchDe": ["ich möchte"], "auchEn": ["I would like"], "art": "wendung", "satz": "I'd like a cheese sandwich.", "satzDe": "Ich hätte gern ein Käsesandwich.", "tipp": "Kurz für „I would like“. Viel höflicher als „I want“." }
+  ],
+  "grammatik": {
+    "titel": "some und any, zählbar und nicht zählbar, I'd like",
+    "erklaerung": [
+      "**Zählbar** ist, was du mit Zahlen zählen kannst: *an egg, two eggs*. **Nicht zählbar** sind zum Beispiel *water, milk, bread, cheese, money*. Sie haben kein *a* und keine Mehrzahl: *The bread is good.*",
+      "Zum Zählen hilft ein Gefäß oder ein Stück: *a cup of tea, a glass of water, a piece of cake*. Das *of* darf nicht fehlen. Beim Bestellen geht auch *two coffees, please*.",
+      "**some** heißt „etwas“ oder „ein paar“ und steht in normalen Aussagen: *There's some milk. There are some eggs.*",
+      "**any** steht in Fragen und Verneinungen: *Is there any milk?* *There isn't any milk* heißt „Es ist keine Milch da“.",
+      "Wenn du etwas anbietest, bleibt es bei *some*: *Would you like some tea?*",
+      "**I'd like** heißt „ich hätte gern“. Danach kommt ein Ding oder *to* mit einem Verb: *I'd like a coffee. I'd like to pay.* Die Frage dazu ist *Would you like ...?*"
+    ],
+    "tabelle": { "kopf": ["Satz", "zählbar", "nicht zählbar"], "zeilen": [["Aussage", "There are some apples.", "There's some milk."], ["Frage", "Are there any apples?", "Is there any milk?"], ["Verneinung", "There aren't any apples.", "There isn't any milk."], ["Angebot", "Would you like an apple?", "Would you like some milk?"]] },
+    "beispiele": [
+      { "en": "I'd like some bread and cheese.", "de": "Ich hätte gern etwas Brot und Käse." },
+      { "en": "Have you got any vegetables?", "de": "Habt ihr Gemüse?" },
+      { "en": "There isn't any sugar in my tea.", "de": "In meinem Tee ist kein Zucker." },
+      { "en": "We'd like two pieces of cake, please.", "de": "Wir hätten gern zwei Stück Kuchen, bitte." },
+      { "en": "Would you like to order?", "de": "Möchten Sie bestellen?" }
+    ],
+    "fallen": [
+      { "falsch": "I become a coffee, please.", "richtig": "I'd like a coffee, please.", "warum": "„Become“ heißt „werden“. So wirst du selbst zum Kaffee." },
+      { "falsch": "I'd like a cup tea.", "richtig": "I'd like a cup of tea.", "warum": "Zwischen Tasse und Tee gehört „of“." },
+      { "falsch": "We haven't got some milk.", "richtig": "We haven't got any milk.", "warum": "In der Verneinung wird aus „some“ „any“." },
+      { "falsch": "I have hunger.", "richtig": "I'm hungry.", "warum": "Hunger und Durst „ist“ man auf Englisch: I'm hungry, I'm thirsty." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "There's ___ milk in the fridge.", "optionen": ["some", "any", "two"], "richtig": 0, "warum": "In einer normalen Aussage steht „some“." },
+    { "t": "wahl", "frage": "Welches Wort ist nicht zählbar?", "optionen": ["egg", "apple", "bread"], "richtig": 2, "warum": "Man sagt nicht „two breads“, sondern „some bread“." },
+    { "t": "wahl", "frage": "Du möchtest höflich einen Kaffee bestellen.", "optionen": ["I become a coffee, please.", "I'd like a coffee, please.", "I like a coffee, please."], "richtig": 1, "warum": "„I like“ heißt nur „ich mag“. „Ich hätte gern“ ist „I'd like“." },
+    { "t": "luecke", "satz": "We haven't got ___ eggs.", "loesung": ["any"], "hilfe": "some oder any", "warum": "Der Satz ist verneint, also „any“." },
+    { "t": "luecke", "satz": "There are ___ apples on the table.", "loesung": ["some"], "hilfe": "some oder any" },
+    { "t": "luecke", "satz": "I'd like a ___ of tea, please.", "loesung": ["cup"], "hilfe": "Tasse" },
+    { "t": "luecke", "satz": "___ you like some cake?", "loesung": ["Would"], "hilfe": "Möchtest du ...?", "warum": "„Would you like“ bietet etwas an. „Do you like“ fragt, ob jemand etwas mag." },
+    { "t": "ordnen", "de": "Hast du Hunger?", "satz": "Are you hungry?", "stoerer": ["have"], "warum": "Hunger „ist“ man auf Englisch." },
+    { "t": "ordnen", "de": "Wir möchten bitte zahlen.", "satz": "We'd like to pay, please.", "stoerer": ["paying"], "warum": "Nach „I'd like“ steht ein Verb mit „to“." },
+    { "t": "ordnen", "de": "Im Kühlschrank ist kein Käse.", "satz": "There isn't any cheese in the fridge.", "auch": ["In the fridge there isn't any cheese."], "stoerer": ["some"] },
+    { "t": "uebersetzen", "de": "Die Rechnung, bitte.", "en": ["The bill, please.", "The check, please.", "Can I have the bill, please?"] },
+    { "t": "uebersetzen", "de": "Ich hätte gern ein Glas Wasser, bitte.", "en": ["I would like a glass of water, please.", "I would like to have a glass of water, please.", "A glass of water, please.", "Can I have a glass of water, please?", "Could I have a glass of water, please?"] },
+    { "t": "uebersetzen", "de": "Möchtest du etwas Käse?", "en": ["Would you like some cheese?", "Would you like any cheese?", "Would you like to have some cheese?", "Do you want some cheese?", "Do you want any cheese?"] },
+    { "t": "uebersetzen", "de": "Haben wir Milch?", "en": ["Have we got any milk?", "Do we have any milk?", "Have we got milk?", "Do we have milk?", "Have we got some milk?", "Do we have some milk?"] },
+    { "t": "fehler", "satz": "I'd like a cup coffee, please.", "richtig": ["I'd like a cup of coffee, please.", "I'd like a coffee, please."], "warum": "Zwischen „cup“ und „coffee“ fehlt „of“." },
+    { "t": "fehler", "satz": "There isn't some sugar in my tea.", "richtig": ["There isn't any sugar in my tea.", "There is no sugar in my tea.", "There is some sugar in my tea."], "warum": "In der Verneinung steht „any“." },
+    { "t": "umformen", "aufgabe": "Verneine den Satz.", "satz": "There are some eggs in the fridge.", "loesung": ["There are not any eggs in the fridge.", "There are no eggs in the fridge."], "warum": "Aus „some“ wird „any“." },
+    { "t": "umformen", "aufgabe": "Sag es höflicher, mit „would“.", "satz": "I want a glass of juice.", "loesung": ["I would like a glass of juice.", "I would like a glass of juice, please."] }
+  ],
+  "dialog": {
+    "titel": "A small breakfast",
+    "ort": "Samstag, ein Uhr. Mia und Tom sitzen in einem Café am Hafen.",
+    "namen": { "frau": "Ella" },
+    "zeilen": [
+      { "wer": "frau", "en": "Hi there! Would you like to order?", "de": "Hallo! Möchtet ihr bestellen?" },
+      { "wer": "mia", "en": "Yes, please. I'd like a cheese sandwich and a coffee with milk.", "de": "Ja, bitte. Ich hätte gern ein Käsesandwich und einen Kaffee mit Milch." },
+      { "wer": "frau", "en": "And for you?", "de": "Und für dich?" },
+      { "wer": "tom", "en": "I'd like some soup, two eggs, a salad and some chips.", "de": "Ich hätte gern eine Suppe, zwei Eier, einen Salat und Pommes." },
+      { "wer": "mia", "en": "Tom! That's lunch for four people!", "de": "Tom! Das ist Mittagessen für vier Leute!" },
+      { "wer": "tom", "en": "No, it's my breakfast. I always get up late on Saturdays.", "de": "Nein, das ist mein Frühstück. Samstags stehe ich immer spät auf." },
+      { "wer": "frau", "en": "Sorry, we haven't got any soup today.", "de": "Leider haben wir heute keine Suppe." },
+      { "wer": "tom", "en": "No problem. Then I'd like two pieces of apple cake.", "de": "Kein Problem. Dann hätte ich gern zwei Stück Apfelkuchen." },
+      { "wer": "frau", "en": "So, is everything okay? Would you like the bill?", "de": "So, ist alles in Ordnung? Möchtet ihr die Rechnung?" },
+      { "wer": "mia", "en": "Yes, please. Tom, are you okay?", "de": "Ja, bitte. Tom, alles in Ordnung?" },
+      { "wer": "tom", "en": "I haven't got any money. It's at home, on the table.", "de": "Ich habe kein Geld dabei. Es liegt zu Hause auf dem Tisch." },
+      { "wer": "mia", "en": "Next to your keys?", "de": "Neben deinen Schlüsseln?" },
+      { "wer": "tom", "en": "Yes. Oh no. Next to my keys.", "de": "Ja. Oh nein. Neben meinen Schlüsseln." },
+      { "wer": "mia", "en": "I'd like to pay for two, please. And one more coffee for my neighbour.", "de": "Ich möchte bitte für zwei zahlen. Und noch einen Kaffee für meinen Nachbarn." }
+    ],
+    "fragen": [
+      { "frage": "What does Mia drink?", "optionen": ["tea with milk", "coffee with milk", "apple juice"], "richtig": 1 },
+      { "frage": "What haven't they got today?", "optionen": ["soup", "eggs", "cake"], "richtig": 0 },
+      { "frage": "Where is Tom's money?", "optionen": ["in the café", "at work", "at home"], "richtig": 2 },
+      { "frage": "What is Tom's second problem?", "optionen": ["He's still hungry.", "He hasn't got his keys.", "He doesn't like his cake."], "richtig": 1 }
+    ]
+  },
+  "lesen": {
+    "titel": "Great cake, small café",
+    "art": "Bewertung im Internet",
+    "absaetze": [
+      "We often go to the Harbour Café on Sundays. The food is great. I always order eggs and vegetables on toast. My husband loves the apple cake.",
+      "There are two problems. The café is small, so there aren't any free tables after eleven o'clock. And they haven't got any oat milk for my coffee.",
+      "But the people are very friendly. My daughter is three and she always gets an apple and a big smile. We love it!"
+    ],
+    "hilfe": [{ "en": "harbour", "de": "Hafen" }, { "en": "so", "de": "deshalb" }, { "en": "free", "de": "frei" }, { "en": "oat milk", "de": "Hafermilch" }, { "en": "friendly", "de": "freundlich" }, { "en": "smile", "de": "Lächeln" }],
+    "fragen": [
+      { "frage": "When do they go to the café?", "optionen": ["on Fridays", "on Saturdays", "on Sundays"], "richtig": 2 },
+      { "frage": "Who loves the apple cake?", "optionen": ["the husband", "the daughter", "the waiter"], "richtig": 0 },
+      { "frage": "What is a problem?", "optionen": ["The people aren't nice.", "There isn't any oat milk.", "The food isn't good."], "richtig": 1 },
+      { "frage": "What does the daughter get?", "optionen": ["an apple", "a piece of cake", "some juice"], "richtig": 0 }
+    ]
+  },
+  "aussprache": {
+    "titel": "Kurzes i und langes ie: „it“ und „eat“",
+    "erklaerung": "Bei „eat“, „tea“ und „cheese“ ist der Laut lang, und die Lippen gehen breit wie beim Lächeln. Bei „it“, „milk“ und „drink“ ist er kurz und locker, fast ein bisschen in Richtung „e“.",
+    "paare": [["eat", "it"], ["sheep", "ship"], ["leave", "live"], ["seat", "sit"], ["cheap", "chip"], ["beans", "bins"]],
+    "saetze": ["Would you like milk in your tea?", "Three teas and six drinks, please.", "This cheese is good. Eat it!"]
+  },
+  "sprechen": {
+    "situation": "Du hast Hunger und setzt dich in Bristol in ein kleines Café.",
+    "deineRolle": "Du bist Gast, bestellst und bezahlst am Ende.",
+    "rolleKi": "You are Harry, a friendly waiter in a small café in Bristol. You have got sandwiches, eggs, apple cake, tea, coffee and juice, but no soup today. Take the learner's order, ask one short question at a time and bring the bill at the end.",
+    "start": "Hello! What would you like to drink?",
+    "aufgaben": ["Bestell etwas zu trinken und zu essen.", "Frag, ob es Suppe oder Kuchen gibt.", "Bitte um die Rechnung."],
+    "redemittel": [
+      { "en": "I'd like a ..., please.", "de": "Ich hätte gern ..., bitte." },
+      { "en": "Have you got any ...?", "de": "Haben Sie ...?" },
+      { "en": "With milk, please. No sugar.", "de": "Mit Milch, bitte. Ohne Zucker." },
+      { "en": "That's all, thank you.", "de": "Das ist alles, danke." },
+      { "en": "It's very good!", "de": "Es ist sehr gut!" },
+      { "en": "The bill, please.", "de": "Die Rechnung, bitte." }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Dein Team frühstückt am Freitag zusammen. Bestell das Essen per Nachricht bei einem Café.",
+    "punkte": ["Schreib, für wann und für wie viele Leute du bestellst.", "Bestell etwas zu essen und zu trinken.", "Schreib, was jemand nicht isst.", "Frag, ob es noch etwas anderes gibt."],
+    "woerter": 40,
+    "muster": "Hello! We'd like to order breakfast for Friday at nine o'clock. We're six people. We'd like some bread, some cheese and six eggs. We'd also like coffee and orange juice. One colleague doesn't eat any meat. Have you got any apple cake? Thank you! Mia Brandt"
+  }
+}

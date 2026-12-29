@@ -1,0 +1,149 @@
+{
+  "stufe": "bu",
+  "nr": 3,
+  "titel": "You're on mute",
+  "thema": "Telefon und Videokonferenz",
+  "ziele": ["Du meldest dich am Telefon, lässt dich verbinden und hinterlässt eine Nachricht.", "Du löst Technikprobleme in Videokonferenzen mit den richtigen Worten.", "Du verschiebst Termine und klärst Uhrzeiten über Zeitzonen hinweg."],
+  "woerter": [
+    { "en": "extension", "de": "Durchwahl", "auchDe": ["Durchwahlnummer", "Nebenstelle"], "auchEn": ["extension number"], "art": "n", "satz": "You can call me directly. My extension is 217.", "satzDe": "Sie können mich direkt anrufen. Meine Durchwahl ist 217." },
+    { "en": "voicemail", "de": "Mailbox", "auchDe": ["Anrufbeantworter"], "auchEn": ["answering machine", "answerphone"], "art": "n", "satz": "I keep getting her voicemail.", "satzDe": "Ich lande immer wieder auf ihrer Mailbox.", "tipp": "Falscher Freund: Eine „mailbox“ ist in den USA ein Briefkasten." },
+    { "en": "landline", "de": "Festnetz", "auchDe": ["Festnetzanschluss", "Festnetztelefon", "Festnetznummer"], "art": "n", "satz": "The signal is bad here, so please use the landline.", "satzDe": "Der Empfang ist hier schlecht, also ruf bitte auf dem Festnetz an." },
+    { "en": "time zone", "de": "Zeitzone", "art": "n", "satz": "Our team works in three different time zones.", "satzDe": "Unser Team arbeitet in drei verschiedenen Zeitzonen." },
+    { "en": "time slot", "de": "Zeitfenster", "auchDe": ["Termin"], "auchEn": ["slot", "time window", "window"], "art": "n", "satz": "The first free time slot is at half past two.", "satzDe": "Das erste freie Zeitfenster ist um halb drei." },
+    { "en": "connection", "de": "Verbindung", "art": "n", "satz": "The connection is better if I turn my camera off.", "satzDe": "Die Verbindung ist besser, wenn ich meine Kamera ausschalte." },
+    { "en": "background noise", "de": "Hintergrundgeräusch", "auchDe": ["Hintergrundgeräusche", "Hintergrundlärm"], "auchEn": ["noise in the background"], "art": "n", "satz": "Sorry about the background noise. I'm on a building site.", "satzDe": "Entschuldigen Sie die Hintergrundgeräusche. Ich bin auf einer Baustelle." },
+    { "en": "glitch", "de": "kleine technische Störung", "auchDe": ["Störung", "Panne", "Aussetzer", "technischer Fehler", "technische Störung"], "auchEn": ["technical problem", "hitch", "technical hitch"], "art": "n", "satz": "There was a glitch in the software, but it's fixed now.", "satzDe": "In der Software gab es eine kleine Störung, aber die ist jetzt behoben." },
+    { "en": "participant", "de": "Teilnehmer", "auchDe": ["Teilnehmerin"], "art": "n", "satz": "All participants will get the link by email.", "satzDe": "Alle Teilnehmer bekommen den Link per E-Mail." },
+    { "en": "availability", "de": "Verfügbarkeit", "art": "n", "satz": "Could you check the availability of rooms in June?", "satzDe": "Könnten Sie die Verfügbarkeit von Zimmern im Juni prüfen?" },
+    { "en": "frozen", "de": "eingefroren", "auchDe": ["hängen geblieben", "gefroren"], "art": "adj", "satz": "I think your screen is frozen.", "satzDe": "Ich glaube, dein Bildschirm ist eingefroren.", "tipp": "freeze, froze, frozen" },
+    { "en": "put through", "de": "durchstellen", "auchDe": ["verbinden"], "auchEn": ["connect"], "art": "v", "satz": "One moment, I'll put you through to the workshop.", "satzDe": "Einen Moment, ich stelle Sie in die Werkstatt durch.", "tipp": "put, put, put" },
+    { "en": "hang up", "de": "auflegen", "art": "v", "satz": "If a caller shouts at you, just hang up.", "satzDe": "Wenn dich ein Anrufer anschreit, leg einfach auf.", "tipp": "hang, hung, hung" },
+    { "en": "call back", "de": "zurückrufen", "auchEn": ["ring back", "phone back"], "art": "v", "satz": "I'm driving. Can I call you back in an hour?", "satzDe": "Ich fahre gerade Auto. Kann ich dich in einer Stunde zurückrufen?" },
+    { "en": "get back to", "de": "sich wieder melden bei", "auchDe": ["sich zurückmelden bei", "sich melden bei", "Bescheid geben"], "art": "v", "satz": "I'll check the price and get back to you today.", "satzDe": "Ich prüfe den Preis und melde mich heute wieder bei Ihnen." },
+    { "en": "get through", "de": "durchkommen", "auchDe": ["jemanden erreichen", "erreichen"], "auchEn": ["reach"], "art": "v", "satz": "I tried the hotline all morning but couldn't get through.", "satzDe": "Ich habe es den ganzen Vormittag bei der Hotline versucht, bin aber nicht durchgekommen." },
+    { "en": "cut off", "de": "unterbrechen", "auchDe": ["die Verbindung trennen", "trennen", "abschneiden"], "auchEn": ["interrupt", "disconnect"], "art": "v", "satz": "Sorry, we were cut off. What were you saying?", "satzDe": "Entschuldigung, wir wurden unterbrochen. Was haben Sie gerade gesagt?", "tipp": "cut, cut, cut. Am Telefon fast immer im Passiv." },
+    { "en": "speak up", "de": "lauter sprechen", "auchDe": ["lauter reden"], "auchEn": ["speak louder", "talk louder"], "art": "v", "satz": "Could you speak up a bit? It's very loud here.", "satzDe": "Könnten Sie etwas lauter sprechen? Hier ist es sehr laut." },
+    { "en": "mute", "de": "stummschalten", "auchDe": ["stumm schalten"], "art": "v", "satz": "Please mute yourself when you're not speaking.", "satzDe": "Bitte schaltet euch stumm, wenn ihr nicht sprecht.", "bild": "🔇" },
+    { "en": "postpone", "de": "verschieben", "auchDe": ["aufschieben", "vertagen"], "auchEn": ["put off", "push back", "reschedule"], "art": "v", "satz": "Three people are ill, so we have to postpone the training.", "satzDe": "Drei Leute sind krank, also müssen wir die Schulung verschieben.", "tipp": "Nur auf später. Auf früher heißt „bring forward“." },
+    { "en": "bring forward", "de": "vorverlegen", "auchDe": ["vorziehen"], "auchEn": ["move forward", "move up"], "art": "v", "satz": "Could we bring the meeting forward to nine o'clock?", "satzDe": "Könnten wir die Besprechung auf neun Uhr vorverlegen?", "tipp": "bring, brought, brought" },
+    { "en": "reschedule", "de": "einen neuen Termin vereinbaren", "auchDe": ["verlegen", "neu ansetzen", "verschieben", "umplanen"], "auchEn": ["rearrange", "move"], "art": "v", "satz": "I can't make it on Friday. Can we reschedule?", "satzDe": "Am Freitag schaffe ich es nicht. Können wir einen neuen Termin vereinbaren?" },
+    { "en": "leave a message", "de": "eine Nachricht hinterlassen", "auchDe": ["etwas ausrichten lassen"], "art": "wendung", "satz": "Please leave a message after the tone.", "satzDe": "Bitte hinterlassen Sie eine Nachricht nach dem Signalton." },
+    { "en": "May I ask who's calling?", "de": "Darf ich fragen, wer anruft?", "auchDe": ["Mit wem spreche ich, bitte?", "Wer ist am Apparat, bitte?", "Wer spricht, bitte?"], "auchEn": ["Can I ask who's calling?", "Could I ask who's calling?", "Who's calling, please?", "Who is speaking, please?"], "art": "wendung", "satz": "She's in a meeting. May I ask who's calling?", "satzDe": "Sie ist in einer Besprechung. Darf ich fragen, wer anruft?" },
+    { "en": "Bear with me.", "de": "Einen Moment bitte.", "auchDe": ["Einen Augenblick bitte.", "Einen Moment Geduld bitte.", "Haben Sie einen Moment Geduld.", "Moment bitte."], "auchEn": ["One moment, please.", "Just a moment, please.", "Just a moment.", "Hold on, please.", "Hold on."], "art": "wendung", "satz": "Bear with me. I'm just opening your file.", "satzDe": "Einen Moment bitte. Ich öffne gerade Ihre Akte." }
+  ],
+  "grammatik": {
+    "titel": "Telefonverben: call back, put through, get back to",
+    "erklaerung": [
+      "Am Telefon brauchst du viele Verben aus zwei Teilen: **call back**, **put through**, **cut off**. Das zweite Wort ändert die Bedeutung. Lern sie als Paar.",
+      "Bei den meisten darf ein Name vor oder hinter dem zweiten Teil stehen: *call the customer back* oder *call back the customer*.",
+      "Ein kurzes Wort wie **me, you, him, her, it, them** steht immer dazwischen: *I'll call you back.* Niemals: call back you.",
+      "Verben, die mit **to** oder **with** enden, lassen sich nicht trennen: *I'll get back to you.* Hier steht die Person hinten, auch als kurzes Wort.",
+      "Sofortige Zusagen brauchen **will**, meist kurz: *I'll put you through.* Im Deutschen reicht die Gegenwart („ich verbinde Sie“), im Englischen nicht."
+    ],
+    "tabelle": { "kopf": ["Verb", "mit Namen", "mit kurzem Wort"], "zeilen": [["call back", "call Mr Hall back", "call him back"], ["put through", "put the customer through", "put her through"], ["cut off", "cut the caller off", "cut me off"], ["bring forward", "bring the meeting forward", "bring it forward"], ["get back to", "get back to Mr Hall", "get back to him"], ["get through to", "get through to the office", "get through to them"]] },
+    "beispiele": [
+      { "en": "Could you put me through to the service team, please?", "de": "Könnten Sie mich bitte mit dem Kundendienst verbinden?" },
+      { "en": "I'll find out and get back to you by noon.", "de": "Ich finde es heraus und melde mich bis Mittag bei Ihnen." },
+      { "en": "This is Mia Brandt from Tidewell.", "de": "Hier ist Mia Brandt von Tidewell." },
+      { "en": "I'm sorry, she's on another line. Can I ask her to call you back?", "de": "Tut mir leid, sie spricht gerade auf der anderen Leitung. Soll sie Sie zurückrufen?" },
+      { "en": "Your sound keeps cutting out. Could you turn your video off?", "de": "Ihr Ton setzt immer wieder aus. Könnten Sie Ihr Video ausschalten?" }
+    ],
+    "fallen": [
+      { "falsch": "Here is Mia Brandt.", "richtig": "This is Mia Brandt.", "warum": "Am Telefon meldest du dich mit „This is ...“ oder nur mit deinem Namen und „speaking“." },
+      { "falsch": "I'll call back you later.", "richtig": "I'll call you back later.", "warum": "Kurze Wörter wie „you“ stehen zwischen den beiden Teilen." },
+      { "falsch": "I call you back in five minutes.", "richtig": "I'll call you back in five minutes.", "warum": "Eine Zusage braucht „will“." },
+      { "falsch": "You can reach me under this number.", "richtig": "You can reach me on this number.", "warum": "„Unter einer Nummer“ heißt „on“, in den USA „at“." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "Du rufst bei einer Firma an. Wie meldest du dich?", "optionen": ["Here is Jana Weber.", "This is Jana Weber.", "I am here Jana Weber."], "richtig": 1, "warum": "Am Telefon heißt „Hier ist ...“ immer „This is ...“." },
+    { "t": "wahl", "frage": "Der andere bewegt die Lippen, aber du hörst nichts. Was sagst du?", "optionen": ["You're hung up.", "You're put through.", "You're on mute."], "richtig": 2 },
+    { "t": "wahl", "frage": "The meeting has been ___ from 3 p.m. to 1 p.m.", "optionen": ["brought forward", "postponed", "put through"], "richtig": 0, "warum": "Der Termin ist jetzt früher. „Postponed“ wäre später." },
+    { "t": "wahl", "frage": "Could you put ___ to the service team, please?", "optionen": ["through me", "me through", "me"], "richtig": 1, "warum": "Das kurze Wort „me“ steht zwischen „put“ und „through“." },
+    { "t": "luecke", "satz": "Sorry, it's very loud here. Could you speak ___ a little?", "loesung": ["up"], "de": "Entschuldigung, hier ist es sehr laut. Könnten Sie etwas lauter sprechen?" },
+    { "t": "luecke", "satz": "I'll have a look and get back ___ you this afternoon.", "loesung": ["to"], "de": "Ich sehe nach und melde mich heute Nachmittag wieder bei Ihnen." },
+    { "t": "luecke", "satz": "Please don't ___ up. I'll put you through right away.", "loesung": ["hang"], "de": "Bitte legen Sie nicht auf. Ich verbinde Sie sofort." },
+    { "t": "luecke", "satz": "I've been trying to ___ through to the tax office all morning.", "loesung": ["get"], "de": "Ich versuche schon den ganzen Vormittag, beim Finanzamt durchzukommen." },
+    { "t": "ordnen", "de": "Ich rufe Sie in zehn Minuten zurück.", "satz": "I'll call you back in ten minutes.", "auch": ["In ten minutes I'll call you back."], "stoerer": ["to"] },
+    { "t": "ordnen", "de": "Könnten Sie mich mit Frau Ford verbinden?", "satz": "Could you put me through to Ms Ford?", "stoerer": ["with"], "warum": "„Verbinden mit“ heißt „put through to“." },
+    { "t": "ordnen", "de": "Sollen wir das Treffen auf nächste Woche verschieben?", "satz": "Shall we postpone the meeting until next week?", "stoerer": ["on"] },
+    { "t": "uebersetzen", "de": "Möchten Sie eine Nachricht hinterlassen?", "en": ["Would you like to leave a message?", "Do you want to leave a message?", "Would you like to leave me a message?"] },
+    { "t": "uebersetzen", "de": "Wir wurden unterbrochen. (am Telefon)", "en": ["We were cut off.", "We got cut off.", "We have been cut off.", "We were disconnected.", "We got disconnected.", "We were interrupted."] },
+    { "t": "uebersetzen", "de": "Ich melde mich morgen wieder bei Ihnen. (mit „get back“)", "en": ["I will get back to you tomorrow.", "Tomorrow I will get back to you.", "I am going to get back to you tomorrow."] },
+    { "t": "uebersetzen", "de": "Können wir den Anruf vorverlegen? (mit „bring“)", "en": ["Can we bring the call forward?", "Can we bring forward the call?", "Could we bring the call forward?", "Could we bring forward the call?", "Can we bring the phone call forward?", "Could we bring the phone call forward?"] },
+    { "t": "fehler", "satz": "You can reach me under this number.", "richtig": ["You can reach me on this number.", "You can reach me at this number."], "warum": "„Unter einer Nummer“ heißt „on“, amerikanisch „at“." },
+    { "t": "fehler", "satz": "He isn't here at the moment. He'll call back you this afternoon.", "richtig": ["He isn't here at the moment. He'll call you back this afternoon."], "warum": "„You“ gehört zwischen „call“ und „back“." },
+    { "t": "umformen", "aufgabe": "Ersetze „Mr Miller“ durch „him“.", "satz": "Could you call back Mr Miller?", "loesung": ["Could you call him back?"], "warum": "Mit „him“ geht nur die Mitte." }
+  ],
+  "dialog": {
+    "titel": "Nine o'clock sharp",
+    "ort": "Besprechungsraum bei Tidewell, Donnerstag, 14 Uhr. Um 15 Uhr soll Jack anrufen.",
+    "zeilen": [
+      { "wer": "mia", "en": "We've got an hour before Jack's call. Could you test the camera while I have lunch?", "de": "Wir haben noch eine Stunde bis zu Jacks Anruf. Könntest du die Kamera testen, während ich esse?" },
+      { "wer": "tom", "en": "Sure. It works. I can see myself, my crisps and ... a man with no sound.", "de": "Klar. Läuft. Ich sehe mich, meine Chips und ... einen Mann ohne Ton." },
+      { "wer": "mia", "en": "What man? That's Jack! He's an hour early!", "de": "Was für einen Mann? Das ist Jack! Er ist eine Stunde zu früh!" },
+      { "wer": "tom", "en": "Hello, Jack! You're on mute!", "de": "Hallo, Jack! Ihr Mikro ist stumm!" },
+      { "wer": "jack", "en": "Is that better? Good morning! Nine o'clock sharp, just like you said.", "de": "Ist es so besser? Guten Morgen! Punkt neun Uhr, genau wie Sie gesagt haben." },
+      { "wer": "mia", "en": "Good morning! But it's only two o'clock here. I thought you were six hours behind us.", "de": "Guten Morgen! Aber hier ist es erst zwei. Ich dachte, Sie sind sechs Stunden hinter uns." },
+      { "wer": "jack", "en": "Usually, yeah. But we changed our clocks last weekend.", "de": "Normalerweise schon. Aber wir haben letztes Wochenende die Uhren umgestellt." },
+      { "wer": "mia", "en": "And ours don't change for another two weeks. I'm so sorry! Shall I call you back in an hour?", "de": "Und unsere werden erst in zwei Wochen umgestellt. Das tut mir so leid! Soll ich Sie in einer Stunde zurückrufen?" },
+      { "wer": "jack", "en": "No, now is fine. But what's that background noise? The connection sounds terrible.", "de": "Nein, jetzt passt es. Aber was ist das für ein Geräusch im Hintergrund? Die Verbindung klingt furchtbar." },
+      { "wer": "tom", "en": "That's me. Cheese and onion. Sorry, I'll mute myself.", "de": "Das bin ich. Käse und Zwiebel. Entschuldigung, ich schalte mich stumm." },
+      { "wer": "jack", "en": "Nice to put a face to the name, Tom! The hat is in the mail, by the way.", "de": "Schön, endlich ein Gesicht zum Namen zu haben, Tom! Der Hut ist übrigens in der Post." },
+      { "wer": "mia", "en": "Tom? We can't hear you. Now you're on mute.", "de": "Tom? Wir hören dich nicht. Jetzt bist du stumm." },
+      { "wer": "tom", "en": "I said he's the best customer we've ever had.", "de": "Ich habe gesagt, er ist der beste Kunde, den wir je hatten." },
+      { "wer": "jack", "en": "I've only bought ten bikes so far. But keep talking.", "de": "Ich habe bisher nur zehn Räder gekauft. Aber reden Sie ruhig weiter." }
+    ],
+    "fragen": [
+      { "frage": "Why is Jack an hour early?", "optionen": ["He is keen to finish quickly.", "The clocks in the US have already changed.", "Mia wrote the wrong day."], "richtig": 1 },
+      { "frage": "What is the first problem on the call?", "optionen": ["Nobody can hear Jack.", "The camera doesn't work.", "Tom has hung up."], "richtig": 0 },
+      { "frage": "What is the background noise?", "optionen": ["the machines in the workshop", "Tom eating crisps", "a bad connection"], "richtig": 1 },
+      { "frage": "What does Jack want to do about the time?", "optionen": ["postpone the call until next week", "call back in an hour", "talk now"], "richtig": 2 }
+    ]
+  },
+  "lesen": {
+    "titel": "Video calls: a few house rules",
+    "art": "Rundmail an alle Mitarbeitenden",
+    "absaetze": [
+      "Dear all, last Thursday an important customer from Chicago joined a call an hour early and met a bag of crisps before he met us. He was very nice about it, but next time we may not be so lucky. From Monday, these rules apply to all video calls with customers.",
+      "Before the call: check the time zone of every participant, especially in spring and autumn, when the clocks change on different dates in different countries. Send the invitation with both times, for example \"3 p.m. in Bristol, 9 a.m. in Chicago\". Test your camera and headset fifteen minutes in advance. If you need the meeting room, book a time slot in the calendar. Putting your coat on a chair doesn't count.",
+      "During the call: mute yourself when you aren't speaking. If there's a glitch, say so straight away. Nobody minds, and it's better than smiling at a frozen screen. If you're cut off, the person who sent the invitation calls the others back. Please don't all try at the same time. And please eat before or after the call.",
+      "If you can't make it, reschedule at least one day in advance. Make sure your voicemail says when you'll be back and who can help in the meantime. Always get back to callers within one working day, even if you don't have an answer yet. People can live with \"I don't know yet\". They can't live with silence.",
+      "If you have any questions, my extension is 201. Priya"
+    ],
+    "hilfe": [{ "en": "crisps", "de": "Chips" }, { "en": "apply to", "de": "gelten für" }, { "en": "it doesn't count", "de": "das zählt nicht" }, { "en": "straight away", "de": "sofort" }, { "en": "in the meantime", "de": "in der Zwischenzeit" }, { "en": "silence", "de": "Schweigen" }],
+    "fragen": [
+      { "frage": "What should staff write in the invitation?", "optionen": ["the time in both places", "the names of all the participants", "the rules for the call"], "richtig": 0 },
+      { "frage": "What should you do if there is a technical problem?", "optionen": ["smile and wait", "tell the others immediately", "leave the call and send an email"], "richtig": 1 },
+      { "frage": "The connection breaks. Who calls back?", "optionen": ["the customer", "everybody", "the person who invited the others"], "richtig": 2 },
+      { "frage": "A customer asks something and you don't know the answer. What does Priya expect?", "optionen": ["Wait until you have the answer.", "Contact the customer within a day anyway.", "Put the customer through to her."], "richtig": 1 }
+    ]
+  },
+  "aussprache": {
+    "titel": "Buchstabieren am Telefon: A, E, I",
+    "erklaerung": "Diese drei verwechseln Deutsche am häufigsten. A klingt wie „ej“ in „day“. E klingt wie ein langes deutsches i. I klingt wie „ei“. Dazu G wie „dschi“ und J wie „dschej“. Sprich langsam und mach nach drei Buchstaben eine Pause.",
+    "saetze": ["It's Brandt: B, R, A, N, D, T.", "That's E for Echo, not I for India.", "Is that G for Golf or J for Juliet?", "My name is Meier: M, E, I, E, R."]
+  },
+  "sprechen": {
+    "situation": "Du rufst bei einer britischen Firma an und willst Frau Ford sprechen. Sie ist nicht da.",
+    "deineRolle": "Du bist Kundin oder Kunde. Dein Liefertermin am Donnerstag passt nicht, du brauchst einen neuen.",
+    "rolleKi": "You are the receptionist at Ford and Lane, a British office furniture company. Ms Ford is in a meeting until 3 p.m. Offer to take a message, ask the caller to spell their name and repeat the phone number to check it.",
+    "start": "Ford and Lane, good afternoon. How can I help you?",
+    "aufgaben": ["Melde dich mit Namen und lass dich mit Frau Ford verbinden.", "Hinterlass eine Nachricht mit deinem Anliegen und buchstabiere deinen Namen.", "Gib deine Nummer an und bitte um einen Rückruf bis heute Abend."],
+    "redemittel": [
+      { "en": "Hello, this is ... from ...", "de": "Guten Tag, hier ist ... von ..." },
+      { "en": "Could you put me through to Ms Ford, please?", "de": "Könnten Sie mich bitte mit Frau Ford verbinden?" },
+      { "en": "Could I leave a message?", "de": "Könnte ich eine Nachricht hinterlassen?" },
+      { "en": "I'll spell that for you.", "de": "Ich buchstabiere es Ihnen." },
+      { "en": "Could you ask her to call me back by six?", "de": "Könnten Sie sie bitten, mich bis sechs Uhr zurückzurufen?" },
+      { "en": "You can reach me on ...", "de": "Sie erreichen mich unter ..." },
+      { "en": "Sorry, could you repeat that?", "de": "Entschuldigung, könnten Sie das wiederholen?" }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Du musst eine Videokonferenz mit einer Kundin in New York verschieben. Schreib ihr eine E-Mail.",
+    "punkte": ["Entschuldige dich und nenn kurz den Grund.", "Schlag zwei neue Zeitfenster vor, jeweils mit beiden Uhrzeiten.", "Biete eine Lösung an, falls es dringend ist.", "Bitte um eine Bestätigung."],
+    "woerter": 100,
+    "muster": "Subject: Our call on Thursday: could we reschedule? Dear Ms Carter, I'm afraid I have to postpone our video call on Thursday. Two of my colleagues are ill, and I have to run the workshop myself this week. I'm very sorry about that. Would next Tuesday at 3 p.m. in Berlin, 9 a.m. in New York, work for you? I'm also free on Wednesday between 4 and 6 p.m., which is 10 a.m. to noon for you. If anything is urgent, you can reach me on my mobile at any time. Could you please confirm which time slot suits you better? Kind regards, Jana Weber"
+  }
+}

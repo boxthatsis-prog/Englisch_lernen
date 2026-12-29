@@ -1,0 +1,148 @@
+{
+  "stufe": "b1",
+  "nr": 12,
+  "titel": "Get on with it",
+  "thema": "Alltagsgespräche führen",
+  "ziele": ["Du verstehst und benutzt die häufigsten Verben mit up, out und off.", "Du verbindest deine Sätze flüssig, zum Beispiel mit however, unless und so that.", "Du löst kleine Pannen im Gespräch."],
+  "woerter": [
+    { "en": "get on with", "de": "weitermachen mit", "auchDe": ["vorankommen mit", "sich verstehen mit", "auskommen mit"], "auchEn": ["carry on with", "continue with"], "art": "v", "satz": "Let's get on with the work.", "satzDe": "Lass uns mit der Arbeit weitermachen.", "tipp": "Mit Menschen: „I get on well with her“ heißt „Ich verstehe mich gut mit ihr“." },
+    { "en": "find out", "de": "herausfinden", "auchDe": ["erfahren"], "art": "v", "satz": "Did you find out his name?", "satzDe": "Hast du seinen Namen herausgefunden?" },
+    { "en": "look into", "de": "nachgehen", "auchDe": ["einer Sache nachgehen", "prüfen", "untersuchen", "sich ansehen"], "auchEn": ["check", "investigate"], "art": "v", "satz": "I'll look into the problem tomorrow.", "satzDe": "Ich gehe dem Problem morgen nach." },
+    { "en": "put off", "de": "verschieben", "auchDe": ["aufschieben"], "auchEn": ["postpone", "delay"], "art": "v", "satz": "Don't put it off until tomorrow.", "satzDe": "Verschieb es nicht auf morgen.", "tipp": "put, put, put" },
+    { "en": "run out of", "de": "nicht mehr haben", "auchDe": ["keine mehr haben", "ausgehen", "aufbrauchen"], "art": "v", "satz": "We've run out of milk.", "satzDe": "Wir haben keine Milch mehr.", "tipp": "run, ran, run" },
+    { "en": "turn up", "de": "auftauchen", "auchDe": ["erscheinen", "kommen"], "auchEn": ["show up", "appear"], "art": "v", "satz": "Only three people turned up.", "satzDe": "Nur drei Leute sind aufgetaucht." },
+    { "en": "come up with", "de": "sich ausdenken", "auchDe": ["einfallen", "auf eine Idee kommen"], "auchEn": ["think of"], "art": "v", "satz": "She always comes up with clever plans.", "satzDe": "Sie denkt sich immer kluge Pläne aus." },
+    { "en": "figure out", "de": "herausbekommen", "auchDe": ["verstehen", "dahinterkommen", "herausfinden"], "auchEn": ["work out", "find out"], "art": "v", "satz": "I can't figure out this machine.", "satzDe": "Ich bekomme nicht heraus, wie dieses Gerät funktioniert." },
+    { "en": "set up", "de": "einrichten", "auchDe": ["aufbauen", "gründen"], "art": "v", "satz": "Can you help me set up the printer?", "satzDe": "Kannst du mir helfen, den Drucker einzurichten?", "tipp": "Eine Firma gründen: set up a company." },
+    { "en": "carry on", "de": "weitermachen", "auchDe": ["fortfahren"], "auchEn": ["continue", "go on", "keep going"], "art": "v", "satz": "Sorry, please carry on.", "satzDe": "Entschuldigung, bitte mach weiter." },
+    { "en": "call off", "de": "absagen", "auchEn": ["cancel"], "art": "v", "satz": "They called off the match.", "satzDe": "Sie haben das Spiel abgesagt." },
+    { "en": "bring up", "de": "zur Sprache bringen", "auchDe": ["ansprechen", "großziehen"], "auchEn": ["mention"], "art": "v", "satz": "Please don't bring that up again.", "satzDe": "Bitte bring das nicht wieder zur Sprache.", "tipp": "bring, brought, brought. Kinder großziehen heißt auch „bring up“." },
+    { "en": "break down", "de": "kaputtgehen", "auchDe": ["liegen bleiben", "eine Panne haben"], "art": "v", "satz": "If the car breaks down, call me.", "satzDe": "Wenn das Auto kaputtgeht, ruf mich an.", "tipp": "Nur für Fahrzeuge und Maschinen. Ein Glas „breaks“." },
+    { "en": "go ahead", "de": "nur zu", "auchDe": ["mach ruhig", "leg los", "anfangen", "loslegen"], "art": "wendung", "satz": "Go ahead, I'm listening.", "satzDe": "Nur zu, ich höre." },
+    { "en": "let down", "de": "im Stich lassen", "auchDe": ["enttäuschen"], "auchEn": ["disappoint"], "art": "v", "satz": "I won't let you down.", "satzDe": "Ich lasse dich nicht im Stich.", "tipp": "Die Person steht in der Mitte: let somebody down." },
+    { "en": "put up with", "de": "sich gefallen lassen", "auchDe": ["ertragen", "hinnehmen", "sich abfinden mit"], "art": "v", "satz": "I don't have to put up with this.", "satzDe": "Das muss ich mir nicht gefallen lassen." },
+    { "en": "however", "de": "jedoch", "auchDe": ["allerdings", "aber"], "auchEn": ["but"], "art": "adv", "satz": "The flat is small. However, it's very bright.", "satzDe": "Die Wohnung ist klein. Sie ist jedoch sehr hell." },
+    { "en": "therefore", "de": "deshalb", "auchDe": ["daher", "deswegen", "folglich"], "auchEn": ["that's why", "so"], "art": "adv", "satz": "The bridge is closed. Therefore, the bus is late.", "satzDe": "Die Brücke ist gesperrt. Deshalb hat der Bus Verspätung.", "tipp": "Eher geschrieben. Beim Reden reicht „so“." },
+    { "en": "besides", "de": "außerdem", "auchDe": ["überdies", "darüber hinaus"], "auchEn": ["also", "in addition"], "art": "adv", "satz": "I'm tired. Besides, it's raining.", "satzDe": "Ich bin müde. Außerdem regnet es.", "tipp": "Mit s am Ende. „Beside“ heißt „neben“." },
+    { "en": "as long as", "de": "solange", "auchDe": ["sofern", "vorausgesetzt"], "art": "konj", "satz": "You can stay as long as you're quiet.", "satzDe": "Du kannst bleiben, solange du leise bist." },
+    { "en": "in case", "de": "für den Fall, dass", "auchDe": ["falls"], "art": "konj", "satz": "Take a key in case I'm out.", "satzDe": "Nimm einen Schlüssel mit für den Fall, dass ich nicht da bin.", "tipp": "Für etwas, das du vorsorglich tust. Für eine Bedingung steht „if“." },
+    { "en": "unless", "de": "es sei denn", "auchDe": ["außer wenn", "wenn nicht"], "art": "konj", "satz": "I'll walk unless it rains.", "satzDe": "Ich gehe zu Fuß, es sei denn, es regnet." },
+    { "en": "so that", "de": "damit", "art": "konj", "satz": "Speak slowly so that everyone understands.", "satzDe": "Sprich langsam, damit alle es verstehen." },
+    { "en": "otherwise", "de": "sonst", "auchDe": ["andernfalls", "ansonsten"], "auchEn": ["or", "or else"], "art": "adv", "satz": "Hurry up, otherwise we'll be late.", "satzDe": "Beeil dich, sonst kommen wir zu spät." },
+    { "en": "even though", "de": "obwohl", "auchEn": ["although", "though"], "art": "konj", "satz": "He came even though he was ill.", "satzDe": "Er kam, obwohl er krank war." }
+  ],
+  "grammatik": {
+    "titel": "Verben mit up, out, off und Wörter, die Sätze verbinden",
+    "erklaerung": [
+      "Ein **phrasal verb** ist ein Verb mit einem Wörtchen wie *up*, *out* oder *off*. Zusammen bedeuten sie etwas Neues: *turn* heißt „drehen“, *turn up* heißt „auftauchen“.",
+      "Viele kannst du trennen: *call off the meeting* oder *call the meeting off*. Ein kurzes Wort wie *it* oder *them* steht aber **immer in der Mitte**: *call it off*.",
+      "Andere trennst du nie, vor allem die mit zwei Wörtchen: *run out of milk*, *put up with it*, *look into it*.",
+      "**Sätze verbinden:** Nach *even though*, *unless*, *so that*, *in case* und *as long as* folgt ein ganzer Satz mit normaler Wortstellung. Auch für die Zukunft steht nach *unless*, *in case* und *as long as* die Gegenwart: *Take a coat in case it gets cold.*",
+      "**Zwei Sätze verknüpfen:** *However*, *therefore* und *besides* stehen gern am Satzanfang, mit Komma. Anders als im Deutschen dreht sich danach nichts um: *Therefore, we are late.* („Deshalb sind wir spät dran.“)"
+    ],
+    "tabelle": { "kopf": ["trennbar", "nie getrennt"], "zeilen": [["put it off", "look into it"], ["call it off", "put up with it"], ["figure it out", "run out of it"], ["set it up", "get on with it"], ["bring it up", "carry on with it"]] },
+    "beispiele": [
+      { "en": "We had to call off the trip.", "de": "Wir mussten den Ausflug absagen." },
+      { "en": "The trip? We had to call it off.", "de": "Der Ausflug? Den mussten wir absagen." },
+      { "en": "Even though it was raining, everybody turned up.", "de": "Obwohl es regnete, sind alle gekommen." },
+      { "en": "Write it down so that you don't forget it.", "de": "Schreib es auf, damit du es nicht vergisst." },
+      { "en": "The bikes are heavy. However, they're easy to ride.", "de": "Die Räder sind schwer. Sie lassen sich aber leicht fahren." },
+      { "en": "I won't go unless you come with me.", "de": "Ich gehe nicht hin, es sei denn, du kommst mit." }
+    ],
+    "fallen": [
+      { "falsch": "We have to put off it.", "richtig": "We have to put it off.", "warum": "„It“ und „them“ stehen immer zwischen Verb und Wörtchen." },
+      { "falsch": "Take an umbrella in case it will rain.", "richtig": "Take an umbrella in case it rains.", "warum": "Nach „in case“ steht die Gegenwart, auch wenn du die Zukunft meinst." },
+      { "falsch": "Therefore are we late.", "richtig": "Therefore, we are late.", "warum": "Nach „therefore“ bleibt die normale Wortstellung." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "We've run ___ coffee.", "optionen": ["out of", "off", "out from"], "richtig": 0 },
+    { "t": "wahl", "frage": "The match was called ___ because of the snow.", "optionen": ["out", "up", "off"], "richtig": 2, "warum": "„Absagen“ heißt „call off“." },
+    { "t": "wahl", "frage": "Yesterday I went to work ___ I was ill.", "optionen": ["unless", "even though", "so that"], "richtig": 1, "warum": "Es ist ein Gegensatz: obwohl." },
+    { "t": "wahl", "frage": "The meeting is on Friday. We can't ___.", "optionen": ["put off it", "put it off", "put it of"], "richtig": 1, "warum": "„It“ steht immer in der Mitte." },
+    { "t": "luecke", "satz": "Don't worry, I won't let you ___.", "loesung": ["down"], "hilfe": "im Stich lassen" },
+    { "t": "luecke", "satz": "She always comes ___ with the best ideas.", "loesung": ["up"], "hilfe": "sich ausdenken" },
+    { "t": "luecke", "satz": "Take a map in ___ you get lost.", "loesung": ["case"], "hilfe": "falls" },
+    { "t": "luecke", "satz": "I won't go ___ you come with me.", "loesung": ["unless"], "hilfe": "es sei denn" },
+    { "t": "ordnen", "de": "Nur fünf Leute sind aufgetaucht.", "satz": "Only five people turned up.", "stoerer": ["did"] },
+    { "t": "ordnen", "de": "Ich bekomme es nicht heraus.", "satz": "I can't figure it out.", "stoerer": ["of"], "warum": "„It“ steht zwischen „figure“ und „out“." },
+    { "t": "ordnen", "de": "Sprich lauter, damit dich alle hören können.", "satz": "Speak up so that everyone can hear you.", "auch": ["So that everyone can hear you, speak up."], "stoerer": ["for"] },
+    { "t": "uebersetzen", "de": "Wir haben keine Milch mehr.", "en": ["We have run out of milk.", "We have no more milk.", "We do not have any more milk.", "We have no milk left.", "We do not have any milk left.", "We have not got any milk left.", "We have not got any more milk.", "We are out of milk.", "There is no milk left.", "There is no more milk.", "We ran out of milk."] },
+    { "t": "uebersetzen", "de": "Ich verstehe mich gut mit meinem Chef.", "en": ["I get on well with my boss.", "I get along well with my boss.", "I have a good relationship with my boss.", "My boss and I get on well.", "My boss and I get along well.", "I get on with my boss well."] },
+    { "t": "uebersetzen", "de": "Beeil dich, sonst verpassen wir den Zug.", "en": ["Hurry up, otherwise we will miss the train.", "Hurry up, or we will miss the train.", "Hurry up, or else we will miss the train.", "Hurry, otherwise we will miss the train.", "Hurry, or we will miss the train.", "Hurry up, otherwise we are going to miss the train.", "Hurry up, or we are going to miss the train.", "Hurry, or else we will miss the train."], "warum": "Im Englischen brauchst du „will“, obwohl im Deutschen die Gegenwart steht." },
+    { "t": "uebersetzen", "de": "Sie kam, obwohl sie müde war.", "en": ["She came even though she was tired.", "She came although she was tired.", "She came though she was tired.", "Even though she was tired, she came.", "Although she was tired, she came.", "Though she was tired, she came."] },
+    { "t": "fehler", "satz": "This is the new printer. Can you set up it?", "richtig": ["This is the new printer. Can you set it up?"], "warum": "„It“ gehört zwischen „set“ und „up“." },
+    { "t": "fehler", "satz": "Take a coat in case it will get cold.", "richtig": ["Take a coat in case it gets cold."], "warum": "Nach „in case“ steht die Gegenwart." },
+    { "t": "umformen", "aufgabe": "Ersetze „the trip“ durch „it“.", "satz": "They called off the trip.", "loesung": ["They called it off."], "warum": "„It“ steht immer in der Mitte." }
+  ],
+  "dialog": {
+    "titel": "Twelve out of twelve",
+    "ort": "Der erste Tag von Mias Projekt. Zwölf Läden liefern heute zum ersten Mal mit Lastenrädern. Am Telefon meldet sich Jack, ein Kunde aus Chicago.",
+    "zeilen": [
+      { "wer": "tom", "en": "Bad news, Mia. One of the bikes has broken down on Park Street, and we've run out of batteries.", "de": "Schlechte Nachrichten, Mia. Eins der Räder ist in der Park Street liegen geblieben, und wir haben keine Akkus mehr." },
+      { "wer": "mia", "en": "OK, don't panic. Send Ali over with my bike.", "de": "Okay, keine Panik. Schick Ali mit meinem Rad hin." },
+      { "wer": "tom", "en": "Yours? But then you'll have to walk home.", "de": "Mit deinem? Dann musst du aber nach Hause laufen." },
+      { "wer": "mia", "en": "I can put up with that as long as the bread turns up on time. Hang on, Jack is calling. I'll put him on speaker.", "de": "Damit kann ich leben, solange das Brot pünktlich ankommt. Moment, Jack ruft an. Ich stelle ihn auf Lautsprecher." },
+      { "wer": "jack", "en": "Hi Mia! I just wanted to find out how the big day is going.", "de": "Hallo Mia! Ich wollte nur mal hören, wie der große Tag läuft." },
+      { "wer": "mia", "en": "Hi Jack. One bike has broken down. However, the other eleven are on the road.", "de": "Hallo Jack. Ein Rad ist kaputt. Die anderen elf sind aber unterwegs." },
+      { "wer": "jack", "en": "You could put the whole thing off until next week, you know.", "de": "Sie könnten das Ganze auch auf nächste Woche verschieben." },
+      { "wer": "mia", "en": "We could. But the shops need us today, and I won't let them down.", "de": "Könnten wir. Aber die Läden brauchen uns heute, und ich lasse sie nicht im Stich." },
+      { "wer": "jack", "en": "I like that. Most people only tell me the good news.", "de": "Das gefällt mir. Die meisten erzählen mir nur die guten Nachrichten." },
+      { "wer": "mia", "en": "You'd find out anyway. Besides, Tom is already looking into it.", "de": "Sie würden es sowieso erfahren. Außerdem kümmert sich Tom schon darum." },
+      { "wer": "jack", "en": "Is that Tom I can hear? It sounds like he's eating something.", "de": "Ist das Tom, den ich da höre? Es klingt, als würde er etwas essen." },
+      { "wer": "tom", "en": "Just a croissant, for energy! And Ali has just called: the bread has arrived. All twelve shops are happy.", "de": "Nur ein Croissant, für die Energie! Und Ali hat gerade angerufen: Das Brot ist da. Alle zwölf Läden sind zufrieden." },
+      { "wer": "jack", "en": "Twelve out of twelve! Listen, I've come up with an idea. What if we set up something like this in Chicago?", "de": "Zwölf von zwölf! Hören Sie mal, mir ist da etwas eingefallen. Wie wäre es, wenn wir so etwas in Chicago aufbauen?" },
+      { "wer": "mia", "en": "In Chicago? In winter?", "de": "In Chicago? Im Winter?" }
+    ],
+    "fragen": [
+      { "frage": "What is the problem at the beginning?", "optionen": ["It has started to rain.", "A bike has stopped working.", "A driver is ill."], "richtig": 1 },
+      { "frage": "How does Mia deal with the problem?", "optionen": ["She sends her own bike.", "She calls off the delivery.", "She drives a van herself."], "richtig": 0 },
+      { "frage": "What does Jack like about Mia?", "optionen": ["She is always early.", "She never has any problems.", "She also tells him bad news."], "richtig": 2 },
+      { "frage": "What is Jack's idea?", "optionen": ["a similar project in Chicago", "a holiday in Bristol", "a new kind of battery"], "richtig": 0 }
+    ]
+  },
+  "lesen": {
+    "titel": "Sorry I've been so quiet",
+    "art": "E-Mail an eine Freundin",
+    "absaetze": [
+      "Hi Anna, I've been putting off this email for weeks, so now I'm just going to get on with it.",
+      "The project has finally started! On the first day, one bike broke down and we ran out of batteries. However, nobody gave up, and by the evening all twelve shops had received their goods. Priya, who never says much, brought us a cake. I think that was a speech.",
+      "Do you remember the trouble with my landlord? He has repaired the bathroom at last, even though it took him three months. Besides, the cat has officially moved in. I brought it up when Mr Pike was in a good mood, and he said that I could keep it as long as it didn't scratch the doors. So far, it has only scratched Tom.",
+      "Tom and I get on better than ever. We had a silly misunderstanding in the autumn, but we sorted it out, and now he's part of my team. Grace is still saving the river.",
+      "Next month I might have to fly to Chicago. I can't tell you more yet, otherwise Priya will never trust me again. Come and visit me soon! Tell me early so that I can take a few days off. Unless you're afraid of cats, you can have my sofa. Love, Mia"
+    ],
+    "hilfe": [{ "en": "goods", "de": "Waren" }, { "en": "speech", "de": "Rede" }, { "en": "officially", "de": "offiziell" }, { "en": "be in a good mood", "de": "gute Laune haben" }, { "en": "scratch", "de": "zerkratzen, kratzen" }],
+    "fragen": [
+      { "frage": "How did the first day of the project end?", "optionen": ["Priya gave a long speech.", "All the shops got their goods.", "They had to stop at lunchtime."], "richtig": 1 },
+      { "frage": "Why can Mia keep the cat?", "optionen": ["The landlord has agreed.", "She has moved to a new flat.", "Nobody knows about it."], "richtig": 0 },
+      { "frage": "What does Mia say about Tom?", "optionen": ["He has left the company.", "He is still angry with her.", "They work together now."], "richtig": 2 },
+      { "frage": "What can't Mia talk about yet?", "optionen": ["the trip to Chicago", "the trouble with the bathroom", "Grace's plans for the river"], "richtig": 0 }
+    ]
+  },
+  "aussprache": {
+    "titel": "turn UP, call it OFF: das Wörtchen betonen",
+    "erklaerung": "Bei Verben mit *up*, *out* oder *off* liegt die Betonung meist auf dem Wörtchen, nicht auf dem Verb: „turn UP“, „figure it OUT“. Verbinde dabei alles zu einem einzigen Wort: „put it off“ klingt wie „pu-ti-toff“.",
+    "saetze": ["We can't put it off.", "Nobody turned up.", "I'll figure it out.", "They called it off."]
+  },
+  "sprechen": {
+    "situation": "Du planst mit deinem Freund Matt einen Ausflug für Samstag. Plötzlich geht einiges schief.",
+    "deineRolle": "Du willst den Ausflug retten.",
+    "rolleKi": "You are Matt, a friend who is planning a day trip with the other person for Saturday. Your car has broken down, the weather looks bad, and another friend can't come. You are a bit pessimistic and suggest calling it off, but you can be persuaded by a good plan.",
+    "start": "Bad news about Saturday. My car has broken down. Shall we just call it off?",
+    "aufgaben": ["Frag nach, was genau passiert ist.", "Denk dir einen anderen Plan aus und sag, warum er gut ist.", "Klärt, was ihr macht, falls es regnet."],
+    "redemittel": [
+      { "en": "Don't worry, we'll figure something out.", "de": "Keine Sorge, uns fällt schon etwas ein." },
+      { "en": "Let's not call it off.", "de": "Lass uns das nicht absagen." },
+      { "en": "I've come up with an idea.", "de": "Mir ist etwas eingefallen." },
+      { "en": "We could put it off until Sunday.", "de": "Wir könnten es auf Sonntag verschieben." },
+      { "en": "Even though it might rain, ...", "de": "Auch wenn es vielleicht regnet, ..." },
+      { "en": "Take a jacket in case ...", "de": "Nimm eine Jacke mit, falls ..." }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Eine Besprechung in deinem Team muss verschoben werden. Schreib allen eine Nachricht.",
+    "punkte": ["Sag, was verschoben wird und warum.", "Nenn den neuen Termin.", "Schreib, was alle bis dahin tun sollen.", "Schreib, was gilt, wenn jemand nicht kommen kann."],
+    "woerter": 90,
+    "muster": "Hi everyone, I'm afraid we have to put off tomorrow's meeting. The heating has broken down, and it's only twelve degrees in the office. Therefore, we're going to meet on Thursday at ten. Please carry on with your lists until then so that we don't lose any time. If you run out of ideas, ask Sofia, who came up with some great ones last week. If you can't come on Thursday, tell me today so that I can set up a video call. Bring a jumper, even though the heating will probably work again! Best wishes, Daniel"
+  }
+}

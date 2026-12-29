@@ -1,0 +1,149 @@
+{
+  "stufe": "b1",
+  "nr": 4,
+  "titel": "That's not allowed",
+  "thema": "Regeln, Ämter und Mietvertrag",
+  "ziele": ["Du sagst, was erlaubt, verboten und vereinbart ist.", "Du erzählst, was du tun musstest oder durftest.", "Du setzt dich gegenüber einem Vermieter höflich durch."],
+  "woerter": [
+    { "en": "move out", "de": "ausziehen", "art": "v", "satz": "We have to move out by June.", "satzDe": "Wir müssen bis Juni ausziehen.", "tipp": "Einziehen heißt „move in“, umziehen „move“." },
+    { "en": "tenant", "de": "Mieter", "auchDe": ["Mieterin"], "art": "n", "satz": "The new tenants are very quiet.", "satzDe": "Die neuen Mieter sind sehr ruhig." },
+    { "en": "tenancy agreement", "de": "Mietvertrag", "auchEn": ["rental agreement", "rental contract", "lease"], "art": "n", "satz": "Read the tenancy agreement carefully.", "satzDe": "Lies den Mietvertrag genau durch." },
+    { "en": "deposit", "de": "Kaution", "auchDe": ["Anzahlung"], "art": "n", "satz": "We got our deposit back last week.", "satzDe": "Wir haben letzte Woche unsere Kaution zurückbekommen." },
+    { "en": "give notice", "de": "kündigen", "auchDe": ["die Wohnung kündigen"], "auchEn": ["quit", "resign", "hand in your notice"], "art": "wendung", "satz": "I've found a new flat and given notice.", "satzDe": "Ich habe eine neue Wohnung gefunden und gekündigt.", "tipp": "„Notice“ ist auch die Kündigungsfrist: two months' notice." },
+    { "en": "permission", "de": "Erlaubnis", "auchDe": ["Genehmigung"], "art": "n", "satz": "You need permission to paint the walls.", "satzDe": "Du brauchst eine Erlaubnis, um die Wände zu streichen.", "tipp": "Ohne „a“ und ohne Mehrzahl." },
+    { "en": "council", "de": "Stadtverwaltung", "auchDe": ["Gemeinde", "Stadtrat", "Gemeinderat"], "art": "n", "satz": "The council collects our bins on Mondays.", "satzDe": "Die Stadtverwaltung leert unsere Mülltonnen montags." },
+    { "en": "fill in", "de": "ausfüllen", "auchEn": ["fill out", "complete"], "art": "v", "satz": "Please fill in this form.", "satzDe": "Bitte füllen Sie dieses Formular aus." },
+    { "en": "sign", "de": "unterschreiben", "art": "v", "satz": "Sign here, please.", "satzDe": "Bitte hier unterschreiben.", "tipp": "Das g ist stumm. Als Nomen ist „a sign“ ein Schild." },
+    { "en": "signature", "de": "Unterschrift", "art": "n", "satz": "We still need your signature.", "satzDe": "Wir brauchen noch Ihre Unterschrift." },
+    { "en": "fine", "de": "Bußgeld", "auchDe": ["Geldstrafe", "Strafe"], "auchEn": ["penalty"], "art": "n", "satz": "I had to pay a fine of £70.", "satzDe": "Ich musste 70 Pfund Bußgeld zahlen." },
+    { "en": "mould", "de": "Schimmel", "art": "n", "satz": "There's mould on the bathroom wall.", "satzDe": "An der Badezimmerwand ist Schimmel.", "tipp": "In den USA schreibt man „mold“." },
+    { "en": "damp", "de": "feucht", "auchEn": ["humid", "moist"], "art": "adj", "satz": "The bedroom is cold and damp.", "satzDe": "Das Schlafzimmer ist kalt und feucht.", "tipp": "Falscher Freund: „Dampf“ heißt „steam“." },
+    { "en": "drip", "de": "tropfen", "art": "v", "satz": "The tap in the bathroom drips all night.", "satzDe": "Der Wasserhahn im Bad tropft die ganze Nacht.", "tipp": "drip, dripped, dripped" },
+    { "en": "damage", "de": "Schaden", "auchDe": ["Schäden", "Beschädigung"], "art": "n", "satz": "The water did a lot of damage.", "satzDe": "Das Wasser hat großen Schaden angerichtet.", "tipp": "Ohne „a“ und ohne Mehrzahl. „Damages“ ist Schadenersatz." },
+    { "en": "refuse", "de": "sich weigern", "auchDe": ["ablehnen", "verweigern"], "art": "v", "satz": "He refused to repair the heating.", "satzDe": "Er weigerte sich, die Heizung zu reparieren." },
+    { "en": "insist on", "de": "bestehen auf", "art": "v", "satz": "My landlord insists on cash.", "satzDe": "Mein Vermieter besteht auf Barzahlung." },
+    { "en": "ban", "de": "verbieten", "auchEn": ["forbid", "prohibit"], "art": "v", "satz": "They want to ban bikes from the park.", "satzDe": "Sie wollen Fahrräder im Park verbieten.", "tipp": "ban, banned, banned" },
+    { "en": "according to", "de": "laut", "auchDe": ["gemäß", "nach"], "art": "präp", "satz": "According to the contract, pets are fine.", "satzDe": "Laut Vertrag sind Haustiere in Ordnung." },
+    { "en": "reasonable", "de": "angemessen", "auchDe": ["vernünftig"], "art": "adj", "satz": "The rent is reasonable for this area.", "satzDe": "Die Miete ist für diese Gegend angemessen." },
+    { "en": "within", "de": "innerhalb von", "auchDe": ["innerhalb", "binnen"], "art": "präp", "satz": "He has to answer within two weeks.", "satzDe": "Er muss innerhalb von zwei Wochen antworten." },
+    { "en": "in advance", "de": "im Voraus", "auchEn": ["beforehand"], "art": "wendung", "satz": "We paid three months in advance.", "satzDe": "Wir haben drei Monate im Voraus bezahlt." },
+    { "en": "valid", "de": "gültig", "art": "adj", "satz": "This ticket is valid for 24 hours.", "satzDe": "Dieses Ticket ist 24 Stunden gültig." },
+    { "en": "expire", "de": "ablaufen", "auchDe": ["verfallen", "ungültig werden"], "auchEn": ["run out"], "art": "v", "satz": "My passport expires in June.", "satzDe": "Mein Reisepass läuft im Juni ab." },
+    { "en": "proof", "de": "Nachweis", "auchDe": ["Beweis", "Beleg"], "art": "n", "satz": "You need proof of your address.", "satzDe": "Sie brauchen einen Nachweis Ihrer Adresse." }
+  ],
+  "grammatik": {
+    "titel": "müssen, dürfen, sollen: have to, be allowed to, be supposed to",
+    "erklaerung": [
+      "**be allowed to** heißt „dürfen“, **not be allowed to** „nicht dürfen“. Du veränderst nur *be*: *We're allowed to have pets.* *He isn't allowed to park here.*",
+      "**had to** ist die Vergangenheit von *must* und von *have to*: *I had to pay a deposit.* „Musste nicht“ heißt *didn't have to*.",
+      "**Vorsicht:** *You mustn't pay* heißt „Du darfst nicht zahlen“. „Du musst nicht zahlen“ heißt *You don't have to pay*.",
+      "**be supposed to** heißt „sollen“: Es ist so vereinbart oder wird erwartet. Oft schwingt mit, dass es nicht klappt: *He's supposed to repair it.* (Er soll es reparieren, tut es aber vielleicht nicht.)",
+      "In der Vergangenheit sagst du *was* oder *were supposed to*: *You were supposed to call me!* heißt „Du solltest mich doch anrufen!“"
+    ],
+    "tabelle": { "kopf": ["deutsch", "Gegenwart", "Vergangenheit"], "zeilen": [["müssen", "have to, must", "had to"], ["nicht müssen", "don't have to", "didn't have to"], ["dürfen", "be allowed to, can", "was / were allowed to"], ["nicht dürfen", "mustn't, not be allowed to", "wasn't / weren't allowed to"], ["sollen", "be supposed to", "was / were supposed to"]] },
+    "beispiele": [
+      { "en": "You're not allowed to park here.", "de": "Du darfst hier nicht parken." },
+      { "en": "I had to show my passport.", "de": "Ich musste meinen Reisepass zeigen." },
+      { "en": "We didn't have to pay anything.", "de": "Wir mussten nichts bezahlen." },
+      { "en": "Were you allowed to stay up late as a child?", "de": "Durftest du als Kind lange aufbleiben?" },
+      { "en": "The plumber was supposed to come at eight.", "de": "Der Klempner sollte um acht kommen." }
+    ],
+    "fallen": [
+      { "falsch": "Yesterday I must pay a fine.", "richtig": "Yesterday I had to pay a fine.", "warum": "„Must“ hat keine Vergangenheit. Du brauchst „had to“." },
+      { "falsch": "You mustn't pay today, tomorrow is fine.", "richtig": "You don't have to pay today, tomorrow is fine.", "warum": "„Mustn't“ heißt „nicht dürfen“. „Nicht müssen“ ist „don't have to“." },
+      { "falsch": "He is suppose to call me.", "richtig": "He is supposed to call me.", "warum": "Das d hört man kaum, aber man schreibt es immer." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "You ___ smoke in this building.", "optionen": ["are not allowed", "are not allowed to", "don't allowed to"], "richtig": 1, "warum": "„Nicht dürfen“ heißt „not be allowed to“, mit „to“." },
+    { "t": "wahl", "frage": "You ___ pay now. Next week is fine too.", "optionen": ["mustn't", "aren't allowed to", "don't have to"], "richtig": 2, "warum": "Es ist nicht nötig, also „don't have to“." },
+    { "t": "wahl", "frage": "Last year we ___ leave our flat because of a leak.", "optionen": ["had to", "must", "have to"], "richtig": 0, "warum": "„Last year“ ist vorbei, also „had to“." },
+    { "t": "wahl", "frage": "The plumber ___ come on Monday, but he didn't.", "optionen": ["is supposed to", "was supposed to", "supposed to"], "richtig": 1, "warum": "Er sollte kommen, das war vereinbart: „was supposed to“." },
+    { "t": "luecke", "satz": "When I was a student, I ___ work every summer.", "loesung": ["had to"], "hilfe": "müssen" },
+    { "t": "luecke", "satz": "Are we ___ to have a dog here?", "loesung": ["allowed", "permitted"], "hilfe": "dürfen" },
+    { "t": "luecke", "satz": "It was free. We ___ pay anything.", "loesung": ["did not have to"], "hilfe": "not have to" },
+    { "t": "luecke", "satz": "You have to pay two months in ___.", "loesung": ["advance"], "hilfe": "im Voraus" },
+    { "t": "ordnen", "de": "Du darfst hier nicht parken.", "satz": "You're not allowed to park here.", "stoerer": ["may"] },
+    { "t": "ordnen", "de": "Er sollte mich gestern anrufen.", "satz": "He was supposed to call me yesterday.", "auch": ["Yesterday he was supposed to call me."], "stoerer": ["should"], "warum": "Es war so vereinbart, also „was supposed to“." },
+    { "t": "ordnen", "de": "Laut Mietvertrag dürfen wir die Wände streichen.", "satz": "According to the tenancy agreement, we are allowed to paint the walls.", "auch": ["We are allowed to paint the walls according to the tenancy agreement."], "stoerer": ["after"], "warum": "„Laut“ heißt „according to“, nicht „after“." },
+    { "t": "uebersetzen", "de": "Du musst heute nicht kommen.", "en": ["You do not have to come today.", "You do not need to come today.", "You need not come today.", "You have not got to come today.", "Today you do not have to come."], "warum": "„You mustn't come“ hieße: Du darfst nicht kommen." },
+    { "t": "uebersetzen", "de": "Ich musste eine Kaution zahlen.", "en": ["I had to pay a deposit."] },
+    { "t": "uebersetzen", "de": "Wir durften keine Haustiere haben.", "en": ["We were not allowed to have pets.", "We were not allowed to have any pets.", "We could not have pets.", "We could not have any pets.", "We were not allowed to keep pets.", "We were not allowed to keep any pets.", "We were not allowed pets.", "We were not allowed any pets."] },
+    { "t": "uebersetzen", "de": "Bitte füllen Sie dieses Formular aus.", "en": ["Please fill in this form.", "Please fill out this form.", "Please fill this form in.", "Please fill this form out.", "Please complete this form.", "Fill in this form, please.", "Fill out this form, please."] },
+    { "t": "fehler", "satz": "Yesterday I must work until nine.", "richtig": ["Yesterday I had to work until nine."], "warum": "Die Vergangenheit von „must“ ist „had to“." },
+    { "t": "fehler", "satz": "You are suppose to pay on Monday.", "richtig": ["You are supposed to pay on Monday."], "warum": "Es heißt immer „supposed“ mit d." },
+    { "t": "umformen", "aufgabe": "Setz den Satz in die Vergangenheit. Beginne mit „Last year“.", "satz": "We are allowed to use the garden.", "loesung": ["Last year we were allowed to use the garden."], "warum": "Nur „be“ ändert sich: aus „are“ wird „were“." }
+  ],
+  "dialog": {
+    "titel": "The cat and the mould",
+    "ort": "Mias Vermieter will sich endlich den Schimmel im Bad ansehen.",
+    "namen": { "mann": "Mr Pike" },
+    "zeilen": [
+      { "wer": "mann", "en": "Good morning, Ms Brandt. So, where's this little bit of mould?", "de": "Guten Morgen, Frau Brandt. Wo ist denn das bisschen Schimmel?" },
+      { "wer": "mia", "en": "Good morning, Mr Pike. It's here, above the shower. And it isn't little.", "de": "Guten Morgen, Herr Pike. Hier, über der Dusche. Und es ist nicht wenig." },
+      { "wer": "mann", "en": "Hm. You're supposed to open the window for ten minutes every day.", "de": "Hm. Sie sollen doch jeden Tag zehn Minuten lüften." },
+      { "wer": "mia", "en": "I do. But there's a leak upstairs, and the wall is always damp. I wrote to you three times.", "de": "Das mache ich. Aber oben ist eine undichte Stelle, und die Wand ist ständig feucht. Ich habe Ihnen dreimal geschrieben." },
+      { "wer": "mann", "en": "I've been very busy.", "de": "Ich hatte sehr viel zu tun." },
+      { "wer": "mia", "en": "Last night I had to put a bucket under it. According to the tenancy agreement, you're supposed to repair things like this within fourteen days.", "de": "Gestern Nacht musste ich einen Eimer darunterstellen. Laut Mietvertrag sollen Sie so etwas innerhalb von vierzehn Tagen reparieren." },
+      { "wer": "mann", "en": "You've read the agreement? Most tenants only sign it.", "de": "Sie haben den Vertrag gelesen? Die meisten Mieter unterschreiben ihn nur." },
+      { "wer": "mia", "en": "I'm German. We read everything.", "de": "Ich bin Deutsche. Wir lesen alles." },
+      { "wer": "mann", "en": "Well, then you know that you're not allowed to have pets. What's that on the sofa?", "de": "Tja, dann wissen Sie ja, dass Sie keine Haustiere haben dürfen. Was ist das da auf dem Sofa?" },
+      { "wer": "mia", "en": "That's not my cat. He just comes in through the window.", "de": "Das ist nicht mein Kater. Der kommt einfach durchs Fenster herein." },
+      { "wer": "mann", "en": "Through the window?", "de": "Durchs Fenster?" },
+      { "wer": "mia", "en": "Yes. The one that I'm supposed to open every day.", "de": "Ja. Durch das, das ich jeden Tag öffnen soll." },
+      { "wer": "mann", "en": "All right, Ms Brandt. The plumber will be here on Monday.", "de": "Na gut, Frau Brandt. Der Klempner kommt am Montag." },
+      { "wer": "mia", "en": "Thank you. Could I have that in writing, please?", "de": "Danke. Könnte ich das bitte schriftlich haben?" }
+    ],
+    "fragen": [
+      { "frage": "Where does the water come from?", "optionen": ["from upstairs", "from Mia's shower", "from the open window"], "richtig": 0 },
+      { "frage": "What did Mia do before this visit?", "optionen": ["She called a plumber.", "She painted the wall.", "She wrote to Mr Pike three times."], "richtig": 2 },
+      { "frage": "What surprises Mr Pike?", "optionen": ["Mia has read the agreement.", "The mould has gone.", "Mia likes cats."], "richtig": 0 },
+      { "frage": "How does the cat get into the flat?", "optionen": ["through the front door", "through the window", "with the neighbours"], "richtig": 1 }
+    ]
+  },
+  "lesen": {
+    "titel": "House rules, 27 Canal Street",
+    "art": "Aushang im Treppenhaus",
+    "absaetze": [
+      "To all tenants: You all signed these rules, but it seems that some of you have forgotten them. Please read them again.",
+      "Rubbish: You are supposed to put your bins outside on Sunday evening, not on Thursday. Last week, the council didn't take them, and we all had to live with the smell.",
+      "Noise: You are allowed to have parties, but you have to tell your neighbours at least three days in advance. After 11 p.m., you are not allowed to play music. Yes, this includes the trumpet on the second floor.",
+      "Bikes: You mustn't leave bikes in the hall. There is a dry room for them in the basement. I can give you a key, and you don't have to pay for it.",
+      "Repairs: Please report any damage within two days. You don't have to repair anything yourself. After last month's accident with the washing machine, I insist on this.",
+      "Guests: Friends are welcome for up to two weeks. If somebody stays longer, you need my written permission. My office is open on Tuesdays from 4 to 6 p.m. Karen Walsh, landlady"
+    ],
+    "hilfe": [{ "en": "bin", "de": "Mülltonne" }, { "en": "smell", "de": "Gestank" }, { "en": "trumpet", "de": "Trompete" }, { "en": "hall", "de": "Hausflur" }, { "en": "basement", "de": "Keller" }, { "en": "report", "de": "melden" }],
+    "fragen": [
+      { "frage": "When should the bins be outside?", "optionen": ["on Sunday evening", "on Tuesday afternoon", "on Thursday"], "richtig": 0 },
+      { "frage": "What do tenants have to do before a party?", "optionen": ["ask the landlady", "tell the neighbours", "pay a deposit"], "richtig": 1 },
+      { "frage": "What does the key to the bike room cost?", "optionen": ["five pounds", "a small deposit", "nothing"], "richtig": 2 },
+      { "frage": "When do tenants need written permission?", "optionen": ["when a friend stays for one night", "when a friend stays for three weeks", "when they bring a bike"], "richtig": 1 }
+    ]
+  },
+  "aussprache": {
+    "titel": "Das schwache „to“",
+    "erklaerung": "In „had to“, „allowed to“ und „supposed to“ ist „to“ kurz und unbetont, der Vokal ist fast verschwunden. Das d davor verschmilzt mit dem t: „supposed to“ klingt wie ein einziges Wort. Betont wird nur das Wort davor oder das Verb danach.",
+    "saetze": ["I had to call the landlord.", "You're supposed to sign here.", "We're not allowed to park there.", "I used to live near the station."]
+  },
+  "sprechen": {
+    "situation": "In deiner Wohnung ist seit fünf Tagen die Heizung kaputt. Du rufst deinen Vermieter an.",
+    "deineRolle": "Du bleibst höflich, bestehst aber auf einer schnellen Reparatur.",
+    "rolleKi": "You are Mr Hobbs, a landlord. You are friendly, but you don't like spending money. At first you say that you are busy and that it isn't so cold. If the tenant stays polite and firm, you agree on a date for the repair.",
+    "start": "Hobbs speaking. If it's about the rent, you're three days early.",
+    "aufgaben": ["Beschreib das Problem und sag, seit wann es besteht.", "Sag, was laut Mietvertrag vereinbart ist.", "Einigt euch auf einen festen Termin."],
+    "redemittel": [
+      { "en": "I'm calling about the heating.", "de": "Ich rufe wegen der Heizung an." },
+      { "en": "It hasn't worked since ...", "de": "Sie funktioniert seit ... nicht." },
+      { "en": "According to the agreement, ...", "de": "Laut Vertrag ..." },
+      { "en": "You're supposed to repair it within ...", "de": "Sie sollen sie innerhalb von ... reparieren." },
+      { "en": "I'm afraid I have to insist.", "de": "Ich muss leider darauf bestehen." },
+      { "en": "Could I have that in writing, please?", "de": "Könnte ich das bitte schriftlich haben?" }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "In deiner Küche tropft es unter der Spüle. Schreib deinem Vermieter eine E-Mail.",
+    "punkte": ["Beschreib den Schaden und seit wann er da ist.", "Sag, was du schon tun musstest.", "Erinnere an den Mietvertrag und nenn eine Frist.", "Schreib, wann der Klempner kommen kann."],
+    "woerter": 90,
+    "muster": "Dear Mr Hobbs, I'm writing because there is a leak in my kitchen. The water comes from under the sink, and the floor is already damp. I noticed it on Monday evening and had to put a bucket under it. According to our tenancy agreement, you are supposed to repair damage like this within a week. Could you please send a plumber before Friday? I'm at home every day after 4 p.m. My neighbour has a key, so I don't have to be there. Please tell me when somebody can come. Kind regards, Julia Kern"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "appId": "de.englischwerkstatt.app",
+  "appName": "Englisch-Werkstatt",
+  "webDir": "ausgabe/web",
+  "loggingBehavior": "none",
+  "android": {
+    "path": "android",
+    "backgroundColor": "#0f161c"
+  }
+}

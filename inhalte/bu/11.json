@@ -1,0 +1,148 @@
+{
+  "stufe": "bu",
+  "nr": 11,
+  "titel": "Where are we with this?",
+  "thema": "Projekte, Fristen, Rückmeldung geben",
+  "ziele": ["Du berichtest, wie ein Projekt steht und was es aufhält.", "Du gibst Rückmeldung, die ehrlich ist und trotzdem gut ankommt.", "Du sprichst Verzögerungen früh an und schlägst Lösungen vor."],
+  "woerter": [
+    { "en": "deadline", "de": "Frist", "auchDe": ["Abgabetermin", "Termin", "Stichtag"], "art": "n", "satz": "The deadline for the tax form is 31 July.", "satzDe": "Die Frist für die Steuererklärung ist der 31. Juli." },
+    { "en": "milestone", "de": "Meilenstein", "auchDe": ["Etappenziel"], "art": "n", "satz": "The finished roof was our first big milestone.", "satzDe": "Das fertige Dach war unser erster großer Meilenstein." },
+    { "en": "schedule", "de": "Zeitplan", "auchDe": ["Terminplan"], "auchEn": ["timetable"], "art": "n", "satz": "The new schedule gives us two extra days.", "satzDe": "Der neue Zeitplan gibt uns zwei Tage mehr.", "tipp": "Britisch oft mit sch am Anfang („SCHE-djuul“), amerikanisch mit sk („SKE-dschuul“)." },
+    { "en": "scope", "de": "Umfang", "auchDe": ["Rahmen", "Leistungsumfang"], "art": "n", "satz": "Painting the garage is outside the scope of this job.", "satzDe": "Das Streichen der Garage gehört nicht zum Umfang dieses Auftrags." },
+    { "en": "workload", "de": "Arbeitsbelastung", "auchDe": ["Arbeitspensum", "Arbeitsaufkommen"], "art": "n", "satz": "Her workload has doubled since Ben left.", "satzDe": "Ihre Arbeitsbelastung hat sich verdoppelt, seit Ben weg ist." },
+    { "en": "bottleneck", "de": "Engpass", "auchDe": ["Flaschenhals"], "art": "n", "satz": "The bottleneck is the printer, not the people.", "satzDe": "Der Engpass ist der Drucker, nicht die Leute." },
+    { "en": "setback", "de": "Rückschlag", "art": "n", "satz": "Losing the contract was a serious setback.", "satzDe": "Der Verlust des Auftrags war ein schwerer Rückschlag." },
+    { "en": "progress", "de": "Fortschritt", "auchDe": ["Fortschritte"], "art": "n", "satz": "We've made a lot of progress since Monday.", "satzDe": "Wir haben seit Montag große Fortschritte gemacht.", "tipp": "Ohne Mehrzahl und ohne „a“: „some progress“, „a lot of progress“." },
+    { "en": "status update", "de": "Zwischenstand", "auchDe": ["Statusbericht", "aktueller Stand", "Lagebericht"], "auchEn": ["progress report", "update", "status report"], "art": "n", "satz": "Could you give me a quick status update before lunch?", "satzDe": "Könntest du mir vor dem Mittagessen kurz den Zwischenstand geben?" },
+    { "en": "stakeholder", "de": "Beteiligter", "auchDe": ["Beteiligte", "Interessengruppe", "Interessenvertreter"], "art": "n", "satz": "All the stakeholders want something different.", "satzDe": "Alle Beteiligten wollen etwas anderes.", "tipp": "Alle, die das Projekt betrifft: Kunden, Team, Nachbarn, Behörden." },
+    { "en": "room for improvement", "de": "Verbesserungsbedarf", "auchDe": ["Luft nach oben", "Verbesserungspotenzial"], "auchEn": ["scope for improvement"], "art": "wendung", "satz": "The food was good, but there's room for improvement in the service.", "satzDe": "Das Essen war gut, aber beim Service gibt es noch Verbesserungsbedarf.", "tipp": "Höfliche Kritik. Gemeint ist oft: Das war noch nicht gut." },
+    { "en": "delegate", "de": "delegieren", "auchDe": ["übertragen", "abgeben"], "art": "v", "satz": "Good managers delegate more than they do themselves.", "satzDe": "Gute Führungskräfte delegieren mehr, als sie selbst erledigen." },
+    { "en": "allocate", "de": "zuteilen", "auchDe": ["zuweisen", "einplanen", "bereitstellen"], "auchEn": ["assign"], "art": "v", "satz": "We've allocated two people to the night shift.", "satzDe": "Wir haben der Nachtschicht zwei Leute zugeteilt." },
+    { "en": "sign off", "de": "freigeben", "auchDe": ["abzeichnen", "genehmigen"], "auchEn": ["approve"], "art": "v", "satz": "The client has to sign off the design first.", "satzDe": "Der Kunde muss den Entwurf erst freigeben." },
+    { "en": "hand over", "de": "übergeben", "auchDe": ["abgeben", "aushändigen", "überreichen"], "auchEn": ["pass on"], "art": "v", "satz": "I'm handing over my projects before I go on holiday.", "satzDe": "Ich übergebe meine Projekte, bevor ich in den Urlaub gehe." },
+    { "en": "hold up", "de": "aufhalten", "auchDe": ["verzögern"], "auchEn": ["delay"], "art": "v", "satz": "The missing windows are holding up the whole building site.", "satzDe": "Die fehlenden Fenster halten die ganze Baustelle auf.", "tipp": "hold, held, held" },
+    { "en": "fall behind", "de": "in Verzug geraten", "auchDe": ["zurückfallen", "in Rückstand geraten"], "auchEn": ["get behind"], "art": "v", "satz": "If one supplier is late, we all fall behind.", "satzDe": "Wenn ein Lieferant zu spät ist, geraten wir alle in Verzug.", "tipp": "fall, fell, fallen" },
+    { "en": "meet a deadline", "de": "eine Frist einhalten", "auchDe": ["einen Termin einhalten"], "auchEn": ["make a deadline", "keep to a deadline"], "art": "wendung", "satz": "She has never failed to meet a deadline.", "satzDe": "Sie hat bisher jede Frist eingehalten.", "tipp": "Das Gegenteil heißt „miss a deadline“." },
+    { "en": "keep somebody posted", "de": "jemanden auf dem Laufenden halten", "auchDe": ["auf dem Laufenden halten"], "auchEn": ["keep someone posted", "keep somebody informed", "keep somebody updated", "keep somebody up to date"], "art": "wendung", "satz": "No news from the bank yet. I'll keep you posted.", "satzDe": "Noch nichts Neues von der Bank. Ich halte dich auf dem Laufenden." },
+    { "en": "on track", "de": "im Plan", "auchDe": ["auf Kurs", "im Zeitplan"], "auchEn": ["on schedule"], "art": "wendung", "satz": "Despite the rain, we're still on track.", "satzDe": "Trotz des Regens liegen wir noch im Plan." },
+    { "en": "ahead of schedule", "de": "dem Zeitplan voraus", "auchDe": ["früher als geplant"], "auchEn": ["ahead of time", "ahead of plan"], "art": "wendung", "satz": "The new kitchen was ready a week ahead of schedule.", "satzDe": "Die neue Küche war eine Woche früher fertig als geplant.", "tipp": "Das Gegenteil heißt „behind schedule“." },
+    { "en": "thorough", "de": "gründlich", "auchDe": ["sorgfältig"], "auchEn": ["careful"], "art": "adj", "satz": "He's slow, but his work is very thorough.", "satzDe": "Er ist langsam, aber seine Arbeit ist sehr gründlich.", "tipp": "Gesprochen: „THA-rə“. Nicht verwechseln mit „through“ (durch)." },
+    { "en": "constructive", "de": "konstruktiv", "auchDe": ["hilfreich"], "auchEn": ["helpful"], "art": "adj", "satz": "Constructive criticism includes a suggestion.", "satzDe": "Zu konstruktiver Kritik gehört ein Vorschlag." },
+    { "en": "time-consuming", "de": "zeitaufwendig", "auchDe": ["zeitaufwändig", "zeitraubend", "zeitintensiv"], "art": "adj", "satz": "Cleaning the filters by hand is very time-consuming.", "satzDe": "Die Filter von Hand zu reinigen ist sehr zeitaufwendig." },
+    { "en": "Where are we with this?", "de": "Wie ist hier der Stand?", "auchDe": ["Wie weit sind wir damit?", "Wo stehen wir damit?", "Wie ist der Stand?"], "auchEn": ["Where do we stand on this?", "How far have we got with this?", "What's the status of this?"], "art": "wendung", "satz": "We talked about new uniforms in May. Where are we with this?", "satzDe": "Im Mai haben wir über neue Arbeitskleidung gesprochen. Wie ist hier der Stand?" }
+  ],
+  "grammatik": {
+    "titel": "Rückmeldung geben: ehrlich, aber weich verpackt",
+    "erklaerung": [
+      "Deutsche Kritik ist oft direkt und wird trotzdem nicht übel genommen. Auf Englisch klingt derselbe Satz schnell nach einem Vorwurf. Man lobt zuerst etwas Bestimmtes, nennt dann das Problem und schlägt eine Lösung vor.",
+      "Kleine Wörter nehmen die Schärfe: **a bit, a little, slightly, not quite**. Statt *The text is unclear* sagst du *The text isn't quite clear yet*.",
+      "Vorschläge beginnen vorsichtig: **might be worth** mit dem Verb auf **-ing** (*It might be worth adding a photo.*), **could do with** mit einem Nomen (*It could do with a summary.*).",
+      "**It would help if** steht mit der Vergangenheit, obwohl du die Zukunft meinst: *It would help if you sent me the list earlier.*",
+      "**I wonder whether** macht aus einem Urteil eine Überlegung: *I wonder whether page two is a bit long.* Danach bleibt die normale Satzstellung."
+    ],
+    "tabelle": { "kopf": ["Zu direkt", "Besser"], "zeilen": [["It's too long.", "It could be a little shorter."], ["You forgot the prices.", "It might be worth adding the prices."], ["Send it earlier.", "It would help if you sent it earlier."], ["That's wrong.", "I'm not sure that's quite right."], ["The start is boring.", "The start could do with an example."]] },
+    "beispiele": [
+      { "en": "The drawings are excellent. It might be worth making the text a bit shorter.", "de": "Die Zeichnungen sind hervorragend. Vielleicht lohnt es sich, den Text etwas zu kürzen." },
+      { "en": "I wonder whether we've allocated enough time for the tests.", "de": "Ich frage mich, ob wir genug Zeit für die Tests eingeplant haben." },
+      { "en": "It would really help if you told me about delays sooner.", "de": "Es würde wirklich helfen, wenn du mir Verzögerungen früher mitteilen würdest." },
+      { "en": "Overall it's very good. It just isn't quite finished yet.", "de": "Insgesamt ist es sehr gut. Es ist nur noch nicht ganz fertig." }
+    ],
+    "fallen": [
+      { "falsch": "I have two feedbacks for you.", "richtig": "I have some feedback for you.", "warum": "„Feedback“ hat keine Mehrzahl. Genau zählen kannst du mit „two pieces of feedback“." },
+      { "falsch": "It might be worth to call them.", "richtig": "It might be worth calling them.", "warum": "Nach „worth“ steht das Verb mit -ing." },
+      { "falsch": "Thank you for your critic.", "richtig": "Thank you for your criticism.", "warum": "Ein „critic“ ist ein Kritiker. Die Kritik heißt „criticism“, freundlicher ist „feedback“." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "It might be worth ___ a short summary.", "optionen": ["to add", "adding", "add"], "richtig": 1, "warum": "Nach „worth“ steht das Verb mit -ing." },
+    { "t": "wahl", "frage": "Der Entwurf eines Kollegen ist trocken. Welche Rückmeldung kommt am besten an?", "optionen": ["The text is boring.", "You must change the text.", "The text could do with one or two examples."], "richtig": 2, "warum": "Sie nennt das Problem als Vorschlag und sagt, was helfen würde." },
+    { "t": "wahl", "frage": "Ihr seid früher fertig als geplant. Was meldest du?", "optionen": ["We're ahead of schedule.", "We're on schedule.", "We're behind schedule."], "richtig": 0 },
+    { "t": "wahl", "frage": "Everybody is waiting for one machine. That machine is the ___.", "optionen": ["milestone", "bottleneck", "deadline"], "richtig": 1 },
+    { "t": "luecke", "satz": "It would help if you ___ me the list by Monday.", "loesung": ["sent", "could send"], "hilfe": "send", "warum": "Nach „it would help if“ steht die Vergangenheit." },
+    { "t": "luecke", "satz": "Don't worry, we're going to ___ the deadline.", "loesung": ["meet", "make", "hit"], "de": "Keine Sorge, wir halten die Frist ein." },
+    { "t": "luecke", "satz": "There's no answer yet, but I'll keep you ___.", "loesung": ["posted", "updated", "informed", "up to date", "in the loop"], "de": "Es gibt noch keine Antwort, aber ich halte dich auf dem Laufenden." },
+    { "t": "luecke", "satz": "The report is good, but there's still ___ for improvement.", "loesung": ["room", "scope"], "de": "Der Bericht ist gut, aber es ist noch Luft nach oben." },
+    { "t": "ordnen", "de": "Wie ist hier der Stand?", "satz": "Where are we with this?", "stoerer": ["stand"] },
+    { "t": "ordnen", "de": "Die fehlenden Teile halten uns auf.", "satz": "The missing parts are holding us up.", "stoerer": ["on"], "warum": "Das kurze Wort „us“ steht zwischen „hold“ und „up“." },
+    { "t": "ordnen", "de": "Ich frage mich, ob die Einleitung etwas zu lang ist.", "satz": "I wonder whether the introduction is a bit too long." },
+    { "t": "uebersetzen", "de": "Wir liegen im Plan.", "en": ["We are on track.", "We are on schedule.", "We are on target."] },
+    { "t": "uebersetzen", "de": "Danke für deine ehrliche Rückmeldung.", "en": ["Thank you for your honest feedback.", "Thanks for your honest feedback.", "Thank you for the honest feedback.", "Thanks for the honest feedback."] },
+    { "t": "uebersetzen", "de": "Wir haben große Fortschritte gemacht.", "en": ["We have made great progress.", "We have made a lot of progress.", "We have made good progress.", "We have made huge progress.", "We have made big progress.", "We have made significant progress.", "We have made considerable progress.", "We have made major progress.", "We made great progress.", "We made a lot of progress.", "We made good progress.", "We have made a great deal of progress."], "warum": "„Progress“ steht ohne „a“ und ohne Mehrzahl." },
+    { "t": "uebersetzen", "de": "Wer hat das freigegeben? (mit „sign off“)", "en": ["Who signed this off?", "Who signed that off?", "Who signed it off?", "Who has signed this off?", "Who has signed that off?", "Who signed off on this?", "Who signed off on that?", "Who signed off this?", "Who signed off that?", "Who has signed it off?", "Who has signed off on this?", "Who has signed off on that?"] },
+    { "t": "fehler", "satz": "I have two feedbacks for you.", "richtig": ["I have two pieces of feedback for you.", "I have some feedback for you.", "I have feedback for you.", "I have two comments for you."], "warum": "„Feedback“ hat keine Mehrzahl." },
+    { "t": "fehler", "satz": "It might be worth to ask the drivers.", "richtig": ["It might be worth asking the drivers."], "warum": "Nach „worth“ steht -ing." },
+    { "t": "umformen", "aufgabe": "Sag es freundlicher. Beginne mit „It would help if you“.", "satz": "Tell me about problems earlier.", "loesung": ["It would help if you told me about problems earlier.", "It would help if you could tell me about problems earlier."], "warum": "Nach „it would help if“ steht die Vergangenheit." }
+  ],
+  "dialog": {
+    "titel": "Step four",
+    "ort": "Februar, Statusbesprechung in Bristol. In vier Wochen eröffnet die Werkstatt in Chicago.",
+    "zeilen": [
+      { "wer": "priya", "en": "Four weeks to go. Where are we with this?", "de": "Noch vier Wochen. Wie ist der Stand?" },
+      { "wer": "mia", "en": "The tools are on track, and the workshop is two days ahead of schedule.", "de": "Mit dem Werkzeug liegen wir im Plan, und bei der Werkstatt sind wir dem Zeitplan zwei Tage voraus." },
+      { "wer": "priya", "en": "Ahead? Who are you, and what have you done with my team?", "de": "Voraus? Wer seid ihr, und was habt ihr mit meinem Team gemacht?" },
+      { "wer": "mia", "en": "Don't worry, there's a setback too. The training manual is holding us up a little.", "de": "Keine Sorge, einen Rückschlag gibt es auch. Das Schulungshandbuch hält uns ein wenig auf." },
+      { "wer": "tom", "en": "What do you mean? I finished it on Sunday. It's very thorough.", "de": "Was soll das heißen? Das habe ich am Sonntag fertig geschrieben. Es ist sehr gründlich." },
+      { "wer": "mia", "en": "It is, and the drawings are excellent. I just wonder whether the tone is a bit direct in places.", "de": "Das ist es auch, und die Zeichnungen sind hervorragend. Ich frage mich nur, ob der Ton stellenweise etwas direkt ist." },
+      { "wer": "tom", "en": "Direct? Where?", "de": "Direkt? Wo denn?" },
+      { "wer": "mia", "en": "Well, step four: \"Do not touch the red cable. If you touch the red cable, that was your last idea.\"", "de": "Na ja, Schritt vier: „Fass das rote Kabel nicht an. Wenn du das rote Kabel anfasst, war das deine letzte Idee.“" },
+      { "wer": "priya", "en": "To be fair, I wouldn't touch it.", "de": "Man muss sagen: Ich würde es nicht anfassen." },
+      { "wer": "mia", "en": "And on the last page: \"If it still doesn't work, it's probably you.\"", "de": "Und auf der letzten Seite: „Wenn es immer noch nicht geht, liegt es wahrscheinlich an dir.“" },
+      { "wer": "tom", "en": "In nine cases out of ten, it is.", "de": "In neun von zehn Fällen ist das so." },
+      { "wer": "mia", "en": "It might be worth adding a friendly word here and there. Even a \"please\" would help.", "de": "Vielleicht wäre hier und da ein freundliches Wort gut. Schon ein „bitte“ würde helfen." },
+      { "wer": "tom", "en": "Fine. You'll have a new version by Thursday. \"Step four: please don't die.\"", "de": "Na gut. Bis Donnerstag habt ihr eine neue Fassung. „Schritt vier: Bitte nicht sterben.“" },
+      { "wer": "priya", "en": "I'd sign that off.", "de": "Das würde ich freigeben." }
+    ],
+    "fragen": [
+      { "frage": "What is causing a delay?", "optionen": ["the training manual", "the workshop", "the tools"], "richtig": 0 },
+      { "frage": "What does Mia praise?", "optionen": ["the number of pages", "the last page", "the drawings"], "richtig": 2 },
+      { "frage": "What should Tom change?", "optionen": ["the order of the steps", "the tone of the text", "the colour of the cable"], "richtig": 1 },
+      { "frage": "What has Tom promised?", "optionen": ["an apology to the mechanics", "a meeting with the riders", "a new version by Thursday"], "richtig": 2 }
+    ]
+  },
+  "lesen": {
+    "titel": "Project Chicago: status report no. 6",
+    "art": "Projektbericht",
+    "absaetze": [
+      "Overview, 20 February. The project is on track for the opening of the workshop on 17 March. We've reached two of our three milestones. The third, the training of the local mechanics, is at risk because we've fallen behind with hiring.",
+      "What's done. Lakeshore Delivery handed over the workshop on 10 February, two days ahead of schedule. The tools have been delivered, including plugs that fit American sockets. Dev has signed off the insurance, and the first fifty bikes will be dispatched next week.",
+      "What's holding us up. We had planned to hire two mechanics by the end of January, but so far we've found only one. Eleven people applied for the second job. Unfortunately, four of them wanted to repair bikes from home. We've now allocated an extra $2,000 for advertising, and Lauren is asking around in the city.",
+      "Risks. Our biggest bottleneck is Tom. He's setting up the workshop, training the riders and finishing the manual, and his workload is already too high. If we haven't found a second mechanic by 5 March, we'll delegate the training of the riders to Helen, who ran the courses in Hamburg. That would cost about £3,000 more, but we'd still meet the deadline.",
+      "Scope. Jack has asked whether we could repair his old bikes as well. This isn't part of the plan, and I recommend waiting until the summer.",
+      "Next steps. Tom: second version of the manual by 22 February. Mia: interviews with three applicants on 25 February. Lauren: list of riders by 1 March. I'll keep everybody posted. The next report follows on 6 March. Mia Brandt"
+    ],
+    "hilfe": [{ "en": "be at risk", "de": "gefährdet sein" }, { "en": "advertising", "de": "Werbung, Anzeigen" }, { "en": "ask around", "de": "sich umhören" }, { "en": "recommend", "de": "empfehlen" }, { "en": "manual", "de": "Handbuch" }, { "en": "socket", "de": "Steckdose" }],
+    "fragen": [
+      { "frage": "Why is the third milestone in danger?", "optionen": ["The tools are late.", "The insurance is too expensive.", "They still need a second mechanic."], "richtig": 2 },
+      { "frage": "Why is Tom described as a bottleneck?", "optionen": ["Too many tasks depend on him.", "He works too slowly.", "He doesn't want to train people."], "richtig": 0 },
+      { "frage": "What is the plan if they haven't hired anybody by 5 March?", "optionen": ["The opening will be postponed.", "Helen will train the riders.", "Lauren will work in the workshop."], "richtig": 1 },
+      { "frage": "What does Mia think about repairing Jack's old bikes?", "optionen": ["It should be done at once.", "It is too dangerous.", "It should wait."], "richtig": 2 }
+    ]
+  },
+  "aussprache": {
+    "titel": "th bei Terminen: the fifth, this month",
+    "erklaerung": "In „fifth“, „month“ und „three“ kommt nur Luft: Zungenspitze zwischen die Zähne und pusten, ohne Stimme. In „the“ und „this“ summt es an derselben Stelle. Wer „s“ oder „f“ sagt, wird bei Terminen leicht falsch verstanden.",
+    "paare": [["thing", "sing"], ["path", "pass"], ["mouth", "mouse"], ["three", "tree"], ["thanks", "tanks"]],
+    "saetze": ["The deadline is the fifth of the month.", "We need three more things by Thursday.", "Both reports are due this month.", "Thanks for the thorough work."]
+  },
+  "sprechen": {
+    "situation": "Dein Kollege Ben liefert gute Berichte, aber seit drei Wochen immer zu spät. Das hält dein Team auf. Du bittest ihn um ein Gespräch.",
+    "deineRolle": "Du leitest das Projekt. Du willst, dass sich etwas ändert, und du willst Ben nicht verlieren.",
+    "rolleKi": "You are Ben, a good but overworked colleague. Your last three reports were late. At first you are a little defensive. If the other person mentions something you do well and asks for reasons, admit that your workload has doubled since a colleague left. Agree to a clear solution.",
+    "start": "You wanted to see me? If it's about the report, I know, I know.",
+    "aufgaben": ["Sag zuerst etwas Bestimmtes, das Ben gut macht.", "Sprich das Problem vorsichtig, aber klar an und frag nach dem Grund.", "Vereinbart eine Lösung mit einem festen Termin."],
+    "redemittel": [
+      { "en": "Your reports are always very thorough.", "de": "Deine Berichte sind immer sehr gründlich." },
+      { "en": "I've noticed that the last three were a bit late.", "de": "Mir ist aufgefallen, dass die letzten drei etwas spät kamen." },
+      { "en": "Is there anything holding you up?", "de": "Gibt es etwas, das dich aufhält?" },
+      { "en": "It would help if you told me earlier.", "de": "Es würde helfen, wenn du mir früher Bescheid sagen würdest." },
+      { "en": "I wonder whether we could delegate some of it.", "de": "Vielleicht könnten wir einen Teil davon abgeben." },
+      { "en": "Shall we look at it again in two weeks?", "de": "Wollen wir uns das in zwei Wochen noch einmal ansehen?" }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Eine Kollegin hat dir den Entwurf für einen Flyer geschickt: schöne Fotos, aber zu viel Text, keine Preise und die Telefonnummer ganz klein. Gib ihr schriftlich Rückmeldung.",
+    "punkte": ["Beginne mit einem konkreten Lob.", "Nenn zwei oder drei Punkte vorsichtig und mit Vorschlag.", "Sag, bis wann die neue Fassung fertig sein sollte und warum.", "Biete deine Hilfe an."],
+    "woerter": 130,
+    "muster": "Hi Laura, thanks for sending me the first draft of the flyer. The photos are excellent, especially the one with the old oven. They really make you want to come in. I have a few suggestions. There's quite a lot of text on the second page, so I wonder whether it could be a little shorter. People usually only have a few seconds. It might also be worth adding two or three prices, because that's the first thing customers ask about. And the phone number could be a bit bigger. The printer needs the final version by Friday noon, so it would help if you sent me the new draft by Wednesday evening. Then we'll still have time for small changes. If you'd like to go through it together, I'm free tomorrow after three. Great work so far! Jana"
+  }
+}

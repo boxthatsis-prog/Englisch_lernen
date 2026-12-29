@@ -1,0 +1,149 @@
+{
+  "stufe": "b1",
+  "nr": 3,
+  "titel": "Big decisions",
+  "thema": "Zukunft und Wahrscheinlichkeit",
+  "ziele": ["Du sprichst über Pläne und Entscheidungen.", "Du sagst, wie sicher oder unsicher etwas ist.", "Du wägst Vorteile und Nachteile ab."],
+  "woerter": [
+    { "en": "decision", "de": "Entscheidung", "art": "n", "satz": "It was a difficult decision for her.", "satzDe": "Das war eine schwere Entscheidung für sie.", "tipp": "Eine Entscheidung „treffen“ heißt „make a decision“." },
+    { "en": "opportunity", "de": "Chance", "auchDe": ["Gelegenheit", "Möglichkeit"], "auchEn": ["chance"], "art": "n", "satz": "This job is a great opportunity.", "satzDe": "Diese Stelle ist eine tolle Chance." },
+    { "en": "challenge", "de": "Herausforderung", "art": "n", "satz": "The new job is a real challenge.", "satzDe": "Die neue Stelle ist eine echte Herausforderung." },
+    { "en": "responsibility", "de": "Verantwortung", "art": "n", "satz": "I'm ready for more responsibility.", "satzDe": "Ich bin bereit für mehr Verantwortung." },
+    { "en": "offer", "de": "Angebot", "art": "n", "satz": "They made me a good offer.", "satzDe": "Sie haben mir ein gutes Angebot gemacht.", "tipp": "Auch als Verb: „offer somebody a job“ heißt „jemandem eine Stelle anbieten“." },
+    { "en": "accept", "de": "annehmen", "auchDe": ["akzeptieren"], "auchEn": ["take"], "art": "v", "satz": "She's going to accept the job.", "satzDe": "Sie wird die Stelle annehmen." },
+    { "en": "turn down", "de": "ablehnen", "auchDe": ["ausschlagen"], "auchEn": ["reject", "refuse", "decline"], "art": "v", "satz": "He turned down a job in London.", "satzDe": "Er hat eine Stelle in London abgelehnt." },
+    { "en": "hesitate", "de": "zögern", "art": "v", "satz": "Don't hesitate. Call them now!", "satzDe": "Zögere nicht. Ruf sie jetzt an!" },
+    { "en": "risk", "de": "Risiko", "art": "n", "satz": "There's always a risk.", "satzDe": "Es gibt immer ein Risiko." },
+    { "en": "likely", "de": "wahrscheinlich", "auchEn": ["probable", "probably"], "art": "adj", "satz": "He's likely to be late again.", "satzDe": "Er kommt wahrscheinlich wieder zu spät.", "tipp": "Das Gegenteil ist „unlikely“." },
+    { "en": "certain", "de": "sicher", "auchDe": ["gewiss"], "auchEn": ["sure"], "art": "adj", "satz": "One thing is certain: I need a holiday.", "satzDe": "Eins ist sicher: Ich brauche Urlaub." },
+    { "en": "depend on", "de": "abhängen von", "auchDe": ["ankommen auf"], "art": "v", "satz": "It depends on the weather.", "satzDe": "Das hängt vom Wetter ab.", "tipp": "Nie „depend from“. „Kommt darauf an“ heißt „It depends“." },
+    { "en": "consider", "de": "in Betracht ziehen", "auchDe": ["nachdenken über", "überlegen", "erwägen"], "auchEn": ["think about"], "art": "v", "satz": "Please consider our offer.", "satzDe": "Bitte ziehen Sie unser Angebot in Betracht." },
+    { "en": "advantage", "de": "Vorteil", "art": "n", "satz": "One advantage is the short way to work.", "satzDe": "Ein Vorteil ist der kurze Weg zur Arbeit." },
+    { "en": "disadvantage", "de": "Nachteil", "art": "n", "satz": "The long hours are a disadvantage.", "satzDe": "Die langen Arbeitszeiten sind ein Nachteil." },
+    { "en": "pay rise", "de": "Gehaltserhöhung", "auchDe": ["Lohnerhöhung"], "auchEn": ["raise", "pay raise", "salary increase"], "art": "n", "satz": "I'm going to ask for a pay rise.", "satzDe": "Ich werde um eine Gehaltserhöhung bitten.", "tipp": "In den USA sagt man „raise“." },
+    { "en": "expect", "de": "erwarten", "auchDe": ["rechnen mit"], "art": "v", "satz": "We expect a lot of guests.", "satzDe": "Wir erwarten viele Gäste." },
+    { "en": "succeed", "de": "Erfolg haben", "auchDe": ["erfolgreich sein"], "auchEn": ["be successful"], "art": "v", "satz": "You'll succeed if you work hard.", "satzDe": "Du wirst Erfolg haben, wenn du hart arbeitest." },
+    { "en": "pros and cons", "de": "Vor- und Nachteile", "auchDe": ["Für und Wider"], "auchEn": ["advantages and disadvantages"], "art": "wendung", "satz": "Let's look at the pros and cons.", "satzDe": "Schauen wir uns die Vor- und Nachteile an." },
+    { "en": "doubt", "de": "bezweifeln", "auchDe": ["zweifeln", "daran zweifeln"], "art": "v", "satz": "I doubt that he'll come.", "satzDe": "Ich bezweifle, dass er kommt.", "tipp": "Das b ist stumm." },
+    { "en": "make up your mind", "de": "sich entscheiden", "auchEn": ["decide", "make a decision"], "art": "wendung", "satz": "I can't make up my mind.", "satzDe": "Ich kann mich nicht entscheiden.", "tipp": "„Your“ passt sich an: she made up her mind." },
+    { "en": "it's up to you", "de": "das liegt bei dir", "auchDe": ["das ist deine Entscheidung", "das liegt an dir", "das kannst du entscheiden"], "auchEn": ["that's up to you", "it's your decision"], "art": "wendung", "satz": "Stay or go, it's up to you.", "satzDe": "Bleib oder geh, das liegt bei dir." },
+    { "en": "take over", "de": "übernehmen", "art": "v", "satz": "Who will take over the project?", "satzDe": "Wer wird das Projekt übernehmen?", "tipp": "„Overtake“ heißt „überholen“." },
+    { "en": "permanent", "de": "unbefristet", "auchDe": ["dauerhaft", "fest"], "art": "adj", "satz": "Is it a permanent job or only for a year?", "satzDe": "Ist die Stelle unbefristet oder nur für ein Jahr?" },
+    { "en": "whether", "de": "ob", "auchEn": ["if"], "art": "konj", "satz": "I'm not sure whether I want it.", "satzDe": "Ich bin nicht sicher, ob ich es will.", "tipp": "Klingt genau wie „weather“." }
+  ],
+  "grammatik": {
+    "titel": "Wie sicher ist die Zukunft? will, going to, might, likely",
+    "erklaerung": [
+      "**going to:** Du hast dich schon entschieden, oder du siehst schon Anzeichen. *I'm going to take the job.* *Look at those clouds. It's going to rain.*",
+      "**will:** Du entscheidest dich in diesem Moment, versprichst etwas oder sagst, was du glaubst. *Wait, I'll help you.* *I think you'll like it.*",
+      "**might** heißt „vielleicht“ oder „könnte“. Danach steht das Verb ohne *to* und immer ohne *-s*: *She might say no.* Verneint: *I might not come.*",
+      "**be likely to** heißt „wahrscheinlich“. Du veränderst nur *be*: *He's likely to be late.* *They're likely to win.*",
+      "Achte auf die Stellung: *probably* und *definitely* stehen hinter *will*, aber vor *won't*. *She'll probably come.* *She probably won't come.*"
+    ],
+    "tabelle": { "kopf": ["So sicher", "Ausdruck", "Beispiel"], "zeilen": [["sicher", "will definitely", "She'll definitely come."], ["wahrscheinlich", "will probably", "She'll probably come."], ["wahrscheinlich", "be likely to", "She's likely to come."], ["vielleicht", "might", "She might come."], ["eher nicht", "probably won't", "She probably won't come."], ["sicher nicht", "definitely won't", "She definitely won't come."]] },
+    "beispiele": [
+      { "en": "I'm going to talk to Priya tomorrow.", "de": "Ich werde morgen mit Priya reden." },
+      { "en": "Don't worry, I'll help you.", "de": "Keine Sorge, ich helfe dir." },
+      { "en": "We might move next year.", "de": "Vielleicht ziehen wir nächstes Jahr um." },
+      { "en": "The project is likely to take six months.", "de": "Das Projekt dauert wahrscheinlich sechs Monate." },
+      { "en": "He probably won't accept the offer.", "de": "Er nimmt das Angebot wahrscheinlich nicht an." }
+    ],
+    "fallen": [
+      { "falsch": "He might to come later.", "richtig": "He might come later.", "warum": "Nach „might“ steht das Verb ohne „to“, wie bei „can“ und „will“." },
+      { "falsch": "Wait, I help you.", "richtig": "Wait, I'll help you.", "warum": "Für ein spontanes Angebot brauchst du „will“. Im Deutschen reicht die Gegenwart." },
+      { "falsch": "It depends from the price.", "richtig": "It depends on the price.", "warum": "„Abhängen von“ heißt „depend on“." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "Look at those clouds! It ___ rain.", "optionen": ["is going to", "might to", "is likely"], "richtig": 0, "warum": "Du siehst schon Anzeichen, also „going to“. Nach „might“ steht kein „to“, nach „likely“ fehlt es." },
+    { "t": "wahl", "frage": "„Eine Entscheidung treffen“ heißt ...", "optionen": ["meet a decision", "make a decision", "hit a decision"], "richtig": 1 },
+    { "t": "wahl", "frage": "Es klingelt. Du stehst auf und sagst:", "optionen": ["I open the door!", "I'm likely to open the door!", "I'll open the door!"], "richtig": 2, "warum": "Spontan entschieden, also „will“." },
+    { "t": "wahl", "frage": "She isn't sure yet. She ___ the job.", "optionen": ["might take", "might takes", "will definitely take"], "richtig": 0, "warum": "Unsicher heißt „might“, und danach steht das Verb ohne -s." },
+    { "t": "luecke", "satz": "It all depends ___ the money.", "loesung": ["on", "upon"], "hilfe": "abhängen von" },
+    { "t": "luecke", "satz": "It might ___ tonight, so take a warm coat.", "loesung": ["snow"], "hilfe": "snow", "warum": "Nach „might“ bleibt das Verb in der Grundform." },
+    { "t": "luecke", "satz": "He's very slow. He's likely ___ late.", "loesung": ["to be"], "hilfe": "be", "warum": "Nach „likely“ steht „to“ und das Verb." },
+    { "t": "luecke", "satz": "I'm not sure ___ I want the job.", "loesung": ["whether", "if"], "hilfe": "ob" },
+    { "t": "ordnen", "de": "Sie kommt morgen wahrscheinlich nicht.", "satz": "She probably won't come tomorrow.", "auch": ["Tomorrow she probably won't come."], "stoerer": ["isn't"], "warum": "„Probably“ steht vor „won't“." },
+    { "t": "ordnen", "de": "Das Projekt dauert wahrscheinlich länger als ein Jahr.", "satz": "The project is likely to take longer than a year.", "stoerer": ["as"] },
+    { "t": "ordnen", "de": "Es liegt bei dir, ob du das Angebot annimmst.", "satz": "It's up to you whether you accept the offer.", "stoerer": ["by"] },
+    { "t": "uebersetzen", "de": "Es kommt darauf an.", "en": ["It depends.", "That depends."], "warum": "Ohne „on“, wenn nichts mehr folgt." },
+    { "t": "uebersetzen", "de": "Ich kann mich nicht entscheiden.", "en": ["I cannot decide.", "I cannot make up my mind.", "I cannot make a decision.", "I cannot make my mind up."] },
+    { "t": "uebersetzen", "de": "Vielleicht ziehe ich nächstes Jahr um.", "en": ["I might move next year.", "I may move next year.", "I might move house next year.", "I may move house next year.", "Maybe I will move next year.", "Perhaps I will move next year.", "Maybe I am going to move next year.", "Perhaps I am going to move next year.", "Next year I might move.", "Maybe I will move house next year.", "Perhaps I will move house next year.", "Next year I may move.", "I might be moving next year.", "Maybe I am moving next year.", "Perhaps I am moving next year."] },
+    { "t": "uebersetzen", "de": "Sie wird das Angebot wahrscheinlich ablehnen.", "en": ["She will probably turn down the offer.", "She will probably turn the offer down.", "She is likely to turn down the offer.", "She is likely to turn the offer down.", "She is probably going to turn down the offer.", "She is probably going to turn the offer down.", "She will probably reject the offer.", "She will probably refuse the offer.", "She will probably decline the offer.", "She is likely to reject the offer.", "She is likely to refuse the offer.", "She is likely to decline the offer.", "She will likely turn down the offer.", "She will likely reject the offer.", "She will likely decline the offer.", "She will most likely turn down the offer."] },
+    { "t": "fehler", "satz": "He might to be late.", "richtig": ["He might be late."], "warum": "Nach „might“ steht kein „to“." },
+    { "t": "fehler", "satz": "That looks heavy. Wait, I help you.", "richtig": ["That looks heavy. Wait, I will help you.", "That looks heavy. Wait, let me help you.", "That looks heavy. Wait, I can help you."], "warum": "Ein spontanes Angebot machst du mit „I'll“." },
+    { "t": "umformen", "aufgabe": "Sag dasselbe mit „might“.", "satz": "Maybe she'll say no.", "loesung": ["She might say no."], "warum": "„Might“ ersetzt „maybe“ und „will“." }
+  ],
+  "dialog": {
+    "titel": "Priya's offer",
+    "ort": "Priya hat Mia in ihr Büro gebeten. Mia hat keine Ahnung, worum es geht.",
+    "zeilen": [
+      { "wer": "priya", "en": "Mia, sit down. Don't worry, it's nothing bad.", "de": "Mia, setz dich. Keine Sorge, es ist nichts Schlimmes." },
+      { "wer": "mia", "en": "That's what my dentist always says.", "de": "Das sagt mein Zahnarzt auch immer." },
+      { "wer": "priya", "en": "The city wants to try our bikes. Twelve small shops are going to deliver by cargo bike for six months. I need somebody who'll run the project.", "de": "Die Stadt will unsere Räder ausprobieren. Zwölf kleine Läden werden sechs Monate lang mit Lastenrädern liefern. Ich brauche jemanden, der das Projekt leitet." },
+      { "wer": "mia", "en": "Good idea. Tom knows the bikes really well.", "de": "Gute Idee. Tom kennt die Räder richtig gut." },
+      { "wer": "priya", "en": "Tom is great with bikes. But I'm not talking about Tom.", "de": "Tom ist großartig, wenn es um Räder geht. Aber ich rede nicht von Tom." },
+      { "wer": "mia", "en": "Oh. You mean me? But I've never managed a project.", "de": "Oh. Du meinst mich? Aber ich habe noch nie ein Projekt geleitet." },
+      { "wer": "priya", "en": "I know. You're likely to make a few mistakes. We all do. But you'll get more responsibility and a small pay rise.", "de": "Ich weiß. Du wirst wahrscheinlich ein paar Fehler machen. Das tun wir alle. Aber du bekommst mehr Verantwortung und eine kleine Gehaltserhöhung." },
+      { "wer": "mia", "en": "How small?", "de": "Wie klein?" },
+      { "wer": "priya", "en": "See? You're already asking the right questions.", "de": "Siehst du? Du stellst schon die richtigen Fragen." },
+      { "wer": "mia", "en": "I'm not sure. It's a big step, and things might go wrong.", "de": "Ich bin nicht sicher. Das ist ein großer Schritt, und es könnte etwas schiefgehen." },
+      { "wer": "priya", "en": "They definitely will. That's why I want somebody who stays calm. Take your time.", "de": "Es geht auf jeden Fall etwas schief. Deshalb will ich jemanden, der ruhig bleibt. Lass dir Zeit." },
+      { "wer": "mia", "en": "Thanks. When do you need my decision?", "de": "Danke. Wann brauchst du meine Entscheidung?" },
+      { "wer": "priya", "en": "By Friday.", "de": "Bis Freitag." },
+      { "wer": "mia", "en": "But Priya, today is Thursday!", "de": "Aber Priya, heute ist Donnerstag!" }
+    ],
+    "fragen": [
+      { "frage": "What are the twelve shops going to do?", "optionen": ["build new bikes", "deliver things by bike", "move to a new street"], "richtig": 1 },
+      { "frage": "Why does Mia talk about Tom?", "optionen": ["She thinks Priya wants him for the project.", "She doesn't want to work with him.", "He has asked her for help."], "richtig": 0 },
+      { "frage": "What does Priya say about mistakes?", "optionen": ["Mia can't make any.", "Tom has made too many.", "Everybody makes them."], "richtig": 2 },
+      { "frage": "How much time does Mia have for her decision?", "optionen": ["one day", "one week", "six months"], "richtig": 0 }
+    ]
+  },
+  "lesen": {
+    "titel": "Ten minutes, ten months, ten years",
+    "art": "Artikel aus einer Zeitschrift",
+    "absaetze": [
+      "Should I take the new job? Should we move to the country? Big decisions keep us awake at night. We make lists, ask friends and read everything on the internet. And then we still can't make up our minds.",
+      "Here is a simple trick. Ask yourself three questions: How will I feel about this decision in ten minutes? How will I feel in ten months? And in ten years?",
+      "Take Laura, a nurse from Exeter. Last autumn, a hospital in Canada made her an offer. In ten minutes, she thought, I'll be nervous. In ten months, I might miss my family, but I'll probably have new friends. In ten years, I'm likely to be proud of myself. She accepted.",
+      "The trick also works the other way round. Ben, a cook from Leeds, wanted to buy a restaurant. He noticed that only the first answer was good: the next ten minutes. So he turned down the offer and kept his money.",
+      "Of course, nobody can see the future. Some of your decisions will be wrong, and that's normal. But if you know what is important to you, you'll sleep better. And if all three answers are the same, you probably don't need a trick at all."
+    ],
+    "hilfe": [{ "en": "awake", "de": "wach" }, { "en": "nurse", "de": "Krankenschwester" }, { "en": "miss somebody", "de": "jemanden vermissen" }, { "en": "proud", "de": "stolz" }, { "en": "the other way round", "de": "andersherum" }],
+    "fragen": [
+      { "frage": "What is the trick?", "optionen": ["You ask yourself three questions.", "You write a list of advantages.", "You talk to three friends."], "richtig": 0 },
+      { "frage": "What might be a problem for Laura in ten months?", "optionen": ["She might lose her job.", "She might miss her family.", "She might be bored."], "richtig": 1 },
+      { "frage": "Why didn't Ben buy the restaurant?", "optionen": ["It was too expensive for him.", "His family was against it.", "He only had a good feeling about the first few minutes."], "richtig": 2 },
+      { "frage": "What does the text say about wrong decisions?", "optionen": ["You can always avoid them.", "They are normal.", "They happen when you ask friends."], "richtig": 1 }
+    ]
+  },
+  "aussprache": {
+    "titel": "w und v: „will“ und „very“",
+    "erklaerung": "Beim w machst du die Lippen rund wie beim deutschen „u“. Die Zähne berühren nichts. Beim v liegen die oberen Zähne auf der Unterlippe, und die Stimme summt mit. Das deutsche „w“ ist also ein englisches v.",
+    "paare": [["west", "vest"], ["wine", "vine"], ["wet", "vet"], ["worse", "verse"], ["while", "vile"]],
+    "saetze": ["We will definitely win.", "Vera won't visit us this week.", "I'm very worried about the weather."]
+  },
+  "sprechen": {
+    "situation": "Du hast ein Angebot für eine Stelle in einer anderen Stadt. Du sprichst mit einem guten Freund darüber.",
+    "deineRolle": "Du bist noch unentschlossen und wägst laut ab.",
+    "rolleKi": "You are Ryan, a good friend who asks honest questions. You want to know what the job is, what is good and bad about it, and what will happen to the person's flat and friends. You don't tell them what to do.",
+    "start": "So, have you made up your mind about the job yet?",
+    "aufgaben": ["Erklär, um welche Stelle es geht und was dich daran reizt.", "Nenn einen Vorteil und einen Nachteil.", "Sag, wie du dich wahrscheinlich entscheiden wirst."],
+    "redemittel": [
+      { "en": "I haven't made up my mind yet.", "de": "Ich habe mich noch nicht entschieden." },
+      { "en": "One advantage is ...", "de": "Ein Vorteil ist ..." },
+      { "en": "On the other hand, ...", "de": "Andererseits ..." },
+      { "en": "I might ...", "de": "Vielleicht ..." },
+      { "en": "I'm likely to ...", "de": "Wahrscheinlich ..." },
+      { "en": "It depends on ...", "de": "Es hängt von ... ab." },
+      { "en": "What do you think?", "de": "Was meinst du?" }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Eine Freundin in England fragt, was du in den nächsten zwei Jahren vorhast. Antworte ihr.",
+    "punkte": ["Schreib, was du auf jeden Fall machen wirst.", "Schreib, was vielleicht passiert und wovon es abhängt.", "Frag nach ihren Plänen."],
+    "woerter": 90,
+    "muster": "Hi Emma, thanks for your message! Here are my plans. I'm definitely going to look for a new job next year. My company is great, but I need a new challenge. First, I'm going to do an online course, and then I'll apply for a few jobs. I might move to Hamburg because my sister lives there, but that depends on the rents. They're likely to go up again. One thing is certain: I'm going to visit you in June! What about you? Do you think you'll stay in Bristol? Write soon, Kathrin"
+  }
+}

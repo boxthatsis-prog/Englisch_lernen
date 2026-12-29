@@ -1,0 +1,12 @@
+[
+  { "frage": "If you had told me about the strike, I ___ you to work yesterday.", "optionen": ["would drive", "had driven", "would have driven", "will drive"], "richtig": 2, "kann": "sagen, was unter anderen Umständen passiert wäre" },
+  { "frage": "Ben was in Spain all week, so he ___ have taken your bike last night.", "optionen": ["can't", "must", "might", "should"], "richtig": 0, "kann": "aus Tatsachen auf Vergangenes schließen" },
+  { "frage": "By the end of this year I ___ here for ten years.", "optionen": ["will work", "am working", "have worked", "will have worked"], "richtig": 3, "kann": "sagen, was bis zu einem Zeitpunkt erreicht ist" },
+  { "frage": "My hair is far too long. I'm going to ___ on Friday.", "optionen": ["let it cut", "have it cut", "have cut it", "let cut it"], "richtig": 1, "kann": "sagen, dass man etwas machen lässt" },
+  { "frage": "___ the terrible weather, more than a thousand people came.", "optionen": ["Although", "However", "Despite", "Whereas"], "richtig": 2, "kann": "Gegensätze verbinden" },
+  { "frage": "I wish I ___ that to her last night. She was really upset.", "optionen": ["hadn't said", "didn't say", "wouldn't say", "haven't said"], "richtig": 0, "kann": "Vergangenes bereuen" },
+  { "frage": "Never ___ so many people at one concert.", "optionen": ["I have seen", "have I seen", "I saw", "I had seen"], "richtig": 1, "kann": "Sätze zur Betonung umstellen" },
+  { "frage": "It was getting late, so Tom suggested ___ a taxi.", "optionen": ["to take", "us to take", "take", "taking"], "richtig": 3, "kann": "Vorschläge und Versprechen anderer wiedergeben" },
+  { "frage": "You show your British boss a new plan. She smiles politely and says: \"Well, that's a very brave idea.\" What does she probably mean?", "optionen": ["She wants to start at once.", "She thinks the plan is a mistake.", "She wants you to be more confident.", "She had the same idea herself."], "richtig": 1, "kann": "britische Untertreibung verstehen" },
+  { "frage": "___ what to say, she just smiled and left the room.", "optionen": ["Not knowing", "Don't knowing", "Not known", "Not to know"], "richtig": 0, "kann": "Sätze mit Partizipien kürzen" }
+]

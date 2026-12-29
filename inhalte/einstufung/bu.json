@@ -1,0 +1,12 @@
+[
+  { "frage": "Would you mind ___ me the invoice again?", "optionen": ["to send", "send", "sending", "to sending"], "richtig": 2, "kann": "in E-Mails höflich um etwas bitten" },
+  { "frage": "Please return the signed form ___ Friday at the latest.", "optionen": ["by", "until", "to", "since"], "richtig": 0, "kann": "Fristen eindeutig angeben" },
+  { "frage": "Sales rose ___ ten per cent, from £200,000 to £220,000.", "optionen": ["with", "to", "in", "by"], "richtig": 3, "kann": "Zahlen und Entwicklungen beschreiben" },
+  { "frage": "You are on a video call. A customer is talking, but nobody can hear her. What do you say?", "optionen": ["Sorry, your tone is away.", "Sorry, you're on mute.", "Sorry, you're hung up.", "Sorry, you're out of the office."], "richtig": 1, "kann": "eine Videokonferenz meistern" },
+  { "frage": "I look forward to ___ you at the trade fair in May.", "optionen": ["meeting", "meet", "be meeting", "have met"], "richtig": 0, "kann": "E-Mails passend abschließen" },
+  { "frage": "I suggest ___ the decision until we have all the figures.", "optionen": ["to postpone", "us to postpone", "postponing", "that we postponing"], "richtig": 2, "kann": "in Besprechungen etwas vorschlagen" },
+  { "frage": "In a meeting, a colleague makes a suggestion that is far too expensive. You want to disagree politely. What do you say?", "optionen": ["I am not agree with you, sorry.", "That's nonsense. Who is going to pay for it?", "You have no right, because it's too expensive.", "I see your point, but I'm worried about the costs."], "richtig": 3, "kann": "höflich widersprechen" },
+  { "frage": "A customer writes that her order arrived damaged. How do you begin your reply?", "optionen": ["We excuse us for the damage.", "We're very sorry to hear that your order arrived damaged.", "Your order was fine when it left our warehouse.", "We are sorry to hearing about your damage."], "richtig": 1, "kann": "auf eine Beschwerde reagieren" },
+  { "frage": "We can accept your price, ___ you pay half of the amount in advance.", "optionen": ["provided that", "unless", "in return", "in case of"], "richtig": 0, "kann": "beim Verhandeln Bedingungen stellen" },
+  { "frage": "___ you require any further information, please do not hesitate to contact us.", "optionen": ["Would", "Unless", "Had", "Should"], "richtig": 3, "kann": "förmliche Wendungen sicher verwenden" }
+]

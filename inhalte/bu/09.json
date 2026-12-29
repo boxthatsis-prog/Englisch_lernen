@@ -1,0 +1,147 @@
+{
+  "stufe": "bu",
+  "nr": 9,
+  "titel": "Meeting in the middle",
+  "thema": "Verhandeln",
+  "ziele": ["Du machst Angebote und knüpfst sie an Bedingungen.", "Du lehnst höflich ab und schlägst einen Kompromiss vor.", "Du hältst fest, worauf ihr euch geeinigt habt und was offen ist."],
+  "woerter": [
+    { "en": "concession", "de": "Zugeständnis", "auchDe": ["Entgegenkommen"], "art": "n", "satz": "Every concession should bring you something back.", "satzDe": "Jedes Zugeständnis sollte dir auch etwas einbringen." },
+    { "en": "compromise", "de": "Kompromiss", "art": "n", "satz": "After three hours we finally found a compromise.", "satzDe": "Nach drei Stunden haben wir endlich einen Kompromiss gefunden." },
+    { "en": "counter-offer", "de": "Gegenangebot", "auchDe": ["Gegenvorschlag"], "auchEn": ["counterproposal"], "art": "n", "satz": "Their counter-offer was lower than we'd hoped.", "satzDe": "Ihr Gegenangebot war niedriger, als wir gehofft hatten." },
+    { "en": "leverage", "de": "Druckmittel", "auchDe": ["Verhandlungsmacht", "Hebel"], "auchEn": ["bargaining power"], "art": "n", "satz": "Without a second supplier, we have no leverage.", "satzDe": "Ohne einen zweiten Lieferanten haben wir kein Druckmittel." },
+    { "en": "deal-breaker", "de": "K.-o.-Kriterium", "auchDe": ["Ausschlusskriterium", "Ausschlussgrund"], "art": "n", "satz": "For me, weekend work is a deal-breaker.", "satzDe": "Für mich ist Wochenendarbeit ein K.-o.-Kriterium." },
+    { "en": "margin", "de": "Gewinnspanne", "auchDe": ["Marge", "Spanne"], "auchEn": ["profit margin"], "art": "n", "satz": "The margin on bread is very small.", "satzDe": "Die Gewinnspanne bei Brot ist sehr klein." },
+    { "en": "bottom line", "de": "Untergrenze", "auchDe": ["Schmerzgrenze", "das Entscheidende", "Fazit", "Endergebnis"], "art": "n", "satz": "Eighty pounds is our bottom line. We can't go any lower.", "satzDe": "Achtzig Pfund sind unsere Untergrenze. Niedriger können wir nicht gehen.", "tipp": "Eigentlich die letzte Zeile der Rechnung. „The bottom line is ...“ heißt auch „Unterm Strich ...“." },
+    { "en": "room for manoeuvre", "de": "Spielraum", "auchDe": ["Verhandlungsspielraum", "Handlungsspielraum"], "auchEn": ["leeway"], "art": "n", "satz": "There's no room for manoeuvre on the date.", "satzDe": "Beim Termin gibt es keinen Spielraum.", "tipp": "Gesprochen: „mə-NUU-və“. In den USA schreibt man „maneuver“." },
+    { "en": "exclusivity", "de": "Exklusivität", "auchDe": ["Exklusivrecht", "Alleinrecht"], "auchEn": ["exclusive rights"], "art": "n", "satz": "The band wants more money for two years of exclusivity.", "satzDe": "Die Band will für zwei Jahre Exklusivität mehr Geld." },
+    { "en": "negotiate", "de": "verhandeln", "art": "v", "satz": "We're still negotiating with the owner of the building.", "satzDe": "Wir verhandeln noch mit dem Eigentümer des Gebäudes." },
+    { "en": "agree on", "de": "sich einigen auf", "auchDe": ["vereinbaren"], "art": "v", "satz": "We've agreed on a price, but not on a date.", "satzDe": "Wir haben uns auf einen Preis geeinigt, aber nicht auf ein Datum." },
+    { "en": "reject", "de": "ablehnen", "auchDe": ["zurückweisen"], "auchEn": ["turn down", "refuse", "decline"], "art": "v", "satz": "The staff rejected the first offer.", "satzDe": "Die Belegschaft hat das erste Angebot abgelehnt." },
+    { "en": "insist on", "de": "bestehen auf", "auchDe": ["beharren auf"], "art": "v", "satz": "The landlord insists on three months' rent in advance.", "satzDe": "Der Vermieter besteht auf drei Monatsmieten im Voraus." },
+    { "en": "commit to", "de": "sich verpflichten zu", "auchDe": ["sich festlegen auf", "verbindlich zusagen"], "art": "v", "satz": "I can't commit to a date before I've seen the roof.", "satzDe": "Ich kann mich auf keinen Termin festlegen, bevor ich das Dach gesehen habe." },
+    { "en": "reconsider", "de": "noch einmal überdenken", "auchDe": ["überdenken", "sich noch einmal überlegen"], "auchEn": ["rethink", "think again about"], "art": "v", "satz": "Would you reconsider if we lowered the price?", "satzDe": "Würden Sie es sich noch einmal überlegen, wenn wir den Preis senken?" },
+    { "en": "rule out", "de": "ausschließen", "auchEn": ["exclude"], "art": "v", "satz": "We can't rule out further delays.", "satzDe": "Weitere Verzögerungen können wir nicht ausschließen." },
+    { "en": "table", "de": "zur Diskussion stellen", "auchDe": ["auf den Tisch bringen", "vorlegen", "vertagen"], "art": "v", "satz": "The union tabled a new proposal this morning.", "satzDe": "Die Gewerkschaft hat heute Morgen einen neuen Vorschlag zur Diskussion gestellt.", "tipp": "Vorsicht: In Großbritannien heißt es „jetzt besprechen“, in den USA „auf später verschieben“." },
+    { "en": "meet somebody halfway", "de": "jemandem entgegenkommen", "auchDe": ["entgegenkommen", "sich in der Mitte treffen"], "auchEn": ["meet someone halfway", "meet in the middle"], "art": "wendung", "satz": "If you meet us halfway, we can sign today.", "satzDe": "Wenn Sie uns entgegenkommen, können wir heute unterschreiben." },
+    { "en": "reasonable", "de": "angemessen", "auchDe": ["vernünftig", "annehmbar", "vertretbar"], "auchEn": ["fair", "sensible"], "art": "adj", "satz": "Fifty pounds an hour seems reasonable to me.", "satzDe": "Fünfzig Pfund pro Stunde erscheinen mir angemessen." },
+    { "en": "in return", "de": "im Gegenzug", "auchDe": ["dafür", "als Gegenleistung"], "auchEn": ["in exchange"], "art": "adv", "satz": "They get a discount, and in return they pay early.", "satzDe": "Sie bekommen einen Rabatt, und im Gegenzug zahlen sie früh." },
+    { "en": "in principle", "de": "grundsätzlich", "auchDe": ["im Prinzip", "prinzipiell"], "art": "adv", "satz": "In principle, we like the idea.", "satzDe": "Grundsätzlich gefällt uns die Idee.", "tipp": "Ein Ja mit Vorbehalt: Die Einzelheiten sind noch offen." },
+    { "en": "provided that", "de": "vorausgesetzt, dass", "auchDe": ["vorausgesetzt", "unter der Bedingung, dass"], "auchEn": ["provided", "providing", "on condition that", "as long as"], "art": "konj", "satz": "You can leave early, provided that everything is finished.", "satzDe": "Du kannst früher gehen, vorausgesetzt, dass alles fertig ist." },
+    { "en": "as long as", "de": "solange", "auchDe": ["sofern", "vorausgesetzt, dass"], "auchEn": ["so long as", "provided that"], "art": "konj", "satz": "Work where you like, as long as we can reach you.", "satzDe": "Arbeite, wo du willst, solange wir dich erreichen können." },
+    { "en": "It's a deal.", "de": "Abgemacht.", "auchDe": ["Einverstanden.", "Wir sind im Geschäft.", "Der Deal steht."], "auchEn": ["That's a deal.", "Deal.", "You've got a deal.", "We have a deal.", "We've got a deal.", "Agreed."], "art": "wendung", "satz": "Two weeks, half price? It's a deal.", "satzDe": "Zwei Wochen, halber Preis? Abgemacht.", "bild": "🤝" },
+    { "en": "What did you have in mind?", "de": "Woran haben Sie gedacht?", "auchDe": ["Woran hast du gedacht?", "Was haben Sie sich vorgestellt?", "Was hast du dir vorgestellt?"], "auchEn": ["What do you have in mind?", "What were you thinking of?"], "art": "wendung", "satz": "You'd like a better price? What did you have in mind?", "satzDe": "Sie möchten einen besseren Preis? Woran haben Sie gedacht?", "tipp": "Lässt den anderen zuerst eine Zahl nennen." }
+  ],
+  "grammatik": {
+    "titel": "Angebote mit Bedingung: if, unless, provided that",
+    "erklaerung": [
+      "Wer verhandelt, verschenkt nichts. Verbinde jedes Angebot mit einer Bedingung und nenn die **Bedingung zuerst**: *If you order 200, we'll pay for the delivery.*",
+      "Ein **festes Angebot**: „if“ mit Gegenwart, dann **will** oder **can**. Im if-Teil steht kein „will“: *If you sign today, we'll start on Monday.*",
+      "Ein **vorsichtiger Versuch**: „if“ mit Vergangenheit, dann **would** oder **could**. Du legst dich noch nicht fest: *If you ordered 200, we could talk about the price.*",
+      "**unless** heißt „es sei denn“ oder „wenn nicht“ und enthält das Nein schon: *We can't start unless you pay a deposit.*",
+      "**provided that** und **as long as** machen aus einem Ja ein Ja mit Bedingung: *That's fine, as long as the quality stays the same.* Auch hier steht die Gegenwart."
+    ],
+    "tabelle": { "kopf": ["Absicht", "Bedingung", "Angebot"], "zeilen": [["festes Angebot", "If you pay in advance,", "we'll give you 5 per cent."], ["erst mal vortasten", "If you paid in advance,", "we could offer 5 per cent."], ["Grenze ziehen", "Unless you order today,", "we can't deliver in May."], ["Ja mit Bedingung", "Provided that you pay in advance,", "we accept your price."]] },
+    "beispiele": [
+      { "en": "If you committed to two years, we'd lower the price.", "de": "Wenn Sie sich auf zwei Jahre festlegen würden, würden wir den Preis senken." },
+      { "en": "We can accept that, provided that you collect the goods yourselves.", "de": "Das können wir akzeptieren, vorausgesetzt, Sie holen die Ware selbst ab." },
+      { "en": "I'm afraid we can't agree unless the date changes.", "de": "Wir können leider nicht zustimmen, es sei denn, der Termin ändert sich." },
+      { "en": "What would you offer us in return?", "de": "Was würden Sie uns im Gegenzug anbieten?" },
+      { "en": "That's a little more than we had in mind.", "de": "Das ist etwas mehr, als wir uns vorgestellt hatten." }
+    ],
+    "fallen": [
+      { "falsch": "If you will order today, we'll pay for the delivery.", "richtig": "If you order today, we'll pay for the delivery.", "warum": "Im if-Teil steht kein „will“, auch wenn du die Zukunft meinst." },
+      { "falsch": "We won't sign unless you don't lower the price.", "richtig": "We won't sign unless you lower the price.", "warum": "„Unless“ heißt schon „wenn nicht“. Ein zweites „not“ dreht den Sinn um." },
+      { "falsch": "We insist to get a deposit.", "richtig": "We insist on getting a deposit.", "warum": "„Bestehen auf“ heißt „insist on“, danach -ing oder ein Nomen." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "If you ___ more than a hundred, we'll give you a discount.", "optionen": ["will order", "order", "would order"], "richtig": 1, "warum": "Im if-Teil eines festen Angebots steht die Gegenwart." },
+    { "t": "wahl", "frage": "We can deliver in May, ___ you order this week.", "optionen": ["provided that", "unless", "in return"], "richtig": 0, "warum": "Die Bestellung ist die Voraussetzung. „Unless“ würde heißen: nur wenn Sie nicht bestellen." },
+    { "t": "wahl", "frage": "Eine Britin sagt in der Besprechung: „Let's table this point.“ Was meint sie?", "optionen": ["Wir verschieben den Punkt auf später.", "Wir streichen den Punkt.", "Wir besprechen den Punkt jetzt."], "richtig": 2, "warum": "In den USA wäre es genau umgekehrt: vertagen." },
+    { "t": "wahl", "frage": "Du willst dich vortasten, ohne schon etwas zuzusagen. Welcher Satz passt?", "optionen": ["If you order 500, we'll lower the price.", "If you ordered 500, we could lower the price.", "Order 500 and we'll lower the price."], "richtig": 1, "warum": "Vergangenheit und „could“ halten das Angebot offen." },
+    { "t": "luecke", "satz": "We can't start ___ you pay a deposit.", "loesung": ["unless"], "de": "Wir können nicht anfangen, es sei denn, Sie leisten eine Anzahlung." },
+    { "t": "luecke", "satz": "We'll accept your price as ___ as the quality stays the same.", "loesung": ["long"], "de": "Wir akzeptieren Ihren Preis, solange die Qualität gleich bleibt." },
+    { "t": "luecke", "satz": "Could you meet us ___ on the price?", "loesung": ["halfway", "in the middle"], "de": "Könnten Sie uns beim Preis entgegenkommen?" },
+    { "t": "luecke", "satz": "If we paid in advance, what ___ you offer us in return?", "loesung": ["would", "could"], "de": "Wenn wir im Voraus zahlen würden, was würden Sie uns im Gegenzug anbieten?", "warum": "„If“ mit Vergangenheit verlangt im zweiten Teil „would“ oder „could“." },
+    { "t": "ordnen", "de": "Worauf haben wir uns geeinigt?", "satz": "What did we agree on?", "stoerer": ["us"], "warum": "„Sich einigen“ braucht im Englischen kein „uns“." },
+    { "t": "ordnen", "de": "Wenn Sie heute unterschreiben, liefern wir kostenlos.", "satz": "If you sign today, we'll deliver free of charge.", "auch": ["We'll deliver free of charge if you sign today."], "stoerer": ["will"] },
+    { "t": "ordnen", "de": "Wir könnten über den Preis reden, wenn Sie mehr bestellen würden.", "satz": "We could talk about the price if you ordered more.", "auch": ["If you ordered more, we could talk about the price."] },
+    { "t": "uebersetzen", "de": "Das ist ein angemessener Preis.", "en": ["That is a reasonable price.", "This is a reasonable price.", "It is a reasonable price.", "That is a fair price.", "This is a fair price.", "It is a fair price.", "That is an appropriate price.", "This is an appropriate price.", "It is an appropriate price."] },
+    { "t": "uebersetzen", "de": "Woran haben Sie gedacht? (du fragst nach einer Preisvorstellung)", "en": ["What did you have in mind?", "What do you have in mind?", "What were you thinking of?", "What have you got in mind?"] },
+    { "t": "uebersetzen", "de": "Wenn Sie mehr kaufen, senken wir den Preis.", "en": ["If you buy more, we will lower the price.", "If you buy more, we will reduce the price.", "If you buy more, we will cut the price.", "If you buy more, we will bring the price down.", "We will lower the price if you buy more.", "We will reduce the price if you buy more.", "We will cut the price if you buy more.", "We will bring the price down if you buy more."], "warum": "Kein „will“ im if-Teil, aber „will“ im Angebot." },
+    { "t": "uebersetzen", "de": "Grundsätzlich sind wir einverstanden.", "en": ["In principle, we agree.", "We agree in principle.", "In principle, we are in agreement.", "Basically, we agree."] },
+    { "t": "fehler", "satz": "If you will sign today, we can start on Monday.", "richtig": ["If you sign today, we can start on Monday."], "warum": "Im if-Teil steht kein „will“." },
+    { "t": "fehler", "satz": "The customer insists to speak to the manager.", "richtig": ["The customer insists on speaking to the manager."], "warum": "Nach „insist on“ steht das Verb mit -ing." },
+    { "t": "umformen", "aufgabe": "Mach das Angebot vorsichtiger: mit „ordered“ und „could“.", "satz": "If you order 200, we can offer you a discount.", "loesung": ["If you ordered 200, we could offer you a discount."] }
+  ],
+  "dialog": {
+    "titel": "Let's table that",
+    "ort": "Jack ist zu Besuch in Bristol. Der Test mit den vierzig Rädern war ein Erfolg. Jetzt geht es um den großen Auftrag.",
+    "zeilen": [
+      { "wer": "jack", "en": "My riders love the bikes. So let's talk about three hundred more.", "de": "Meine Fahrer lieben die Räder. Reden wir also über dreihundert weitere." },
+      { "wer": "priya", "en": "We'd like that very much. What did you have in mind?", "de": "Das würden wir sehr gern. Woran haben Sie gedacht?" },
+      { "wer": "jack", "en": "Fifteen percent off the price. And nobody else in Chicago gets your bikes.", "de": "Fünfzehn Prozent Nachlass. Und niemand sonst in Chicago bekommt Ihre Räder." },
+      { "wer": "priya", "en": "Fifteen would eat up our whole margin. If you committed to all three hundred now, we could go to eight.", "de": "Fünfzehn würden unsere ganze Gewinnspanne auffressen. Wenn Sie sich jetzt auf alle dreihundert festlegen würden, könnten wir auf acht gehen." },
+      { "wer": "jack", "en": "Eight? My grandmother gives me a better discount, and she doesn't even sell anything.", "de": "Acht? Meine Großmutter gibt mir mehr Rabatt, und die verkauft nicht mal was." },
+      { "wer": "mia", "en": "Then let's meet in the middle. Ten per cent, provided that you pay thirty per cent in advance.", "de": "Dann treffen wir uns doch in der Mitte. Zehn Prozent, vorausgesetzt, Sie zahlen dreißig Prozent im Voraus." },
+      { "wer": "jack", "en": "I could live with ten. As for exclusivity, let's table that.", "de": "Mit zehn könnte ich leben. Und die Exklusivität, die vertagen wir." },
+      { "wer": "priya", "en": "Good idea. So, exclusivity. We'd suggest twelve months.", "de": "Gute Idee. Also, Exklusivität. Wir würden zwölf Monate vorschlagen." },
+      { "wer": "jack", "en": "Hold on. I just said let's table it!", "de": "Moment. Ich habe doch gerade gesagt, wir vertagen das!" },
+      { "wer": "mia", "en": "Wait! In America, that means \"later\". In Britain, it means \"now\".", "de": "Halt! In Amerika heißt „table“ „später“. In Großbritannien heißt es „jetzt“." },
+      { "wer": "jack", "en": "Is that why everybody at the hotel laughed when I said my pants were wet?", "de": "Haben deshalb im Hotel alle gelacht, als ich sagte, meine Hose ist nass? („Pants“ ist in England die Unterhose.)" },
+      { "wer": "priya", "en": "No, that's a different problem. But now it's on the table: twelve months, as long as you take a hundred and fifty bikes in the first year.", "de": "Nein, das ist ein anderes Problem. Aber jetzt liegt es auf dem Tisch: zwölf Monate, solange Sie im ersten Jahr hundertfünfzig Räder abnehmen." },
+      { "wer": "jack", "en": "Twelve months, ten percent and dry pants. It's a deal.", "de": "Zwölf Monate, zehn Prozent und eine trockene Hose. Abgemacht." }
+    ],
+    "fragen": [
+      { "frage": "When would Priya go to eight per cent?", "optionen": ["if Jack paid everything in advance", "if Jack waited until next year", "if Jack committed to all the bikes now"], "richtig": 2 },
+      { "frage": "What does Mia ask for in return for ten per cent?", "optionen": ["thirty per cent of the money in advance", "a longer contract", "a visit to Chicago"], "richtig": 0 },
+      { "frage": "What did Jack want to do with the question of exclusivity?", "optionen": ["decide it at once", "talk about it later", "leave it to Mia"], "richtig": 1 },
+      { "frage": "What does Jack have to do to get twelve months of exclusivity?", "optionen": ["open a second warehouse", "accept eight per cent", "take 150 bikes in the first year"], "richtig": 2 }
+    ]
+  },
+  "lesen": {
+    "titel": "What we agreed on Tuesday, and two open points",
+    "art": "E-Mail nach einer Verhandlung",
+    "absaetze": [
+      "Dear Jack, thank you for coming to Bristol. We hope your flight home was drier than your stay. Here's a summary of what we agreed in principle. Please tell me if you remember anything differently.",
+      "Agreed. You'll order 300 bikes over two years, at least 150 of them in the first year. In return, you'll get a discount of 10 per cent on our normal price, which makes $4,680 per bike. You'll pay 30 per cent of each order in advance and the rest within 30 days of delivery. For twelve months, we won't sell our bikes to anybody else in Chicago.",
+      "Still open: repairs. You'd like us to repair every bike within 24 hours. That's feasible, provided that there's a workshop in Chicago. We'd pay for the tools and the training if you could offer us a room free of charge.",
+      "Still open: prices. You want a fixed price for two years. We understand that, but steel prices fluctuate, so we can't rule out changes. Our proposal is this: the price stays the same unless our costs rise by more than 8 per cent. If they fall by more than 8 per cent, you'll pay less too.",
+      "What happens next. If you agree with both proposals, our lawyer will prepare a first draft of the contract by the middle of January. Nothing is binding until both sides have signed. If one of these points is a deal-breaker for you, please let me know by Friday, so that we can look for another way. Kind regards, Mia",
+      "P.S. We have a new house rule: nobody \"tables\" anything any more."
+    ],
+    "hilfe": [{ "en": "summary", "de": "Zusammenfassung" }, { "en": "at least", "de": "mindestens" }, { "en": "lawyer", "de": "Anwalt, Anwältin" }, { "en": "binding", "de": "verbindlich" }, { "en": "fixed", "de": "fest" }],
+    "fragen": [
+      { "frage": "What does Tidewell need for the quick repairs?", "optionen": ["more bikes in stock", "a free room for a workshop", "two mechanics from Chicago"], "richtig": 1 },
+      { "frage": "When could the price go up?", "optionen": ["after twelve months", "when Jack orders fewer bikes", "if costs rise by more than 8 per cent"], "richtig": 2 },
+      { "frage": "When does the agreement become binding?", "optionen": ["when both sides have signed", "when Jack answers this email", "in the middle of January"], "richtig": 0 },
+      { "frage": "Why should Jack write by Friday?", "optionen": ["to pay the first 30 per cent", "to say if he can't accept one of the points", "to choose a lawyer"], "richtig": 1 }
+    ]
+  },
+  "aussprache": {
+    "titel": "Wörter verbinden: meet us, agree on it",
+    "erklaerung": "Endet ein Wort auf einem Konsonanten und beginnt das nächste mit einem Vokal, zieh den Konsonanten hinüber: „meet us“ klingt wie „mee-tus“, „in advance“ wie „i-nadvance“. Mach dazwischen keinen Knacklaut wie im Deutschen.",
+    "saetze": ["Could you meet us halfway?", "What did you have in mind?", "Let's agree on a price in advance.", "It's an offer I can accept."]
+  },
+  "sprechen": {
+    "situation": "Ein Hotel in York möchte 100 Stühle aus eurer Werkstatt kaufen. Dein Preis ist 90 Pfund pro Stuhl, unter 80 kannst du nicht gehen.",
+    "deineRolle": "Du verkaufst. Du willst eine Anzahlung und mindestens acht Wochen Zeit.",
+    "rolleKi": "You are Olivia Marsh, the buyer for a hotel in York. You want 100 chairs for £70 each in five weeks. You are friendly but tough. Only move if the other person asks for something in return or offers a fair reason. You can go up to £84 and nine weeks.",
+    "start": "We love your chairs. But ninety pounds each is far too much for us.",
+    "aufgaben": ["Frag nach Olivias Vorstellung, bevor du eine Zahl nennst.", "Mach ein Angebot, das an eine Bedingung geknüpft ist.", "Fass am Ende zusammen, worauf ihr euch geeinigt habt."],
+    "redemittel": [
+      { "en": "What did you have in mind?", "de": "Woran haben Sie gedacht?" },
+      { "en": "I'm afraid that's below our bottom line.", "de": "Das liegt leider unter unserer Schmerzgrenze." },
+      { "en": "If you ordered ..., we could ...", "de": "Wenn Sie ... bestellen würden, könnten wir ..." },
+      { "en": "That's fine, provided that ...", "de": "Das geht, vorausgesetzt, dass ..." },
+      { "en": "Could you meet us halfway?", "de": "Könnten Sie uns entgegenkommen?" },
+      { "en": "So we've agreed on ...", "de": "Wir haben uns also auf ... geeinigt." }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Eine britische Firma möchte dich für einen Auftrag buchen und bietet 1.500 Pfund für fünf Tage. Dir ist das zu wenig. Schreib ein höfliches Gegenangebot.",
+    "punkte": ["Bedank dich und zeig Interesse.", "Sag, warum der Preis zu niedrig ist, und nenn deinen.", "Biete einen Kompromiss mit einer Bedingung an.", "Schlag den nächsten Schritt vor."],
+    "woerter": 130,
+    "muster": "Dear Mr Lane, thank you very much for your offer. The project sounds interesting, and in principle I'd be happy to work with you. However, I'm afraid £1,500 for five days is a little less than I had in mind. My normal price is £400 a day, which includes all materials and travel costs. That would make £2,000. I understand that your budget is limited, so here's my proposal. If you paid half of the amount in advance, I could do the work for £1,800. I could also go down to £1,600, provided that the job is finished in four days and somebody from your team helps me. Would either of these work for you? I'd be glad to discuss the details on the phone. I'm free on Thursday after 2 p.m. Kind regards, Jana Weber"
+  }
+}

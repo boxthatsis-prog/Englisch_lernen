@@ -1,0 +1,147 @@
+{
+  "stufe": "a1",
+  "nr": 12,
+  "titel": "A good weekend",
+  "thema": "Vom Wochenende erzählen",
+  "ziele": ["Du erzählst, wo du warst und was du gemacht hast.", "Du sagst, wie es war.", "Du erzählst der Reihe nach, was passiert ist."],
+  "woerter": [
+    { "en": "yesterday", "de": "gestern", "art": "adv", "satz": "I was at home yesterday.", "satzDe": "Gestern war ich zu Hause." },
+    { "en": "last", "de": "letzter", "auchDe": ["letzte", "letztes"], "art": "adj", "satz": "We went to London last Saturday.", "satzDe": "Letzten Samstag waren wir in London." },
+    { "en": "week", "de": "Woche", "art": "n", "satz": "It was a very long week.", "satzDe": "Es war eine sehr lange Woche." },
+    { "en": "night", "de": "Nacht", "auchDe": ["Abend"], "art": "n", "satz": "I watched a film last night.", "satzDe": "Gestern Abend habe ich einen Film gesehen.", "tipp": "„Last night“ ist meist „gestern Abend“.", "bild": "🌙" },
+    { "en": "ago", "de": "vor (zwei Tagen)", "auchDe": ["vor"], "art": "adv", "satz": "Mia arrived three months ago.", "satzDe": "Mia ist vor drei Monaten angekommen.", "tipp": "Steht hinter der Zeit: two days ago." },
+    { "en": "visit", "de": "besuchen", "auchDe": ["Besuch"], "art": "v", "satz": "We visited my grandmother on Sunday.", "satzDe": "Am Sonntag haben wir meine Oma besucht." },
+    { "en": "stay", "de": "bleiben", "auchDe": ["übernachten"], "art": "v", "satz": "I stayed at home on Saturday.", "satzDe": "Am Samstag bin ich zu Hause geblieben." },
+    { "en": "meet", "de": "treffen", "auchDe": ["kennenlernen", "sich treffen"], "art": "v", "satz": "I met Grace at the café.", "satzDe": "Ich habe Grace im Café getroffen.", "tipp": "Vergangenheit: met." },
+    { "en": "see", "de": "sehen", "art": "v", "satz": "We saw a very good film.", "satzDe": "Wir haben einen sehr guten Film gesehen.", "tipp": "Vergangenheit: saw." },
+    { "en": "sleep", "de": "schlafen", "art": "v", "satz": "I slept until ten.", "satzDe": "Ich habe bis zehn geschlafen.", "tipp": "Vergangenheit: slept." },
+    { "en": "make", "de": "machen", "auchDe": ["herstellen"], "auchEn": ["do"], "art": "v", "satz": "Tom made dinner for us.", "satzDe": "Tom hat für uns Abendessen gemacht.", "tipp": "Vergangenheit: made. „Make“ passt, wenn etwas entsteht. Sonst heißt „machen“ oft „do“." },
+    { "en": "clean", "de": "putzen", "auchDe": ["sauber machen", "reinigen", "sauber"], "art": "v", "satz": "I cleaned the kitchen yesterday.", "satzDe": "Gestern habe ich die Küche geputzt." },
+    { "en": "arrive", "de": "ankommen", "art": "v", "satz": "The train arrived late.", "satzDe": "Der Zug ist zu spät angekommen." },
+    { "en": "tell", "de": "erzählen", "auchDe": ["sagen"], "art": "v", "satz": "She told me a funny story.", "satzDe": "Sie hat mir eine lustige Geschichte erzählt.", "tipp": "Vergangenheit: told. Meist mit der Person dahinter: tell me." },
+    { "en": "enjoy", "de": "genießen", "auchDe": ["Spaß haben an", "gefallen"], "art": "v", "satz": "We enjoyed the sun.", "satzDe": "Wir haben die Sonne genossen." },
+    { "en": "birthday", "de": "Geburtstag", "art": "n", "satz": "It was Tom's birthday on Friday.", "satzDe": "Am Freitag hatte Tom Geburtstag.", "bild": "🎂" },
+    { "en": "beach", "de": "Strand", "art": "n", "satz": "The children played on the beach.", "satzDe": "Die Kinder haben am Strand gespielt.", "bild": "🏖️" },
+    { "en": "sea", "de": "Meer", "auchDe": ["See"], "auchEn": ["ocean"], "art": "n", "satz": "The sea was very cold.", "satzDe": "Das Meer war sehr kalt.", "tipp": "Falscher Freund: „der See“ heißt „lake“.", "bild": "🌊" },
+    { "en": "trip", "de": "Ausflug", "auchDe": ["Reise"], "auchEn": ["day trip", "excursion", "outing"], "art": "n", "satz": "The trip to Bath was great.", "satzDe": "Der Ausflug nach Bath war super." },
+    { "en": "ticket", "de": "Fahrkarte", "auchDe": ["Eintrittskarte", "Ticket", "Karte"], "art": "n", "satz": "I bought two tickets at the station.", "satzDe": "Ich habe am Bahnhof zwei Fahrkarten gekauft.", "bild": "🎫" },
+    { "en": "first", "de": "zuerst", "auchDe": ["erster", "erste", "erstes"], "auchEn": ["at first"], "art": "adv", "satz": "First we had lunch.", "satzDe": "Zuerst haben wir zu Mittag gegessen." },
+    { "en": "then", "de": "dann", "auchDe": ["danach", "damals"], "art": "adv", "satz": "Then we went home.", "satzDe": "Dann sind wir nach Hause gegangen." },
+    { "en": "fun", "de": "Spaß", "art": "n", "satz": "The party was fun.", "satzDe": "Die Party hat Spaß gemacht.", "tipp": "„It was fun“ heißt „es hat Spaß gemacht“. „It was funny“ heißt „es war lustig“." },
+    { "en": "terrible", "de": "schrecklich", "auchDe": ["furchtbar"], "auchEn": ["awful", "horrible", "dreadful"], "art": "adj", "satz": "The weather was terrible.", "satzDe": "Das Wetter war schrecklich." },
+    { "en": "wonderful", "de": "wunderbar", "auchEn": ["lovely", "marvellous"], "art": "adj", "satz": "It was a wonderful evening.", "satzDe": "Es war ein wunderbarer Abend." }
+  ],
+  "grammatik": {
+    "titel": "was und were, worked und went: die Vergangenheit",
+    "erklaerung": [
+      "Die Vergangenheit von *be* ist **was** oder **were**: *I was, he was, she was, it was*, aber *you were, we were, they were*. Fragen gehen wie immer: *Were you at home?* Verneint: *I wasn't at home.*",
+      "**Regelmäßige Verben** bekommen **-ed**: *work, worked*. Die Form ist für alle Personen gleich, auch bei *he* und *she*.",
+      "**Schreibweise:** *arrive, arrived* (nur d), *stop, stopped* (doppelt), *tidy, tidied* (aus y wird i).",
+      "**Unregelmäßige Verben** haben eine eigene Form. Die häufigsten stehen in der Tabelle. Lern sie am besten zu zweit: *go, went*.",
+      "Mit *yesterday, last week* oder *two days ago* nimmst du immer diese Form. Auf Deutsch sagst du „ich habe gekauft“, auf Englisch nur *I bought*.",
+      "Die Zeit steht am Ende oder ganz am Anfang: *We went to Bath yesterday. Yesterday we went to Bath.*"
+    ],
+    "tabelle": { "kopf": ["Grundform", "Vergangenheit", "Deutsch"], "zeilen": [["go", "went", "ging, fuhr"], ["have", "had", "hatte"], ["see", "saw", "sah"], ["eat", "ate", "aß"], ["drink", "drank", "trank"], ["buy", "bought", "kaufte"], ["take", "took", "nahm"], ["come", "came", "kam"], ["meet", "met", "traf"], ["make", "made", "machte"]] },
+    "beispiele": [
+      { "en": "How was your weekend?", "de": "Wie war dein Wochenende?" },
+      { "en": "We were at the beach yesterday.", "de": "Gestern waren wir am Strand." },
+      { "en": "She cooked for eight people.", "de": "Sie hat für acht Leute gekocht." },
+      { "en": "I bought a new bike two weeks ago.", "de": "Ich habe vor zwei Wochen ein neues Fahrrad gekauft." },
+      { "en": "The film wasn't very good.", "de": "Der Film war nicht sehr gut." }
+    ],
+    "fallen": [
+      { "falsch": "I have seen Tom yesterday.", "richtig": "I saw Tom yesterday.", "warum": "Mit „yesterday“ geht kein „have“, auch wenn du auf Deutsch „habe gesehen“ sagst." },
+      { "falsch": "We was at home.", "richtig": "We were at home.", "warum": "Bei we, you und they heißt es „were“." },
+      { "falsch": "She buyed a dress.", "richtig": "She bought a dress.", "warum": "„Buy“ ist unregelmäßig." },
+      { "falsch": "I came before two days.", "richtig": "I came two days ago.", "warum": "„Vor zwei Tagen“ heißt „two days ago“, mit „ago“ am Ende." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "We ___ at the beach yesterday.", "optionen": ["was", "were", "are"], "richtig": 1, "warum": "Bei „we“ heißt es in der Vergangenheit „were“." },
+    { "t": "wahl", "frage": "Was ist die Vergangenheit von „go“?", "optionen": ["goed", "goes", "went"], "richtig": 2 },
+    { "t": "wahl", "frage": "I met Grace two days ___.", "optionen": ["ago", "last", "yesterday"], "richtig": 0, "warum": "„Vor zwei Tagen“ heißt „two days ago“." },
+    { "t": "luecke", "satz": "The weather ___ terrible yesterday.", "loesung": ["was"], "hilfe": "be" },
+    { "t": "luecke", "satz": "I ___ the kitchen yesterday.", "loesung": ["cleaned"], "hilfe": "clean", "warum": "„Clean“ ist regelmäßig und bekommt -ed." },
+    { "t": "luecke", "satz": "Mia ___ a new jacket last week.", "loesung": ["bought"], "hilfe": "buy" },
+    { "t": "luecke", "satz": "Tom ___ at work yesterday. He was at home.", "loesung": ["was not"], "hilfe": "be + not" },
+    { "t": "ordnen", "de": "Wo warst du gestern?", "satz": "Where were you yesterday?", "stoerer": ["was"], "warum": "Bei „you“ heißt es „were“." },
+    { "t": "ordnen", "de": "Wir sind letzte Woche nach London gefahren.", "satz": "We went to London last week.", "auch": ["Last week we went to London."], "stoerer": ["go"] },
+    { "t": "ordnen", "de": "Zuerst haben wir zu Mittag gegessen, dann haben wir einen Film gesehen.", "satz": "First we had lunch, then we saw a film.", "auch": ["We had lunch first, then we saw a film."], "stoerer": ["seen"] },
+    { "t": "uebersetzen", "de": "Ich war gestern müde.", "en": ["I was tired yesterday.", "Yesterday I was tired."] },
+    { "t": "uebersetzen", "de": "Das Wetter war schrecklich.", "en": ["The weather was terrible.", "The weather was awful.", "The weather was horrible."] },
+    { "t": "uebersetzen", "de": "Wir haben Grace vor einer Woche getroffen.", "en": ["We met Grace a week ago.", "We met Grace one week ago.", "A week ago we met Grace.", "One week ago we met Grace."] },
+    { "t": "uebersetzen", "de": "Er hat gestern für uns gekocht.", "en": ["He cooked for us yesterday.", "Yesterday he cooked for us."], "warum": "Mit „yesterday“ steht die Form ohne „have“." },
+    { "t": "fehler", "satz": "I have seen him yesterday.", "richtig": ["I saw him yesterday.", "Yesterday I saw him."], "warum": "Mit „yesterday“ geht kein „have“." },
+    { "t": "fehler", "satz": "We buyed the tickets at the station.", "richtig": ["We bought the tickets at the station."], "warum": "„Buy“ ist unregelmäßig: bought." },
+    { "t": "umformen", "aufgabe": "Setz den Satz in die Vergangenheit.", "satz": "She goes to the beach.", "loesung": ["She went to the beach."] },
+    { "t": "umformen", "aufgabe": "Erzähl von gestern. Ersetze „today“ durch „yesterday“.", "satz": "We are at home today.", "loesung": ["We were at home yesterday.", "Yesterday we were at home."] }
+  ],
+  "dialog": {
+    "titel": "Tom's lasagne",
+    "ort": "Montagmorgen bei Tidewell. Priya kommt an Mias Schreibtisch.",
+    "zeilen": [
+      { "wer": "priya", "en": "Good morning, Mia! How was your weekend?", "de": "Guten Morgen, Mia! Wie war dein Wochenende?" },
+      { "wer": "mia", "en": "Wonderful, thank you! On Saturday I went to Bath with Grace.", "de": "Wunderbar, danke! Am Samstag war ich mit Grace in Bath." },
+      { "wer": "priya", "en": "I love Bath! Was the weather good?", "de": "Ich liebe Bath! War das Wetter gut?" },
+      { "wer": "mia", "en": "No, it was terrible. It rained all day. But it was fun.", "de": "Nein, es war schrecklich. Es hat den ganzen Tag geregnet. Aber es hat Spaß gemacht." },
+      { "wer": "priya", "en": "And yesterday?", "de": "Und gestern?" },
+      { "wer": "mia", "en": "Yesterday Tom cooked for us. He made a lasagne.", "de": "Gestern hat Tom für uns gekocht. Er hat eine Lasagne gemacht." },
+      { "wer": "priya", "en": "Tom? Our Tom? Oh dear. How was it?", "de": "Tom? Unser Tom? Oje. Wie war sie?" },
+      { "wer": "mia", "en": "First it was cold. Then it was black.", "de": "Zuerst war sie kalt. Dann war sie schwarz." },
+      { "wer": "priya", "en": "So you were hungry all evening?", "de": "Dann hattet ihr den ganzen Abend Hunger?" },
+      { "wer": "mia", "en": "No. Grace ordered three pizzas. They were great!", "de": "Nein. Grace hat drei Pizzas bestellt. Die waren super!" },
+      { "wer": "tom", "en": "Good morning! Mia, how was my lasagne?", "de": "Guten Morgen! Mia, wie war meine Lasagne?" },
+      { "wer": "mia", "en": "It was ... very interesting, Tom.", "de": "Sie war ... sehr interessant, Tom." },
+      { "wer": "tom", "en": "I know! So I made a second one last night. It's for our lunch today!", "de": "Ich weiß! Deshalb habe ich gestern Abend noch eine gemacht. Die gibt es heute zum Mittagessen!" },
+      { "wer": "priya", "en": "Oh, what a shame, Tom. I had a very big breakfast.", "de": "Ach, wie schade, Tom. Ich habe sehr viel gefrühstückt." }
+    ],
+    "fragen": [
+      { "frage": "How was the weather in Bath?", "optionen": ["sunny and hot", "wet", "cold and dry"], "richtig": 1 },
+      { "frage": "Who made the lasagne?", "optionen": ["Grace", "Priya", "Tom"], "richtig": 2 },
+      { "frage": "Who ordered the pizzas?", "optionen": ["Grace", "Mia", "Tom"], "richtig": 0 },
+      { "frage": "What is Tom's idea for lunch today?", "optionen": ["pizza", "a second lasagne", "a big breakfast"], "richtig": 1 }
+    ]
+  },
+  "lesen": {
+    "titel": "Three months in Bristol",
+    "art": "E-Mail an die Schwester",
+    "absaetze": [
+      "Dear Lena, my weekend was great! On Saturday I was at the beach with Grace and Tom. The sea was very cold, but Grace swam for twenty minutes. Then we ate fish and chips. A big white bird took Tom's fish!",
+      "I arrived here three months ago. In the first week I was tired and a bit sad. Now I've got friends, a good job and a cat on my bed every evening. He isn't my cat, but he doesn't know that.",
+      "How was your birthday? Love, Mia"
+    ],
+    "hilfe": [{ "en": "swam", "de": "schwamm (von „swim“)" }, { "en": "bird", "de": "Vogel" }, { "en": "month", "de": "Monat" }, { "en": "a bit sad", "de": "ein bisschen traurig" }, { "en": "Love, Mia", "de": "Alles Liebe, Mia" }],
+    "fragen": [
+      { "frage": "Who swam in the sea?", "optionen": ["Mia", "Grace", "Tom"], "richtig": 1 },
+      { "frage": "What was Tom's problem?", "optionen": ["A bird took his fish.", "The sea was very cold.", "He was tired."], "richtig": 0 },
+      { "frage": "When was Mia sad?", "optionen": ["on Saturday", "yesterday", "in her first week"], "richtig": 2 },
+      { "frage": "What is true about the cat?", "optionen": ["It's Mia's new cat.", "It often sits outside.", "It isn't Mia's cat."], "richtig": 2 }
+    ]
+  },
+  "aussprache": {
+    "titel": "Die Endung -ed: worked, played, visited",
+    "erklaerung": "Meist ist das e stumm. Nach harten Lauten wie k, p und sh hörst du nur ein t: „worked“ klingt wie „workt“. Nach weichen Lauten und Vokalen hörst du ein d: „played“, „cleaned“. Nur nach t und d kommt eine Silbe dazu: „visit-id“, „want-id“.",
+    "saetze": ["We worked and then we cooked.", "She cleaned the flat and stayed at home.", "They visited us and waited outside."]
+  },
+  "sprechen": {
+    "situation": "Montagmorgen im Büro. Eine Kollegin holt sich Kaffee und will wissen, wie dein Wochenende war.",
+    "deineRolle": "Du erzählst von deinem Wochenende und fragst nach ihrem.",
+    "rolleKi": "You are Sophie, a friendly colleague. It is Monday morning and you are making coffee. Your weekend was terrible: you were ill in bed on Saturday and it rained on Sunday. Ask the learner about the weekend. Ask questions with was and were, for example 'Was it fun?', and use simple past sentences.",
+    "start": "Good morning! How was your weekend?",
+    "aufgaben": ["Sag, wie dein Wochenende war.", "Erzähl zwei Dinge, die du gemacht hast.", "Frag Sophie nach ihrem Wochenende."],
+    "redemittel": [
+      { "en": "It was great, thank you.", "de": "Es war super, danke." },
+      { "en": "On Saturday I went to ...", "de": "Am Samstag war ich in ..." },
+      { "en": "First we ..., then we ...", "de": "Zuerst haben wir ..., dann haben wir ..." },
+      { "en": "It was fun.", "de": "Es hat Spaß gemacht." },
+      { "en": "The weather was ...", "de": "Das Wetter war ..." },
+      { "en": "How was your weekend?", "de": "Wie war dein Wochenende?" }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Schreib einer Freundin eine E-Mail über dein letztes Wochenende.",
+    "punkte": ["Schreib, wo du warst und mit wem.", "Erzähl der Reihe nach, was ihr gemacht habt.", "Schreib, wie das Wetter und das Essen waren.", "Frag nach ihrem Wochenende."],
+    "woerter": 50,
+    "muster": "Hi Anna! My weekend was wonderful. On Saturday I went to Bath with Grace. We took the train and arrived at ten. First we visited a museum, then we had lunch in a small café. The food was great, but the weather was terrible. On Sunday I slept until eleven and cleaned my flat. How was your weekend? Love, Mia"
+  }
+}

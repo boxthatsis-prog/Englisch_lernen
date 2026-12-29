@@ -1,0 +1,146 @@
+{
+  "stufe": "a2",
+  "nr": 5,
+  "titel": "I don't feel well",
+  "thema": "Beschwerden beschreiben, beim Arzt und in der Apotheke",
+  "ziele": ["Du sagst, was dir wehtut.", "Du gibst und verstehst Ratschläge.", "Du sagst, was man tun muss, nicht tun darf und nicht tun muss."],
+  "woerter": [
+    { "en": "body", "de": "Körper", "art": "n", "satz": "Your body needs sleep.", "satzDe": "Dein Körper braucht Schlaf.", "tipp": "Mehrzahl: bodies." },
+    { "en": "throat", "de": "Hals (innen)", "auchDe": ["Rachen", "Kehle"], "art": "n", "satz": "My throat hurts when I drink.", "satzDe": "Mein Hals tut weh, wenn ich trinke.", "tipp": "„Throat“ ist der Hals innen, „neck“ der Hals außen. Halsschmerzen haben: „have a sore throat“." },
+    { "en": "back", "de": "Rücken", "art": "n", "satz": "Tom has a bad back.", "satzDe": "Tom hat Probleme mit dem Rücken." },
+    { "en": "stomach", "de": "Magen", "auchDe": ["Bauch"], "art": "n", "satz": "My stomach hurts after a big dinner.", "satzDe": "Mein Magen tut nach einem großen Abendessen weh.", "tipp": "Das „ch“ klingt wie „k“. Bauchschmerzen: „stomach ache“." },
+    { "en": "knee", "de": "Knie", "art": "n", "satz": "He fell and hurt his knee.", "satzDe": "Er ist gefallen und hat sich das Knie verletzt.", "tipp": "Das „k“ ist stumm." },
+    { "en": "shoulder", "de": "Schulter", "art": "n", "satz": "You shouldn't carry the bag on one shoulder.", "satzDe": "Du solltest die Tasche nicht auf einer Schulter tragen." },
+    { "en": "tooth", "de": "Zahn", "art": "n", "satz": "The dentist has to look at this tooth.", "satzDe": "Die Zahnärztin muss sich diesen Zahn ansehen.", "tipp": "Mehrzahl: teeth.", "bild": "🦷" },
+    { "en": "headache", "de": "Kopfschmerzen", "auchDe": ["Kopfweh"], "art": "n", "satz": "I have a terrible headache.", "satzDe": "Ich habe schlimme Kopfschmerzen.", "tipp": "Einzahl mit „a“: „a headache“. Genauso „a toothache“. „Ache“ reimt sich auf „make“." },
+    { "en": "cough", "de": "Husten", "auchDe": ["husten"], "art": "n", "satz": "Your cough sounds bad.", "satzDe": "Dein Husten klingt schlimm.", "tipp": "Gesprochen „koff“." },
+    { "en": "cold", "de": "Erkältung", "auchDe": ["Schnupfen"], "art": "n", "satz": "Mia has a cold, so she's at home.", "satzDe": "Mia hat eine Erkältung, deshalb ist sie zu Hause.", "tipp": "„I have a cold“: Ich bin erkältet. „I'm cold“: Mir ist kalt.", "bild": "🤧" },
+    { "en": "temperature", "de": "Fieber", "auchDe": ["Temperatur"], "auchEn": ["fever"], "art": "n", "satz": "Do you have a temperature?", "satzDe": "Hast du Fieber?", "tipp": "In den USA sagt man „fever“.", "bild": "🌡️" },
+    { "en": "flu", "de": "Grippe", "art": "n", "satz": "It isn't a cold, it's the flu.", "satzDe": "Das ist keine Erkältung, das ist die Grippe." },
+    { "en": "pain", "de": "Schmerz", "auchDe": ["Schmerzen"], "art": "n", "satz": "I have a pain in my shoulder.", "satzDe": "Ich habe Schmerzen in der Schulter." },
+    { "en": "ill", "de": "krank", "auchEn": ["sick"], "art": "adj", "satz": "You're ill. You should go home.", "satzDe": "Du bist krank. Du solltest nach Hause gehen.", "tipp": "In den USA sagt man „sick“.", "bild": "🤒" },
+    { "en": "healthy", "de": "gesund", "art": "adj", "satz": "Fruit is healthier than chocolate.", "satzDe": "Obst ist gesünder als Schokolade." },
+    { "en": "medicine", "de": "Medizin", "auchDe": ["Medikament", "Arznei"], "auchEn": ["medication"], "art": "n", "satz": "Do I have to take this medicine every day?", "satzDe": "Muss ich dieses Medikament jeden Tag nehmen?", "tipp": "Medikamente nimmt man: „take“, nicht „eat“." },
+    { "en": "tablet", "de": "Tablette", "auchEn": ["pill"], "art": "n", "satz": "Take one tablet after every meal.", "satzDe": "Nehmen Sie nach jeder Mahlzeit eine Tablette.", "bild": "💊" },
+    { "en": "prescription", "de": "Rezept", "auchDe": ["Rezept vom Arzt"], "art": "n", "satz": "You have to show your prescription here.", "satzDe": "Sie müssen hier Ihr Rezept vorzeigen.", "tipp": "Nur vom Arzt. Ein Kochrezept heißt „recipe“." },
+    { "en": "chemist's", "de": "Apotheke", "auchEn": ["pharmacy", "chemist", "drugstore"], "art": "n", "satz": "The chemist's is next to the bank.", "satzDe": "Die Apotheke ist neben der Bank.", "tipp": "„Ch“ klingt wie „k“. „Pharmacy“ versteht man überall." },
+    { "en": "nurse", "de": "Krankenschwester", "auchDe": ["Krankenpfleger", "Pfleger", "Pflegerin", "Pflegefachkraft"], "art": "n", "satz": "The nurse gave me a glass of water.", "satzDe": "Die Krankenschwester gab mir ein Glas Wasser.", "tipp": "Gilt für Frauen und Männer." },
+    { "en": "plaster", "de": "Pflaster", "auchEn": ["band-aid"], "art": "n", "satz": "You need a plaster on your finger.", "satzDe": "Du brauchst ein Pflaster am Finger.", "tipp": "In den USA: „band-aid“.", "bild": "🩹" },
+    { "en": "allergic", "de": "allergisch", "art": "adj", "satz": "She's allergic to nuts.", "satzDe": "Sie ist gegen Nüsse allergisch.", "tipp": "Immer mit „to“: „allergic to“. Betont wird „LER“." },
+    { "en": "rest", "de": "sich ausruhen", "auchDe": ["ausruhen", "sich schonen"], "auchEn": ["have a rest", "take a rest"], "art": "v", "satz": "You must rest for two days.", "satzDe": "Du musst dich zwei Tage ausruhen.", "tipp": "Ohne „sich“: „I must rest“." },
+    { "en": "feel", "de": "sich fühlen", "auchDe": ["fühlen"], "art": "v", "satz": "How do you feel today?", "satzDe": "Wie fühlst du dich heute?", "tipp": "feel, felt, felt. Ohne „myself“: „I feel better“." },
+    { "en": "Get well soon!", "de": "Gute Besserung!", "art": "wendung", "satz": "Get well soon! We miss you at work.", "satzDe": "Gute Besserung! Du fehlst uns bei der Arbeit." }
+  ],
+  "grammatik": {
+    "titel": "should, must, have to, don't have to",
+    "erklaerung": [
+      "**should** ist ein Rat: *You should see a doctor.* Das heißt „du solltest“. Verneint: *You shouldn't work today.*",
+      "**must** und **have to** heißen „müssen“. *Have to* ist im Alltag häufiger. Bei he, she, it heißt es *has to*: *She has to stay in bed.*",
+      "Achtung bei der Verneinung: **mustn't** heißt „nicht dürfen“, **don't have to** heißt „nicht müssen“.",
+      "Fragen mit *have to* bildest du mit *do* oder *does*: *Do I have to pay?* Fragen mit *should* drehst du nur um: *Should I call a doctor?*",
+      "Nach *should* und *must* kommt das Verb ohne *to*: *You must rest.*"
+    ],
+    "tabelle": { "kopf": ["Englisch", "Bedeutung", "Beispiel"], "zeilen": [["should", "sollte (Rat)", "You should drink some tea."], ["shouldn't", "sollte nicht", "You shouldn't go to work."], ["must", "muss", "You must rest."], ["have to", "muss", "I have to take these tablets."], ["mustn't", "darf nicht", "You mustn't smoke here."], ["don't have to", "muss nicht", "You don't have to pay."]] },
+    "beispiele": [
+      { "en": "You should go to bed early tonight.", "de": "Du solltest heute früh ins Bett gehen." },
+      { "en": "He has to take the medicine twice a day.", "de": "Er muss die Medizin zweimal am Tag nehmen." },
+      { "en": "You mustn't drive after these tablets.", "de": "Nach diesen Tabletten darfst du nicht Auto fahren." },
+      { "en": "We don't have to get up early tomorrow.", "de": "Wir müssen morgen nicht früh aufstehen." },
+      { "en": "Do I have to stay in bed?", "de": "Muss ich im Bett bleiben?" }
+    ],
+    "fallen": [
+      { "falsch": "You mustn't come to work. It's Sunday!", "richtig": "You don't have to come to work. It's Sunday!", "warum": "„Mustn't“ ist ein Verbot. „Nicht müssen“ heißt „don't have to“." },
+      { "falsch": "You should to rest.", "richtig": "You should rest.", "warum": "Nach „should“ und „must“ steht kein „to“." },
+      { "falsch": "She hasn't to work today.", "richtig": "She doesn't have to work today.", "warum": "Verneint wird „have to“ mit „don't“ oder „doesn't“." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "You look ill. You ___ go home.", "optionen": ["should to", "should", "shoulds"], "richtig": 1, "warum": "„Should“ bleibt immer gleich, danach steht kein „to“." },
+    { "t": "wahl", "frage": "Welcher Satz heißt „Du musst heute nicht arbeiten“?", "optionen": ["You mustn't work today.", "You shouldn't work today.", "You don't have to work today."], "richtig": 2, "warum": "„Mustn't“ heißt „nicht dürfen“, „shouldn't“ heißt „solltest nicht“." },
+    { "t": "wahl", "frage": "This is a hospital. You ___ smoke here!", "optionen": ["mustn't", "don't have to", "must"], "richtig": 0, "warum": "Es ist verboten, also „mustn't“." },
+    { "t": "wahl", "frage": "The doctor gave me a ___ for the tablets.", "optionen": ["recipe", "prescription", "plaster"], "richtig": 1, "warum": "Ein „recipe“ ist ein Kochrezept." },
+    { "t": "luecke", "satz": "She ___ to take the tablets every morning.", "loesung": ["has"], "hilfe": "have, Gegenwart", "warum": "Bei „she“ heißt es „has to“." },
+    { "t": "luecke", "satz": "I can't speak. My ___ hurts.", "loesung": ["throat"], "hilfe": "Hals, innen" },
+    { "t": "luecke", "satz": "Do we ___ to wait here?", "loesung": ["have", "need"], "hilfe": "müssen", "warum": "Fragen mit „have to“ bildest du mit „do“." },
+    { "t": "luecke", "satz": "He's allergic ___ milk.", "loesung": ["to"], "hilfe": "gegen", "warum": "Es heißt immer „allergic to“." },
+    { "t": "ordnen", "de": "Du solltest mehr Wasser trinken.", "satz": "You should drink more water.", "stoerer": ["to"] },
+    { "t": "ordnen", "de": "Er muss im Bett bleiben.", "satz": "He has to stay in bed.", "stoerer": ["have"] },
+    { "t": "ordnen", "de": "Wie oft muss ich die Tabletten nehmen?", "satz": "How often do I have to take the tablets?", "stoerer": ["does"] },
+    { "t": "uebersetzen", "de": "Ich habe Kopfschmerzen.", "en": ["I have a headache.", "I have got a headache.", "My head hurts."] },
+    { "t": "uebersetzen", "de": "Du solltest zum Arzt gehen.", "en": ["You should go to the doctor.", "You should go to the doctor's.", "You should see a doctor.", "You should go to a doctor.", "You should go and see a doctor.", "You should see the doctor.", "You should go see a doctor."] },
+    { "t": "uebersetzen", "de": "Sie muss heute nicht arbeiten.", "en": ["She does not have to work today.", "She does not need to work today.", "Today she does not have to work.", "Today she does not need to work.", "She need not work today.", "Today she need not work."], "warum": "„Nicht müssen“ heißt „doesn't have to“, nicht „mustn't“." },
+    { "t": "uebersetzen", "de": "Hier darfst du nicht rauchen.", "en": ["You must not smoke here.", "You cannot smoke here.", "You are not allowed to smoke here.", "You may not smoke here."] },
+    { "t": "fehler", "satz": "He must to rest.", "richtig": ["He must rest.", "He has to rest."], "warum": "Nach „must“ steht kein „to“. Nur „have to“ hat ein „to“." },
+    { "t": "fehler", "satz": "Grace don't have to cook tonight.", "richtig": ["Grace doesn't have to cook tonight."], "warum": "Grace ist „she“, also „doesn't“." },
+    { "t": "umformen", "aufgabe": "Mach daraus einen Rat mit „you should“.", "satz": "Drink a lot of tea.", "loesung": ["You should drink a lot of tea."] }
+  ],
+  "dialog": {
+    "titel": "Grandma's medicine",
+    "ort": "Mia liegt krank auf ihrem grünen Sofa. Grace schaut nach der Schule vorbei.",
+    "zeilen": [
+      { "wer": "grace", "en": "Hi Mia! Oh dear, you look terrible.", "de": "Hallo Mia! Ach je, du siehst schrecklich aus." },
+      { "wer": "mia", "en": "Thanks, Grace. I have a cold, a cough and a headache.", "de": "Danke, Grace. Ich habe Schnupfen, Husten und Kopfschmerzen." },
+      { "wer": "grace", "en": "Do you have a temperature too?", "de": "Hast du auch Fieber?" },
+      { "wer": "mia", "en": "Yes, 38.5. But I have to write an important email for Priya.", "de": "Ja, 38,5. Aber ich muss eine wichtige E-Mail für Priya schreiben." },
+      { "wer": "grace", "en": "No, you don't. You don't have to work when you're ill. You must rest!", "de": "Nein, musst du nicht. Du musst nicht arbeiten, wenn du krank bist. Du musst dich ausruhen!" },
+      { "wer": "mia", "en": "Okay, okay. Should I see a doctor?", "de": "Schon gut. Soll ich zum Arzt gehen?" },
+      { "wer": "grace", "en": "Let's wait until tomorrow. You should drink a lot and sleep.", "de": "Warten wir bis morgen. Du solltest viel trinken und schlafen." },
+      { "wer": "tom", "en": "Hello! I heard the bad news, so I made some soup.", "de": "Hallo! Ich habe die schlechte Nachricht gehört, also habe ich Suppe gekocht." },
+      { "wer": "mia", "en": "You made soup? That's very kind, Tom. What's in it?", "de": "Du hast Suppe gekocht? Das ist sehr lieb, Tom. Was ist drin?" },
+      { "wer": "tom", "en": "Chicken, onions and twenty hot chillies. It's my grandma's medicine.", "de": "Hähnchen, Zwiebeln und zwanzig scharfe Chilis. Das ist die Medizin meiner Oma." },
+      { "wer": "grace", "en": "Twenty? Mia, you really don't have to eat that.", "de": "Zwanzig? Mia, du musst das wirklich nicht essen." },
+      { "wer": "mia", "en": "I want to try it. Oh! Oh, that's hot! But I can smell again! And my headache is gone!", "de": "Ich will sie probieren. Oh! Oh, ist die scharf! Aber ich kann wieder riechen! Und meine Kopfschmerzen sind weg!" },
+      { "wer": "tom", "en": "You see? I should be a doctor.", "de": "Siehst du? Ich sollte Arzt sein." },
+      { "wer": "grace", "en": "Hm. Doctor Ellis, is there a bowl for me? My throat hurts a bit too.", "de": "Hm. Doktor Ellis, gibt es auch eine Schüssel für mich? Mein Hals tut auch ein bisschen weh." }
+    ],
+    "fragen": [
+      { "frage": "Which problem does Mia have?", "optionen": ["a bad back", "a cough", "a toothache"], "richtig": 1 },
+      { "frage": "What does Mia want to do for Priya?", "optionen": ["write an email", "make some soup", "call a customer"], "richtig": 0 },
+      { "frage": "What does Grace say about the doctor?", "optionen": ["Mia must go today.", "Mia should call Tom's doctor.", "They should wait until tomorrow."], "richtig": 2 },
+      { "frage": "What happens after Mia tries the soup?", "optionen": ["She feels better.", "She has a stomach ache.", "She falls asleep."], "richtig": 0 }
+    ]
+  },
+  "lesen": {
+    "titel": "You have a cold: what now?",
+    "art": "Faltblatt aus der Apotheke",
+    "absaetze": [
+      "A cold isn't nice, but it isn't dangerous. You don't have to see a doctor. After seven to ten days, you'll feel better.",
+      "What should you do? Stay at home and rest. Drink a lot of water or tea with honey. You don't have to eat a lot, but fruit and hot soup are always good. Tablets can help with a headache, but you must read the instructions first.",
+      "When should you call a doctor? You should call when you have a temperature for more than three days or when it's difficult to breathe. Small children and older people should always ask a doctor.",
+      "Do you have questions? You don't need an appointment to talk to us. We're open from 8.30 to 6, Monday to Saturday. Your team at Harbour Chemist's"
+    ],
+    "hilfe": [{ "en": "dangerous", "de": "gefährlich" }, { "en": "honey", "de": "Honig" }, { "en": "instructions", "de": "hier: Packungsbeilage" }, { "en": "difficult", "de": "schwierig" }, { "en": "breathe", "de": "atmen" }],
+    "fragen": [
+      { "frage": "When will you feel better?", "optionen": ["after one or two days", "after about a week", "after about a month"], "richtig": 1 },
+      { "frage": "What must you do before you take a tablet?", "optionen": ["eat some fruit", "call the doctor", "read the instructions"], "richtig": 2 },
+      { "frage": "Who should always ask a doctor?", "optionen": ["older people", "people with a cough", "people with a headache"], "richtig": 0 },
+      { "frage": "What don't you need at the chemist's?", "optionen": ["money", "an appointment", "a prescription"], "richtig": 1 }
+    ]
+  },
+  "aussprache": {
+    "titel": "Stumme Buchstaben und „ch“ wie „k“",
+    "erklaerung": "In „knee“ ist das „k“ stumm, in „mustn't“ das erste „t“: „massnt“. In „should“ hörst du kein „l“. Und in vielen Wörtern rund um die Gesundheit klingt „ch“ wie „k“: ache, stomach, chemist.",
+    "saetze": ["You mustn't walk on that knee.", "I have a stomach ache.", "You should go to the chemist's.", "I know a good doctor."]
+  },
+  "sprechen": {
+    "situation": "Du fühlst dich auf einer Reise in England nicht gut und gehst in eine Apotheke.",
+    "deineRolle": "Du beschreibst deine Beschwerden und fragst nach einem Medikament.",
+    "rolleKi": "You are Mr Patel, a careful and friendly pharmacist in Bristol. Ask what is wrong, how long the customer has had the problem and if they are allergic to anything. Recommend simple things like rest, tea and a throat spray, and say when they should see a doctor.",
+    "start": "Hello, can I help you? You don't look very well.",
+    "aufgaben": ["Sag, was dir wehtut und seit welchem Tag.", "Frag, was du tun solltest.", "Frag, wie oft du das Mittel nehmen musst."],
+    "redemittel": [
+      { "en": "I don't feel well.", "de": "Mir geht es nicht gut." },
+      { "en": "I have a sore throat.", "de": "Ich habe Halsschmerzen." },
+      { "en": "It started on Monday.", "de": "Es hat am Montag angefangen." },
+      { "en": "What should I do?", "de": "Was soll ich tun?" },
+      { "en": "How often do I have to take it?", "de": "Wie oft muss ich es nehmen?" },
+      { "en": "Do I need a prescription?", "de": "Brauche ich ein Rezept?" }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Du bist krank und kannst heute nicht arbeiten. Schreib deiner Chefin.",
+    "punkte": ["Schreib, was du hast.", "Sag, was du heute tun musst oder nicht tun darfst.", "Sag, wann du wahrscheinlich zurück bist.", "Sag, wer deine Arbeit übernimmt oder was wichtig ist."],
+    "woerter": 60,
+    "muster": "Dear Priya, I'm sorry, but I can't come to work today. I have a bad cold and a temperature. I saw the doctor this morning. I have to take tablets and I must stay in bed for two days. I think I'll be back on Thursday. Tom will answer the phone today. You don't have to worry about the emails, because I finished them yesterday. Best wishes, Mia"
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "stufe": "b1",
+  "nr": 5,
+  "titel": "If I had the money",
+  "thema": "Geld, Bank und Wünsche",
+  "ziele": ["Du sagst, was du tun würdest, wenn alles anders wäre.", "Du sprichst über Konto, Kredit und Schulden.", "Du gibst Ratschläge mit „If I were you“."],
+  "woerter": [
+    { "en": "bank statement", "de": "Kontoauszug", "art": "n", "satz": "Check your bank statement every month.", "satzDe": "Prüf jeden Monat deinen Kontoauszug." },
+    { "en": "savings", "de": "Ersparnisse", "auchDe": ["Erspartes"], "art": "n", "satz": "She spent all her savings on a boat.", "satzDe": "Sie hat ihre ganzen Ersparnisse für ein Boot ausgegeben." },
+    { "en": "save up", "de": "sparen", "auchDe": ["ansparen"], "auchEn": ["save"], "art": "v", "satz": "I'm saving up for a new bike.", "satzDe": "Ich spare auf ein neues Fahrrad." },
+    { "en": "loan", "de": "Kredit", "auchDe": ["Darlehen"], "art": "n", "satz": "The bank gave us a loan.", "satzDe": "Die Bank hat uns einen Kredit gegeben.", "tipp": "Nie „a credit“. „On credit“ heißt „auf Kredit“: Du nimmst etwas mit und zahlst später." },
+    { "en": "borrow", "de": "sich ausleihen", "auchDe": ["ausleihen", "leihen", "borgen", "sich leihen"], "art": "v", "satz": "Can I borrow your pen?", "satzDe": "Kann ich mir deinen Stift ausleihen?", "tipp": "Du bekommst etwas: borrow. Du gibst etwas: lend." },
+    { "en": "lend", "de": "verleihen", "auchDe": ["leihen", "borgen", "ausleihen"], "art": "v", "satz": "Could you lend me ten pounds?", "satzDe": "Könntest du mir zehn Pfund leihen?", "tipp": "lend, lent, lent" },
+    { "en": "owe", "de": "schulden", "art": "v", "satz": "You still owe me a coffee.", "satzDe": "Du schuldest mir noch einen Kaffee." },
+    { "en": "interest rate", "de": "Zinssatz", "auchDe": ["Zins"], "art": "n", "satz": "The interest rate is very low.", "satzDe": "Der Zinssatz ist sehr niedrig.", "tipp": "„Interest“ heißt Interesse, bei Geld aber „Zinsen“." },
+    { "en": "debt", "de": "Schulden", "auchDe": ["Schuld"], "art": "n", "satz": "He finally paid off his debts.", "satzDe": "Er hat endlich seine Schulden abbezahlt.", "tipp": "Das b ist stumm." },
+    { "en": "afford", "de": "sich leisten", "art": "v", "satz": "We can't afford a new car.", "satzDe": "Wir können uns kein neues Auto leisten.", "tipp": "Fast immer mit „can“ oder „could“, nie mit „us“ oder „me“." },
+    { "en": "withdraw", "de": "abheben", "auchEn": ["take out"], "art": "v", "satz": "You can withdraw cash here.", "satzDe": "Hier kannst du Bargeld abheben.", "tipp": "withdraw, withdrew, withdrawn" },
+    { "en": "transfer", "de": "überweisen", "art": "v", "satz": "I'll transfer the money tonight.", "satzDe": "Ich überweise das Geld heute Abend." },
+    { "en": "cash machine", "de": "Geldautomat", "auchEn": ["ATM", "cashpoint"], "art": "n", "satz": "Is there a cash machine near here?", "satzDe": "Gibt es hier in der Nähe einen Geldautomaten?", "tipp": "In den USA sagt man „ATM“.", "bild": "🏧" },
+    { "en": "pay back", "de": "zurückzahlen", "auchEn": ["repay"], "art": "v", "satz": "When can you pay me back?", "satzDe": "Wann kannst du mir das Geld zurückzahlen?" },
+    { "en": "invest", "de": "investieren", "auchDe": ["anlegen"], "art": "v", "satz": "She invested her money in a small farm.", "satzDe": "Sie hat ihr Geld in einen kleinen Bauernhof investiert." },
+    { "en": "income", "de": "Einkommen", "art": "n", "satz": "Their income is higher than ours.", "satzDe": "Ihr Einkommen ist höher als unseres." },
+    { "en": "expenses", "de": "Ausgaben", "auchDe": ["Kosten", "Spesen"], "auchEn": ["costs"], "art": "n", "satz": "My monthly expenses are too high.", "satzDe": "Meine monatlichen Ausgaben sind zu hoch." },
+    { "en": "broke", "de": "pleite", "art": "adj", "satz": "I can't come out tonight. I'm broke.", "satzDe": "Ich kann heute Abend nicht mitkommen. Ich bin pleite.", "tipp": "Umgangssprache. Eine Firma ist „bankrupt“." },
+    { "en": "mortgage", "de": "Hypothek", "auchDe": ["Immobilienkredit", "Hauskredit"], "art": "n", "satz": "Their mortgage is £800 a month.", "satzDe": "Ihre Hypothek kostet 800 Pfund im Monat.", "tipp": "Das t ist stumm." },
+    { "en": "inherit", "de": "erben", "art": "v", "satz": "He inherited a house from his aunt.", "satzDe": "Er hat ein Haus von seiner Tante geerbt." },
+    { "en": "cost a fortune", "de": "ein Vermögen kosten", "auchDe": ["sehr teuer sein"], "art": "wendung", "satz": "These shoes cost a fortune.", "satzDe": "Diese Schuhe haben ein Vermögen gekostet.", "tipp": "cost, cost, cost" },
+    { "en": "waste", "de": "verschwenden", "art": "v", "satz": "Don't waste your money on that.", "satzDe": "Verschwende dein Geld nicht dafür." },
+    { "en": "treat yourself", "de": "sich etwas gönnen", "art": "wendung", "satz": "Treat yourself to a nice dinner.", "satzDe": "Gönn dir ein schönes Abendessen." },
+    { "en": "imagine", "de": "sich vorstellen", "art": "v", "satz": "Imagine a life without money.", "satzDe": "Stell dir ein Leben ohne Geld vor.", "tipp": "Ohne „me“ oder „yourself“: I can't imagine it." },
+    { "en": "charity", "de": "Hilfsorganisation", "auchDe": ["Wohltätigkeitsorganisation", "wohltätige Organisation", "Wohltätigkeit"], "art": "n", "satz": "She works for a charity that helps children.", "satzDe": "Sie arbeitet für eine Hilfsorganisation, die Kindern hilft.", "tipp": "„Give money to charity“ heißt „Geld spenden“." }
+  ],
+  "grammatik": {
+    "titel": "Wenn es so wäre: if-Sätze Typ 2",
+    "erklaerung": [
+      "Mit dem **if-Satz Typ 2** sprichst du über etwas, das nicht so ist oder kaum passieren wird: *If I had more money, I'd buy a boat.* (Ich habe es aber nicht.)",
+      "Im if-Teil steht das **past simple**, im anderen Teil **would** und das Verb ohne *to*. Die Vergangenheitsform meint hier nichts Vergangenes, sondern nur Gedachtes. Im Deutschen ist es ähnlich: „Wenn ich Geld hätte, würde ich ...“",
+      "Im if-Teil steht **kein would**: *If I won the lottery*, nicht *If I would win*.",
+      "Bei *be* nimmst du *were* für alle Personen: *If I were you, I'd wait.* Beim Reden hörst du auch *If I was*. Statt *would* geht auch *could* (könnte) oder *might* (würde vielleicht).",
+      "**Vergleich mit Typ 1:** *If I have time, I'll help you.* Das kann gut klappen. *If I had time, I'd help you.* Ich habe aber keine.",
+      "Steht *if* vorne, trennt ein Komma die beiden Teile. Steht *if* hinten, brauchst du keins: *I'd wait if I were you.*"
+    ],
+    "tabelle": { "kopf": ["Typ", "if-Teil", "anderer Teil"], "zeilen": [["1: gut möglich", "If I win,", "I'll call you."], ["2: nur gedacht", "If I won,", "I'd call you."], ["2 mit be", "If I were rich,", "I'd travel more."], ["2 mit could", "If we had a car,", "we could go to the sea."]] },
+    "beispiele": [
+      { "en": "If I had the money, I'd buy that house.", "de": "Wenn ich das Geld hätte, würde ich das Haus kaufen." },
+      { "en": "What would you do if you lost your job?", "de": "Was würdest du tun, wenn du deine Arbeit verlieren würdest?" },
+      { "en": "If I were you, I'd talk to the bank.", "de": "An deiner Stelle würde ich mit der Bank reden." },
+      { "en": "We could save a lot if we sold the car.", "de": "Wir könnten viel sparen, wenn wir das Auto verkaufen würden." },
+      { "en": "I wouldn't lend him anything.", "de": "Ich würde ihm nichts leihen." }
+    ],
+    "fallen": [
+      { "falsch": "If I would have more time, I would travel.", "richtig": "If I had more time, I would travel.", "warum": "Im if-Teil steht kein „would“, sondern das past simple." },
+      { "falsch": "Can you borrow me ten pounds?", "richtig": "Can you lend me ten pounds?", "warum": "Wer gibt, der „lends“. Wer bekommt, der „borrows“." },
+      { "falsch": "When I were you, I would wait.", "richtig": "If I were you, I would wait.", "warum": "Für „wenn“ mit Bedingung steht „if“. „When“ geht nur für einen Zeitpunkt." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "If I ___ more money, I'd move to the sea.", "optionen": ["would have", "had", "will have"], "richtig": 1, "warum": "Im if-Teil steht das past simple." },
+    { "t": "wahl", "frage": "Can you ___ me five pounds? I'll pay you back tomorrow.", "optionen": ["lend", "borrow", "owe"], "richtig": 0, "warum": "Der andere gibt dir das Geld, also „lend“." },
+    { "t": "wahl", "frage": "If I were you, I ___ that car.", "optionen": ["won't buy", "didn't buy", "wouldn't buy"], "richtig": 2, "warum": "Zu „If I were“ gehört „would“ im anderen Teil." },
+    { "t": "wahl", "frage": "Bei welchem Satz stehen die Chancen gut, dass jemand kommt?", "optionen": ["If I had time, I'd come.", "If I have time, I'll come.", "If I were free, I'd come."], "richtig": 1, "warum": "Typ 1 mit „have“ und „will“ ist wirklich möglich. Typ 2 ist nur gedacht." },
+    { "t": "luecke", "satz": "What ___ you do if you won a million pounds?", "loesung": ["would"], "hilfe": "würdest" },
+    { "t": "luecke", "satz": "If she ___ closer to work, she would sleep longer.", "loesung": ["lived"], "hilfe": "live", "warum": "Im if-Teil steht das past simple, obwohl es um jetzt geht." },
+    { "t": "luecke", "satz": "If he ___ here, he'd know what to do.", "loesung": ["were", "was"], "hilfe": "be" },
+    { "t": "luecke", "satz": "You still ___ me £20 from last week.", "loesung": ["owe"], "hilfe": "schulden" },
+    { "t": "ordnen", "de": "Wir können uns keine neue Küche leisten.", "satz": "We can't afford a new kitchen.", "stoerer": ["us"], "warum": "Das deutsche „uns“ fällt bei „afford“ weg." },
+    { "t": "ordnen", "de": "An deiner Stelle würde ich das Geld sparen.", "satz": "If I were you, I'd save the money.", "auch": ["I'd save the money if I were you."], "stoerer": ["when"] },
+    { "t": "ordnen", "de": "Was würdest du tun, wenn du im Lotto gewinnen würdest?", "satz": "What would you do if you won the lottery?", "auch": ["If you won the lottery, what would you do?"], "stoerer": ["would"], "warum": "Nur ein „would“, und zwar nicht im if-Teil." },
+    { "t": "uebersetzen", "de": "Kannst du mir zehn Euro leihen?", "en": ["Can you lend me ten euros?", "Could you lend me ten euros?", "Can I borrow ten euros?", "Can I borrow ten euros from you?", "Can you lend me 10 euros?", "Could you lend me 10 euros?", "Could I borrow ten euros?", "Could I borrow ten euros from you?", "Can you loan me ten euros?"], "warum": "Der andere gibt, also „lend“." },
+    { "t": "uebersetzen", "de": "An deiner Stelle würde ich warten.", "en": ["If I were you, I would wait.", "I would wait if I were you.", "If I was you, I would wait.", "I would wait if I was you.", "In your place, I would wait.", "In your position, I would wait."] },
+    { "t": "uebersetzen", "de": "Ich spare auf ein neues Fahrrad.", "en": ["I am saving up for a new bike.", "I am saving for a new bike.", "I am saving money for a new bike.", "I am saving up for a new bicycle.", "I am saving for a new bicycle.", "I am saving money for a new bicycle."] },
+    { "t": "uebersetzen", "de": "Wenn wir mehr Platz hätten, würden wir einen Hund kaufen.", "en": ["If we had more space, we would buy a dog.", "If we had more room, we would buy a dog.", "We would buy a dog if we had more space.", "We would buy a dog if we had more room.", "If we had more space, we would get a dog.", "If we had more room, we would get a dog.", "We would get a dog if we had more space.", "We would get a dog if we had more room."] },
+    { "t": "fehler", "satz": "If I would win, I would buy a house.", "richtig": ["If I won, I would buy a house."], "warum": "Nach „if“ steht das past simple, kein „would“." },
+    { "t": "fehler", "satz": "Could you borrow me your umbrella?", "richtig": ["Could you lend me your umbrella?", "Could I borrow your umbrella?"], "warum": "Der andere soll dir etwas geben, also „lend“." },
+    { "t": "umformen", "aufgabe": "Sag, wie es wäre, wenn es anders wäre. Beginne mit „If I had“.", "satz": "I don't have a car, so I don't drive to work.", "loesung": ["If I had a car, I would drive to work."], "warum": "Gedacht, nicht wirklich: past simple im if-Teil, „would“ im anderen." }
+  ],
+  "dialog": {
+    "titel": "Ten minutes to a million",
+    "ort": "Samstagabend bei Mia. Sie, Tom und Grace haben zusammen einen Lottoschein gekauft.",
+    "zeilen": [
+      { "wer": "tom", "en": "Ten minutes until the numbers! What would you do if we won two million?", "de": "Noch zehn Minuten bis zu den Zahlen! Was würdet ihr tun, wenn wir zwei Millionen gewinnen würden?" },
+      { "wer": "grace", "en": "I'd give half of it to charity and buy a small house with a big garden.", "de": "Ich würde die Hälfte spenden und mir ein kleines Haus mit großem Garten kaufen." },
+      { "wer": "mia", "en": "I'd visit my family every month. And I'd buy a flat without mould.", "de": "Ich würde jeden Monat meine Familie besuchen. Und ich würde mir eine Wohnung ohne Schimmel kaufen." },
+      { "wer": "tom", "en": "I'd open a restaurant.", "de": "Ich würde ein Restaurant eröffnen." },
+      { "wer": "grace", "en": "Tom, if you opened a restaurant, the fire brigade would need a table there.", "de": "Tom, wenn du ein Restaurant eröffnen würdest, bräuchte die Feuerwehr dort einen eigenen Tisch." },
+      { "wer": "tom", "en": "Very funny. You'd all get free food.", "de": "Sehr witzig. Ihr würdet alle umsonst essen." },
+      { "wer": "mia", "en": "That's what we're afraid of.", "de": "Genau davor haben wir Angst." },
+      { "wer": "tom", "en": "Quiet! Here come the numbers. Four, nineteen, twenty-three ...", "de": "Ruhe! Jetzt kommen die Zahlen. Vier, neunzehn, dreiundzwanzig ..." },
+      { "wer": "mia", "en": "Tom! We've got all three!", "de": "Tom! Die haben wir alle drei!" },
+      { "wer": "grace", "en": "My hands are shaking. If we won, I wouldn't go to school on Monday.", "de": "Mir zittern die Hände. Wenn wir gewinnen würden, würde ich am Montag nicht in die Schule gehen." },
+      { "wer": "tom", "en": "Thirty-one, forty, fifty-two. Oh.", "de": "Einunddreißig, vierzig, zweiundfünfzig. Oh." },
+      { "wer": "mia", "en": "So we've only got three. How much is that?", "de": "Also haben wir nur drei. Wie viel ist das?" },
+      { "wer": "tom", "en": "Thirty pounds! That's ten pounds each.", "de": "Dreißig Pfund! Das sind zehn Pfund für jeden." },
+      { "wer": "grace", "en": "Wonderful. Tom, you still owe me twelve for the pizza.", "de": "Wunderbar. Tom, du schuldest mir noch zwölf für die Pizza." }
+    ],
+    "fragen": [
+      { "frage": "What would Grace do with the money?", "optionen": ["travel around the world", "give some of it to charity", "open a school"], "richtig": 1 },
+      { "frage": "What do the others think about Tom's plan?", "optionen": ["They'd like to work there.", "They want to invest in it.", "They don't believe he can cook."], "richtig": 2 },
+      { "frage": "How many numbers do they get right?", "optionen": ["three", "four", "six"], "richtig": 0 },
+      { "frage": "Why does Tom owe Grace money?", "optionen": ["for the lottery ticket", "for a pizza", "for a taxi"], "richtig": 1 }
+    ]
+  },
+  "lesen": {
+    "titel": "Ask Nora: Should I lend my brother money?",
+    "art": "Ratgeberseite einer Zeitung",
+    "absaetze": [
+      "Dear Nora, my brother has asked me for a loan of £2,000. He wants to buy a van and start his own business. I have the money in my savings account, but I'm worried. He borrowed £300 from me three years ago, and I'm still waiting for it. If I said no, he'd be hurt. If I said yes, I'd probably never see the money again. What would you do? Kate, Plymouth",
+      "Dear Kate, if I were you, I'd ask myself one question first: could I live without this money? If the answer is no, don't lend it to him. That isn't selfish.",
+      "If you can afford it, do it like a bank. Write down how much he'll pay back every month. It sounds cold, but it would protect both of you. Without a plan, you'd think about the money every time he bought a coffee.",
+      "There's also a third way. You could give him a smaller amount as a present, for example £500. He'd get a little help, and you'd sleep better.",
+      "And please talk to him about the old £300. Perhaps he has simply forgotten it. People who borrow money often forget. People who lend it never do."
+    ],
+    "hilfe": [{ "en": "van", "de": "Lieferwagen" }, { "en": "hurt", "de": "gekränkt" }, { "en": "selfish", "de": "egoistisch" }, { "en": "protect", "de": "schützen" }, { "en": "amount", "de": "Betrag" }],
+    "fragen": [
+      { "frage": "What does Kate's brother need the money for?", "optionen": ["a van", "a flat", "an old loan"], "richtig": 0 },
+      { "frage": "Why is Kate worried?", "optionen": ["She hasn't got any savings.", "He hasn't paid back an old loan.", "His business is doing badly."], "richtig": 1 },
+      { "frage": "What should Kate do if she lends him the money?", "optionen": ["talk to her bank", "ask for £500 more", "write down a plan"], "richtig": 2 },
+      { "frage": "What is Nora's third idea?", "optionen": ["a smaller present", "a longer loan", "a job in the business"], "richtig": 0 }
+    ]
+  },
+  "aussprache": {
+    "titel": "Stumme Buchstaben",
+    "erklaerung": "Viele Buchstaben schreibt man nur. In „would“, „could“, „should“ und „half“ ist das l stumm. In „debt“ und „doubt“ ist es das b, in „mortgage“ und „listen“ das t, in „know“ das k. „Would“ klingt deshalb genau wie „wood“.",
+    "saetze": ["I would help you if I could.", "He should pay his debts.", "Half of the money is yours.", "If I knew the answer, I would tell you."]
+  },
+  "sprechen": {
+    "situation": "Du willst in Bristol ein Auto für 6.000 Pfund kaufen, hast aber erst 2.000 Pfund gespart. Du sprichst mit einer Beraterin in der Bank.",
+    "deineRolle": "Du fragst nach einem Kredit und beantwortest ihre Fragen.",
+    "rolleKi": "You are Mrs Lane, a friendly bank adviser in Bristol. The customer wants a loan of about £4,000. Ask about income, monthly expenses and plans, and ask what they would do if they lost their job. Explain things in simple words.",
+    "start": "Good morning. Please take a seat. How can I help you today?",
+    "aufgaben": ["Erklär, wofür du das Geld brauchst und wie viel du schon hast.", "Frag nach dem Zinssatz und den monatlichen Kosten.", "Sag, was du tun würdest, wenn du weniger verdienen würdest."],
+    "redemittel": [
+      { "en": "I'd like to ask about a loan.", "de": "Ich möchte mich nach einem Kredit erkundigen." },
+      { "en": "I've already saved up ...", "de": "Ich habe schon ... gespart." },
+      { "en": "What's the interest rate?", "de": "Wie hoch ist der Zinssatz?" },
+      { "en": "How much would I pay a month?", "de": "Wie viel würde ich im Monat zahlen?" },
+      { "en": "If I lost my job, I'd ...", "de": "Wenn ich meine Arbeit verlieren würde, würde ich ..." },
+      { "en": "What would you do if you were me?", "de": "Was würden Sie an meiner Stelle tun?" }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Eine Zeitung fragt ihre Leser: „Was würdest du mit 10.000 Pfund machen?“ Schreib einen kurzen Beitrag.",
+    "punkte": ["Was würdest du zuerst tun?", "Wem würdest du etwas geben und warum?", "Wofür würdest du kein Geld ausgeben?"],
+    "woerter": 90,
+    "muster": "If somebody gave me £10,000, I wouldn't tell anybody for a week. First, I'd pay back my student loan, because I'd sleep better without debts. Then I'd treat myself to a trip to Iceland with my two best friends. I'd give the rest to a charity in my town. They cook hot meals for people who have no home. I wouldn't buy a new phone or expensive clothes. My old phone works, and clothes don't make me happy. But if I still had £300, I'd definitely buy one thing: a really good coffee machine!"
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "stufe": "a1",
+  "nr": 2,
+  "titel": "Where are you from?",
+  "thema": "Herkunft, Sprachen, Zahlen und Alter",
+  "ziele": ["Du sagst, woher du kommst, und fragst andere danach.", "Du nennst dein Alter, deine Adresse und deine Telefonnummer.", "Du sagst mit „not“, dass etwas nicht stimmt."],
+  "woerter": [
+    { "en": "where", "de": "wo", "art": "adv", "satz": "Where is Grace?", "satzDe": "Wo ist Grace?", "tipp": "„Woher“ heißt „where ... from“, mit „from“ am Ende." },
+    { "en": "from", "de": "aus", "auchDe": ["von"], "auchEn": ["out of"], "art": "präp", "satz": "I'm from Dresden.", "satzDe": "Ich bin aus Dresden." },
+    { "en": "country", "de": "Land", "art": "n", "satz": "Germany is a big country.", "satzDe": "Deutschland ist ein großes Land.", "tipp": "Mehrzahl: countries." },
+    { "en": "city", "de": "Stadt", "auchEn": ["town"], "art": "n", "satz": "Bristol is a nice city.", "satzDe": "Bristol ist eine schöne Stadt.", "tipp": "Mehrzahl: cities. Eine kleinere Stadt ist „a town“." },
+    { "en": "Germany", "de": "Deutschland", "art": "n", "satz": "Dresden is in Germany.", "satzDe": "Dresden ist in Deutschland.", "bild": "🇩🇪" },
+    { "en": "German", "de": "deutsch", "auchDe": ["Deutsch", "Deutscher", "Deutsche"], "art": "adj", "satz": "Mia is German.", "satzDe": "Mia ist Deutsche.", "tipp": "Immer groß, auch mitten im Satz: a German city." },
+    { "en": "British", "de": "britisch", "auchDe": ["Brite", "Britin"], "art": "adj", "satz": "Grace is British.", "satzDe": "Grace ist Britin.", "tipp": "„British“ meint ganz Großbritannien, „English“ nur England." },
+    { "en": "English", "de": "englisch", "auchDe": ["Englisch"], "art": "adj", "satz": "My English is okay.", "satzDe": "Mein Englisch ist in Ordnung." },
+    { "en": "language", "de": "Sprache", "art": "n", "satz": "English is a nice language.", "satzDe": "Englisch ist eine schöne Sprache." },
+    { "en": "street", "de": "Straße", "auchEn": ["road"], "art": "n", "satz": "The flat is in Hill Street.", "satzDe": "Die Wohnung ist in der Hill Street.", "tipp": "In Adressen steht oft nur „St“." },
+    { "en": "address", "de": "Adresse", "auchDe": ["Anschrift"], "art": "n", "satz": "What's your address?", "satzDe": "Wie ist deine Adresse?", "tipp": "Auf Englisch mit zwei d." },
+    { "en": "phone number", "de": "Telefonnummer", "auchDe": ["Handynummer"], "auchEn": ["telephone number"], "art": "n", "satz": "This is my new phone number.", "satzDe": "Das ist meine neue Telefonnummer." },
+    { "en": "year", "de": "Jahr", "art": "n", "satz": "Grace is thirty-three years old.", "satzDe": "Grace ist dreiunddreißig Jahre alt." },
+    { "en": "old", "de": "alt", "art": "adj", "satz": "How old are you?", "satzDe": "Wie alt bist du?" },
+    { "en": "job", "de": "Arbeit", "auchDe": ["Beruf", "Job", "Stelle"], "auchEn": ["work"], "art": "n", "satz": "My new job is in Bristol.", "satzDe": "Meine neue Arbeit ist in Bristol." },
+    { "en": "teacher", "de": "Lehrer", "auchDe": ["Lehrerin"], "art": "n", "satz": "Grace is a teacher.", "satzDe": "Grace ist Lehrerin.", "bild": "👩‍🏫" },
+    { "en": "colleague", "de": "Kollege", "auchDe": ["Kollegin"], "auchEn": ["co-worker"], "art": "n", "satz": "Tom is my colleague.", "satzDe": "Tom ist mein Kollege." },
+    { "en": "married", "de": "verheiratet", "art": "adj", "satz": "Are you married?", "satzDe": "Bist du verheiratet?" },
+    { "en": "right", "de": "richtig", "auchDe": ["rechts"], "auchEn": ["correct"], "art": "adj", "satz": "Yes, that's right.", "satzDe": "Ja, das ist richtig.", "tipp": "„Du hast recht“ heißt „you're right“, also mit „be“." },
+    { "en": "wrong", "de": "falsch", "auchEn": ["false", "incorrect"], "art": "adj", "satz": "The phone number is wrong.", "satzDe": "Die Telefonnummer ist falsch.", "tipp": "Das w ist stumm." },
+    { "en": "zero", "de": "null", "auchEn": ["nought", "oh"], "art": "zahl", "satz": "It's zero degrees in Dresden.", "satzDe": "In Dresden sind null Grad.", "tipp": "In Telefonnummern sagt man meistens „oh“." },
+    { "en": "twelve", "de": "zwölf", "art": "zahl", "satz": "My house is number twelve.", "satzDe": "Mein Haus hat die Nummer zwölf." },
+    { "en": "fifteen", "de": "fünfzehn", "art": "zahl", "satz": "He's fifteen years old.", "satzDe": "Er ist fünfzehn Jahre alt.", "tipp": "Mit f: five, aber fifteen und fifty." },
+    { "en": "forty", "de": "vierzig", "art": "zahl", "satz": "My neighbour is forty today.", "satzDe": "Mein Nachbar wird heute vierzig.", "tipp": "Ohne u, obwohl „four“ eins hat." },
+    { "en": "hundred", "de": "hundert", "auchEn": ["a hundred", "one hundred"], "art": "zahl", "satz": "The house is a hundred years old.", "satzDe": "Das Haus ist hundert Jahre alt.", "tipp": "Steht nie allein: a hundred, one hundred, two hundred." }
+  ],
+  "grammatik": {
+    "titel": "Fragen und Verneinen mit „be“, a und an, Zahlen",
+    "erklaerung": [
+      "**Fragen** gehen wie im Deutschen: Das Verb rückt nach vorn. Aus *You are tired* wird *Are you tired?* Ein Fragewort steht noch davor: *Where are you from?*",
+      "**Verneinen** geht mit *not* nach *am, is, are*: *She is not here*, kurz *She isn't here*. Bei „ich“ gibt es nur *I'm not*.",
+      "Auf eine Frage antwortet man gern mit einem kurzen Satz: *Yes, I am.* oder *No, I'm not.* Ein bloßes *Yes* klingt etwas knapp.",
+      "**a** heißt „ein“ oder „eine“. Vor einem Vokal wird daraus **an**: *a city*, aber *an old city*. Es zählt, was du hörst. Berufe brauchen auch *a* oder *an*: *I'm a teacher*.",
+      "**Zahlen 0 bis 12:** *zero, one, two, three, four, five, six, seven, eight, nine, ten, eleven, twelve*. Danach *thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen*.",
+      "**Zehner:** *twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, a hundred*. Dazwischen kommt erst der Zehner und dann der Einer, umgekehrt wie im Deutschen: 21 ist *twenty-one*."
+    ],
+    "tabelle": { "kopf": ["Person", "Frage", "Verneinung"], "zeilen": [["ich", "Am I ...?", "I'm not"], ["du, ihr, Sie", "Are you ...?", "you aren't"], ["er", "Is he ...?", "he isn't"], ["sie (eine)", "Is she ...?", "she isn't"], ["es", "Is it ...?", "it isn't"], ["wir", "Are we ...?", "we aren't"], ["sie (mehrere)", "Are they ...?", "they aren't"]] },
+    "beispiele": [
+      { "en": "Where are you from?", "de": "Woher kommst du?" },
+      { "en": "Is he your colleague? No, he isn't.", "de": "Ist er dein Kollege? Nein." },
+      { "en": "I'm not from London.", "de": "Ich bin nicht aus London." },
+      { "en": "She's an English teacher.", "de": "Sie ist Englischlehrerin." },
+      { "en": "Tom is thirty-four years old.", "de": "Tom ist vierunddreißig Jahre alt." }
+    ],
+    "fallen": [
+      { "falsch": "I'm teacher.", "richtig": "I'm a teacher.", "warum": "Vor Berufen steht im Englischen „a“ oder „an“." },
+      { "falsch": "I'm 31 years.", "richtig": "I'm 31 years old.", "warum": "Entweder nur die Zahl (I'm 31) oder die Zahl mit „years old“." },
+      { "falsch": "My english is okay.", "richtig": "My English is okay.", "warum": "Sprachen, Länder und alles, was davon kommt, schreibt man immer groß." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "___ you from Germany?", "optionen": ["Is", "Are", "Am"], "richtig": 1, "warum": "Zu „you“ gehört „are“, und in der Frage steht es vorn." },
+    { "t": "wahl", "frage": "It's ___ old street.", "optionen": ["an", "a", "are"], "richtig": 0, "warum": "„Old“ beginnt mit einem Vokal, also „an“." },
+    { "t": "wahl", "frage": "Wie sagst du 47?", "optionen": ["seventy-four", "fourteen-seven", "forty-seven"], "richtig": 2, "warum": "Erst der Zehner, dann der Einer." },
+    { "t": "luecke", "satz": "I ___ not married.", "loesung": ["am"], "hilfe": "be", "warum": "Zu „I“ gehört „am“, auch vor „not“." },
+    { "t": "luecke", "satz": "Tom ___ German. He's British.", "loesung": ["is not"], "hilfe": "be + not", "warum": "Tom ist eine Person: he is not, kurz he isn't." },
+    { "t": "luecke", "satz": "___ old is Grace? She's thirty-three.", "loesung": ["How"], "hilfe": "Fragewort", "warum": "„Wie alt?“ heißt „How old?“." },
+    { "t": "luecke", "satz": "Bristol isn't ___ country. It's a city.", "loesung": ["a"], "hilfe": "a oder an", "warum": "„Kein“ sagt man hier mit „not a“." },
+    { "t": "ordnen", "de": "Woher kommst du?", "satz": "Where are you from?", "stoerer": ["is"], "warum": "„From“ steht ganz am Ende." },
+    { "t": "ordnen", "de": "Sind Tom und Grace verheiratet?", "satz": "Are Tom and Grace married?", "auch": ["Are Grace and Tom married?"], "stoerer": ["is"] },
+    { "t": "ordnen", "de": "Mein Kollege ist kein Lehrer.", "satz": "My colleague isn't a teacher.", "stoerer": ["an"] },
+    { "t": "uebersetzen", "de": "Ich bin aus Deutschland.", "en": ["I am from Germany.", "I come from Germany."] },
+    { "t": "uebersetzen", "de": "Wie alt bist du?", "en": ["How old are you?"] },
+    { "t": "uebersetzen", "de": "Sie ist nicht verheiratet.", "en": ["She is not married."] },
+    { "t": "uebersetzen", "de": "Wie ist deine Telefonnummer?", "en": ["What is your phone number?", "What is your telephone number?", "What is your mobile number?", "What is your number?"], "warum": "Nach Namen, Nummern und Adressen fragt man mit „what“, nicht mit „how“." },
+    { "t": "fehler", "satz": "Grace is teacher.", "richtig": ["Grace is a teacher."], "warum": "Vor Berufen steht „a“ oder „an“." },
+    { "t": "fehler", "satz": "He is forty years.", "richtig": ["He is forty years old.", "He is forty."], "warum": "Nach „years“ fehlt „old“. Die Zahl allein geht auch." },
+    { "t": "umformen", "aufgabe": "Mach eine Frage daraus.", "satz": "You are tired.", "loesung": ["Are you tired?"], "warum": "In der Frage steht „are“ vor „you“." },
+    { "t": "umformen", "aufgabe": "Verneine den Satz.", "satz": "They are from England.", "loesung": ["They are not from England."] }
+  ],
+  "dialog": {
+    "titel": "Tom, the detective",
+    "ort": "Am nächsten Tag lädt Grace ihre Nachbarn zum Tee ein. Tom will raten, woher Mia kommt.",
+    "zeilen": [
+      { "wer": "grace", "en": "Tea, Mia?", "de": "Tee, Mia?" },
+      { "wer": "mia", "en": "Yes, please. Your flat is very nice, Grace.", "de": "Ja, bitte. Deine Wohnung ist sehr schön, Grace." },
+      { "wer": "grace", "en": "Thank you! So, where are you from?", "de": "Danke! Also, woher kommst du?" },
+      { "wer": "tom", "en": "One moment! Are you from Austria?", "de": "Moment! Bist du aus Österreich?" },
+      { "wer": "mia", "en": "No, I'm not.", "de": "Nein." },
+      { "wer": "tom", "en": "Are you from Switzerland?", "de": "Bist du aus der Schweiz?" },
+      { "wer": "mia", "en": "Wrong again! I'm from Dresden. It's a city in Germany.", "de": "Wieder falsch! Ich bin aus Dresden. Das ist eine Stadt in Deutschland." },
+      { "wer": "grace", "en": "Tom is a great detective.", "de": "Tom ist ein großartiger Detektiv." },
+      { "wer": "tom", "en": "Very funny. How old are you, Mia? Twenty-five?", "de": "Sehr witzig. Wie alt bist du, Mia? Fünfundzwanzig?" },
+      { "wer": "mia", "en": "I'm thirty-one. But thank you!", "de": "Ich bin einunddreißig. Aber danke!" },
+      { "wer": "grace", "en": "Is your job here in Bristol?", "de": "Ist deine Arbeit hier in Bristol?" },
+      { "wer": "mia", "en": "Yes, my new job is at Tidewell.", "de": "Ja, meine neue Stelle ist bei Tidewell." },
+      { "wer": "tom", "en": "At Tidewell? I'm a mechanic at Tidewell!", "de": "Bei Tidewell? Ich bin Mechaniker bei Tidewell!" },
+      { "wer": "grace", "en": "So you're neighbours and colleagues! Poor Mia!", "de": "Dann seid ihr Nachbarn und Kollegen! Arme Mia!" }
+    ],
+    "fragen": [
+      { "frage": "Where is Mia from?", "optionen": ["from Austria", "from Germany", "from Switzerland"], "richtig": 1 },
+      { "frage": "How old is Mia?", "optionen": ["twenty-five", "thirty-three", "thirty-one"], "richtig": 2 },
+      { "frage": "What is Tom's job?", "optionen": ["He's a mechanic.", "He's a teacher.", "He's a detective."], "richtig": 0 },
+      { "frage": "Who are colleagues now?", "optionen": ["Grace and Tom", "Mia and Grace", "Mia and Tom"], "richtig": 2 }
+    ]
+  },
+  "lesen": {
+    "titel": "Are you my language partner?",
+    "art": "Aushang in der Bücherei",
+    "absaetze": [
+      "Hi! My name is Carlos and I'm from Spain. I'm twenty-nine years old and I'm new in Bristol. My Spanish is perfect, of course, but my English isn't very good.",
+      "Are you from England? Is your Spanish okay? Then you're my new language partner!",
+      "I'm free in the evening. I'm not a teacher, but I'm a nice man. My phone number is 07700 900142."
+    ],
+    "hilfe": [{ "en": "Spain", "de": "Spanien" }, { "en": "Spanish", "de": "Spanisch" }, { "en": "of course", "de": "natürlich" }, { "en": "then", "de": "dann" }, { "en": "I'm free", "de": "ich habe Zeit" }],
+    "fragen": [
+      { "frage": "Where is Carlos from?", "optionen": ["England", "Germany", "Spain"], "richtig": 2 },
+      { "frage": "How old is he?", "optionen": ["twenty-nine", "nineteen", "thirty-nine"], "richtig": 0 },
+      { "frage": "How is his English?", "optionen": ["perfect", "not very good", "very good"], "richtig": 1 },
+      { "frage": "When is Carlos free?", "optionen": ["in the morning", "in the afternoon", "in the evening"], "richtig": 2 }
+    ]
+  },
+  "aussprache": {
+    "titel": "13 oder 30? Die Endungen -teen und -ty",
+    "erklaerung": "Bei „thirteen“ liegt das Gewicht hinten, und das „-teen“ ist lang. Bei „thirty“ liegt das Gewicht vorn, und das „-ty“ ist ganz kurz. Daran hört man den Unterschied.",
+    "paare": [["thirteen", "thirty"], ["fourteen", "forty"], ["fifteen", "fifty"], ["sixteen", "sixty"], ["eighteen", "eighty"]],
+    "saetze": ["He's thirteen and she's thirty.", "Is it fifteen or fifty?", "My house is number eighteen."]
+  },
+  "sprechen": {
+    "situation": "Du möchtest einen Ausweis für die Bücherei in Bristol. Die Mitarbeiterin füllt mit dir ein Formular aus.",
+    "deineRolle": "Du bist neu in der Stadt und beantwortest ihre Fragen. Adresse und Telefonnummer darfst du erfinden.",
+    "rolleKi": "You are Susan, a friendly woman at the desk of a library in Bristol. You fill in a form for a new member. Ask for the name, the country, the address and the phone number, one question at a time. Use very short questions with the verb be.",
+    "start": "Good morning! Are you new here?",
+    "aufgaben": ["Sag, woher du kommst.", "Nenn deine Adresse und deine Telefonnummer.", "Frag Susan, ob sie aus Bristol ist."],
+    "redemittel": [
+      { "en": "I'm from ...", "de": "Ich bin aus ..." },
+      { "en": "My address is ...", "de": "Meine Adresse ist ..." },
+      { "en": "My phone number is ...", "de": "Meine Telefonnummer ist ..." },
+      { "en": "Yes, that's right.", "de": "Ja, das stimmt." },
+      { "en": "No, that's wrong.", "de": "Nein, das ist falsch." },
+      { "en": "Are you from ...?", "de": "Sind Sie aus ...?" }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Du suchst in Bristol jemanden zum Sprachenlernen. Schreib einen kurzen Aushang über dich.",
+    "punkte": ["Schreib, wie du heißt und woher du kommst.", "Nenn dein Alter.", "Schreib, wie gut dein Deutsch und dein Englisch sind.", "Stell eine Frage."],
+    "woerter": 30,
+    "muster": "Hi! I'm Mia and I'm from Dresden. It's a city in Germany. I'm thirty-one years old. My German is perfect, but my English isn't very good. Are you from Bristol?"
+  }
+}

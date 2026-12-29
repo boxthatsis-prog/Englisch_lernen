@@ -1,0 +1,148 @@
+{
+  "stufe": "b1",
+  "nr": 11,
+  "titel": "Worth watching",
+  "thema": "Filme, Bücher und Musik empfehlen",
+  "ziele": ["Du beschreibst einen Film, ein Buch oder eine Serie.", "Du sagst, was dir gefallen hat und was nicht.", "Du gibst Zusatzinfos in einem Satz unter."],
+  "woerter": [
+    { "en": "plot", "de": "Handlung", "auchEn": ["story"], "art": "n", "satz": "The plot is simple but clever.", "satzDe": "Die Handlung ist einfach, aber klug." },
+    { "en": "character", "de": "Figur", "auchDe": ["Charakter"], "art": "n", "satz": "My favourite character dies at the end.", "satzDe": "Meine Lieblingsfigur stirbt am Ende.", "tipp": "Gesprochen mit k am Anfang." },
+    { "en": "scene", "de": "Szene", "art": "n", "satz": "The last scene made me cry.", "satzDe": "Bei der letzten Szene musste ich weinen.", "tipp": "Das c ist stumm." },
+    { "en": "director", "de": "Regisseur", "auchDe": ["Regisseurin", "Direktor", "Direktorin"], "art": "n", "satz": "Who's the director of this film?", "satzDe": "Wer ist der Regisseur dieses Films?" },
+    { "en": "audience", "de": "Publikum", "auchDe": ["Zuschauer"], "art": "n", "satz": "The audience laughed for two hours.", "satzDe": "Das Publikum lachte zwei Stunden lang." },
+    { "en": "performance", "de": "Auftritt", "auchDe": ["Aufführung", "Vorstellung", "Leistung"], "art": "n", "satz": "It was the best performance of her life.", "satzDe": "Es war der beste Auftritt ihres Lebens." },
+    { "en": "lyrics", "de": "Liedtext", "auchDe": ["Songtext", "Text"], "art": "n", "satz": "I know all the lyrics of this song.", "satzDe": "Ich kann den ganzen Liedtext auswendig.", "tipp": "Immer Mehrzahl. Falscher Freund: „Lyrik“ heißt „poetry“." },
+    { "en": "novel", "de": "Roman", "art": "n", "satz": "She's writing her first novel.", "satzDe": "Sie schreibt ihren ersten Roman." },
+    { "en": "author", "de": "Autor", "auchDe": ["Autorin", "Schriftsteller"], "auchEn": ["writer"], "art": "n", "satz": "The author of this book is only nineteen.", "satzDe": "Der Autor dieses Buches ist erst neunzehn." },
+    { "en": "chapter", "de": "Kapitel", "art": "n", "satz": "I read one chapter every night.", "satzDe": "Ich lese jeden Abend ein Kapitel." },
+    { "en": "review", "de": "Kritik", "auchDe": ["Rezension", "Bewertung", "Besprechung"], "art": "n", "satz": "The film got terrible reviews.", "satzDe": "Der Film bekam furchtbare Kritiken.", "tipp": "Kritik an einer Person heißt „criticism“." },
+    { "en": "recommend", "de": "empfehlen", "art": "v", "satz": "Can you recommend a good book?", "satzDe": "Kannst du ein gutes Buch empfehlen?", "tipp": "Mit Person: recommend a book to somebody." },
+    { "en": "be set in", "de": "spielen in", "art": "wendung", "satz": "The story is set in Scotland.", "satzDe": "Die Geschichte spielt in Schottland.", "tipp": "Nie „play“: Ein Film „is set in“ einem Ort oder einer Zeit." },
+    { "en": "be based on", "de": "basieren auf", "auchDe": ["beruhen auf"], "art": "wendung", "satz": "The film is based on a true story.", "satzDe": "Der Film basiert auf einer wahren Geschichte." },
+    { "en": "ending", "de": "Schluss", "auchDe": ["Ende"], "auchEn": ["end"], "art": "n", "satz": "I didn't like the ending.", "satzDe": "Der Schluss hat mir nicht gefallen.", "tipp": "Wie eine Geschichte ausgeht." },
+    { "en": "spoil", "de": "verderben", "auchDe": ["verraten"], "auchEn": ["ruin"], "art": "v", "satz": "Don't spoil the film for me!", "satzDe": "Verdirb mir den Film nicht!" },
+    { "en": "subtitles", "de": "Untertitel", "art": "n", "satz": "I watch English films with subtitles.", "satzDe": "Ich schaue englische Filme mit Untertiteln." },
+    { "en": "episode", "de": "Folge", "auchDe": ["Episode"], "art": "n", "satz": "Just one more episode!", "satzDe": "Nur noch eine Folge!" },
+    { "en": "gripping", "de": "fesselnd", "auchDe": ["packend", "spannend"], "auchEn": ["exciting", "thrilling"], "art": "adj", "satz": "It's a gripping story about a lost child.", "satzDe": "Das ist eine fesselnde Geschichte über ein vermisstes Kind." },
+    { "en": "moving", "de": "bewegend", "auchDe": ["ergreifend", "berührend"], "auchEn": ["touching"], "art": "adj", "satz": "Her speech was very moving.", "satzDe": "Ihre Rede war sehr bewegend." },
+    { "en": "predictable", "de": "vorhersehbar", "art": "adj", "satz": "The plot was so predictable.", "satzDe": "Die Handlung war so vorhersehbar." },
+    { "en": "hilarious", "de": "urkomisch", "auchDe": ["sehr lustig", "zum Totlachen"], "auchEn": ["very funny"], "art": "adj", "satz": "The first half is hilarious.", "satzDe": "Die erste Hälfte ist urkomisch." },
+    { "en": "worth", "de": "wert", "art": "adj", "satz": "This film is worth watching.", "satzDe": "Dieser Film ist sehenswert.", "tipp": "Danach steht -ing: worth reading, worth seeing." },
+    { "en": "entertaining", "de": "unterhaltsam", "art": "adj", "satz": "It's an entertaining film, but nothing special.", "satzDe": "Der Film ist unterhaltsam, aber nichts Besonderes." },
+    { "en": "impressive", "de": "beeindruckend", "art": "adj", "satz": "The music was really impressive.", "satzDe": "Die Musik war wirklich beeindruckend." }
+  ],
+  "grammatik": {
+    "titel": "Relativsätze mit und ohne Komma, bored oder boring",
+    "erklaerung": [
+      "**who** steht für Menschen, **which** für Dinge, **that** für beides, **whose** heißt „dessen“ oder „deren“: *a singer whose voice I love*.",
+      "**Ohne Komma** sagst du, wer oder was gemeint ist: *The film that we saw yesterday was great.* Ohne diesen Teil wüsste niemand, welcher Film.",
+      "Folgt nach *who*, *which* oder *that* eine neue Person, darfst du das Wort **weglassen**: *The film we saw was great.* Folgt direkt das Verb, muss es bleiben: *the man who called*.",
+      "**Mit Komma** gibst du nur eine Zusatzinfo: *Her first novel, which is set in Wales, was a success.* Hier steht **nie that**, und du darfst nichts weglassen.",
+      "Im Deutschen steht vor jedem Relativsatz ein Komma. Im Englischen steht es nur bei Zusatzinfos.",
+      "**-ing** beschreibt die Sache, **-ed** das Gefühl: *The film is boring. I'm bored.*"
+    ],
+    "tabelle": { "kopf": ["Die Sache ist ...", "Ich bin ..."], "zeilen": [["boring", "bored"], ["exciting", "excited"], ["surprising", "surprised"], ["disappointing", "disappointed"], ["confusing", "confused"]] },
+    "beispiele": [
+      { "en": "The book I'm reading is really gripping.", "de": "Das Buch, das ich gerade lese, ist richtig fesselnd." },
+      { "en": "My brother, who hates musicals, loved this one.", "de": "Mein Bruder, der Musicals hasst, fand dieses toll." },
+      { "en": "That's the actor whose face is on every bus.", "de": "Das ist der Schauspieler, dessen Gesicht auf jedem Bus ist." },
+      { "en": "The song that won was awful.", "de": "Das Lied, das gewonnen hat, war furchtbar." },
+      { "en": "I was surprised, because the ending is really surprising.", "de": "Ich war überrascht, denn der Schluss ist wirklich überraschend." }
+    ],
+    "fallen": [
+      { "falsch": "The film, that we saw yesterday, was great.", "richtig": "The film that we saw yesterday was great.", "warum": "Der Teil sagt, welcher Film gemeint ist. Dann steht im Englischen kein Komma." },
+      { "falsch": "My sister, that lives in Rome, loves opera.", "richtig": "My sister, who lives in Rome, loves opera.", "warum": "Zwischen Kommas steht nie „that“, bei Menschen also „who“." },
+      { "falsch": "I'm so boring. Let's go home.", "richtig": "I'm so bored. Let's go home.", "warum": "„I'm boring“ heißt „Ich bin ein langweiliger Mensch“." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "I fell asleep because the film was so ___.", "optionen": ["bored", "bore", "boring"], "richtig": 2, "warum": "Du beschreibst den Film, also -ing." },
+    { "t": "wahl", "frage": "The woman ___ wrote this novel is a nurse.", "optionen": ["who", "which", "she"], "richtig": 0, "warum": "Für Menschen steht „who“." },
+    { "t": "wahl", "frage": "Her new book, ___ is set in Paris, is excellent.", "optionen": ["that", "which", "who"], "richtig": 1, "warum": "Zwischen Kommas steht nie „that“, und ein Buch ist ein Ding." },
+    { "t": "wahl", "frage": "In welchem Satz darfst du „that“ weglassen?", "optionen": ["The song that won was awful.", "The song that I like is quite old.", "The man that called was rude."], "richtig": 1, "warum": "Nach „that“ folgt eine neue Person: „I“." },
+    { "t": "luecke", "satz": "I was really ___ by the ending.", "loesung": ["surprised"], "hilfe": "surprise", "warum": "Es geht um dein Gefühl, also -ed." },
+    { "t": "luecke", "satz": "This series is worth ___.", "loesung": ["watching"], "hilfe": "watch", "warum": "Nach „worth“ steht -ing." },
+    { "t": "luecke", "satz": "That's the singer ___ voice I love.", "loesung": ["whose"], "hilfe": "deren" },
+    { "t": "luecke", "satz": "My neighbour, ___ is an actor, gave us free tickets.", "loesung": ["who"], "hilfe": "der", "warum": "Zwischen Kommas steht bei Menschen „who“, nicht „that“." },
+    { "t": "ordnen", "de": "Die Geschichte spielt in einem kleinen Dorf.", "satz": "The story is set in a small village.", "stoerer": ["plays"], "warum": "„Spielen in“ heißt „be set in“." },
+    { "t": "ordnen", "de": "Das Buch, das du mir geliehen hast, ist toll.", "satz": "The book you lent me is great.", "stoerer": ["it"], "warum": "„That“ darf fehlen, weil mit „you“ eine neue Person folgt." },
+    { "t": "ordnen", "de": "Meine Schwester, die in Rom lebt, liebt Opern.", "satz": "My sister, who lives in Rome, loves opera.", "stoerer": ["that"] },
+    { "t": "uebersetzen", "de": "Kannst du mir einen guten Film empfehlen?", "en": ["Can you recommend a good film?", "Can you recommend a good film to me?", "Can you recommend me a good film?", "Could you recommend a good film?", "Could you recommend a good film to me?", "Could you recommend me a good film?", "Can you recommend a good movie?", "Can you recommend a good movie to me?", "Can you recommend me a good movie?", "Could you recommend a good movie?", "Could you recommend a good movie to me?", "Could you recommend me a good movie?"] },
+    { "t": "uebersetzen", "de": "Die Geschichte basiert auf einem Roman.", "en": ["The story is based on a novel."] },
+    { "t": "uebersetzen", "de": "Der Film, den wir gestern gesehen haben, war langweilig.", "en": ["The film we saw yesterday was boring.", "The film that we saw yesterday was boring.", "The film which we saw yesterday was boring.", "The film we watched yesterday was boring.", "The film that we watched yesterday was boring.", "The film which we watched yesterday was boring.", "The movie we saw yesterday was boring.", "The movie that we saw yesterday was boring.", "The movie we watched yesterday was boring.", "The movie that we watched yesterday was boring.", "The movie which we saw yesterday was boring.", "The movie which we watched yesterday was boring."], "warum": "Kein Komma, und „that“ darf fehlen." },
+    { "t": "uebersetzen", "de": "Das ist die Frau, deren Buch ich gerade lese.", "en": ["That is the woman whose book I am reading.", "This is the woman whose book I am reading.", "That is the woman whose book I am reading at the moment.", "This is the woman whose book I am reading at the moment.", "That is the woman whose book I am currently reading.", "This is the woman whose book I am currently reading.", "That is the woman whose book I am reading right now.", "This is the woman whose book I am reading right now."] },
+    { "t": "fehler", "satz": "I'm so boring. I've got nothing to do.", "richtig": ["I'm so bored. I've got nothing to do."], "warum": "Dein Gefühl steht mit -ed. „I'm boring“ heißt „Ich bin langweilig“." },
+    { "t": "fehler", "satz": "The man which lives upstairs is an actor.", "richtig": ["The man who lives upstairs is an actor.", "The man that lives upstairs is an actor."], "warum": "„Which“ steht nur für Dinge." },
+    { "t": "umformen", "aufgabe": "Mach aus zwei Sätzen einen. Beginne mit „My brother, who“.", "satz": "My brother loves horror films. He lives in Cologne.", "loesung": ["My brother, who lives in Cologne, loves horror films.", "My brother, who loves horror films, lives in Cologne."], "warum": "Die Zusatzinfo steht zwischen zwei Kommas." }
+  ],
+  "dialog": {
+    "titel": "Film night",
+    "ort": "Freitagabend bei Grace. Seit fast einer Stunde suchen die drei einen Film aus.",
+    "zeilen": [
+      { "wer": "grace", "en": "OK, what about “Cold Harbour”? It's about a detective who can't sleep.", "de": "Okay, wie wäre es mit „Cold Harbour“? Es geht um einen Detektiv, der nicht schlafen kann." },
+      { "wer": "tom", "en": "I've seen it. His sister did it.", "de": "Den habe ich gesehen. Seine Schwester war es." },
+      { "wer": "mia", "en": "Tom! You've just spoiled the ending!", "de": "Tom! Jetzt hast du uns den Schluss verdorben!" },
+      { "wer": "tom", "en": "I've saved you two hours. It was so predictable.", "de": "Ich habe euch zwei Stunden erspart. Es war so vorhersehbar." },
+      { "wer": "mia", "en": "Then what about this French film? The woman who directed it won a prize, and the reviews are amazing.", "de": "Und was ist mit diesem französischen Film? Die Regisseurin hat einen Preis gewonnen, und die Kritiken sind großartig." },
+      { "wer": "tom", "en": "Does anybody laugh in it?", "de": "Lacht da irgendjemand?" },
+      { "wer": "grace", "en": "It's set in a hospital in winter. With subtitles.", "de": "Er spielt im Winter in einem Krankenhaus. Mit Untertiteln." },
+      { "wer": "tom", "en": "So the answer is no.", "de": "Die Antwort ist also Nein." },
+      { "wer": "mia", "en": "Then you choose something.", "de": "Dann such du doch etwas aus." },
+      { "wer": "tom", "en": "Easy. “Robot Chef 3”, which is much better than the first two.", "de": "Ganz einfach. „Robot Chef 3“, der ist viel besser als die ersten beiden." },
+      { "wer": "grace", "en": "My pupils, who usually love silly films, say that it's too silly.", "de": "Meine Schüler, die sonst alberne Filme lieben, finden ihn zu albern." },
+      { "wer": "mia", "en": "It's almost eleven. We've been looking for a film for an hour!", "de": "Es ist fast elf. Wir suchen seit einer Stunde nach einem Film!" },
+      { "wer": "grace", "en": "Tom? What do you think? Tom?", "de": "Tom? Was meinst du? Tom?" },
+      { "wer": "mia", "en": "He's asleep. Quick, put on the French one!", "de": "Er schläft. Schnell, mach den französischen an!" }
+    ],
+    "fragen": [
+      { "frage": "What does Tom do when Grace suggests “Cold Harbour”?", "optionen": ["He tells them the ending.", "He agrees at once.", "He falls asleep."], "richtig": 0 },
+      { "frage": "Why doesn't Tom like the idea of the French film?", "optionen": ["It is too long.", "It doesn't sound funny.", "He has already seen it."], "richtig": 1 },
+      { "frage": "What do Grace's pupils think of “Robot Chef 3”?", "optionen": ["They love it.", "They are afraid of it.", "They think it is too silly."], "richtig": 2 },
+      { "frage": "Which film do the women choose in the end?", "optionen": ["the French film", "“Cold Harbour”", "“Robot Chef 3”"], "richtig": 0 }
+    ]
+  },
+  "lesen": {
+    "titel": "Three books for long evenings",
+    "art": "Buchtipps einer Bücherei",
+    "absaetze": [
+      "“The Night Ferry” by Nora Quinn: Anna, who has never left her island, finds a suitcase on the last ferry of the year. Inside are forty letters, and they are all for her. This is the most gripping novel I've read for years. I started it at nine in the evening and finished it at four in the morning, so don't begin on a Sunday.",
+      "“My Mother's Kitchen” by Samir Haddad: The author, whose parents came from Lebanon, tells his family's story in twelve recipes. Some chapters are moving, others are hilarious. The scene where his uncle cooks for the whole street is worth the money alone. I was a bit disappointed by the recipes I tried, but that was probably my fault.",
+      "“Grey Water” by Colin Marsh: Everybody I know loves this crime novel, which has sold more than a million copies. I don't understand why. The detective drinks too much, his wife has left him, and it rains on every page. The plot is so predictable that I knew the murderer after three chapters. If you can't sleep, this is the book you're looking for.",
+      "Our next meeting is on 5 March in the library. Bring a book you love, or one you couldn't finish."
+    ],
+    "hilfe": [{ "en": "ferry", "de": "Fähre" }, { "en": "Lebanon", "de": "Libanon" }, { "en": "fault", "de": "Schuld" }, { "en": "copy", "de": "Exemplar" }, { "en": "murderer", "de": "Mörder" }],
+    "fragen": [
+      { "frage": "What does Anna find in the suitcase?", "optionen": ["letters", "money", "an old map"], "richtig": 0 },
+      { "frage": "What does the writer say about the recipes?", "optionen": ["They are the best part of the book.", "They didn't work very well at home.", "There are forty of them."], "richtig": 1 },
+      { "frage": "What is the problem with “Grey Water”?", "optionen": ["It is too short.", "It is hard to find.", "You soon know who did it."], "richtig": 2 },
+      { "frage": "What should people bring on 5 March?", "optionen": ["a recipe", "a book", "a friend"], "richtig": 1 }
+    ]
+  },
+  "aussprache": {
+    "titel": "Kurz und lang: „cut“ und „cart“",
+    "erklaerung": "Der Laut in „cut“ und „much“ ist ein ganz kurzes a wie in „Matsch“. In „cart“ und „March“ ist es ein langes, dunkles a wie in „Vater“, und das r hört man im britischen Englisch nicht. Beide sind nie ein „u“, auch wenn „cut“ so geschrieben wird.",
+    "paare": [["cut", "cart"], ["much", "march"], ["hut", "heart"], ["duck", "dark"], ["bun", "barn"], ["come", "calm"]],
+    "saetze": ["Come to the dark part of the park.", "My aunt loves funny films.", "It starts on Sunday in March.", "The last part was much too long."]
+  },
+  "sprechen": {
+    "situation": "Deine Freundin Zoe hat ein freies Wochenende und sucht etwas Gutes zum Schauen oder Lesen.",
+    "deineRolle": "Du empfiehlst ihr einen Film, eine Serie oder ein Buch.",
+    "rolleKi": "You are Zoe, a friend with a free weekend. You don't like horror, and you get bored quickly. You ask what the story is about, where it is set and why it is worth your time. You don't want to hear the ending.",
+    "start": "I'm so bored this weekend! Can you recommend something good to watch or read?",
+    "aufgaben": ["Empfiehl etwas und sag, worum es geht und wo es spielt.", "Beschreib eine Figur oder Szene, die dir gefallen hat.", "Sag, was nicht so gut war, ohne den Schluss zu verraten."],
+    "redemittel": [
+      { "en": "It's about a woman who ...", "de": "Es geht um eine Frau, die ..." },
+      { "en": "It's set in ...", "de": "Es spielt in ..." },
+      { "en": "The part I liked best was ...", "de": "Am besten gefiel mir der Teil, in dem ..." },
+      { "en": "It's definitely worth watching.", "de": "Es ist auf jeden Fall sehenswert." },
+      { "en": "I was a bit disappointed by ...", "de": "Ein bisschen enttäuscht war ich von ..." },
+      { "en": "I don't want to spoil it for you.", "de": "Ich will dir nicht die Spannung verderben." }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Schreib eine kurze Kritik zu einem Film, einem Buch oder einer Serie.",
+    "punkte": ["Wo spielt die Geschichte und wer ist die Hauptfigur?", "Was hat dir gefallen?", "Was hat dich überrascht oder enttäuscht?", "Wem empfiehlst du das?"],
+    "woerter": 100,
+    "muster": "Last week I watched “The Last Lighthouse”, which is based on a true story. It's set on a small island in Norway. The main character is an old man who has to leave his lighthouse after forty years. A young woman, who has never been to sea, is supposed to help him. The plot is simple, but the two actors are so good that I was never bored. The scene I liked best is the one where they cook soup during a storm. The ending is sad and a bit surprising. I recommend it to everybody who likes quiet films."
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "stufe": "a1",
+  "nr": 1,
+  "titel": "Hello, I'm Mia",
+  "thema": "Begrüßen und sich vorstellen",
+  "ziele": ["Du begrüßt Menschen passend zur Tageszeit.", "Du stellst dich und andere vor.", "Du fragst, wie es jemandem geht, und antwortest darauf."],
+  "woerter": [
+    { "en": "hello", "de": "hallo", "auchEn": ["hi"], "art": "wendung", "satz": "Hello, I'm Mia.", "satzDe": "Hallo, ich bin Mia." },
+    { "en": "good morning", "de": "guten Morgen", "art": "wendung", "satz": "Good morning, Tom.", "satzDe": "Guten Morgen, Tom.", "tipp": "Geht bis 12 Uhr mittags.", "bild": "🌅" },
+    { "en": "good afternoon", "de": "guten Tag", "art": "wendung", "satz": "Good afternoon, Mrs Shah.", "satzDe": "Guten Tag, Frau Shah.", "tipp": "Von 12 bis etwa 18 Uhr. „Good day“ klingt altmodisch." },
+    { "en": "good evening", "de": "guten Abend", "art": "wendung", "satz": "Good evening and welcome.", "satzDe": "Guten Abend und willkommen.", "tipp": "Nur zur Begrüßung. Beim Schlafengehen heißt es „good night“.", "bild": "🌆" },
+    { "en": "goodbye", "de": "auf Wiedersehen", "auchDe": ["tschüss"], "auchEn": ["bye"], "art": "wendung", "satz": "Goodbye, Grace.", "satzDe": "Auf Wiedersehen, Grace." },
+    { "en": "see you later", "de": "bis später", "art": "wendung", "satz": "Bye, see you later!", "satzDe": "Tschüss, bis später!" },
+    { "en": "please", "de": "bitte", "art": "adv", "satz": "Come in, please.", "satzDe": "Komm bitte herein.", "tipp": "Nur wenn du um etwas bittest. Auf „thank you“ antwortest du mit „you're welcome“." },
+    { "en": "thank you", "de": "danke", "auchEn": ["thanks"], "art": "wendung", "satz": "I'm fine, thank you.", "satzDe": "Mir geht es gut, danke." },
+    { "en": "you're welcome", "de": "gern geschehen", "auchDe": ["bitte schön", "bitte sehr", "keine Ursache"], "art": "wendung", "satz": "You're welcome, Mia.", "satzDe": "Gern geschehen, Mia." },
+    { "en": "sorry", "de": "Entschuldigung", "auchDe": ["tut mir leid"], "art": "wendung", "satz": "Sorry, I'm late.", "satzDe": "Entschuldigung, ich bin zu spät." },
+    { "en": "name", "de": "Name", "art": "n", "satz": "My name is Tom Ellis.", "satzDe": "Mein Name ist Tom Ellis." },
+    { "en": "first name", "de": "Vorname", "art": "n", "satz": "Her first name is Grace.", "satzDe": "Ihr Vorname ist Grace." },
+    { "en": "surname", "de": "Nachname", "auchDe": ["Familienname"], "auchEn": ["last name", "family name"], "art": "n", "satz": "My surname is Brandt.", "satzDe": "Mein Nachname ist Brandt." },
+    { "en": "friend", "de": "Freund", "auchDe": ["Freundin"], "art": "n", "satz": "Grace is my friend.", "satzDe": "Grace ist meine Freundin.", "tipp": "Eine Liebesbeziehung heißt „boyfriend“ oder „girlfriend“." },
+    { "en": "neighbour", "de": "Nachbar", "auchDe": ["Nachbarin"], "auchEn": ["neighbor"], "art": "n", "satz": "Tom is my neighbour.", "satzDe": "Tom ist mein Nachbar.", "tipp": "In den USA schreibt man „neighbor“." },
+    { "en": "man", "de": "Mann", "art": "n", "satz": "The man is from London.", "satzDe": "Der Mann ist aus London.", "tipp": "Mehrzahl: men.", "bild": "👨" },
+    { "en": "woman", "de": "Frau", "art": "n", "satz": "The woman is my neighbour.", "satzDe": "Die Frau ist meine Nachbarin.", "tipp": "Mehrzahl: women, gesprochen etwa „uimmin“.", "bild": "👩" },
+    { "en": "flat", "de": "Wohnung", "auchEn": ["apartment"], "art": "n", "satz": "This is my new flat.", "satzDe": "Das ist meine neue Wohnung.", "tipp": "In den USA sagt man „apartment“." },
+    { "en": "new", "de": "neu", "art": "adj", "satz": "I'm new here.", "satzDe": "Ich bin neu hier." },
+    { "en": "nice", "de": "nett", "auchDe": ["schön"], "art": "adj", "satz": "Your friend is nice.", "satzDe": "Dein Freund ist nett." },
+    { "en": "tired", "de": "müde", "art": "adj", "satz": "We are tired today.", "satzDe": "Wir sind heute müde.", "bild": "🥱" },
+    { "en": "happy", "de": "glücklich", "auchDe": ["froh"], "art": "adj", "satz": "I'm happy in Bristol.", "satzDe": "Ich bin glücklich in Bristol.", "bild": "😊" },
+    { "en": "here", "de": "hier", "art": "adv", "satz": "Grace is here.", "satzDe": "Grace ist hier." },
+    { "en": "How are you?", "de": "Wie geht es dir?", "auchDe": ["Wie geht es Ihnen?", "Wie geht's?"], "auchEn": ["How are you doing?"], "art": "wendung", "satz": "Hi Tom, how are you?", "satzDe": "Hallo Tom, wie geht es dir?" },
+    { "en": "Nice to meet you.", "de": "Schön, dich kennenzulernen.", "auchDe": ["Freut mich.", "Schön, Sie kennenzulernen."], "auchEn": ["Pleased to meet you.", "Good to meet you."], "art": "wendung", "satz": "I'm Grace. Nice to meet you.", "satzDe": "Ich bin Grace. Schön, dich kennenzulernen.", "tipp": "Nur beim ersten Treffen. Danach: „Nice to see you.“" }
+  ],
+  "grammatik": {
+    "titel": "am, is, are: das Verb „be“",
+    "erklaerung": [
+      "**be** heißt „sein“. Die Form hängt davon ab, wer gemeint ist: *I am*, *you are*, *he is*.",
+      "**you** steht für „du“, „ihr“ und „Sie“. Ein eigenes höfliches Wort gibt es nicht. Höflich wird es durch Ton und Wörter wie *please*.",
+      "Beim Sprechen zieht man fast immer zusammen: *I'm*, *you're*, *she's*. Der Apostroph steht dort, wo Buchstaben fehlen.",
+      "**it** steht für Dinge und Tiere. Die Wohnung ist *it*, nicht *she*. Nur Haustiere nennt man oft *he* oder *she*."
+    ],
+    "tabelle": { "kopf": ["Person", "lang", "kurz"], "zeilen": [["ich", "I am", "I'm"], ["du, ihr, Sie", "you are", "you're"], ["er", "he is", "he's"], ["sie (eine)", "she is", "she's"], ["es", "it is", "it's"], ["wir", "we are", "we're"], ["sie (mehrere)", "they are", "they're"]] },
+    "beispiele": [
+      { "en": "I'm Mia and I'm new here.", "de": "Ich bin Mia und ich bin neu hier." },
+      { "en": "She's my neighbour.", "de": "Sie ist meine Nachbarin." },
+      { "en": "It's a nice flat.", "de": "Es ist eine schöne Wohnung." },
+      { "en": "They're from London.", "de": "Sie sind aus London." }
+    ],
+    "fallen": [
+      { "falsch": "i am new here.", "richtig": "I am new here.", "warum": "„I“ (ich) schreibt man immer groß, auch mitten im Satz." },
+      { "falsch": "The flat is new. She is nice.", "richtig": "The flat is new. It is nice.", "warum": "Dinge sind im Englischen „it“, auch wenn sie auf Deutsch „die“ oder „der“ haben." },
+      { "falsch": "Your welcome.", "richtig": "You're welcome.", "warum": "„You're“ ist „you are“. „Your“ heißt „dein“." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "Hi, I ___ Tom.", "optionen": ["am", "is", "are"], "richtig": 0, "warum": "Zu „I“ gehört immer „am“." },
+    { "t": "wahl", "frage": "Es ist 19 Uhr. Wie begrüßt du deine Nachbarin?", "optionen": ["Good night!", "Good evening!", "Good morning!"], "richtig": 1, "warum": "„Good night“ sagt man nur zum Abschied oder vor dem Schlafen." },
+    { "t": "wahl", "frage": "„Thank you!“ Was antwortest du?", "optionen": ["Please.", "You're welcome.", "Sorry."], "richtig": 1, "warum": "Das deutsche „Bitte“ als Antwort heißt „You're welcome“." },
+    { "t": "luecke", "satz": "Grace ___ my friend.", "loesung": ["is"], "hilfe": "be", "warum": "Grace ist eine Person: she is." },
+    { "t": "luecke", "satz": "Tom and Grace ___ here.", "loesung": ["are"], "hilfe": "be", "warum": "Zwei Personen sind „they“, also „are“." },
+    { "t": "luecke", "satz": "We ___ tired today.", "loesung": ["are"], "hilfe": "be" },
+    { "t": "luecke", "satz": "This is my flat. ___ is new.", "loesung": ["It"], "hilfe": "die Wohnung", "warum": "Eine Wohnung ist ein Ding, also „it“." },
+    { "t": "ordnen", "de": "Mein Name ist Mia Brandt.", "satz": "My name is Mia Brandt.", "stoerer": ["are"] },
+    { "t": "ordnen", "de": "Schön, dich kennenzulernen.", "satz": "Nice to meet you.", "stoerer": ["your"] },
+    { "t": "ordnen", "de": "Tom ist mein neuer Nachbar.", "satz": "Tom is my new neighbour.", "stoerer": ["he"] },
+    { "t": "uebersetzen", "de": "Ich bin neu hier.", "en": ["I am new here."] },
+    { "t": "uebersetzen", "de": "Wie geht es dir?", "en": ["How are you?", "How are you doing?"] },
+    { "t": "uebersetzen", "de": "Mir geht es gut, danke.", "en": ["I am fine, thank you.", "I am fine, thanks.", "I am good, thank you.", "I am good, thanks.", "I am well, thank you.", "I am well, thanks.", "I am doing well, thank you.", "I am doing fine, thank you."], "warum": "Auf Englisch „bist“ du gut: I'm fine." },
+    { "t": "uebersetzen", "de": "Sie ist meine Freundin.", "en": ["She is my friend.", "She is my girlfriend."], "warum": "„Friend“ gilt für Frauen und Männer." },
+    { "t": "fehler", "satz": "They is from London.", "richtig": ["They are from London."], "warum": "„They“ sind mehrere, also „are“." },
+    { "t": "fehler", "satz": "Your welcome!", "richtig": ["You're welcome!"], "warum": "Gemeint ist „you are“, kurz „you're“." },
+    { "t": "umformen", "aufgabe": "Schreib die Kurzform.", "satz": "She is tired.", "loesung": ["She's tired."], "warum": "Aus „she is“ wird „she's“." },
+    { "t": "umformen", "aufgabe": "Ersetze den Namen durch „he“, „she“ oder „it“.", "satz": "Tom is happy.", "loesung": ["He is happy."] }
+  ],
+  "dialog": {
+    "titel": "The new flat",
+    "ort": "Mia ist gerade in Bristol angekommen. Im Treppenhaus trifft sie ihren Nachbarn.",
+    "zeilen": [
+      { "wer": "tom", "en": "Good afternoon! Are you okay?", "de": "Guten Tag! Alles in Ordnung?" },
+      { "wer": "mia", "en": "Hello! Yes, thank you. I'm new here.", "de": "Hallo! Ja, danke. Ich bin neu hier." },
+      { "wer": "tom", "en": "Welcome! I'm Tom. Tom Ellis.", "de": "Willkommen! Ich bin Tom. Tom Ellis." },
+      { "wer": "mia", "en": "I'm Mia. Nice to meet you, Tom.", "de": "Ich bin Mia. Schön, dich kennenzulernen, Tom." },
+      { "wer": "tom", "en": "Nice to meet you too. What's your surname?", "de": "Freut mich auch. Wie ist dein Nachname?" },
+      { "wer": "mia", "en": "Brandt. My name is Mia Brandt.", "de": "Brandt. Mein Name ist Mia Brandt." },
+      { "wer": "tom", "en": "This is Grace. She's our neighbour.", "de": "Das ist Grace. Sie ist unsere Nachbarin." },
+      { "wer": "grace", "en": "Hi Mia! How are you?", "de": "Hallo Mia! Wie geht es dir?" },
+      { "wer": "mia", "en": "I'm fine, thanks. I'm tired, but I'm happy.", "de": "Mir geht es gut, danke. Ich bin müde, aber glücklich." },
+      { "wer": "grace", "en": "Is the flat nice?", "de": "Ist die Wohnung schön?" },
+      { "wer": "mia", "en": "Yes, it's very nice.", "de": "Ja, sie ist sehr schön." },
+      { "wer": "tom", "en": "Great. See you later, Mia!", "de": "Super. Bis später, Mia!" }
+    ],
+    "fragen": [
+      { "frage": "Who is new here?", "optionen": ["Mia", "Tom", "Grace"], "richtig": 0 },
+      { "frage": "What is Tom's surname?", "optionen": ["Brandt", "Ellis", "Grace"], "richtig": 1 },
+      { "frage": "Who is Grace?", "optionen": ["Tom's boss", "Mia's sister", "a neighbour"], "richtig": 2 },
+      { "frage": "How is Mia?", "optionen": ["tired but happy", "sorry and late", "not very well"], "richtig": 0 }
+    ]
+  },
+  "lesen": {
+    "titel": "Hello from Bristol",
+    "art": "Nachricht an eine Freundin",
+    "absaetze": [
+      "Hi Anna! I'm in Bristol now. My flat is small, but it's very nice.",
+      "Tom is my neighbour. He's from London. Grace is my neighbour too. She's a teacher. They're great!",
+      "I'm tired today, but I'm very happy. How are you? See you soon, Mia"
+    ],
+    "hilfe": [{ "en": "now", "de": "jetzt" }, { "en": "small", "de": "klein" }, { "en": "teacher", "de": "Lehrerin" }, { "en": "soon", "de": "bald" }],
+    "fragen": [
+      { "frage": "Where is Mia?", "optionen": ["in London", "in Bristol", "in Berlin"], "richtig": 1 },
+      { "frage": "How is the flat?", "optionen": ["small and nice", "old", "new and big"], "richtig": 0 },
+      { "frage": "Who is from London?", "optionen": ["Anna", "Grace", "Tom"], "richtig": 2 },
+      { "frage": "What is Grace?", "optionen": ["a teacher", "a friend from Germany", "a boss"], "richtig": 0 }
+    ]
+  },
+  "aussprache": {
+    "titel": "Das weiche th in „this“ und „they“",
+    "erklaerung": "Leg die Zungenspitze locker zwischen die Zähne und lass Luft und Stimme durch. Es summt an der Zunge. Kein „s“ und kein „d“.",
+    "paare": [["they", "day"], ["this", "diss"], ["then", "den"], ["those", "doze"]],
+    "saetze": ["This is my friend.", "They are from London.", "The flat is there."]
+  },
+  "sprechen": {
+    "situation": "Du bist gerade in ein Haus in Bristol eingezogen. Im Treppenhaus spricht dich eine Nachbarin an.",
+    "deineRolle": "Du bist neu im Haus und stellst dich vor.",
+    "rolleKi": "You are Helen, a friendly older neighbour in a house in Bristol. You meet the new neighbour on the stairs for the first time.",
+    "start": "Hello! Are you our new neighbour?",
+    "aufgaben": ["Begrüße Helen und nenn deinen Namen.", "Frag, wie es ihr geht.", "Verabschiede dich freundlich."],
+    "redemittel": [
+      { "en": "Hello, I'm ...", "de": "Hallo, ich bin ..." },
+      { "en": "My name is ...", "de": "Mein Name ist ..." },
+      { "en": "Nice to meet you.", "de": "Schön, Sie kennenzulernen." },
+      { "en": "How are you?", "de": "Wie geht es Ihnen?" },
+      { "en": "I'm fine, thank you.", "de": "Mir geht es gut, danke." },
+      { "en": "See you later!", "de": "Bis später!" }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Schreib deiner neuen Nachbarin eine kurze Karte und stell dich vor.",
+    "punkte": ["Begrüße sie.", "Schreib, wer du bist und dass du neu hier bist.", "Schreib, wie es dir geht.", "Verabschiede dich."],
+    "woerter": 25,
+    "muster": "Hello Grace! My name is Mia Brandt. I'm new here and I'm your neighbour. The flat is very nice. I'm tired today, but I'm happy. See you soon! Mia"
+  }
+}

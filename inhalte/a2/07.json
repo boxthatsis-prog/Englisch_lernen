@@ -1,0 +1,147 @@
+{
+  "stufe": "a2",
+  "nr": 7,
+  "titel": "Dinner for six",
+  "thema": "Kochen, Mengen und Essen gehen",
+  "ziele": ["Du erklärst ein einfaches Rezept.", "Du fragst nach Mengen und nennst sie.", "Du sagst im Restaurant, was gut war und was nicht."],
+  "woerter": [
+    { "en": "recipe", "de": "Rezept", "auchDe": ["Kochrezept"], "art": "n", "satz": "This is my grandma's recipe.", "satzDe": "Das ist das Rezept meiner Oma.", "tipp": "Nur zum Kochen. Beim Arzt heißt es „prescription“. Gesprochen in drei Silben: „ress-i-pi“." },
+    { "en": "ingredient", "de": "Zutat", "art": "n", "satz": "How many ingredients do we need?", "satzDe": "Wie viele Zutaten brauchen wir?" },
+    { "en": "onion", "de": "Zwiebel", "art": "n", "satz": "Can you cut the onions, please?", "satzDe": "Kannst du bitte die Zwiebeln schneiden?", "bild": "🧅" },
+    { "en": "garlic", "de": "Knoblauch", "art": "n", "satz": "There's too much garlic in this sauce.", "satzDe": "In dieser Soße ist zu viel Knoblauch.", "bild": "🧄" },
+    { "en": "flour", "de": "Mehl", "art": "n", "satz": "We don't have enough flour for a cake.", "satzDe": "Wir haben nicht genug Mehl für einen Kuchen.", "tipp": "Klingt genau wie „flower“ (Blume)." },
+    { "en": "salt", "de": "Salz", "art": "n", "satz": "Add a little salt to the soup.", "satzDe": "Gib ein bisschen Salz in die Suppe.", "bild": "🧂" },
+    { "en": "pepper", "de": "Pfeffer", "auchDe": ["Paprika"], "art": "n", "satz": "I don't use much pepper.", "satzDe": "Ich nehme nicht viel Pfeffer.", "tipp": "„A red pepper“ ist eine rote Paprika." },
+    { "en": "oil", "de": "Öl", "art": "n", "satz": "Put some oil in the pan.", "satzDe": "Gib etwas Öl in die Pfanne." },
+    { "en": "knife", "de": "Messer", "art": "n", "satz": "This knife isn't good enough for meat.", "satzDe": "Dieses Messer ist nicht gut genug für Fleisch.", "tipp": "Das „k“ ist stumm. Mehrzahl: knives.", "bild": "🔪" },
+    { "en": "fork", "de": "Gabel", "art": "n", "satz": "Excuse me, I don't have a fork.", "satzDe": "Entschuldigung, ich habe keine Gabel." },
+    { "en": "spoon", "de": "Löffel", "art": "n", "satz": "Is this spoon clean?", "satzDe": "Ist dieser Löffel sauber?", "bild": "🥄" },
+    { "en": "plate", "de": "Teller", "art": "n", "satz": "We have six guests and only five plates.", "satzDe": "Wir haben sechs Gäste und nur fünf Teller." },
+    { "en": "bowl", "de": "Schüssel", "auchDe": ["Schale"], "art": "n", "satz": "Mix everything in a big bowl.", "satzDe": "Vermische alles in einer großen Schüssel.", "bild": "🥣" },
+    { "en": "pan", "de": "Pfanne", "auchEn": ["frying pan"], "art": "n", "satz": "Careful, the pan is still hot!", "satzDe": "Vorsicht, die Pfanne ist noch heiß!", "tipp": "Ein Kochtopf heißt „pot“ oder „saucepan“.", "bild": "🍳" },
+    { "en": "oven", "de": "Backofen", "auchDe": ["Ofen"], "art": "n", "satz": "The oven is too hot for the cake.", "satzDe": "Der Backofen ist zu heiß für den Kuchen.", "tipp": "Das „o“ klingt wie in „love“." },
+    { "en": "cut", "de": "schneiden", "art": "v", "satz": "Cut the bread, please.", "satzDe": "Schneide bitte das Brot.", "tipp": "Alle drei Formen sind gleich: cut, cut, cut." },
+    { "en": "fry", "de": "braten", "auchDe": ["anbraten", "frittieren"], "art": "v", "satz": "Fry the onions for five minutes.", "satzDe": "Brate die Zwiebeln fünf Minuten an." },
+    { "en": "boil", "de": "kochen (in Wasser)", "auchDe": ["sieden"], "art": "v", "satz": "Boil the potatoes for twenty minutes.", "satzDe": "Koche die Kartoffeln zwanzig Minuten.", "tipp": "„Boil“ ist kochen in Wasser. Essen zubereiten heißt „cook“." },
+    { "en": "bake", "de": "backen", "art": "v", "satz": "Grace has baked too many biscuits.", "satzDe": "Grace hat zu viele Kekse gebacken." },
+    { "en": "add", "de": "hinzufügen", "auchDe": ["dazugeben", "zugeben"], "art": "v", "satz": "Then add the milk and two eggs.", "satzDe": "Dann füge die Milch und zwei Eier hinzu." },
+    { "en": "taste", "de": "schmecken", "auchDe": ["probieren", "kosten"], "art": "v", "satz": "The soup tastes wonderful.", "satzDe": "Die Suppe schmeckt wunderbar.", "tipp": "„Es schmeckt mir“ heißt einfach „I like it“." },
+    { "en": "spicy", "de": "scharf", "auchDe": ["würzig"], "auchEn": ["hot"], "art": "adj", "satz": "The curry is too spicy for me.", "satzDe": "Das Curry ist mir zu scharf.", "tipp": "Ein scharfes Messer ist „sharp“.", "bild": "🌶️" },
+    { "en": "enough", "de": "genug", "auchDe": ["genügend"], "art": "adv", "satz": "Do we have enough chairs?", "satzDe": "Haben wir genug Stühle?", "tipp": "Gesprochen „inaff“." },
+    { "en": "starter", "de": "Vorspeise", "auchEn": ["appetizer"], "art": "n", "satz": "We only had a starter and a drink.", "satzDe": "Wir hatten nur eine Vorspeise und ein Getränk.", "tipp": "In den USA: „appetizer“." },
+    { "en": "main course", "de": "Hauptgericht", "auchDe": ["Hauptgang", "Hauptspeise"], "auchEn": ["entrée", "main"], "art": "n", "satz": "For my main course, I'd like the fish.", "satzDe": "Als Hauptgericht hätte ich gern den Fisch." }
+  ],
+  "grammatik": {
+    "titel": "much, many, a few, a little, too und enough",
+    "erklaerung": [
+      "Zählst du die Dinge, nimmst du **many** und **a few**: *many eggs, a few eggs*. Zählst du sie nicht, nimmst du **much** und **a little**: *much milk, a little milk*.",
+      "**a lot of** passt immer: *a lot of eggs, a lot of milk*. In normalen Aussagen klingt es natürlicher als *much* und *many*. Die stehen vor allem in Fragen und Verneinungen.",
+      "**too** heißt „zu“ und steht vor dem Adjektiv: *too hot*. Vor Dingen sagst du **too much** oder **too many**: *too much salt, too many onions*.",
+      "**enough** steht **hinter** dem Adjektiv, aber **vor** dem Ding: *big enough*, aber *enough plates*.",
+      "Merk dir: *a few* sind einige zum Zählen, *a little* ist ein bisschen von etwas."
+    ],
+    "tabelle": { "kopf": ["Menge", "zählbar", "nicht zählbar"], "zeilen": [["Frage", "How many eggs?", "How much milk?"], ["viel", "a lot of eggs, not many eggs", "a lot of milk, not much milk"], ["wenig", "a few eggs", "a little milk"], ["zu viel", "too many eggs", "too much milk"], ["genug", "enough eggs", "enough milk"]] },
+    "beispiele": [
+      { "en": "How much oil do you need?", "de": "Wie viel Öl brauchst du?" },
+      { "en": "There are only a few tomatoes in the fridge.", "de": "Es sind nur ein paar Tomaten im Kühlschrank." },
+      { "en": "Can I have a little sugar, please?", "de": "Kann ich bitte ein bisschen Zucker haben?" },
+      { "en": "The table isn't big enough for six people.", "de": "Der Tisch ist nicht groß genug für sechs Leute." },
+      { "en": "You've put too much salt in the soup.", "de": "Du hast zu viel Salz in die Suppe getan." }
+    ],
+    "fallen": [
+      { "falsch": "There were too much people.", "richtig": "There were too many people.", "warum": "Leute kann man zählen, also „many“." },
+      { "falsch": "The pan isn't enough big.", "richtig": "The pan isn't big enough.", "warum": "„Genug“ steht auf Englisch hinter dem Adjektiv." },
+      { "falsch": "How many money do we have?", "richtig": "How much money do we have?", "warum": "„Money“ hat keine Mehrzahl. Zählen kannst du nur Münzen oder Pfund." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "How ___ onions do we need?", "optionen": ["much", "many", "little"], "richtig": 1, "warum": "Zwiebeln kann man zählen." },
+    { "t": "wahl", "frage": "There isn't ___ milk in the fridge.", "optionen": ["much", "many", "a few"], "richtig": 0, "warum": "Milch kann man nicht zählen, also „much“." },
+    { "t": "wahl", "frage": "I only need ___ eggs. Three or four.", "optionen": ["a little", "much", "a few"], "richtig": 2, "warum": "Eier kann man zählen, also „a few“." },
+    { "t": "wahl", "frage": "This pan is perfect. It's ___ for six people.", "optionen": ["big enough", "enough big", "enough bigger"], "richtig": 0, "warum": "„Enough“ steht hinter dem Adjektiv." },
+    { "t": "luecke", "satz": "There's too ___ salt in the soup. I can't eat it.", "loesung": ["much"], "hilfe": "zu viel", "warum": "Salz kann man nicht zählen." },
+    { "t": "luecke", "satz": "Can I have a ___ oil, please?", "loesung": ["little"], "hilfe": "ein bisschen", "warum": "Öl zählt man nicht, also „a little“. „A bit“ braucht noch „of“." },
+    { "t": "luecke", "satz": "The oven isn't hot ___.", "loesung": ["enough"], "hilfe": "genug" },
+    { "t": "luecke", "satz": "First, ___ the onions with a sharp knife.", "loesung": ["cut", "chop", "slice"], "hilfe": "schneiden" },
+    { "t": "ordnen", "de": "Wie viel Mehl brauchen wir?", "satz": "How much flour do we need?", "stoerer": ["many"] },
+    { "t": "ordnen", "de": "Es sind zu viele Köche in dieser Küche.", "satz": "There are too many cooks in this kitchen.", "stoerer": ["much"] },
+    { "t": "ordnen", "de": "Der Tisch ist nicht groß genug.", "satz": "The table isn't big enough.", "stoerer": ["much"] },
+    { "t": "uebersetzen", "de": "Wie viele Gäste kommen?", "en": ["How many guests are coming?", "How many guests will come?", "How many guests are going to come?"] },
+    { "t": "uebersetzen", "de": "Das Essen ist zu scharf.", "en": ["The food is too spicy.", "The food is too hot.", "The meal is too spicy.", "The meal is too hot."] },
+    { "t": "uebersetzen", "de": "Wir haben nicht genug Teller.", "en": ["We do not have enough plates.", "We have not got enough plates."], "warum": "Vor einem Ding steht „enough“, nicht dahinter." },
+    { "t": "uebersetzen", "de": "Ich habe ein paar Zwiebeln und ein bisschen Öl.", "en": ["I have a few onions and a little oil.", "I have got a few onions and a little oil.", "I have some onions and a little oil.", "I have a few onions and a bit of oil.", "I have a few onions and some oil.", "I have some onions and a bit of oil.", "I have some onions and some oil.", "I have a few onions and a little bit of oil.", "I have some onions and a little bit of oil.", "I have got some onions and a little oil.", "I have got a few onions and a bit of oil.", "I have got a few onions and some oil.", "I have got some onions and a bit of oil.", "I have got a few onions and a little bit of oil."] },
+    { "t": "fehler", "satz": "There were too much people in the restaurant.", "richtig": ["There were too many people in the restaurant."], "warum": "Leute kann man zählen, also „many“." },
+    { "t": "fehler", "satz": "The bowl isn't enough big.", "richtig": ["The bowl isn't big enough."], "warum": "„Enough“ steht hinter dem Adjektiv." },
+    { "t": "umformen", "aufgabe": "Sag dasselbe mit „big enough“.", "satz": "My kitchen is too small.", "loesung": ["My kitchen is not big enough."], "warum": "„Zu klein“ ist dasselbe wie „nicht groß genug“." }
+  ],
+  "dialog": {
+    "titel": "A little salt",
+    "ort": "Mias Küche, Samstagabend. In einer Stunde kommen Gäste. Tom hilft.",
+    "zeilen": [
+      { "wer": "mia", "en": "Thanks for helping, Tom. We have one hour and six hungry guests.", "de": "Danke fürs Helfen, Tom. Wir haben eine Stunde und sechs hungrige Gäste." },
+      { "wer": "tom", "en": "No problem. What are we cooking?", "de": "Kein Problem. Was kochen wir?" },
+      { "wer": "mia", "en": "Goulash, my grandma's recipe. Can you cut the onions? We need a lot.", "de": "Gulasch, nach dem Rezept meiner Oma. Kannst du die Zwiebeln schneiden? Wir brauchen viele." },
+      { "wer": "tom", "en": "How many is a lot?", "de": "Wie viele sind viele?" },
+      { "wer": "mia", "en": "Six big ones. And then add a little salt to the pan.", "de": "Sechs große. Und dann gib ein bisschen Salz in die Pfanne." },
+      { "wer": "tom", "en": "How much is a little?", "de": "Wie viel ist ein bisschen?" },
+      { "wer": "mia", "en": "One spoon. It's in the white box. A small spoon, Tom!", "de": "Ein Löffel. Es ist in der weißen Dose. Ein kleiner Löffel, Tom!" },
+      { "wer": "grace", "en": "Hello! It smells wonderful in here. Can I taste it?", "de": "Hallo! Hier riecht es wunderbar. Darf ich probieren?" },
+      { "wer": "mia", "en": "Of course. Is there enough salt in it?", "de": "Natürlich. Ist genug Salz drin?" },
+      { "wer": "grace", "en": "Hm. There isn't any salt in it. But there's a lot of sugar!", "de": "Hm. Da ist gar kein Salz drin. Aber eine Menge Zucker!" },
+      { "wer": "mia", "en": "Tom! How many white boxes are there?", "de": "Tom! Wie viele weiße Dosen gibt es?" },
+      { "wer": "tom", "en": "Two. Ah. Now I see the difference. One says “salt”.", "de": "Zwei. Ah. Jetzt sehe ich den Unterschied. Auf einer steht „salt“." },
+      { "wer": "grace", "en": "Too much sugar and too many onions. We don't have enough time for a new one.", "de": "Zu viel Zucker und zu viele Zwiebeln. Für ein neues haben wir nicht genug Zeit." },
+      { "wer": "tom", "en": "Don't worry. I'll order a few pizzas, and we'll call this the dessert.", "de": "Keine Sorge. Ich bestelle ein paar Pizzen, und das hier nennen wir Nachtisch." }
+    ],
+    "fragen": [
+      { "frage": "How many guests are coming?", "optionen": ["five", "six", "seven"], "richtig": 1 },
+      { "frage": "Where does the recipe come from?", "optionen": ["from Mia's grandma", "from Tom's cookbook", "from Grace"], "richtig": 0 },
+      { "frage": "What did Tom do wrong?", "optionen": ["He forgot the onions.", "He used a big spoon.", "He took the wrong box."], "richtig": 2 },
+      { "frage": "What are the guests going to eat first?", "optionen": ["goulash", "pizza", "dessert"], "richtig": 1 }
+    ]
+  },
+  "lesen": {
+    "titel": "Beautiful view, small fish",
+    "art": "Restaurantbewertung im Internet",
+    "absaetze": [
+      "We went to The Old Boathouse last Friday for my husband's birthday. There were six of us. The waiters were friendly, our table was ready and the view of the harbour was beautiful.",
+      "The starters were excellent. I had some goat's cheese with a few nuts and a little honey. Unfortunately, the main courses weren't big enough. My fish tasted good, but there were only three potatoes on my plate. Three! My husband's steak was bigger, but there was too much salt on it.",
+      "The best part was the dessert: warm chocolate cake with a lot of cream. One piece was enough for two people.",
+      "And the prices? Too high! We paid £210, and then we bought chips on the way home. Go there for a coffee and a cake, but eat your dinner at home."
+    ],
+    "hilfe": [{ "en": "excellent", "de": "ausgezeichnet" }, { "en": "goat's cheese", "de": "Ziegenkäse" }, { "en": "nut", "de": "Nuss" }, { "en": "honey", "de": "Honig" }, { "en": "cream", "de": "Sahne" }, { "en": "chips", "de": "Pommes frites" }],
+    "fragen": [
+      { "frage": "What was wrong with the fish?", "optionen": ["It tasted bad.", "It was too spicy.", "There weren't many potatoes with it."], "richtig": 2 },
+      { "frage": "What was the problem with the steak?", "optionen": ["It was too salty.", "It was too small.", "It was cold."], "richtig": 0 },
+      { "frage": "What did the writer like best?", "optionen": ["the starter", "the dessert", "the main course"], "richtig": 1 },
+      { "frage": "Why did they buy chips on the way home?", "optionen": ["They were still hungry.", "It was a birthday present.", "The restaurant had no chips."], "richtig": 0 }
+    ]
+  },
+  "aussprache": {
+    "titel": "Kurz und lang: „cut“ und „cart“",
+    "erklaerung": "Der Laut in „cut“ ist kurz, wie das „a“ in „Kamm“. In „cart“ ist er lang, weit hinten und offen wie beim Arzt: „aah“. Das „r“ hört man in Großbritannien nicht.",
+    "paare": [["cut", "cart"], ["much", "march"], ["hut", "heart"], ["bun", "barn"], ["duck", "dark"], ["cup", "carp"]],
+    "saetze": ["Cut the onions, please.", "There isn't much butter.", "Can I have half a glass?", "That's enough garlic for my mother."]
+  },
+  "sprechen": {
+    "situation": "Du bist in einem Restaurant in Bristol. Du bestellst, und dann stimmt mit dem Essen etwas nicht.",
+    "deineRolle": "Du bestellst und beschwerst dich höflich.",
+    "rolleKi": "You are Marco, a friendly waiter in a busy restaurant in Bristol. Take the order: starter, main course and drink. The steak is finished for today. Bring the food after a short time. If the guest complains about it, say sorry and offer a solution.",
+    "start": "Good evening! Are you ready to order?",
+    "aufgaben": ["Frag nach einer Zutat oder ob ein Gericht scharf ist.", "Bestell Vorspeise, Hauptgericht und Getränk.", "Sag, was mit deinem Essen nicht stimmt."],
+    "redemittel": [
+      { "en": "I'd like the soup as a starter.", "de": "Als Vorspeise hätte ich gern die Suppe." },
+      { "en": "Is the curry very spicy?", "de": "Ist das Curry sehr scharf?" },
+      { "en": "What's in the sauce?", "de": "Was ist in der Soße?" },
+      { "en": "There's too much salt in it.", "de": "Da ist zu viel Salz drin." },
+      { "en": "I'm afraid it isn't hot enough.", "de": "Leider ist es nicht heiß genug." },
+      { "en": "Can we have the bill, please?", "de": "Können wir bitte die Rechnung haben?" }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Eine Freundin möchte dein Lieblingsgericht kochen. Schreib ihr das Rezept.",
+    "punkte": ["Nenn das Gericht und für wie viele Leute es reicht.", "Schreib die Zutaten mit Mengen.", "Erklär die Schritte.", "Gib einen Tipp."],
+    "woerter": 65,
+    "muster": "Hi Anna, here's my recipe for potato soup. It's enough for four people. You need six potatoes, two onions, a little butter and a litre of water. Cut the onions and fry them in the butter. Then add the potatoes and the water and boil everything for twenty minutes. Add some salt, but not too much pepper. My tip: put a few small sausages in the soup. Enjoy! Mia"
+  }
+}

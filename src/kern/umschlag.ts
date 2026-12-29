@@ -1,0 +1,38 @@
+/*
+ * Verschlossener Umschlag für den Abgleich zwischen PC und Handy: Wer den Code nicht kennt, kann im WLAN weder mitlesen noch etwas unterschieben.
+ * PBKDF2 und AES-GCM aus der Web-Kryptografie, die in Browser, Electron und Node gleich vorhanden ist.
+ */
+const ZEICHEN = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+/** Zehn Zeichen ohne Verwechslungsgefahr wie O und 0, das sind 50 Bit Zufall */
+export const neuerCode = (): string => Array.from(crypto.getRandomValues(new Uint8Array(10)), (b) => ZEICHEN[b & 31]).join('');
+export const codeLesen = (t: string): string => t.toUpperCase().replace(/[^A-Z0-9]/g, '');
+export const codeZeigen = (c: string): string => `${c.slice(0, 5)}-${c.slice(5)}`;
+
+async function schluessel(code: string, salz: Uint8Array<ArrayBuffer>): Promise<CryptoKey> {
+  const roh = await crypto.subtle.importKey('raw', new TextEncoder().encode(codeLesen(code)), 'PBKDF2', false, ['deriveKey']);
+  return crypto.subtle.deriveKey({ name: 'PBKDF2', hash: 'SHA-256', salt: salz, iterations: 250_000 }, roh, { name: 'AES-GCM', length: 256 }, false, ['encrypt', 'decrypt']);
+}
+const zuText = (b: Uint8Array): string => {
+  let s = '';
+  for (let i = 0; i < b.length; i += 32_768) s += String.fromCharCode(...b.subarray(i, i + 32_768));
+  return btoa(s);
+};
+
+/** `richtung` steckt in der Prüfsumme: Eine Anfrage lässt sich nicht als Antwort zurückschicken. */
+export async function verschliessen(text: string, code: string, richtung: 'hin' | 'zurueck'): Promise<string> {
+  const [salz, einmal] = [crypto.getRandomValues(new Uint8Array(16)), crypto.getRandomValues(new Uint8Array(12))];
+  const c = new Uint8Array(await crypto.subtle.encrypt({ name: 'AES-GCM', iv: einmal, additionalData: new TextEncoder().encode(richtung) }, await schluessel(code, salz), new TextEncoder().encode(text)));
+  const alles = new Uint8Array(28 + c.length);
+  alles.set(salz);
+  alles.set(einmal, 16);
+  alles.set(c, 28);
+  return zuText(alles);
+}
+export async function aufschliessen(umschlag: string, code: string, richtung: 'hin' | 'zurueck'): Promise<string> {
+  try {
+    const b = Uint8Array.from(atob(umschlag), (x) => x.charCodeAt(0));
+    return new TextDecoder().decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: b.slice(16, 28), additionalData: new TextEncoder().encode(richtung) }, await schluessel(code, b.slice(0, 16)), b.slice(28)));
+  } catch {
+    throw new Error('Der Code stimmt nicht.');
+  }
+}

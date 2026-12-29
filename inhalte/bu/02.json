@@ -1,0 +1,149 @@
+{
+  "stufe": "bu",
+  "nr": 2,
+  "titel": "Just a quick email",
+  "thema": "E-Mails, Betreff, Ton, Nachfassen",
+  "ziele": ["Du schreibst klare E-Mails mit passendem Betreff.", "Du bittest höflich um etwas, ohne steif zu klingen.", "Du hakst freundlich nach, wenn keine Antwort kommt."],
+  "woerter": [
+    { "en": "subject line", "de": "Betreffzeile", "auchDe": ["Betreff"], "auchEn": ["subject"], "art": "n", "satz": "A good subject line tells people what to do.", "satzDe": "Eine gute Betreffzeile sagt den Leuten, was zu tun ist." },
+    { "en": "attachment", "de": "Anhang", "auchDe": ["Anlage", "Dateianhang"], "auchEn": ["attached file"], "art": "n", "satz": "Sorry, I can't open the attachment on my phone.", "satzDe": "Tut mir leid, ich kann den Anhang auf dem Handy nicht öffnen.", "bild": "📎" },
+    { "en": "recipient", "de": "Empfänger", "auchDe": ["Empfängerin", "Adressat"], "art": "n", "satz": "Check the list of recipients before you press send.", "satzDe": "Prüf die Liste der Empfänger, bevor du auf Senden drückst." },
+    { "en": "draft", "de": "Entwurf", "art": "n", "satz": "This is only a first draft, so please be kind.", "satzDe": "Das ist nur ein erster Entwurf, also sei bitte nachsichtig." },
+    { "en": "reminder", "de": "Erinnerung", "auchDe": ["Mahnung", "Zahlungserinnerung"], "art": "n", "satz": "This is just a friendly reminder about tomorrow's training.", "satzDe": "Das ist nur eine freundliche Erinnerung an die Schulung morgen.", "tipp": "Die Erinnerung im Kopf heißt „memory“." },
+    { "en": "enquiry", "de": "Anfrage", "auchEn": ["inquiry", "request", "query"], "art": "n", "satz": "Thank you for your enquiry about our garden sheds.", "satzDe": "Vielen Dank für Ihre Anfrage zu unseren Gartenhäusern.", "tipp": "In den USA schreibt man „inquiry“." },
+    { "en": "typo", "de": "Tippfehler", "auchDe": ["Schreibfehler"], "auchEn": ["typing error", "typing mistake"], "art": "n", "satz": "There's a typo in the customer's name.", "satzDe": "Im Namen des Kunden ist ein Tippfehler." },
+    { "en": "tone", "de": "Ton", "auchDe": ["Tonfall"], "art": "n", "satz": "The tone of his email was a bit too friendly.", "satzDe": "Der Ton seiner E-Mail war ein bisschen zu freundlich." },
+    { "en": "attach", "de": "anhängen", "auchDe": ["beifügen"], "auchEn": ["add"], "art": "v", "satz": "I've attached two photos of the damage.", "satzDe": "Ich habe zwei Fotos vom Schaden angehängt." },
+    { "en": "forward", "de": "weiterleiten", "auchEn": ["pass on", "send on"], "art": "v", "satz": "Could you forward me the email from the tax office?", "satzDe": "Könntest du mir die E-Mail vom Finanzamt weiterleiten?" },
+    { "en": "confirm", "de": "bestätigen", "art": "v", "satz": "I'm writing to confirm our appointment on Tuesday.", "satzDe": "Hiermit bestätige ich unseren Termin am Dienstag." },
+    { "en": "clarify", "de": "klarstellen", "auchDe": ["klären", "erläutern", "verdeutlichen"], "auchEn": ["make clear", "clear up"], "art": "v", "satz": "Could you clarify what is included in the price?", "satzDe": "Könnten Sie klarstellen, was im Preis enthalten ist?" },
+    { "en": "follow up", "de": "nachhaken", "auchDe": ["nachfassen"], "auchEn": ["chase up"], "art": "v", "satz": "If they don't reply by Monday, I'll follow up.", "satzDe": "Wenn sie bis Montag nicht antworten, hake ich nach.", "tipp": "Mit Thema: „follow up on the offer“. Als Nomen mit Bindestrich: „a follow-up“." },
+    { "en": "look into", "de": "prüfen", "auchDe": ["nachgehen", "untersuchen", "sich ansehen", "einer Sache nachgehen"], "auchEn": ["check", "investigate", "examine"], "art": "v", "satz": "We'll look into the problem and call you back.", "satzDe": "Wir prüfen das Problem und rufen Sie zurück." },
+    { "en": "copy in", "de": "in Kopie setzen", "auchDe": ["ins CC setzen", "in CC setzen"], "auchEn": ["cc"], "art": "v", "satz": "I've copied in my colleague from accounts.", "satzDe": "Ich habe meine Kollegin aus der Buchhaltung in Kopie gesetzt." },
+    { "en": "appreciate", "de": "zu schätzen wissen", "auchDe": ["schätzen", "dankbar sein für"], "auchEn": ["value"], "art": "v", "satz": "Thanks for your help. I really appreciate it.", "satzDe": "Danke für deine Hilfe. Ich weiß das wirklich zu schätzen." },
+    { "en": "urgent", "de": "dringend", "auchDe": ["eilig"], "art": "adj", "satz": "Please only ring me if it's urgent.", "satzDe": "Ruf mich bitte nur an, wenn es dringend ist." },
+    { "en": "brief", "de": "kurz", "auchDe": ["knapp"], "auchEn": ["short", "concise"], "art": "adj", "satz": "Please write a brief summary for the boss.", "satzDe": "Schreib bitte eine kurze Zusammenfassung für die Chefin.", "tipp": "Falscher Freund: Der Brief heißt „letter“." },
+    { "en": "regarding", "de": "bezüglich", "auchDe": ["betreffend", "in Bezug auf", "hinsichtlich", "wegen"], "auchEn": ["concerning", "about", "with regard to"], "art": "präp", "satz": "I have a question regarding my last bill.", "satzDe": "Ich habe eine Frage bezüglich meiner letzten Rechnung.", "tipp": "Klingt förmlich. Locker reicht „about“." },
+    { "en": "on behalf of", "de": "im Namen von", "auchDe": ["im Auftrag von"], "art": "präp", "satz": "I'm calling on behalf of my neighbour, Mrs Hill.", "satzDe": "Ich rufe im Namen meiner Nachbarin Frau Hill an." },
+    { "en": "in advance", "de": "im Voraus", "auchDe": ["vorab"], "auchEn": ["beforehand", "ahead of time"], "art": "adv", "satz": "Please send me your questions two days in advance.", "satzDe": "Schicken Sie mir Ihre Fragen bitte zwei Tage im Voraus." },
+    { "en": "out of the office", "de": "nicht im Büro", "auchDe": ["außer Haus", "abwesend"], "auchEn": ["not in the office", "away from the office"], "art": "wendung", "satz": "I'm out of the office until 3 June.", "satzDe": "Ich bin bis zum 3. Juni nicht im Büro." },
+    { "en": "as discussed", "de": "wie besprochen", "auchEn": ["as we discussed"], "art": "wendung", "satz": "As discussed, we'll start work on Monday at eight.", "satzDe": "Wie besprochen beginnen wir am Montag um acht mit der Arbeit." },
+    { "en": "Kind regards", "de": "Mit freundlichen Grüßen", "auchDe": ["Freundliche Grüße", "Viele Grüße", "Beste Grüße"], "auchEn": ["Best regards", "Regards", "Best wishes", "Yours sincerely", "Yours faithfully"], "art": "wendung", "satz": "Kind regards, Helen Carter, Customer Service", "satzDe": "Mit freundlichen Grüßen, Helen Carter, Kundendienst", "tipp": "Passt fast immer. „Yours sincerely“ ist sehr förmlich." },
+    { "en": "I look forward to hearing from you.", "de": "Ich freue mich darauf, von Ihnen zu hören.", "auchDe": ["Ich freue mich auf Ihre Antwort.", "Ich freue mich auf deine Antwort.", "Ich freue mich, von Ihnen zu hören.", "Ich freue mich darauf, von dir zu hören."], "auchEn": ["I am looking forward to hearing from you.", "Looking forward to hearing from you.", "I look forward to your reply.", "I look forward to your answer."], "art": "wendung", "satz": "Please let me know your decision. I look forward to hearing from you.", "satzDe": "Bitte teilen Sie mir Ihre Entscheidung mit. Ich freue mich darauf, von Ihnen zu hören." }
+  ],
+  "grammatik": {
+    "titel": "Höflich bitten: Umwege, die Türen öffnen",
+    "erklaerung": [
+      "*Please send me the file.* ist richtig, klingt aber wie eine Anweisung. Auf Englisch bittest du mit einer Frage und **could**: *Could you send me the file?* Das ist im Beruf der sichere Normalfall.",
+      "Noch höflicher, wenn du um einen Gefallen bittest, ist **I was wondering if you could**: *I was wondering if you could help me.* Wörtlich: Ich habe mich gefragt, ob du könntest. Die Vergangenheit meint hier nicht früher, sie macht den Satz nur weicher.",
+      "Nach **Would you mind** steht das Verb mit **-ing**: *Would you mind checking this?* Wer einverstanden ist, antwortet *No, not at all.* Das Nein heißt also Ja.",
+      "Schriftlich und freundlich bestimmt ist **I'd appreciate it if you could**: *I'd appreciate it if you could reply by Friday.* Das kleine **it** darf nicht fehlen.",
+      "Steckt eine Frage in der Bitte, bleibt die normale Satzstellung: *Could you tell me when the delivery will arrive?* Nicht: when will the delivery arrive."
+    ],
+    "tabelle": { "kopf": ["Ton", "Anfang", "Danach"], "zeilen": [["locker", "Can you", "send me the file?"], ["normal", "Could you please", "send me the file?"], ["Gefallen", "Would you mind", "sending me the file?"], ["sehr höflich", "I was wondering if you could", "send me the file."], ["schriftlich", "I'd appreciate it if you could", "send me the file."]] },
+    "beispiele": [
+      { "en": "Could you please confirm the date?", "de": "Könnten Sie bitte den Termin bestätigen?" },
+      { "en": "Would you mind copying in my colleague?", "de": "Würden Sie bitte meinen Kollegen in Kopie setzen?" },
+      { "en": "I was wondering if you'd had time to look at our offer.", "de": "Ich wollte fragen, ob Sie schon Zeit hatten, sich unser Angebot anzusehen." },
+      { "en": "I'd appreciate it if you could look into this today.", "de": "Ich wäre Ihnen dankbar, wenn Sie das heute noch prüfen könnten." },
+      { "en": "Could you let me know whether the room is still free?", "de": "Könnten Sie mir sagen, ob der Raum noch frei ist?" }
+    ],
+    "fallen": [
+      { "falsch": "I look forward to hear from you.", "richtig": "I look forward to hearing from you.", "warum": "Dieses „to“ gehört zu „look forward“. Danach steht das Verb mit -ing." },
+      { "falsch": "Would you mind to send me the file?", "richtig": "Would you mind sending me the file?", "warum": "Nach „mind“ steht immer -ing." },
+      { "falsch": "Could you tell me when is the meeting?", "richtig": "Could you tell me when the meeting is?", "warum": "In der eingebauten Frage steht das Verb hinter der Person oder Sache." },
+      { "falsch": "I would appreciate if you could help.", "richtig": "I would appreciate it if you could help.", "warum": "„Appreciate“ braucht etwas, das man schätzt. Diese Stelle füllt „it“." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "Would you mind ___ me the new address?", "optionen": ["to send", "sending", "send"], "richtig": 1, "warum": "Nach „mind“ steht das Verb mit -ing." },
+    { "t": "wahl", "frage": "Du schreibst zum ersten Mal an eine neue Kundin und brauchst ihre Anschrift. Was passt?", "optionen": ["Could you let me have your address?", "I want your address now.", "Give me your address, please."], "richtig": 0, "warum": "Eine Bitte als Frage klingt höflich. Ein „please“ macht aus einem Befehl noch keine Bitte." },
+    { "t": "wahl", "frage": "Du möchtest einen Termin um eine Stunde verlegen. Welcher Betreff hilft am meisten?", "optionen": ["Question", "IMPORTANT!!! PLEASE READ!!!", "Meeting on 12 May: can we start at 10?"], "richtig": 2, "warum": "Ein guter Betreff nennt Thema und Anliegen." },
+    { "t": "wahl", "frage": "Could you tell me ___?", "optionen": ["when does the course start", "when the course starts", "when starts the course"], "richtig": 1, "warum": "In der eingebauten Frage steht erst das Subjekt, dann das Verb." },
+    { "t": "luecke", "satz": "I look forward to ___ you in June.", "loesung": ["meeting"], "hilfe": "meet", "warum": "Nach „look forward to“ steht -ing." },
+    { "t": "luecke", "satz": "I was ___ if you could help me with the new system.", "loesung": ["wondering"], "hilfe": "wonder" },
+    { "t": "luecke", "satz": "I'd ___ it if you could reply by Friday.", "loesung": ["appreciate"], "de": "Ich wäre Ihnen dankbar, wenn Sie bis Freitag antworten könnten.", "hilfe": "Verb mit a" },
+    { "t": "luecke", "satz": "Would you mind ___ this email to your colleague?", "loesung": ["forwarding"], "hilfe": "forward" },
+    { "t": "ordnen", "de": "Könnten Sie mir sagen, wann die Lieferung ankommt?", "satz": "Could you tell me when the delivery will arrive?", "stoerer": ["does"], "warum": "Kein „does“ in der eingebauten Frage." },
+    { "t": "ordnen", "de": "Ich wollte fragen, ob Sie Zeit hatten, den Entwurf zu lesen.", "satz": "I was wondering if you've had time to read the draft.", "stoerer": ["reading"] },
+    { "t": "ordnen", "de": "Im Namen des ganzen Teams möchte ich Ihnen danken.", "satz": "On behalf of the whole team, I would like to thank you.", "auch": ["I would like to thank you on behalf of the whole team."], "stoerer": ["name"] },
+    { "t": "uebersetzen", "de": "Der Anhang fehlt.", "en": ["The attachment is missing.", "The attached file is missing.", "There is no attachment."] },
+    { "t": "uebersetzen", "de": "Könnten Sie das bitte bestätigen?", "en": ["Could you please confirm this?", "Could you confirm this, please?", "Could you please confirm that?", "Could you confirm that, please?", "Could you please confirm it?", "Could you confirm it, please?", "Could you please confirm?", "Would you please confirm this?", "Would you please confirm that?", "Can you please confirm this?", "Can you confirm this, please?", "Can you please confirm that?", "Can you confirm that, please?", "Please could you confirm this?", "Please could you confirm that?", "Would you mind confirming this?", "Would you mind confirming that?"] },
+    { "t": "uebersetzen", "de": "Ich bin nächste Woche nicht im Büro.", "en": ["I will be out of the office next week.", "I am out of the office next week.", "Next week I will be out of the office.", "Next week I am out of the office.", "I will not be in the office next week.", "I am not in the office next week.", "Next week I will not be in the office.", "I will be away from the office next week.", "I am away from the office next week.", "I will not be at the office next week.", "I am not at the office next week."] },
+    { "t": "uebersetzen", "de": "Wie besprochen habe ich die Preisliste angehängt.", "en": ["As discussed, I have attached the price list.", "As we discussed, I have attached the price list.", "I have attached the price list, as discussed.", "I have attached the price list as we discussed.", "As discussed, I attached the price list.", "As discussed, I am attaching the price list.", "As discussed, please find attached the price list.", "As discussed, please find the price list attached."] },
+    { "t": "fehler", "satz": "Would you mind to check the figures again?", "richtig": ["Would you mind checking the figures again?"], "warum": "Nach „mind“ steht -ing, nie „to“." },
+    { "t": "fehler", "satz": "Could you tell me where is your office?", "richtig": ["Could you tell me where your office is?", "Where is your office?"], "warum": "In der eingebauten Frage wandert „is“ ans Ende." },
+    { "t": "umformen", "aufgabe": "Bitte höflicher. Beginne mit „I was wondering if you could“.", "satz": "Send me the price list.", "loesung": ["I was wondering if you could send me the price list.", "I was wondering if you could send me the price list, please."] }
+  ],
+  "dialog": {
+    "titel": "What size is he?",
+    "ort": "Im Büro von Tidewell in Bristol, eine Woche nach der Messe. Mia sitzt vor einer E-Mail.",
+    "zeilen": [
+      { "wer": "tom", "en": "You've been staring at that screen for twenty minutes.", "de": "Du starrst seit zwanzig Minuten auf diesen Bildschirm." },
+      { "wer": "mia", "en": "It's my follow-up email to Jack Miller. I can't get the tone right.", "de": "Das ist meine E-Mail an Jack Miller nach der Messe. Ich treffe den Ton nicht." },
+      { "wer": "tom", "en": "Easy. \"Hi Jack, do you want some bikes or not?\"", "de": "Ganz einfach. „Hallo Jack, wollen Sie jetzt Räder oder nicht?“" },
+      { "wer": "mia", "en": "Well, it's brief. How about this? \"Dear Mr Miller, I am writing regarding our conversation in Frankfurt.\"", "de": "Kurz ist es. Wie wäre es damit? „Sehr geehrter Herr Miller, ich schreibe Ihnen bezüglich unseres Gesprächs in Frankfurt.“" },
+      { "wer": "tom", "en": "You sat in a box while he cycled round a car park. I think you can call him Jack.", "de": "Du hast in einer Kiste gesessen, während er über einen Parkplatz geradelt ist. Du darfst ihn wohl Jack nennen." },
+      { "wer": "mia", "en": "True. \"Hi Jack, it was great to meet you. I was wondering if we could arrange a call.\"", "de": "Stimmt. „Hallo Jack, es war schön, Sie kennenzulernen. Ich wollte fragen, ob wir einen Anruf vereinbaren könnten.“" },
+      { "wer": "tom", "en": "Not bad. Now add: \"P.S. Tom would really appreciate a cowboy hat.\"", "de": "Nicht schlecht. Und jetzt noch: „PS: Tom würde sich sehr über einen Cowboyhut freuen.“" },
+      { "wer": "mia", "en": "Very funny. \"I've attached our price list. I look forward to hearing from you.\" And ... sent!", "de": "Sehr witzig. „Ich habe unsere Preisliste angehängt. Ich freue mich, von Ihnen zu hören.“ Und ... gesendet!" },
+      { "wer": "tom", "en": "You didn't type the bit about the hat, did you?", "de": "Das mit dem Hut hast du aber nicht getippt, oder?" },
+      { "wer": "mia", "en": "Of course not. Oh no. I did. I was typing while you were talking!", "de": "Natürlich nicht. Oh nein. Doch. Ich habe getippt, während du geredet hast!" },
+      { "wer": "tom", "en": "Look, he's already replied. What does he say?", "de": "Schau, er hat schon geantwortet. Was schreibt er?" },
+      { "wer": "mia", "en": "\"Good to hear from you. Let's talk next week. By the way, the attachment is missing.\"", "de": "„Schön, von Ihnen zu hören. Reden wir nächste Woche. Übrigens fehlt der Anhang.“" },
+      { "wer": "tom", "en": "And the hat?", "de": "Und der Hut?" },
+      { "wer": "mia", "en": "\"P.S. Chicago isn't exactly cowboy country. But what size is he?\"", "de": "„PS: Chicago ist nicht gerade Cowboyland. Aber welche Größe hat er denn?“" }
+    ],
+    "fragen": [
+      { "frage": "What is Mia's problem at the beginning?", "optionen": ["She has lost Jack's address.", "Her computer is too slow.", "She can't find the right tone."], "richtig": 2 },
+      { "frage": "Why does Tom think \"Dear Mr Miller\" is wrong?", "optionen": ["Americans never write \"Dear\".", "Mia and Jack already know each other quite well.", "Jack is not the boss."], "richtig": 1 },
+      { "frage": "Why is the joke about the hat in the email?", "optionen": ["Tom typed it secretly.", "Jack asked about it.", "Mia typed everything Tom said."], "richtig": 2 },
+      { "frage": "What did Mia forget?", "optionen": ["the attachment", "the date of the call", "the subject line"], "richtig": 0 }
+    ]
+  },
+  "lesen": {
+    "titel": "Cargo bikes for Chicago: price list and next steps",
+    "art": "E-Mail an einen möglichen Kunden",
+    "absaetze": [
+      "Hi Jack, thank you for your quick reply, and sorry about the missing attachment. This time you really will find our price list at the bottom of this email.",
+      "I was wondering if we could arrange a video call next week to talk about a test in Chicago. Thursday would suit me best: 3 p.m. in Bristol is 9 a.m. for you. If that's too early, please suggest another time. I'd also like to include my manager, Priya Shah, so I've copied her in.",
+      "To help us prepare, could you let us have some brief information in advance? How many parcels does each driver deliver on an average day? How heavy are the heaviest ones? And would you mind sending us a few photos of the streets where you'd like to use the bikes? There's no need to answer in detail. Rough figures are fine for now.",
+      "In Frankfurt you asked whether the batteries can be charged outdoors. I've looked into this, and the answer is yes, as long as the temperature is above freezing. I know that's not always the case in Chicago, so our mechanic, Tom, is already working on a solution. He'll be happy to explain it on the call.",
+      "I'll be out of the office on Monday and Tuesday. If anything is urgent, please contact Priya directly. Otherwise, I look forward to seeing you on Thursday. Kind regards, Mia Brandt, Project Manager",
+      "P.S. Tom's head measures 60 centimetres. He's very excited."
+    ],
+    "hilfe": [{ "en": "parcel", "de": "Paket" }, { "en": "average", "de": "durchschnittlich" }, { "en": "rough figures", "de": "ungefähre Zahlen" }, { "en": "charge", "de": "aufladen" }, { "en": "above freezing", "de": "über dem Gefrierpunkt" }, { "en": "measure", "de": "messen" }],
+    "fragen": [
+      { "frage": "Why does Mia write to Jack again?", "optionen": ["He hasn't answered her first email.", "The price list was missing last time.", "The prices have changed."], "richtig": 1 },
+      { "frage": "What does Mia ask Jack to send?", "optionen": ["photos of the streets", "exact figures for the whole year", "a list of his drivers"], "richtig": 0 },
+      { "frage": "When can't the batteries be charged outdoors?", "optionen": ["when it is raining", "when it is very hot", "when it is freezing"], "richtig": 2 },
+      { "frage": "What should Jack do if he has an urgent question on Monday?", "optionen": ["call Mia on her mobile", "contact Priya", "wait until Thursday"], "richtig": 1 }
+    ]
+  },
+  "aussprache": {
+    "titel": "Kleine Wörter verschlucken: to, for, of",
+    "erklaerung": "„To“, „for“ und „of“ sprichst du mitten im Satz ganz kurz, mit einem dumpfen e wie am Ende von „Bitte“: „tə“, „fə“, „əv“. Nur die wichtigen Wörter bekommen Gewicht: THANKS for your HELP.",
+    "saetze": ["Thanks for your help.", "I look forward to hearing from you.", "Could you send me a copy of the draft?", "I'm writing to ask for some information."]
+  },
+  "sprechen": {
+    "situation": "Du hast vor zehn Tagen eine Anfrage an eine Druckerei geschickt: 500 Broschüren. Es kam keine Antwort. Jetzt rufst du an.",
+    "deineRolle": "Du hakst freundlich, aber bestimmt nach. Du brauchst den Preis bis Freitag.",
+    "rolleKi": "You are Claire Dawson, a busy but friendly office manager at a small printing company. You have not answered an enquiry about 500 brochures because it landed in the wrong folder. Apologise briefly, ask for one detail at a time and only promise a price when the caller asks for a clear date.",
+    "start": "Good morning, Dawson Printing, Claire speaking. How can I help?",
+    "aufgaben": ["Erklär, worum es geht und wann du geschrieben hast.", "Bitte höflich um einen Preis bis Freitag.", "Bitte darum, dass Claire dir den Termin per E-Mail bestätigt."],
+    "redemittel": [
+      { "en": "I'm calling about an enquiry I sent you on ...", "de": "Ich rufe wegen einer Anfrage an, die ich Ihnen am ... geschickt habe." },
+      { "en": "I was wondering if you'd had time to look at it.", "de": "Ich wollte fragen, ob Sie schon Zeit hatten, sie sich anzusehen." },
+      { "en": "I'd appreciate it if you could let me know by Friday.", "de": "Ich wäre Ihnen dankbar, wenn Sie mir bis Freitag Bescheid geben könnten." },
+      { "en": "Would you mind confirming that by email?", "de": "Könnten Sie mir das bitte per E-Mail bestätigen?" },
+      { "en": "No problem at all. These things happen.", "de": "Gar kein Problem. So etwas kommt vor." },
+      { "en": "Thanks for your help.", "de": "Danke für Ihre Hilfe." }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Eine Schreinerei wollte dir bis letzten Freitag ein Angebot für neue Büroregale schicken. Es ist nichts gekommen. Hak per E-Mail freundlich nach.",
+    "punkte": ["Schreib einen klaren Betreff.", "Erinnere daran, was besprochen war.", "Bitte höflich um das Angebot und nenn einen Grund, warum es eilt.", "Beende die E-Mail passend."],
+    "woerter": 100,
+    "muster": "Subject: Office shelves: your quote. Dear Mr Hughes, thank you again for visiting our office on 4 May. As discussed, we need new shelves for two rooms. You kindly said you would send us a quote by last Friday, but unfortunately I haven't received anything yet. I was wondering if you'd had time to work on it. We're moving into the new rooms in six weeks, so I'd appreciate it if you could let me have the quote by Wednesday. If you need any more information, please give me a ring. I look forward to hearing from you. Kind regards, Jana Weber"
+  }
+}

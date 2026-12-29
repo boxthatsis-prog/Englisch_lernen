@@ -1,0 +1,164 @@
+{
+  "stufe": "b2",
+  "nr": 8,
+  "titel": "I wish I hadn't",
+  "thema": "Reue, Kritik und Versöhnung",
+  "ziele": ["Du sagst, was du bereust und was besser gewesen wäre.", "Du kritisierst andere, ohne unfair zu werden.", "Du entschuldigst dich so, dass es ankommt."],
+  "woerter": [
+    { "en": "regret", "de": "bereuen", "auchDe": ["bedauern"], "art": "v", "satz": "I regret selling my old guitar.", "satzDe": "Ich bereue es, meine alte Gitarre verkauft zu haben.", "tipp": "Danach steht die ing-Form: regret doing something." },
+    { "en": "apology", "de": "Entschuldigung", "art": "n", "satz": "I think I owe you an apology.", "satzDe": "Ich glaube, ich schulde dir eine Entschuldigung.", "tipp": "Mehrzahl: apologies. „Excuse“ ist eher eine Ausrede." },
+    { "en": "owe", "de": "schulden", "art": "v", "satz": "You still owe me twenty pounds.", "satzDe": "Du schuldest mir noch zwanzig Pfund.", "tipp": "Klingt genau wie „oh“." },
+    { "en": "feel guilty", "de": "ein schlechtes Gewissen haben", "auchDe": ["sich schuldig fühlen"], "auchEn": ["have a guilty conscience"], "art": "wendung", "satz": "I feel guilty about leaving so early.", "satzDe": "Ich habe ein schlechtes Gewissen, weil ich so früh gehe." },
+    { "en": "ashamed", "de": "beschämt", "auchDe": ["sich schämen"], "auchEn": ["embarrassed"], "art": "adj", "satz": "He was ashamed of what he had said.", "satzDe": "Er schämte sich für das, was er gesagt hatte.", "tipp": "be ashamed of: sich schämen für. „Embarrassed“ ist schwächer: Etwas ist dir peinlich." },
+    { "en": "lose your temper", "de": "die Beherrschung verlieren", "auchDe": ["wütend werden", "ausrasten"], "auchEn": ["lose control", "lose one's temper"], "art": "wendung", "satz": "She never loses her temper with the children.", "satzDe": "Bei den Kindern verliert sie nie die Beherrschung." },
+    { "en": "in the heat of the moment", "de": "im Eifer des Gefechts", "auchDe": ["in der Hitze des Gefechts", "in der ersten Aufregung"], "art": "wendung", "satz": "I said it in the heat of the moment.", "satzDe": "Ich habe es im Eifer des Gefechts gesagt." },
+    { "en": "put your foot in it", "de": "ins Fettnäpfchen treten", "auchEn": ["put one's foot in it"], "art": "wendung", "satz": "Did you put your foot in it again last night?", "satzDe": "Bist du gestern Abend wieder ins Fettnäpfchen getreten?" },
+    { "en": "bite your tongue", "de": "sich auf die Zunge beißen", "auchDe": ["sich etwas verkneifen"], "auchEn": ["bite one's tongue"], "art": "wendung", "satz": "I wanted to laugh, but I bit my tongue.", "satzDe": "Ich wollte lachen, habe es mir aber verkniffen.", "tipp": "bite, bit, bitten. „Tongue“ reimt sich auf „young“." },
+    { "en": "on purpose", "de": "absichtlich", "auchDe": ["mit Absicht"], "auchEn": ["deliberately", "intentionally"], "art": "adv", "satz": "He didn't break it on purpose.", "satzDe": "Er hat es nicht absichtlich kaputt gemacht." },
+    { "en": "accidentally", "de": "versehentlich", "auchDe": ["aus Versehen"], "auchEn": ["by accident", "by mistake"], "art": "adv", "satz": "I accidentally deleted all the photos.", "satzDe": "Ich habe versehentlich alle Fotos gelöscht." },
+    { "en": "inconsiderate", "de": "rücksichtslos", "auchEn": ["thoughtless"], "art": "adj", "satz": "It was inconsiderate of me to call so late.", "satzDe": "Es war rücksichtslos von mir, so spät anzurufen." },
+    { "en": "harsh", "de": "hart", "auchDe": ["schroff", "streng", "scharf"], "auchEn": ["hard", "tough"], "art": "adj", "satz": "Aren't you being a bit harsh?", "satzDe": "Bist du nicht ein bisschen hart?" },
+    { "en": "criticism", "de": "Kritik", "art": "n", "satz": "He doesn't take criticism very well.", "satzDe": "Er kann mit Kritik nicht gut umgehen.", "tipp": "Das Verb heißt „criticise“. „Critic“ ist die Person." },
+    { "en": "deserve", "de": "verdienen", "art": "v", "satz": "You deserve a better friend than me.", "satzDe": "Du verdienst einen besseren Freund als mich.", "tipp": "Geld verdient man mit „earn“." },
+    { "en": "let down", "de": "im Stich lassen", "auchDe": ["enttäuschen", "hängen lassen"], "auchEn": ["disappoint"], "art": "v", "satz": "I promised to help, and I let you down.", "satzDe": "Ich hatte Hilfe versprochen und habe dich im Stich gelassen.", "tipp": "let, let, let. Die Person steht in der Mitte: let someone down." },
+    { "en": "fall out", "de": "sich zerstreiten", "auchDe": ["sich verkrachen", "sich streiten"], "art": "v", "satz": "Good friends shouldn't fall out over money.", "satzDe": "Gute Freunde sollten sich nicht wegen Geld zerstreiten.", "tipp": "fall, fell, fallen. Mit einer Person: fall out with someone." },
+    { "en": "hold a grudge", "de": "nachtragend sein", "auchDe": ["einen Groll hegen"], "auchEn": ["bear a grudge"], "art": "wendung", "satz": "Don't worry, she never holds a grudge.", "satzDe": "Keine Sorge, sie ist nie nachtragend." },
+    { "en": "stubborn", "de": "stur", "auchDe": ["dickköpfig", "eigensinnig"], "art": "adj", "satz": "We're both too stubborn to say sorry.", "satzDe": "Wir sind beide zu stur, um uns zu entschuldigen." },
+    { "en": "pride", "de": "Stolz", "art": "n", "satz": "His pride won't let him ask for help.", "satzDe": "Sein Stolz erlaubt ihm nicht, um Hilfe zu bitten.", "tipp": "„Stolz sein“ heißt „be proud“." },
+    { "en": "take back", "de": "zurücknehmen", "auchDe": ["zurückbringen"], "art": "v", "satz": "I take back everything I said about your cooking.", "satzDe": "Ich nehme alles zurück, was ich über dein Essen gesagt habe." },
+    { "en": "make up", "de": "sich versöhnen", "auchDe": ["sich vertragen", "erfinden"], "art": "v", "satz": "Let's make up and forget the whole thing.", "satzDe": "Komm, wir vertragen uns wieder und vergessen das Ganze.", "tipp": "„Make up a story“ heißt: eine Geschichte erfinden." },
+    { "en": "make up for", "de": "wiedergutmachen", "auchDe": ["ausgleichen", "wettmachen"], "auchEn": ["compensate for"], "art": "v", "satz": "Let me cook for you to make up for it.", "satzDe": "Lass mich für dich kochen, um es wiedergutzumachen." },
+    { "en": "forgive", "de": "verzeihen", "auchDe": ["vergeben"], "art": "v", "satz": "I hope you can forgive me.", "satzDe": "Ich hoffe, du kannst mir verzeihen.", "tipp": "forgive, forgave, forgiven." },
+    { "en": "trust", "de": "Vertrauen", "art": "n", "satz": "It takes years to build trust.", "satzDe": "Es dauert Jahre, Vertrauen aufzubauen." }
+  ],
+  "grammatik": {
+    "titel": "I wish, if only, should have und would rather",
+    "erklaerung": [
+      "Was du heute anders haben willst: **wish + Vergangenheit**. *I wish I knew*, ich wünschte, ich wüsste es. Was du früher gern anders gehabt hättest: **wish + had + 3. Form**. *I wish I had known*, ich wünschte, ich hätte es gewusst.",
+      "**If only** bedeutet dasselbe, klingt aber stärker: *If only I hadn't said that!* Hätte ich das bloß nicht gesagt!",
+      "**should have + 3. Form** heißt „hättest sollen“: *You should have called*. Mit *I should have* gibst du einen eigenen Fehler zu.",
+      "**would rather + Grundform** heißt „lieber wollen“: *I'd rather stay*. Geht es um eine **andere Person**, nimmst du die Vergangenheit: *I'd rather you stayed*, mir wäre lieber, du bleibst.",
+      "**I wish you would ...** drückt aus, dass dich etwas nervt: *I wish you'd stop that*."
+    ],
+    "tabelle": {
+      "kopf": ["Deutsch", "Englisch"],
+      "zeilen": [
+        ["Ich wünschte, ich hätte Zeit. (jetzt)", "I wish I had time."],
+        ["Ich wünschte, ich hätte Zeit gehabt. (damals)", "I wish I had had time."],
+        ["Ich hätte fragen sollen.", "I should have asked."],
+        ["Du hättest nicht fragen sollen.", "You shouldn't have asked."],
+        ["Ich würde lieber gehen.", "I'd rather go."],
+        ["Mir wäre lieber, du gehst.", "I'd rather you went."]
+      ]
+    },
+    "beispiele": [
+      { "en": "I wish I hadn't eaten the whole cake.", "de": "Ich wünschte, ich hätte nicht den ganzen Kuchen gegessen." },
+      { "en": "If only we'd booked a table!", "de": "Hätten wir bloß einen Tisch reserviert!" },
+      { "en": "You should have seen his face.", "de": "Du hättest sein Gesicht sehen sollen." },
+      { "en": "I'd rather you didn't smoke in here.", "de": "Mir wäre es lieber, du rauchst hier drin nicht." }
+    ],
+    "fallen": [
+      { "falsch": "I wish I would have known.", "richtig": "I wish I had known.", "warum": "Nach „wish“ steht für Vergangenes „had“ und die dritte Form, kein „would have“." },
+      { "falsch": "You should called me.", "richtig": "You should have called me.", "warum": "„Hättest sollen“ braucht immer „should have“ und die dritte Form." },
+      { "falsch": "I would rather to walk.", "richtig": "I would rather walk.", "warum": "Nach „would rather“ steht die Grundform ohne „to“." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "I'm broke. I wish I ___ more money last year.", "optionen": ["would save", "had saved", "have saved"], "richtig": 1, "warum": "„Last year“ ist vorbei: „wish“ mit „had“ und der dritten Form." },
+    { "t": "wahl", "frage": "You ___ me earlier. Now it's too late.", "optionen": ["should tell", "should had told", "should have told"], "richtig": 2, "warum": "„Hättest sagen sollen“ heißt „should have told“." },
+    { "t": "ordnen", "de": "Ich schulde dir eine Entschuldigung.", "satz": "I owe you an apology.", "stoerer": ["excuse"], "warum": "Um Entschuldigung bitten ist „apology“, „excuse“ ist die Ausrede." },
+    { "t": "luecke", "satz": "I failed the exam. I wish I ___ harder.", "loesung": ["had studied", "had worked"], "hilfe": "study", "warum": "Die Prüfung ist vorbei, also „had“ und die dritte Form." },
+    { "t": "wahl", "frage": "I'd rather ___ at home tonight.", "optionen": ["stay", "to stay", "staying"], "richtig": 0, "warum": "Nach „would rather“ steht die Grundform ohne „to“." },
+    { "t": "ordnen", "de": "Ich wünschte, ich hätte den Mund gehalten.", "satz": "I wish I had kept my mouth shut.", "stoerer": ["would"] },
+    { "t": "fehler", "satz": "I wish I would have listened to you.", "richtig": ["I wish I had listened to you."], "warum": "Nach „wish“ steht für Vergangenes „had“ und die dritte Form." },
+    { "t": "uebersetzen", "de": "Du hättest mich anrufen sollen.", "en": ["You should have called me.", "You should have phoned me.", "You should have rung me.", "You should have given me a call.", "You should have given me a ring.", "You ought to have called me.", "You ought to have phoned me.", "You ought to have rung me."] },
+    { "t": "luecke", "satz": "I'm so sorry! I really didn't do it on ___.", "loesung": ["purpose"], "hilfe": "mit Absicht", "warum": "Die feste Wendung heißt „on purpose“." },
+    { "t": "wahl", "frage": "They had a terrible argument and haven't spoken since. They have ___.", "optionen": ["made up", "fallen out", "taken back"], "richtig": 1, "warum": "„Fall out“ heißt „sich zerstreiten“." },
+    { "t": "umformen", "aufgabe": "Drück die Kritik mit „should“ aus. Beginne mit „You“.", "satz": "It was wrong of you to read my messages.", "loesung": ["You should not have read my messages.", "You should never have read my messages."] },
+    { "t": "uebersetzen", "de": "Ich wünschte, ich könnte es zurücknehmen.", "en": ["I wish I could take it back.", "If only I could take it back.", "I wish I could take that back.", "I wish I were able to take it back.", "I wish I was able to take it back."], "warum": "Es geht um jetzt: „wish“ mit „could“." },
+    { "t": "fehler", "satz": "I regret to have shouted at you.", "richtig": ["I regret shouting at you.", "I regret having shouted at you.", "I regret that I shouted at you."], "warum": "Was du bereust, steht in der ing-Form." },
+    { "t": "luecke", "satz": "It's a secret, so I'd rather you ___ anyone.", "loesung": ["did not tell"], "hilfe": "not, tell", "warum": "Nach „I'd rather you“ steht die Vergangenheit, obwohl es um die Zukunft geht." },
+    { "t": "umformen", "aufgabe": "Beginne mit „I wish“.", "satz": "I'm sorry that I was so harsh.", "loesung": ["I wish I had not been so harsh.", "I wish I had been less harsh."], "warum": "Aus „ich war“ wird der Wunsch „hätte ich nicht“." },
+    { "t": "uebersetzen", "de": "Ich bereue nichts.", "en": ["I do not regret anything.", "I regret nothing.", "I have no regrets.", "I do not have any regrets.", "I do not regret a thing."] },
+    { "t": "ordnen", "de": "Mir wäre lieber, du fragst nicht jeden Tag.", "satz": "I would rather you did not ask every day.", "stoerer": ["if"], "warum": "Auf „I would rather“ folgt direkt die Person und dann die Vergangenheit." },
+    { "t": "uebersetzen", "de": "Ich würde lieber zu Fuß gehen.", "en": ["I would rather walk.", "I would rather go on foot.", "I would prefer to walk.", "I would prefer to go on foot.", "I would prefer walking.", "I would sooner walk."] }
+  ],
+  "dialog": {
+    "titel": "An apology and a cake",
+    "ort": "Abends vor Toms Wohnungstür. Seit Mia sein Geheimnis verraten hat, haben die beiden kaum gesprochen.",
+    "zeilen": [
+      { "wer": "tom", "en": "Oh. It's you.", "de": "Ach. Du bist es." },
+      { "wer": "mia", "en": "I've brought an apology. And a cake. Can I come in?", "de": "Ich habe eine Entschuldigung mitgebracht. Und einen Kuchen. Darf ich reinkommen?" },
+      { "wer": "tom", "en": "That depends. What kind of cake?", "de": "Kommt darauf an. Was für ein Kuchen?" },
+      { "wer": "mia", "en": "Carrot. Tom, I wish I hadn't said that in front of Priya. It was your secret, and I let you down.", "de": "Möhrenkuchen. Tom, ich wünschte, ich hätte das nicht vor Priya gesagt. Es war dein Geheimnis, und ich habe dich im Stich gelassen." },
+      { "wer": "tom", "en": "You did. I would rather have told her myself.", "de": "Hast du. Ich hätte es ihr lieber selbst gesagt." },
+      { "wer": "mia", "en": "I know. I said it in the heat of the moment, but that's no excuse. If only I could take it back!", "de": "Ich weiß. Ich habe es im Eifer des Gefechts gesagt, aber das ist keine Ausrede. Könnte ich es bloß zurücknehmen!" },
+      { "wer": "tom", "en": "You can't. But to be fair, I shouldn't have kept it from Priya for so long.", "de": "Kannst du nicht. Aber fairerweise: Ich hätte es Priya nicht so lange verschweigen sollen." },
+      { "wer": "mia", "en": "How did she take it?", "de": "Wie hat sie es aufgenommen?" },
+      { "wer": "tom", "en": "She made tea and asked what I would change in the workshop. Two hours later she had four pages of notes.", "de": "Sie hat Tee gekocht und gefragt, was ich in der Werkstatt ändern würde. Zwei Stunden später hatte sie vier Seiten Notizen." },
+      { "wer": "mia", "en": "So does that mean you're staying?", "de": "Heißt das, du bleibst?" },
+      { "wer": "tom", "en": "It means I'm thinking. And I'd rather you didn't ask me every day.", "de": "Das heißt, ich denke nach. Und mir wäre lieber, du fragst mich nicht jeden Tag." },
+      { "wer": "mia", "en": "I promise. So, are we friends again? And how's the cake?", "de": "Versprochen. Also, sind wir wieder Freunde? Und wie ist der Kuchen?" },
+      { "wer": "tom", "en": "Yes, we are. But I wish you'd left it in the oven a bit longer.", "de": "Ja, sind wir. Aber ich wünschte, du hättest ihn etwas länger im Ofen gelassen." },
+      { "wer": "mia", "en": "Baking advice? From a man who burns cereal?", "de": "Backtipps? Von einem Mann, dem das Müsli anbrennt?" }
+    ],
+    "fragen": [
+      { "frage": "What does Mia regret?", "optionen": ["baking a cake for Tom", "telling Priya about Tom's plans", "not visiting Tom earlier"], "richtig": 1 },
+      { "frage": "What does Tom think he did wrong?", "optionen": ["He waited too long to tell Priya.", "He shouted at Mia.", "He took too many notes."], "richtig": 0 },
+      { "frage": "What did Priya do when she talked to Tom?", "optionen": ["She got angry with him.", "She told him to leave at once.", "She asked for his ideas."], "richtig": 2 },
+      { "frage": "What does Tom ask Mia not to do?", "optionen": ["keep asking about his decision", "bring any more cakes", "talk to Priya"], "richtig": 0 }
+    ]
+  },
+  "lesen": {
+    "titel": "The email I shouldn't have sent",
+    "art": "Blogbeitrag",
+    "absaetze": [
+      "At 11.47 on a Tuesday night I pressed \"send\". At 11.48 I wished I hadn't.",
+      "The email was meant for my friend Olivia. It was about our colleague Oliver, who had talked for fifty minutes in a meeting that was supposed to last twenty. Listening to Oliver, I wrote, was \"like watching paint dry, but without the colour\". I was very proud of that line. Unfortunately, Olivia and Oliver are neighbours in my address book, and I had clicked on the wrong one.",
+      "I hardly slept. If only I'd gone to bed earlier! If only I had checked the name! In the morning a friend advised me to blame the computer. \"Say that somebody stole your password.\" It was tempting. But I decided that I'd rather be ashamed than be a liar. So I went to Oliver's desk, told him that I'd been unfair, and said that I should have spoken to him directly.",
+      "He was silent for a moment. Then he said something I hadn't expected: \"I wish somebody had told me years ago.\" It turned out that he was terribly nervous in front of people, and when he was nervous, he couldn't stop talking. We agreed on a signal. Whenever he spoke for more than ten minutes, I would take off my glasses.",
+      "That was six years ago. I still think I deserved to lose a colleague that day. Instead, I made a friend. Oliver has become an excellent speaker, by the way. Last summer I gave a speech at his wedding. I told the story of the email, and then another story, and then a third one. In the front row, very slowly, Oliver took off his glasses."
+    ],
+    "hilfe": [
+      { "en": "be meant for", "de": "gedacht sein für" },
+      { "en": "watch paint dry", "de": "zusehen, wie Farbe trocknet; etwas sehr Langweiliges tun" },
+      { "en": "tempting", "de": "verlockend" },
+      { "en": "liar", "de": "Lügner" },
+      { "en": "silent", "de": "still" },
+      { "en": "front row", "de": "erste Reihe" }
+    ],
+    "fragen": [
+      { "frage": "Why did Oliver get the email?", "optionen": ["The writer clicked on the wrong name.", "Olivia forwarded it to him.", "Somebody had stolen the writer's password."], "richtig": 0 },
+      { "frage": "What did a friend advise the writer to do?", "optionen": ["apologise straight away", "write a second email", "say it wasn't his or her fault"], "richtig": 2 },
+      { "frage": "Why did Oliver always talk for so long?", "optionen": ["He loved listening to himself.", "He was nervous.", "Nobody ever told him the time."], "richtig": 1 },
+      { "frage": "Why did Oliver take off his glasses at the wedding?", "optionen": ["He was crying.", "The writer's speech was getting too long.", "He couldn't believe the story."], "richtig": 1 }
+    ]
+  },
+  "aussprache": {
+    "titel": "Kurzes u in „trust“ und langes a in „harsh“",
+    "erklaerung": "Der Vokal in „trust“, „done“ und „tongue“ ist kurz und klingt wie ein kurzes a in „Hand“, nur etwas dunkler. Der Vokal in „harsh“ und „heart“ ist lang und kommt weit hinten aus dem offenen Mund. Das r danach hört man im britischen Englisch nicht.",
+    "paare": [["cut", "cart"], ["hut", "heart"], ["duck", "dark"], ["bun", "barn"], ["much", "march"]],
+    "saetze": ["I've done enough harm.", "Trust me, it was hard for my mother.", "He put his hand on his heart and said nothing.", "Much of what I said was harsh."]
+  },
+  "sprechen": {
+    "situation": "Du hattest versprochen, deinen Freund Dominic gestern Abend vom Flughafen abzuholen, und hast es völlig vergessen. Jetzt triffst du ihn.",
+    "deineRolle": "Du entschuldigst dich ehrlich und willst es wiedergutmachen.",
+    "rolleKi": "You are Dominic, an old friend. You waited at the airport for two hours last night, in the rain, with three suitcases, and nobody answered the phone. You are disappointed and slightly sarcastic at first. If the user simply makes excuses, stay cool. If they admit their mistake and offer to make up for it, forgive them and make a joke.",
+    "start": "Ah, there you are. I thought you might have moved to another country.",
+    "aufgaben": ["Gib deinen Fehler zu und entschuldige dich.", "Sag, was du hättest tun sollen.", "Biete etwas an, um es wiedergutzumachen."],
+    "redemittel": [
+      { "en": "I owe you an apology.", "de": "Ich schulde dir eine Entschuldigung." },
+      { "en": "I should have ...", "de": "Ich hätte ... sollen." },
+      { "en": "I wish I had ...", "de": "Ich wünschte, ich hätte ..." },
+      { "en": "There's no excuse for it.", "de": "Dafür gibt es keine Ausrede." },
+      { "en": "I really let you down.", "de": "Ich habe dich wirklich hängen lassen." },
+      { "en": "How can I make up for it?", "de": "Wie kann ich das wiedergutmachen?" }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Auf dem Geburtstag deiner Freundin Sophie hast du einen Witz über ihren neuen Job gemacht. Er hat sie verletzt. Schreib ihr.",
+    "punkte": ["Sag, was du falsch gemacht hast.", "Schreib, was du bereust und was besser gewesen wäre.", "Zeig, dass du sie verstehst.", "Schlag vor, wie ihr euch wieder vertragt."],
+    "woerter": 120,
+    "muster": "Dear Sophie, I've been thinking about Saturday all week, and I feel terrible. I should never have made that joke about your new job, and certainly not in front of your parents. I wish I could take it back. I thought I was being funny, but I was simply inconsiderate. I know how hard you worked to get this position, and you deserved a glass of champagne and a proper \"congratulations\" from me, not a silly comment. If only I'd bitten my tongue! I'm not asking you to forget it. But I hope you can forgive me, because I'd rather lose an argument than lose you. Can I take you out for dinner on Friday to make up for it? I promise to listen for once. Love, Jana"
+  }
+}

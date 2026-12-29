@@ -1,0 +1,149 @@
+{
+  "stufe": "bu",
+  "nr": 5,
+  "titel": "Let me walk you through this",
+  "thema": "Präsentationen aufbauen und halten",
+  "ziele": ["Du eröffnest einen Vortrag und gibst einen Überblick.", "Du führst mit klaren Signalsätzen von Punkt zu Punkt.", "Du beantwortest Fragen und bleibst auch bei Pannen ruhig."],
+  "woerter": [
+    { "en": "slide", "de": "Folie", "art": "n", "satz": "Don't put more than one idea on each slide.", "satzDe": "Pack nicht mehr als einen Gedanken auf jede Folie." },
+    { "en": "projector", "de": "Beamer", "auchDe": ["Projektor"], "art": "n", "satz": "The projector isn't working, so I'll draw it for you.", "satzDe": "Der Beamer funktioniert nicht, also zeichne ich es Ihnen auf.", "tipp": "Falscher Freund: „Beamer“ ist auf Englisch ein Spitzname für einen BMW.", "bild": "📽️" },
+    { "en": "handout", "de": "Handout", "auchDe": ["Handzettel", "Tischvorlage", "Begleitmaterial"], "art": "n", "satz": "You'll find all the prices in the handout.", "satzDe": "Alle Preise finden Sie im Handout." },
+    { "en": "audience", "de": "Publikum", "auchDe": ["Zuhörer", "Zuschauer"], "art": "n", "satz": "Look at your audience, not at the screen.", "satzDe": "Schau dein Publikum an, nicht die Leinwand." },
+    { "en": "overview", "de": "Überblick", "auchDe": ["Übersicht"], "art": "n", "satz": "Let me give you a quick overview of our services.", "satzDe": "Ich gebe Ihnen kurz einen Überblick über unsere Leistungen." },
+    { "en": "key message", "de": "Kernaussage", "auchDe": ["Hauptaussage", "Kernbotschaft", "wichtigste Botschaft"], "auchEn": ["main message", "main point"], "art": "n", "satz": "My key message is simple: we need more time.", "satzDe": "Meine Kernaussage ist einfach: Wir brauchen mehr Zeit." },
+    { "en": "feature", "de": "Merkmal", "auchDe": ["Funktion", "Eigenschaft", "Besonderheit"], "auchEn": ["characteristic"], "art": "n", "satz": "The new model has some useful safety features.", "satzDe": "Das neue Modell hat einige nützliche Sicherheitsmerkmale." },
+    { "en": "benefit", "de": "Nutzen", "auchDe": ["Vorteil"], "auchEn": ["advantage"], "art": "n", "satz": "The biggest benefit for our customers is the shorter waiting time.", "satzDe": "Der größte Nutzen für unsere Kunden ist die kürzere Wartezeit.", "tipp": "„Feature“ ist, was etwas hat. „Benefit“ ist, was es dem Kunden bringt." },
+    { "en": "demand", "de": "Nachfrage", "auchDe": ["Bedarf"], "art": "n", "satz": "There is a growing demand for repairs.", "satzDe": "Es gibt eine wachsende Nachfrage nach Reparaturen.", "tipp": "Die Nachfrage „nach“ etwas heißt „demand for“." },
+    { "en": "target group", "de": "Zielgruppe", "auchEn": ["target audience"], "art": "n", "satz": "Our target group is people over sixty.", "satzDe": "Unsere Zielgruppe sind Menschen über sechzig." },
+    { "en": "case study", "de": "Fallbeispiel", "auchDe": ["Fallstudie"], "art": "n", "satz": "I've brought a case study from a hospital in Leeds.", "satzDe": "Ich habe ein Fallbeispiel aus einem Krankenhaus in Leeds mitgebracht." },
+    { "en": "prototype", "de": "Prototyp", "art": "n", "satz": "The first prototype broke after ten minutes.", "satzDe": "Der erste Prototyp ging nach zehn Minuten kaputt." },
+    { "en": "outline", "de": "skizzieren", "auchDe": ["umreißen", "kurz darstellen", "grob darstellen"], "auchEn": ["sketch out"], "art": "v", "satz": "I'll briefly outline the plan for the next six months.", "satzDe": "Ich skizziere kurz den Plan für die nächsten sechs Monate." },
+    { "en": "highlight", "de": "hervorheben", "auchDe": ["betonen", "herausstellen", "markieren"], "auchEn": ["emphasise", "stress", "underline"], "art": "v", "satz": "I've highlighted the most important numbers in green.", "satzDe": "Ich habe die wichtigsten Zahlen grün hervorgehoben." },
+    { "en": "demonstrate", "de": "vorführen", "auchDe": ["zeigen", "demonstrieren"], "auchEn": ["show"], "art": "v", "satz": "Ben will now demonstrate how the machine works.", "satzDe": "Ben führt jetzt vor, wie die Maschine funktioniert." },
+    { "en": "point out", "de": "hinweisen auf", "auchDe": ["darauf hinweisen", "aufmerksam machen auf"], "auchEn": ["draw attention to"], "art": "v", "satz": "I'd like to point out one small risk.", "satzDe": "Ich möchte auf ein kleines Risiko hinweisen." },
+    { "en": "summarise", "de": "zusammenfassen", "auchEn": ["sum up"], "art": "v", "satz": "Can you summarise the report in two sentences?", "satzDe": "Kannst du den Bericht in zwei Sätzen zusammenfassen?" },
+    { "en": "convince", "de": "überzeugen", "auchEn": ["persuade"], "art": "v", "satz": "Her figures convinced even the head of finance.", "satzDe": "Ihre Zahlen haben sogar den Finanzchef überzeugt." },
+    { "en": "rehearse", "de": "proben", "auchDe": ["üben", "einüben"], "auchEn": ["practise"], "art": "v", "satz": "I rehearsed the talk in front of my cat.", "satzDe": "Ich habe den Vortrag vor meiner Katze geprobt." },
+    { "en": "move on to", "de": "übergehen zu", "auchDe": ["weitergehen zu", "kommen zu"], "auchEn": ["go on to", "turn to"], "art": "v", "satz": "Let's move on to the results.", "satzDe": "Gehen wir zu den Ergebnissen über." },
+    { "en": "walk somebody through", "de": "jemandem etwas Schritt für Schritt erklären", "auchDe": ["Schritt für Schritt erklären", "jemanden durch etwas führen"], "auchEn": ["walk someone through", "take somebody through", "explain step by step"], "art": "v", "satz": "Could you walk me through the form, please?", "satzDe": "Könnten Sie mir das Formular bitte Schritt für Schritt erklären?" },
+    { "en": "bear in mind", "de": "bedenken", "auchDe": ["berücksichtigen", "beachten", "im Kopf behalten", "daran denken"], "auchEn": ["keep in mind", "consider"], "art": "wendung", "satz": "Bear in mind that shops are closed on Monday.", "satzDe": "Bedenken Sie, dass die Geschäfte am Montag geschlossen sind.", "tipp": "bear, bore, borne" },
+    { "en": "in a nutshell", "de": "kurz gesagt", "auchDe": ["auf den Punkt gebracht", "in aller Kürze", "kurz und knapp"], "auchEn": ["in short", "in brief", "briefly"], "art": "wendung", "satz": "In a nutshell, it's faster, cheaper and quieter.", "satzDe": "Kurz gesagt: Es ist schneller, billiger und leiser.", "bild": "🥜" },
+    { "en": "at this stage", "de": "zum jetzigen Zeitpunkt", "auchDe": ["derzeit", "im Moment", "momentan"], "auchEn": ["at this point", "at the moment", "at present"], "art": "wendung", "satz": "At this stage we don't know the exact price.", "satzDe": "Zum jetzigen Zeitpunkt kennen wir den genauen Preis nicht." },
+    { "en": "Does that answer your question?", "de": "Beantwortet das Ihre Frage?", "auchDe": ["Beantwortet das deine Frage?", "Ist Ihre Frage damit beantwortet?", "Ist deine Frage damit beantwortet?"], "art": "wendung", "satz": "The delivery is included in the price. Does that answer your question?", "satzDe": "Die Lieferung ist im Preis enthalten. Beantwortet das Ihre Frage?" }
+  ],
+  "grammatik": {
+    "titel": "Durch den Vortrag führen: start by, move on to, as you can see",
+    "erklaerung": [
+      "Wer zuhört, kann nicht zurückblättern. Sag deshalb laut, wo du gerade bist: am Anfang, beim Wechsel, am Schluss. Dafür gibt es feste Signalsätze.",
+      "Nach **by, before, after** und **without** steht das Verb mit **-ing**: *I'd like to start by introducing our team. Before moving on, are there any questions?*",
+      "Beim Wechsel helfen Verben mit **to**: *Let's move on to the costs. That brings me to my last point.*",
+      "**explain** verhält sich anders als „erklären“. Die Person braucht **to**: *I'll explain the plan to you.* Bei **show** geht es ohne: *I'll show you the plan.*",
+      "Etwas steht **on the slide**, aber **in the chart**. Mit *As you can see* lenkst du den Blick darauf."
+    ],
+    "tabelle": { "kopf": ["Stelle im Vortrag", "Signalsatz"], "zeilen": [["Einstieg", "I'd like to start by showing you a photo."], ["Überblick", "I'll outline the problem and then demonstrate our solution."], ["Wechsel", "Let's move on to the costs."], ["Blick lenken", "As you can see, demand is growing."], ["Panne", "Bear with me while I find the right slide."], ["Schluss", "In a nutshell, it saves you time and money."], ["Fragen", "I'm happy to take any questions now."]] },
+    "beispiele": [
+      { "en": "I'd like to start by thanking you for the invitation.", "de": "Zuerst möchte ich Ihnen für die Einladung danken." },
+      { "en": "That brings me to the most important point.", "de": "Damit komme ich zum wichtigsten Punkt." },
+      { "en": "As you can see on this slide, most orders come in the evening.", "de": "Wie Sie auf dieser Folie sehen, kommen die meisten Bestellungen am Abend." },
+      { "en": "I'll come back to that at the end, if I may.", "de": "Darauf komme ich am Ende zurück, wenn ich darf." },
+      { "en": "Let me explain how it works.", "de": "Ich erkläre Ihnen, wie es funktioniert." }
+    ],
+    "fallen": [
+      { "falsch": "I explain you our product.", "richtig": "I'll explain our product to you.", "warum": "Nach „explain“ kommt erst die Sache, dann „to“ und die Person." },
+      { "falsch": "I'd like to start with to show you a film.", "richtig": "I'd like to start by showing you a film.", "warum": "Nach „by“ steht -ing. „Start with“ geht nur mit einem Nomen: „start with a film“." },
+      { "falsch": "At first, I'll talk about the costs.", "richtig": "First, I'll talk about the costs.", "warum": "„At first“ heißt „anfangs“ und meint, dass sich später etwas geändert hat." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "I'd like to start by ___ you a short film.", "optionen": ["to show", "show", "showing"], "richtig": 2, "warum": "Nach „by“ steht das Verb mit -ing." },
+    { "t": "wahl", "frage": "Das Gerät an der Decke wirft deine Folien an die Wand. Wie heißt es?", "optionen": ["the beamer", "the projector", "the handout"], "richtig": 1 },
+    { "t": "wahl", "frage": "Welcher Satz stimmt?", "optionen": ["Let me explain the idea to you.", "Let me explain you the idea.", "Let me explain the idea you."], "richtig": 0, "warum": "Die Person steht nach „explain“ immer mit „to“." },
+    { "t": "wahl", "frage": "Der Teil über Technik ist fertig, jetzt kommen die Kosten. Was sagst du?", "optionen": ["Let's walk over to the costs.", "Let's change the costs.", "Let's move on to the costs."], "richtig": 2 },
+    { "t": "luecke", "satz": "That brings me ___ my last point.", "loesung": ["to"], "de": "Damit komme ich zu meinem letzten Punkt." },
+    { "t": "luecke", "satz": "Before ___ on, are there any questions so far?", "loesung": ["moving", "we move"], "hilfe": "move", "warum": "Direkt nach „before“ steht das Verb mit -ing." },
+    { "t": "luecke", "satz": "Please bear in ___ that this is only a prototype.", "loesung": ["mind"], "de": "Bitte bedenken Sie, dass das nur ein Prototyp ist." },
+    { "t": "luecke", "satz": "In a ___, the bikes save time and money.", "loesung": ["nutshell"], "de": "Kurz gesagt: Die Räder sparen Zeit und Geld.", "hilfe": "wörtlich: Nussschale" },
+    { "t": "ordnen", "de": "Lassen Sie mich die wichtigsten Punkte zusammenfassen.", "satz": "Let me summarise the main points.", "stoerer": ["to"] },
+    { "t": "ordnen", "de": "Auf dieser Folie sehen Sie unsere Zielgruppe.", "satz": "On this slide you can see our target group.", "auch": ["You can see our target group on this slide."] },
+    { "t": "ordnen", "de": "Ich würde Ihnen gern zeigen, wie es funktioniert.", "satz": "I'd like to show you how it works.", "stoerer": ["does"] },
+    { "t": "uebersetzen", "de": "Haben Sie Fragen?", "en": ["Do you have any questions?", "Have you got any questions?", "Do you have questions?", "Are there any questions?", "Any questions?", "Have you any questions?"] },
+    { "t": "uebersetzen", "de": "Das ist meine Kernaussage.", "en": ["That is my key message.", "This is my key message.", "That is my main message.", "This is my main message.", "That is my main point.", "This is my main point.", "That is my core message.", "This is my core message.", "That is my key point.", "This is my key point."] },
+    { "t": "uebersetzen", "de": "Auf diese Frage komme ich später zurück. (mit „come back“)", "en": ["I will come back to that question later.", "I will come back to this question later.", "I will come back to your question later.", "I will come back to that later.", "I am going to come back to that question later.", "I am going to come back to this question later.", "I will come back to this later."] },
+    { "t": "uebersetzen", "de": "Was ist der größte Nutzen für unsere Kunden?", "en": ["What is the biggest benefit for our customers?", "What is the main benefit for our customers?", "What is the greatest benefit for our customers?", "What is the biggest benefit to our customers?", "What is the main benefit to our customers?", "What is the greatest benefit to our customers?", "What is the biggest advantage for our customers?", "What is the main advantage for our customers?", "What is the greatest advantage for our customers?", "What is the biggest benefit for our clients?", "What is the main benefit for our clients?", "What is the greatest benefit for our clients?", "What is the biggest advantage for our clients?", "What is the main advantage for our clients?"] },
+    { "t": "fehler", "satz": "I'd like to explain you our new service.", "richtig": ["I'd like to explain our new service to you.", "I'd like to explain to you our new service.", "I'd like to explain our new service."], "warum": "Vor der Person steht nach „explain“ immer „to“." },
+    { "t": "fehler", "satz": "I will begin with to show you some figures.", "richtig": ["I will begin by showing you some figures.", "I will begin with some figures.", "I will begin to show you some figures."], "warum": "Mit einem Verb heißt es „begin by“ und -ing." },
+    { "t": "umformen", "aufgabe": "Beginne mit „I'd like to start by“.", "satz": "First, I'm going to introduce our team.", "loesung": ["I'd like to start by introducing our team."], "warum": "Nach „by“ steht -ing." }
+  ],
+  "dialog": {
+    "titel": "The pink slide",
+    "ort": "Konferenzraum von Lakeshore Delivery in Chicago, vierzehnter Stock. Mia hält ihren Vortrag.",
+    "namen": { "frau": "Lauren Hayes" },
+    "zeilen": [
+      { "wer": "mia", "en": "Thank you all for coming. I'd like to start by showing you a typical street in Chicago at nine in the morning.", "de": "Danke, dass Sie alle gekommen sind. Zuerst möchte ich Ihnen eine typische Straße in Chicago um neun Uhr morgens zeigen." },
+      { "wer": "frau", "en": "Wait a second. That's my car.", "de": "Moment mal. Das ist mein Auto." },
+      { "wer": "jack", "en": "In front of a fire hydrant, Lauren.", "de": "Vor einem Hydranten, Lauren." },
+      { "wer": "mia", "en": "Which brings me to my first point. In the city centre, a van delivers twelve parcels an hour. A cargo bike delivers twenty.", "de": "Womit ich bei meinem ersten Punkt bin. In der Innenstadt schafft ein Transporter zwölf Pakete pro Stunde. Ein Lastenrad schafft zwanzig." },
+      { "wer": "frau", "en": "Where does that number come from?", "de": "Woher kommt diese Zahl?" },
+      { "wer": "mia", "en": "From a case study in Hamburg. I'll walk you through the details later. Now, as you can see on the next slide ... oh.", "de": "Aus einem Fallbeispiel in Hamburg. Die Einzelheiten erkläre ich Ihnen später Schritt für Schritt. So, und wie Sie auf der nächsten Folie sehen ... oh." },
+      { "wer": "jack", "en": "Is that a battery in a pink coat?", "de": "Ist das ein Akku in einem rosa Mantel?" },
+      { "wer": "mia", "en": "I'm so sorry. That's from Tom, our mechanic. He must have added it last night.", "de": "Das tut mir furchtbar leid. Das ist von Tom, unserem Mechaniker. Er muss es gestern Abend eingefügt haben." },
+      { "wer": "frau", "en": "Hang on. Does it actually keep the battery warm?", "de": "Moment. Hält das den Akku tatsächlich warm?" },
+      { "wer": "mia", "en": "Down to minus fifteen degrees Celsius. But it's only a prototype at this stage.", "de": "Bis minus fünfzehn Grad Celsius. Aber zum jetzigen Zeitpunkt ist es nur ein Prototyp." },
+      { "wer": "frau", "en": "Last January half our phones died in the cold. You're the first supplier who takes our winter seriously.", "de": "Letzten Januar hat die Hälfte unserer Handys in der Kälte den Geist aufgegeben. Sie sind die erste Lieferantin, die unseren Winter ernst nimmt." },
+      { "wer": "jack", "en": "Lauren, are you telling me you're convinced?", "de": "Lauren, wollen Sie mir sagen, dass Sie überzeugt sind?" },
+      { "wer": "frau", "en": "I'm telling you I have eleven more questions. And I want one of those coats for my phone.", "de": "Ich will sagen, dass ich noch elf Fragen habe. Und ich will so einen Mantel für mein Handy." },
+      { "wer": "mia", "en": "Go ahead. I rehearsed for ten, but I'll do my best.", "de": "Nur zu. Geprobt habe ich für zehn, aber ich gebe mein Bestes." }
+    ],
+    "fragen": [
+      { "frage": "What is on Mia's first slide?", "optionen": ["a cargo bike in Hamburg", "a map of Chicago", "a street with Lauren's car"], "richtig": 2 },
+      { "frage": "Where do Mia's figures come from?", "optionen": ["from a customer in Hamburg", "from a newspaper", "from Jack's drivers"], "richtig": 0 },
+      { "frage": "How did the pink coat get into the presentation?", "optionen": ["Mia wanted to make a joke.", "Tom probably put it there.", "Jack asked for it."], "richtig": 1 },
+      { "frage": "Why does Lauren like the coat?", "optionen": ["Pink is her favourite colour.", "It solves a problem she knows well.", "It is very cheap."], "richtig": 1 }
+    ]
+  },
+  "lesen": {
+    "titel": "Parcels by bike: what we learned in Hamburg",
+    "art": "Fallbeispiel für Kunden",
+    "absaetze": [
+      "The customer. Elbkurier is a medium-sized delivery company with ninety drivers. Its target group is people who order online and aren't at home during the day.",
+      "The problem. Demand in the city centre was growing fast, but the vans were getting slower. Drivers spent almost a third of their working day looking for somewhere to park. Parking fines cost the company more than €4,000 a month, and two experienced drivers had left because of the stress.",
+      "The solution. Two years ago, Elbkurier replaced ten of its vans with fourteen Tidewell bikes. Early in the morning, vans bring the parcels to a small garage near the main station, and the bikes deliver them from there. We trained the riders for two days, and one of our mechanics stayed on site for the first month.",
+      "The results. Each rider now delivers around twenty parcels an hour, compared with twelve by van. The parking fines have disappeared. The riders say they feel healthier, although most of them admit that the first two weeks were hard.",
+      "What we would do differently. We started in November, which was a mistake. Rain, darkness and Christmas parcels are a bad combination for beginners. We also hadn't expected to need so many spare tyres. If you're planning something similar, bear three things in mind: start in spring, order more tyres than you think you need, and talk to the riders every week."
+    ],
+    "hilfe": [{ "en": "parking fine", "de": "Strafzettel fürs Parken" }, { "en": "experienced", "de": "erfahren" }, { "en": "replace", "de": "ersetzen" }, { "en": "on site", "de": "vor Ort" }, { "en": "compared with", "de": "verglichen mit" }, { "en": "admit", "de": "zugeben" }, { "en": "tyre", "de": "Reifen" }],
+    "fragen": [
+      { "frage": "Why were the vans a problem?", "optionen": ["They were too small for the parcels.", "The drivers lost too much time looking for parking.", "They used too much petrol."], "richtig": 1 },
+      { "frage": "How do the parcels reach the bikes?", "optionen": ["They come by train.", "The riders collect them from the shops.", "Vans take them to a garage in the centre."], "richtig": 2 },
+      { "frage": "What do most riders say about the beginning?", "optionen": ["It was hard at first.", "The training was too long.", "It was easier than they had expected."], "richtig": 0 },
+      { "frage": "What was the mistake?", "optionen": ["talking to the riders too often", "buying too many bikes", "starting in November"], "richtig": 2 }
+    ]
+  },
+  "aussprache": {
+    "titel": "Pausen machen und ein Wort pro Satz tragen lassen",
+    "erklaerung": "Sprich in kurzen Blöcken und mach an jedem Komma eine echte Pause. In jedem Block bekommt nur ein Wort das volle Gewicht, meist das letzte wichtige: „I'd like to start by showing you a PHOTO.“ Vor und nach deiner Kernaussage darf es zwei Sekunden still sein.",
+    "saetze": ["In a nutshell, it saves you time.", "That brings me to the costs.", "As you can see, demand is growing.", "Before moving on, are there any questions?"]
+  },
+  "sprechen": {
+    "situation": "Du stellst einer kleinen Gruppe ein Produkt, eine Dienstleistung oder eine Idee aus deiner Arbeit vor. Eine Zuhörerin fragt kritisch nach.",
+    "deineRolle": "Du hältst einen kurzen Vortrag von etwa einer Minute und beantwortest danach Fragen.",
+    "rolleKi": "You are Lauren Hayes, director of operations at an American company. Listen to a short presentation without interrupting. Then ask critical but fair questions, one at a time: where the figures come from, what it costs and what could go wrong.",
+    "start": "Good morning. I've got ten minutes, so please go ahead. What would you like to show us?",
+    "aufgaben": ["Beginne mit einem Signalsatz und gib einen kurzen Überblick.", "Nenn den größten Nutzen und fass am Ende zusammen.", "Beantworte zwei kritische Fragen und verschieb eine davon höflich auf später."],
+    "redemittel": [
+      { "en": "I'd like to start by ...", "de": "Ich möchte damit anfangen, ..." },
+      { "en": "Let's move on to ...", "de": "Kommen wir zu ..." },
+      { "en": "The main benefit for you is ...", "de": "Der größte Nutzen für Sie ist ..." },
+      { "en": "In a nutshell, ...", "de": "Kurz gesagt: ..." },
+      { "en": "That's a good question.", "de": "Das ist eine gute Frage." },
+      { "en": "I'll come back to that in a moment.", "de": "Darauf komme ich gleich zurück." },
+      { "en": "Does that answer your question?", "de": "Beantwortet das Ihre Frage?" }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Du stellst deinem Team eine Idee vor, die den Arbeitsalltag leichter macht. Schreib den Text für die ersten und letzten Sätze deines Vortrags.",
+    "punkte": ["Begrüße die Gruppe und nenn dein Thema.", "Gib einen Überblick über zwei oder drei Teile.", "Leite zum ersten Teil über.", "Fass am Schluss zusammen und lade zu Fragen ein."],
+    "woerter": 120,
+    "muster": "Good morning, everybody, and thank you for coming. I'd like to start by asking you a question: how many hours a week do you spend looking for tools? In our workshop, it's almost three. Today I'm going to show you how we can change that. First, I'll outline the problem. Then I'll demonstrate a simple solution, and at the end I'll walk you through the costs. So, let's begin with the problem. ... That brings me to the end of my talk. In a nutshell: every tool gets its own place and its own colour. It costs less than £200, and it saves each of us almost three hours a week. Thank you for listening. I'm happy to take any questions now."
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "stufe": "a2",
+  "nr": 9,
+  "titel": "Could you give me a hand?",
+  "thema": "Haushalt, Reparaturen und höfliche Bitten",
+  "ziele": ["Du bittest höflich um Hilfe.", "Du beschreibst, was in der Wohnung kaputt ist.", "Du leihst dir etwas aus und bietest etwas an."],
+  "woerter": [
+    { "en": "replace", "de": "austauschen", "auchDe": ["ersetzen", "auswechseln"], "auchEn": ["change"], "art": "v", "satz": "Could you replace this old lamp?", "satzDe": "Könnten Sie diese alte Lampe austauschen?", "tipp": "Reparieren heißt „repair“ oder im Alltag „fix“." },
+    { "en": "tool", "de": "Werkzeug", "art": "n", "satz": "Someone has taken my tools.", "satzDe": "Jemand hat mein Werkzeug genommen.", "tipp": "Ein Stück ist „a tool“, mehrere sind „tools“.", "bild": "🧰" },
+    { "en": "hammer", "de": "Hammer", "art": "n", "satz": "Is there a hammer anywhere?", "satzDe": "Gibt es hier irgendwo einen Hammer?", "bild": "🔨" },
+    { "en": "screwdriver", "de": "Schraubenzieher", "auchDe": ["Schraubendreher"], "art": "n", "satz": "Could you pass me the screwdriver?", "satzDe": "Könntest du mir den Schraubenzieher geben?", "bild": "🪛" },
+    { "en": "nail", "de": "Nagel", "auchDe": ["Fingernagel"], "art": "n", "satz": "There's a nail in the wall.", "satzDe": "In der Wand steckt ein Nagel." },
+    { "en": "ladder", "de": "Leiter", "art": "n", "satz": "May I borrow your ladder?", "satzDe": "Darf ich mir Ihre Leiter ausleihen?", "bild": "🪜" },
+    { "en": "light bulb", "de": "Glühbirne", "auchDe": ["Glühlampe"], "art": "n", "satz": "We need a new light bulb for the bathroom.", "satzDe": "Wir brauchen eine neue Glühbirne für das Bad.", "bild": "💡" },
+    { "en": "plug", "de": "Stecker", "auchDe": ["Stöpsel"], "art": "n", "satz": "The plug doesn't fit anywhere.", "satzDe": "Der Stecker passt nirgends.", "tipp": "Das Loch in der Wand heißt „socket“. In Großbritannien brauchst du einen Adapter.", "bild": "🔌" },
+    { "en": "tap", "de": "Wasserhahn", "auchDe": ["Hahn"], "auchEn": ["faucet"], "art": "n", "satz": "Nobody can turn off this tap.", "satzDe": "Niemand bekommt diesen Wasserhahn zu.", "tipp": "In den USA: „faucet“.", "bild": "🚰" },
+    { "en": "leak", "de": "undicht sein", "auchDe": ["tropfen", "lecken", "auslaufen"], "art": "v", "satz": "The washing machine is leaking!", "satzDe": "Die Waschmaschine ist undicht!" },
+    { "en": "pipe", "de": "Rohr", "auchDe": ["Leitung", "Pfeife"], "art": "n", "satz": "There's something wrong with this pipe.", "satzDe": "Mit diesem Rohr stimmt etwas nicht." },
+    { "en": "bucket", "de": "Eimer", "art": "n", "satz": "Quick, I need a bucket!", "satzDe": "Schnell, ich brauche einen Eimer!", "bild": "🪣" },
+    { "en": "hole", "de": "Loch", "art": "n", "satz": "Who made this hole in the wall?", "satzDe": "Wer hat dieses Loch in die Wand gemacht?", "tipp": "Klingt genau wie „whole“ (ganz)." },
+    { "en": "paint", "de": "streichen", "auchDe": ["malen", "anstreichen"], "art": "v", "satz": "We painted the bedroom green.", "satzDe": "Wir haben das Schlafzimmer grün gestrichen.", "tipp": "Als Nomen heißt „paint“ Farbe zum Streichen." },
+    { "en": "borrow", "de": "ausleihen", "auchDe": ["sich ausleihen", "sich leihen", "sich borgen"], "art": "v", "satz": "Can I borrow your hammer until Sunday?", "satzDe": "Kann ich mir deinen Hammer bis Sonntag ausleihen?", "tipp": "Du nimmst etwas. Gibst du etwas, heißt es „lend“." },
+    { "en": "lend", "de": "verleihen", "auchDe": ["leihen", "borgen"], "auchEn": ["loan"], "art": "v", "satz": "Could you lend me ten pounds?", "satzDe": "Könntest du mir zehn Pfund leihen?", "tipp": "lend, lent, lent. Du gibst. Nimmst du etwas, heißt es „borrow“." },
+    { "en": "turn on", "de": "einschalten", "auchDe": ["anmachen", "anschalten", "aufdrehen"], "auchEn": ["switch on", "put on"], "art": "v", "satz": "Would you turn on the light, please?", "satzDe": "Würdest du bitte das Licht anmachen?", "tipp": "Beides geht: „turn on the light“ und „turn the light on“." },
+    { "en": "turn off", "de": "ausschalten", "auchDe": ["ausmachen", "abschalten", "abdrehen", "zudrehen"], "auchEn": ["switch off"], "art": "v", "satz": "Don't forget to turn off the oven.", "satzDe": "Vergiss nicht, den Backofen auszuschalten." },
+    { "en": "tidy up", "de": "aufräumen", "auchEn": ["clean up", "tidy"], "art": "v", "satz": "I have to tidy up before the guests arrive.", "satzDe": "Ich muss aufräumen, bevor die Gäste kommen." },
+    { "en": "hoover", "de": "staubsaugen", "auchDe": ["Staub saugen", "saugen"], "auchEn": ["vacuum"], "art": "v", "satz": "Could you hoover the living room?", "satzDe": "Könntest du das Wohnzimmer staubsaugen?", "tipp": "In den USA: „vacuum“." },
+    { "en": "washing machine", "de": "Waschmaschine", "auchEn": ["washer"], "art": "n", "satz": "My washing machine makes a funny noise.", "satzDe": "Meine Waschmaschine macht ein komisches Geräusch." },
+    { "en": "rubbish", "de": "Müll", "auchDe": ["Abfall", "Unsinn"], "auchEn": ["trash", "garbage"], "art": "n", "satz": "Could someone take out the rubbish?", "satzDe": "Könnte jemand den Müll rausbringen?", "tipp": "In den USA: „trash“ oder „garbage“. „Rubbish!“ heißt auch „Unsinn!“." },
+    { "en": "plumber", "de": "Klempner", "auchDe": ["Klempnerin", "Installateur"], "art": "n", "satz": "Do you know anyone? I need a plumber.", "satzDe": "Kennst du jemanden? Ich brauche einen Klempner.", "tipp": "Das „b“ ist stumm: „plammer“." },
+    { "en": "landlord", "de": "Vermieter", "auchDe": ["Hausbesitzer"], "art": "n", "satz": "The landlord has to pay for the repair.", "satzDe": "Der Vermieter muss die Reparatur bezahlen.", "tipp": "Eine Vermieterin ist „landlady“." },
+    { "en": "Can you give me a hand?", "de": "Kannst du mir mal helfen?", "auchDe": ["Kannst du mir helfen?", "Können Sie mir helfen?", "Kannst du mal mit anpacken?"], "auchEn": ["Can you help me?"], "art": "wendung", "satz": "Can you give me a hand with this table?", "satzDe": "Kannst du mir mal mit diesem Tisch helfen?" }
+  ],
+  "grammatik": {
+    "titel": "could, would, may und Wörter wie someone, anything, nowhere",
+    "erklaerung": [
+      "**Could you ...?** und **Would you ...?** sind höfliche Bitten: *Could you help me, please?* **May I ...?** und *Could I ...?* fragen um Erlaubnis.",
+      "**Would you like ...?** ist ein Angebot: *Would you like some tea?* Nach *could*, *would* und *may* steht die Grundform ohne *to*.",
+      "**some-** steht in normalen Aussagen: *someone* (jemand), *something* (etwas), *somewhere* (irgendwo).",
+      "**any-** steht in den meisten Fragen und nach *not*: *Is anyone there? I don't see anything.* In Bitten und Angeboten bleibt *some-*: *Would you like something to drink?*",
+      "**no-** heißt „niemand, nichts, nirgends“. Dann darf kein *not* mehr im Satz stehen: *Nobody knows.*",
+      "Am Ende ist **-one** dasselbe wie **-body**: *someone* oder *somebody*. Nach *everyone* steht das Verb in der Einzahl: *Everyone is here.*"
+    ],
+    "tabelle": { "kopf": ["Anfang", "Person", "Ding", "Ort"], "zeilen": [["some-", "someone", "something", "somewhere"], ["any-", "anyone", "anything", "anywhere"], ["no-", "no one, nobody", "nothing", "nowhere"], ["every-", "everyone", "everything", "everywhere"]] },
+    "beispiele": [
+      { "en": "Could you hold the ladder, please?", "de": "Könntest du bitte die Leiter halten?" },
+      { "en": "May I use your phone?", "de": "Darf ich Ihr Telefon benutzen?" },
+      { "en": "Someone left the light on.", "de": "Jemand hat das Licht angelassen." },
+      { "en": "I can't find my keys anywhere.", "de": "Ich finde meine Schlüssel nirgends." },
+      { "en": "There's nothing in the toolbox.", "de": "Im Werkzeugkasten ist nichts." }
+    ],
+    "fallen": [
+      { "falsch": "I don't know nobody here.", "richtig": "I don't know anybody here.", "warum": "Nur eine Verneinung pro Satz: entweder „don't ... anybody“ oder „know nobody“." },
+      { "falsch": "Can you borrow me your bike?", "richtig": "Can you lend me your bike?", "warum": "„Lend“ heißt verleihen, „borrow“ heißt sich etwas ausleihen." },
+      { "falsch": "Everyone are tired.", "richtig": "Everyone is tired.", "warum": "„Everyone“ meint alle, das Verb steht aber in der Einzahl." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "___ you hold the ladder, please?", "optionen": ["May", "Could", "Should"], "richtig": 1, "warum": "Mit „Could you“ bittest du jemanden, etwas zu tun." },
+    { "t": "wahl", "frage": "There isn't ___ in the bucket. It's empty.", "optionen": ["anything", "nothing", "something"], "richtig": 0, "warum": "Nach „isn't“ steht „any-“." },
+    { "t": "wahl", "frage": "Can you ___ me your hammer?", "optionen": ["borrow", "borrowing", "lend"], "richtig": 2, "warum": "Du bekommst den Hammer, der andere verleiht ihn: „lend“." },
+    { "t": "wahl", "frage": "Water is coming out of the wall. Who do you call?", "optionen": ["a nurse", "a pupil", "a plumber"], "richtig": 2 },
+    { "t": "luecke", "satz": "Hello? Is ___ at home?", "loesung": ["anyone", "anybody", "someone", "somebody"], "hilfe": "jemand" },
+    { "t": "luecke", "satz": "I can't find my glasses ___.", "loesung": ["anywhere"], "hilfe": "nirgends", "warum": "„Can't“ verneint schon, deshalb „anywhere“ und nicht „nowhere“." },
+    { "t": "luecke", "satz": "Please turn ___ the light when you leave.", "loesung": ["off", "out"], "hilfe": "ausschalten" },
+    { "t": "luecke", "satz": "Would you ___ something to drink?", "loesung": ["like"], "hilfe": "höfliches Angebot", "warum": "„Would you like“ heißt „möchten Sie“." },
+    { "t": "ordnen", "de": "Könntest du mir helfen?", "satz": "Could you give me a hand?", "stoerer": ["to"] },
+    { "t": "ordnen", "de": "Niemand hat das Geräusch gehört.", "satz": "Nobody heard the noise.", "stoerer": ["didn't"], "warum": "„Nobody“ verneint den Satz schon." },
+    { "t": "ordnen", "de": "Darf ich mir Ihre Leiter ausleihen?", "satz": "May I borrow your ladder?", "stoerer": ["lend"] },
+    { "t": "uebersetzen", "de": "Könnten Sie mir bitte helfen?", "en": ["Could you help me, please?", "Could you please help me?", "Could you give me a hand, please?", "Could you please give me a hand?", "Would you help me, please?", "Would you please help me?"] },
+    { "t": "uebersetzen", "de": "Jemand hat mein Fahrrad gestohlen.", "en": ["Someone has stolen my bike.", "Somebody has stolen my bike.", "Someone stole my bike.", "Somebody stole my bike.", "Someone has stolen my bicycle.", "Someone stole my bicycle.", "Somebody has stolen my bicycle.", "Somebody stole my bicycle."] },
+    { "t": "uebersetzen", "de": "Ich habe nichts gehört.", "en": ["I did not hear anything.", "I heard nothing.", "I have not heard anything.", "I have heard nothing."] },
+    { "t": "uebersetzen", "de": "Möchten Sie etwas trinken?", "en": ["Would you like something to drink?", "Would you like to drink something?", "Would you like a drink?", "Would you like anything to drink?", "Do you want something to drink?", "Do you want to drink something?", "Would you like to have something to drink?"] },
+    { "t": "fehler", "satz": "I don't know nobody in this house.", "richtig": ["I don't know anybody in this house.", "I don't know anyone in this house.", "I know nobody in this house.", "I know no one in this house."], "warum": "Zwei Verneinungen in einem Satz sind eine zu viel." },
+    { "t": "fehler", "satz": "Can you borrow me ten pounds?", "richtig": ["Can you lend me ten pounds?", "Can I borrow ten pounds?", "Can I borrow ten pounds from you?"], "warum": "„Borrow“ heißt sich etwas leihen, „lend“ heißt jemandem etwas leihen." },
+    { "t": "umformen", "aufgabe": "Mach daraus eine höfliche Bitte mit „could you“.", "satz": "Take out the rubbish.", "loesung": ["Could you take out the rubbish?", "Could you take out the rubbish, please?", "Could you please take out the rubbish?", "Could you take the rubbish out?", "Could you take the rubbish out, please?", "Could you please take the rubbish out?"] }
+  ],
+  "dialog": {
+    "titel": "Water everywhere",
+    "ort": "Sonntagmorgen in Mias Küche. Es tropft, dann rauscht es.",
+    "zeilen": [
+      { "wer": "mia", "en": "Tom! Could you give me a hand? There's something wrong with my tap!", "de": "Tom! Könntest du mir helfen? Mit meinem Wasserhahn stimmt etwas nicht!" },
+      { "wer": "tom", "en": "Don't worry, I'm a mechanic. May I have a look?", "de": "Keine Sorge, ich bin Mechaniker. Darf ich mal sehen?" },
+      { "wer": "mia", "en": "Yes, please! Would you like a screwdriver?", "de": "Ja, bitte! Möchtest du einen Schraubenzieher?" },
+      { "wer": "tom", "en": "No, thanks. First I'll turn off the water. It's this one here, I think.", "de": "Nein, danke. Zuerst drehe ich das Wasser ab. Das ist der hier, glaube ich." },
+      { "wer": "mia", "en": "Tom! Now there's water everywhere!", "de": "Tom! Jetzt ist überall Wasser!" },
+      { "wer": "tom", "en": "That's strange. Bikes never do that. Is there a bucket anywhere?", "de": "Das ist seltsam. Fahrräder machen so was nie. Gibt es hier irgendwo einen Eimer?" },
+      { "wer": "mia", "en": "Under the table! Could you hold it, please? No, the other way!", "de": "Unter dem Tisch! Könntest du ihn bitte halten? Nein, andersherum!" },
+      { "wer": "grace", "en": "Hello? Is anyone at home? There's water coming into my kitchen!", "de": "Hallo? Ist jemand zu Hause? Bei mir läuft Wasser in die Küche!" },
+      { "wer": "mia", "en": "Grace! I'm so sorry! Do you know a good plumber?", "de": "Grace! Das tut mir so leid! Kennst du einen guten Klempner?" },
+      { "wer": "grace", "en": "You don't need anyone on a Sunday. Tom, would you move, please?", "de": "Am Sonntag braucht ihr niemanden. Tom, würdest du bitte Platz machen?" },
+      { "wer": "tom", "en": "Be careful, Grace, that's very difficult and ... oh. It has stopped.", "de": "Vorsicht, Grace, das ist sehr schwierig und ... oh. Es hat aufgehört." },
+      { "wer": "mia", "en": "What did you do?", "de": "Was hast du gemacht?" },
+      { "wer": "grace", "en": "Nothing special. I turned it to the right. Someone turned it to the left.", "de": "Nichts Besonderes. Ich habe nach rechts gedreht. Jemand hat nach links gedreht." },
+      { "wer": "tom", "en": "Hm. Nobody ever tells me anything.", "de": "Hm. Mir sagt ja nie jemand was." }
+    ],
+    "fragen": [
+      { "frage": "Why does Mia call Tom?", "optionen": ["There's a problem with her tap.", "She needs a screwdriver.", "Her washing machine is broken."], "richtig": 0 },
+      { "frage": "What happens after Tom's first try?", "optionen": ["The water stops.", "There's more water.", "The light goes off."], "richtig": 1 },
+      { "frage": "Why does Grace come?", "optionen": ["She wants to borrow a bucket.", "She heard Tom sing.", "There's water in her kitchen."], "richtig": 2 },
+      { "frage": "How does Grace solve the problem?", "optionen": ["She turns something to the right.", "She calls a plumber.", "She uses Tom's tools."], "richtig": 0 }
+    ]
+  },
+  "lesen": {
+    "titel": "No water on Thursday",
+    "art": "Aushang des Vermieters",
+    "absaetze": [
+      "Dear all, there's a leak somewhere on the second floor. On Thursday 7 May, someone from Clear Pipes will come and repair it. There won't be any water between 9 am and 1 pm.",
+      "Could everyone please do three things? First, turn off your washing machine before nine. Second, fill a bucket with water for the toilet. Third, don't leave anything in front of the door to the cellar.",
+      "Nobody has to stay at home. But the plumber has to look at the pipes in flats 3 and 4. Would you please leave your keys with Helen in flat 1?",
+      "And one more thing: there's an old sofa in the hall and nobody can get past it. Could someone please take it somewhere else? Thank you for your help. Mr Pike"
+    ],
+    "hilfe": [{ "en": "leak", "de": "undichte Stelle" }, { "en": "second floor", "de": "zweiter Stock" }, { "en": "fill", "de": "füllen" }, { "en": "cellar", "de": "Keller" }, { "en": "hall", "de": "Hausflur" }, { "en": "get past", "de": "vorbeikommen an" }],
+    "fragen": [
+      { "frage": "What's the problem in the house?", "optionen": ["Someone lost their keys.", "There's a leak.", "The lift is broken."], "richtig": 1 },
+      { "frage": "Why does everyone need a bucket of water?", "optionen": ["for the toilet", "for the washing machine", "for the plumber"], "richtig": 0 },
+      { "frage": "Who has to leave a key with Helen?", "optionen": ["everyone in the house", "the plumber", "the people in flats 3 and 4"], "richtig": 2 },
+      { "frage": "What does Mr Pike want to change in the hall?", "optionen": ["the light", "the sofa", "the door"], "richtig": 1 }
+    ]
+  },
+  "aussprache": {
+    "titel": "Höflich klingen: die Stimme am Satzende",
+    "erklaerung": "Bei Bitten mit „could“ und „would“ geht die Stimme am Ende nach oben. Bleibt sie flach oder fällt sie ab, klingt es wie ein Befehl. „Could you“ verschmilzt zu „kudscha“, das „l“ ist stumm.",
+    "saetze": ["Could you help me, please?", "May I come in?", "Would you like some tea?", "Could I borrow your ladder?"]
+  },
+  "sprechen": {
+    "situation": "Du willst ein Bild aufhängen, hast aber kein Werkzeug. Du klingelst bei deiner Nachbarin.",
+    "deineRolle": "Du bittest höflich um Werkzeug und um Hilfe.",
+    "rolleKi": "You are Helen, a kind older neighbour with a big toolbox. You want to know what the visitor needs, why, and when you will get it back. You also need help: a light bulb in your kitchen is broken and you can't reach it.",
+    "start": "Oh, hello! Is everything all right?",
+    "aufgaben": ["Sag, was du vorhast und was dir fehlt.", "Bitte darum, dir etwas auszuleihen.", "Biete Helen deine Hilfe an."],
+    "redemittel": [
+      { "en": "Could you give me a hand?", "de": "Könnten Sie mir helfen?" },
+      { "en": "May I borrow your hammer?", "de": "Darf ich mir Ihren Hammer ausleihen?" },
+      { "en": "I don't have any nails.", "de": "Ich habe keine Nägel." },
+      { "en": "I'll bring it back tonight.", "de": "Ich bringe ihn heute Abend zurück." },
+      { "en": "Is there anything I can do for you?", "de": "Kann ich etwas für Sie tun?" },
+      { "en": "Thank you, that's very kind.", "de": "Danke, das ist sehr nett." }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "In deiner Wohnung ist etwas kaputt. Schreib deinem Vermieter eine höfliche Nachricht.",
+    "punkte": ["Beschreib, was kaputt ist und seit wann du es weißt.", "Sag, was du schon versucht hast.", "Bitte höflich um eine Reparatur.", "Schreib, wann du zu Hause bist."],
+    "woerter": 60,
+    "muster": "Dear Mr Pike, there's something wrong with the washing machine in flat 4. It started to leak yesterday evening and there was water everywhere. I turned it off and put a bucket under it, but I can't find the problem anywhere. Could you please send someone this week? I'm at home every day after five, and my neighbour Tom has a key. Thank you for your help. Mia Brandt"
+  }
+}

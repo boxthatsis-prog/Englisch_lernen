@@ -1,0 +1,148 @@
+{
+  "stufe": "b1",
+  "nr": 9,
+  "titel": "What have you been doing?",
+  "thema": "Umwelt und Engagement",
+  "ziele": ["Du sagst, was du schon länger machst.", "Du sprichst über Umwelt und Engagement in deiner Gegend.", "Du lädst andere zum Mitmachen ein."],
+  "woerter": [
+    { "en": "environment", "de": "Umwelt", "auchDe": ["Umgebung"], "art": "n", "satz": "Cars are bad for the environment.", "satzDe": "Autos sind schlecht für die Umwelt.", "tipp": "Immer mit „the“, wenn die Natur gemeint ist." },
+    { "en": "pollution", "de": "Verschmutzung", "auchDe": ["Umweltverschmutzung"], "art": "n", "satz": "Air pollution is a problem in big cities.", "satzDe": "Luftverschmutzung ist in Großstädten ein Problem." },
+    { "en": "litter", "de": "Abfall", "auchDe": ["Müll"], "auchEn": ["rubbish", "garbage", "trash", "waste"], "art": "n", "satz": "There's litter all over the beach.", "satzDe": "Am ganzen Strand liegt Abfall.", "tipp": "Müll, der draußen herumliegt. Im Eimer ist es „rubbish“." },
+    { "en": "recycle", "de": "wiederverwerten", "auchDe": ["recyceln"], "art": "v", "satz": "We recycle paper, glass and plastic.", "satzDe": "Wir verwerten Papier, Glas und Plastik wieder.", "bild": "♻️" },
+    { "en": "climate change", "de": "Klimawandel", "art": "n", "satz": "My pupils want to talk about climate change.", "satzDe": "Meine Schüler wollen über den Klimawandel sprechen." },
+    { "en": "reduce", "de": "verringern", "auchDe": ["reduzieren", "senken"], "auchEn": ["cut", "lower"], "art": "v", "satz": "We want to reduce our energy costs.", "satzDe": "Wir wollen unsere Energiekosten verringern." },
+    { "en": "reuse", "de": "wiederverwenden", "auchDe": ["noch einmal benutzen"], "art": "v", "satz": "You can reuse these bottles.", "satzDe": "Diese Flaschen kann man wiederverwenden." },
+    { "en": "throw away", "de": "wegwerfen", "auchDe": ["wegschmeißen"], "art": "v", "satz": "Don't throw that chair away!", "satzDe": "Wirf den Stuhl nicht weg!", "tipp": "throw, threw, thrown" },
+    { "en": "volunteer", "de": "Freiwilliger", "auchDe": ["Freiwillige", "Ehrenamtlicher", "Ehrenamtliche", "ehrenamtlicher Helfer", "freiwilliger Helfer"], "art": "n", "satz": "We need twenty volunteers for Saturday.", "satzDe": "Wir brauchen für Samstag zwanzig Freiwillige." },
+    { "en": "campaign", "de": "Kampagne", "art": "n", "satz": "The campaign against plastic bags was a success.", "satzDe": "Die Kampagne gegen Plastiktüten war ein Erfolg." },
+    { "en": "sign up", "de": "sich anmelden", "auchEn": ["register"], "art": "v", "satz": "Forty people have signed up for Saturday.", "satzDe": "Vierzig Leute haben sich für Samstag angemeldet." },
+    { "en": "community", "de": "Gemeinschaft", "auchDe": ["Gemeinde"], "art": "n", "satz": "The garden belongs to the whole community.", "satzDe": "Der Garten gehört der ganzen Gemeinschaft." },
+    { "en": "donate", "de": "spenden", "art": "v", "satz": "Local shops donated food and drinks.", "satzDe": "Läden aus der Gegend haben Essen und Getränke gespendet." },
+    { "en": "raise money", "de": "Geld sammeln", "auchDe": ["Spenden sammeln"], "auchEn": ["collect money"], "art": "wendung", "satz": "The children raised money for a new bus.", "satzDe": "Die Kinder haben Geld für einen neuen Bus gesammelt." },
+    { "en": "protect", "de": "schützen", "art": "v", "satz": "We must protect our rivers.", "satzDe": "Wir müssen unsere Flüsse schützen." },
+    { "en": "wildlife", "de": "Tierwelt", "auchDe": ["Tier- und Pflanzenwelt", "wild lebende Tiere", "Wildtiere"], "art": "n", "satz": "There's a lot of wildlife by the canal.", "satzDe": "Am Kanal gibt es eine reiche Tierwelt.", "tipp": "Ohne „a“ und ohne Mehrzahl." },
+    { "en": "solar panel", "de": "Solarmodul", "auchDe": ["Solarzelle", "Solaranlage", "Solarplatte"], "art": "n", "satz": "The school has solar panels on the roof.", "satzDe": "Die Schule hat Solarmodule auf dem Dach." },
+    { "en": "take part in", "de": "teilnehmen an", "auchDe": ["mitmachen bei", "sich beteiligen an"], "auchEn": ["participate in"], "art": "v", "satz": "Would you like to take part in our project?", "satzDe": "Möchtest du an unserem Projekt teilnehmen?" },
+    { "en": "make a difference", "de": "etwas bewirken", "auchDe": ["einen Unterschied machen"], "art": "wendung", "satz": "Small changes can make a difference.", "satzDe": "Kleine Änderungen können etwas bewirken." },
+    { "en": "get involved", "de": "sich engagieren", "auchDe": ["mitmachen", "sich einbringen"], "art": "wendung", "satz": "How can I get involved?", "satzDe": "Wie kann ich mich engagieren?" },
+    { "en": "support", "de": "unterstützen", "art": "v", "satz": "My boss supports the project.", "satzDe": "Meine Chefin unterstützt das Projekt." },
+    { "en": "be aware of", "de": "sich bewusst sein", "auchDe": ["wissen von", "etwas wissen"], "art": "wendung", "satz": "Most people are aware of the problem.", "satzDe": "Die meisten sind sich des Problems bewusst." },
+    { "en": "harmful", "de": "schädlich", "auchEn": ["damaging", "bad"], "art": "adj", "satz": "Plastic is harmful to fish and birds.", "satzDe": "Plastik ist schädlich für Fische und Vögel." },
+    { "en": "packaging", "de": "Verpackung", "art": "n", "satz": "This product has too much packaging.", "satzDe": "Dieses Produkt hat zu viel Verpackung." },
+    { "en": "lately", "de": "in letzter Zeit", "auchDe": ["neuerdings"], "auchEn": ["recently"], "art": "adv", "satz": "Have you seen Tom lately?", "satzDe": "Hast du Tom in letzter Zeit gesehen?", "tipp": "„Zu spät“ heißt „late“: You're late." }
+  ],
+  "grammatik": {
+    "titel": "Seit wann schon? have been doing",
+    "erklaerung": [
+      "Diese Form heißt **present perfect continuous**. Du bildest sie mit *have been* oder *has been* und der *-ing*-Form: *I've been waiting.* *She's been working.*",
+      "Du brauchst sie, wenn etwas früher begonnen hat und **noch andauert**. Im Deutschen steht dafür die Gegenwart mit „seit“ oder „schon“: *I've been learning English for two years.* heißt „Ich lerne seit zwei Jahren Englisch.“",
+      "**for** steht vor einer Dauer (*for two hours*), **since** vor einem Zeitpunkt (*since Monday*). Beide heißen auf Deutsch „seit“.",
+      "Du nimmst die Form auch, wenn etwas **gerade erst aufgehört** hat und man die Folgen sieht: *You're all wet. Have you been swimming?*",
+      "*I've been cleaning the kitchen* betont die Tätigkeit. *I've cleaned the kitchen* betont das Ergebnis: Sie ist jetzt sauber. Wenn du zählst, geht nur die einfache Form: *We've collected 40 bags.*",
+      "Verben wie *know*, *be*, *like* und *have* (besitzen) stehen hier nicht mit *-ing*: *I've known her for years.*"
+    ],
+    "tabelle": { "kopf": ["Tätigkeit", "Ergebnis"], "zeilen": [["I've been reading your book.", "I've read your book."], ["She's been writing emails all day.", "She's written ten emails."], ["We've been collecting litter.", "We've collected 40 bags."]] },
+    "beispiele": [
+      { "en": "How long have you been learning English?", "de": "Wie lange lernst du schon Englisch?" },
+      { "en": "She's been working there since May.", "de": "Sie arbeitet seit Mai dort." },
+      { "en": "It's been raining all day.", "de": "Es regnet schon den ganzen Tag." },
+      { "en": "I'm dirty because I've been working in the garden.", "de": "Ich bin schmutzig, weil ich im Garten gearbeitet habe." },
+      { "en": "I've known Tom for over a year.", "de": "Ich kenne Tom seit über einem Jahr." }
+    ],
+    "fallen": [
+      { "falsch": "I live here since two years.", "richtig": "I've been living here for two years.", "warum": "Was bis jetzt andauert, braucht „have been“. Vor einer Dauer steht „for“." },
+      { "falsch": "How long are you waiting?", "richtig": "How long have you been waiting?", "warum": "Du fragst nach der Zeit von früher bis jetzt. Die deutsche Gegenwart passt hier nicht." },
+      { "falsch": "I've been knowing her for years.", "richtig": "I've known her for years.", "warum": "„Know“ steht nie mit -ing." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "There you are! I ___ for you for an hour!", "optionen": ["am waiting", "have been waiting", "wait"], "richtig": 1, "warum": "Das Warten dauert schon eine Stunde, also „have been waiting“." },
+    { "t": "wahl", "frage": "She has been working here ___ 2019.", "optionen": ["since", "for", "from"], "richtig": 0, "warum": "2019 ist ein Zeitpunkt, also „since“." },
+    { "t": "wahl", "frage": "You're covered in paint! What ___?", "optionen": ["do you do", "are you done", "have you been doing"], "richtig": 2, "warum": "Man sieht die Folgen von etwas, das gerade erst aufgehört hat." },
+    { "t": "wahl", "frage": "I ___ her for ten years.", "optionen": ["have known", "know", "have been knowing"], "richtig": 0, "warum": "„Know“ steht nicht mit -ing, und die Gegenwart geht mit „for ten years“ nicht." },
+    { "t": "luecke", "satz": "It has been ___ since this morning.", "loesung": ["raining"], "hilfe": "rain" },
+    { "t": "luecke", "satz": "We've been living here ___ three years.", "loesung": ["for"], "hilfe": "seit", "warum": "Drei Jahre sind eine Dauer, also „for“." },
+    { "t": "luecke", "satz": "How long have you ___ learning English?", "loesung": ["been"], "hilfe": "be" },
+    { "t": "luecke", "satz": "My back hurts because I ___ in the garden since ten o'clock.", "loesung": ["have been working", "have worked"], "hilfe": "work, dauert noch an" },
+    { "t": "ordnen", "de": "Wie lange wartest du schon?", "satz": "How long have you been waiting?", "stoerer": ["since"] },
+    { "t": "ordnen", "de": "Wir sammeln seit acht Uhr Müll.", "satz": "We've been collecting litter since eight o'clock.", "auch": ["Since eight o'clock we've been collecting litter."], "stoerer": ["for"], "warum": "Acht Uhr ist ein Zeitpunkt, also „since“." },
+    { "t": "ordnen", "de": "Hast du in letzter Zeit viel gearbeitet?", "satz": "Have you been working a lot lately?", "auch": ["Have you lately been working a lot?"], "stoerer": ["did"] },
+    { "t": "uebersetzen", "de": "Wie kann ich mitmachen?", "en": ["How can I get involved?", "How can I take part?", "How can I join in?", "How can I join?", "How can I participate?"] },
+    { "t": "uebersetzen", "de": "Ich lerne seit zwei Jahren Englisch.", "en": ["I have been learning English for two years.", "I have been studying English for two years.", "For two years I have been learning English.", "I have been learning English for 2 years.", "I have been studying English for 2 years.", "I have studied English for two years.", "For two years I have been studying English."], "warum": "Die deutsche Gegenwart mit „seit“ wird zu „have been learning“." },
+    { "t": "uebersetzen", "de": "Es regnet seit gestern.", "en": ["It has been raining since yesterday."] },
+    { "t": "uebersetzen", "de": "Sie kennen sich seit vielen Jahren.", "en": ["They have known each other for many years.", "They have known one another for many years.", "They have known each other for years.", "You have known each other for many years.", "You have known each other for years."], "warum": "„Know“ steht in der einfachen Form." },
+    { "t": "fehler", "satz": "I am living here since 2020.", "richtig": ["I have been living here since 2020.", "I have lived here since 2020."], "warum": "Mit „since“ schaust du von früher bis jetzt, also „have been living“." },
+    { "t": "fehler", "satz": "She has been working here since five years.", "richtig": ["She has been working here for five years.", "She has worked here for five years."], "warum": "Fünf Jahre sind eine Dauer, also „for“." },
+    { "t": "umformen", "aufgabe": "Mach aus beiden Sätzen einen. Beginne mit „She has“ und benutze „for“.", "satz": "She started working here two years ago. She still works here.", "loesung": ["She has been working here for two years.", "She has worked here for two years."] }
+  ],
+  "dialog": {
+    "titel": "Sixty bags and a frying pan",
+    "ort": "Samstagnachmittag. Mia und Tom sitzen vor dem Haus, als Grace voller Schlamm nach Hause kommt.",
+    "zeilen": [
+      { "wer": "mia", "en": "Grace! You're covered in mud. What have you been doing?", "de": "Grace! Du bist ja voller Schlamm. Was hast du denn gemacht?" },
+      { "wer": "grace", "en": "We've been cleaning the river since eight o'clock. It's a new project with my school.", "de": "Wir räumen seit acht Uhr den Fluss auf. Das ist ein neues Projekt mit meiner Schule." },
+      { "wer": "tom", "en": "Have you been swimming in it?", "de": "Bist du darin geschwommen?" },
+      { "wer": "grace", "en": "Nearly. But we've collected sixty bags of litter so far.", "de": "Fast. Aber wir haben bisher sechzig Säcke Müll gesammelt." },
+      { "wer": "mia", "en": "Sixty! What did you find?", "de": "Sechzig! Was habt ihr gefunden?" },
+      { "wer": "grace", "en": "Bottles, packaging, three shopping trolleys and a big sign.", "de": "Flaschen, Verpackungen, drei Einkaufswagen und ein großes Schild." },
+      { "wer": "tom", "en": "What kind of sign?", "de": "Was für ein Schild?" },
+      { "wer": "grace", "en": "It says “Please keep our river clean”.", "de": "Darauf steht: „Bitte halten Sie unseren Fluss sauber.“" },
+      { "wer": "mia", "en": "Wonderful. And how many volunteers have signed up?", "de": "Wunderbar. Und wie viele Freiwillige haben sich angemeldet?" },
+      { "wer": "grace", "en": "Eleven children, six parents and my mother. But we need a way to move all those bags.", "de": "Elf Kinder, sechs Eltern und meine Mutter. Aber wir müssen die ganzen Säcke irgendwie wegbringen." },
+      { "wer": "mia", "en": "I've been looking for a good test for our cargo bikes. What about tomorrow?", "de": "Ich suche schon länger nach einem guten Test für unsere Lastenräder. Wie wäre es mit morgen?" },
+      { "wer": "grace", "en": "You're an angel! Oh, and Tom, we also found this frying pan. Isn't it yours?", "de": "Du bist ein Engel! Ach, und Tom, wir haben auch diese Bratpfanne gefunden. Ist das nicht deine?" },
+      { "wer": "tom", "en": "Yes! I've been looking for it for months! How did it get into the river?", "de": "Ja! Die suche ich seit Monaten! Wie ist die denn in den Fluss gekommen?" },
+      { "wer": "mia", "en": "No idea. I only put it in the bin.", "de": "Keine Ahnung. Ich habe sie nur in den Müll geworfen." }
+    ],
+    "fragen": [
+      { "frage": "When did Grace start cleaning the river?", "optionen": ["at eight o'clock", "two hours ago", "yesterday"], "richtig": 0 },
+      { "frage": "What does the sign say?", "optionen": ["You can't swim here.", "Keep the river clean.", "This way to the school."], "richtig": 1 },
+      { "frage": "How does Mia want to help?", "optionen": ["She wants to wash the bags.", "She wants to call the parents.", "She wants to bring the cargo bikes."], "richtig": 2 },
+      { "frage": "What did Mia do with Tom's frying pan?", "optionen": ["She threw it away.", "She sold it.", "She lent it to Grace."], "richtig": 0 }
+    ]
+  },
+  "lesen": {
+    "titel": "News from the river",
+    "art": "Rundbrief einer Umweltgruppe",
+    "absaetze": [
+      "Dear friends, it's been a busy spring! We've been cleaning the river every Saturday since March, and you can already see the difference. So far, we've collected 340 bags of litter, 17 shopping trolleys and a wedding dress. If it's yours, please call us.",
+      "The wildlife is coming back too. Pupils from Hill Road School have been counting birds for ten weeks. Last month, they saw a kingfisher for the first time in years.",
+      "But there's still a problem. Somebody has been throwing building waste into the water near the old mill, always at night. It's harmful to fish and dangerous for children. We've told the council, and they've been investigating since April. If you've noticed anything, please get in touch.",
+      "How can you get involved? Come to our next clean-up on Saturday 14 June at 9 a.m. We meet at the footbridge. We'll bring gloves and bags; you only need old shoes. You can also donate. Since January, we've been saving up for a small boat. It costs £2,000, and we've already raised £1,150.",
+      "And tell your neighbours! Most of our volunteers came because a friend had asked them. Thank you for your support! Grace Okafor and the team"
+    ],
+    "hilfe": [{ "en": "shopping trolley", "de": "Einkaufswagen" }, { "en": "pupil", "de": "Schüler" }, { "en": "kingfisher", "de": "Eisvogel" }, { "en": "building waste", "de": "Bauschutt" }, { "en": "mill", "de": "Mühle" }, { "en": "footbridge", "de": "Fußgängerbrücke" }, { "en": "gloves", "de": "Handschuhe" }],
+    "fragen": [
+      { "frage": "What have the pupils been doing?", "optionen": ["collecting shopping trolleys", "counting birds", "building a boat"], "richtig": 1 },
+      { "frage": "What is the problem near the old mill?", "optionen": ["Somebody leaves waste there at night.", "The bridge is dangerous.", "There are no fish any more."], "richtig": 0 },
+      { "frage": "What should people bring on 14 June?", "optionen": ["gloves", "bags", "old shoes"], "richtig": 2 },
+      { "frage": "How much money does the group still need for the boat?", "optionen": ["£850", "£1,150", "£2,000"], "richtig": 0, "warum": "2.000 minus 1.150 macht 850." }
+    ]
+  },
+  "aussprache": {
+    "titel": "Wörter verbinden: „been_eating“",
+    "erklaerung": "Endet ein Wort auf einem Konsonanten und beginnt das nächste mit einem Vokal, ziehst du beide zusammen. „Been eating“ klingt wie „bee-neating“. Im Deutschen machst du dazwischen eine winzige Pause, im Englischen nicht. „Have been“ ist dabei kurz und unbetont.",
+    "saetze": ["I've been eating all evening.", "She's been out in the rain.", "We've been asking a lot of people.", "How long have you been at home?"]
+  },
+  "sprechen": {
+    "situation": "In deiner Stadt wird am Samstag ein Park aufgeräumt. An einem Infostand spricht dich ein Freiwilliger an.",
+    "deineRolle": "Du bist neugierig, hast aber wenig Zeit.",
+    "rolleKi": "You are Leo, an enthusiastic volunteer at a stand in the city centre. Your group has been looking after a park for three years and needs people for Saturday. You answer questions, ask what the other person does for the environment and try to persuade them in a friendly way.",
+    "start": "Hi there! Have you got a minute for our park?",
+    "aufgaben": ["Frag, seit wann die Gruppe das schon macht und was sie erreicht hat.", "Erzähl, was du selbst für die Umwelt tust.", "Sag für Samstag zu oder lehn freundlich ab und nenn den Grund."],
+    "redemittel": [
+      { "en": "How long have you been doing this?", "de": "Wie lange macht ihr das schon?" },
+      { "en": "What have you done so far?", "de": "Was habt ihr bisher geschafft?" },
+      { "en": "I've been trying to use less plastic.", "de": "Ich versuche schon länger, weniger Plastik zu benutzen." },
+      { "en": "How can I get involved?", "de": "Wie kann ich mitmachen?" },
+      { "en": "I'd love to help, but ...", "de": "Ich würde gern helfen, aber ..." },
+      { "en": "Count me in!", "de": "Ich bin dabei!" }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Schreib einen Aufruf für eine Aktion in deiner Nachbarschaft, zum Beispiel für einen Gemeinschaftsgarten.",
+    "punkte": ["Beschreib das Problem und seit wann es besteht.", "Schreib, was ihr schon länger macht oder plant.", "Sag, wen und was ihr braucht.", "Nenn Ort und Zeit für das erste Treffen."],
+    "woerter": 90,
+    "muster": "Dear neighbours, have you noticed the empty piece of land behind the bakery? People have been throwing rubbish there for years. We'd like to change that! Since April, six of us have been planning a community garden with vegetables, flowers and a few benches. The council supports the idea, and the bakery has donated £200. Now we need you! We're looking for volunteers who can dig, paint or bake a cake. Come to our first meeting on Monday at 7 p.m. in the school hall. Small steps can make a difference. Your neighbours from number 12"
+  }
+}

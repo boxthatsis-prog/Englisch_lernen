@@ -1,0 +1,148 @@
+{
+  "stufe": "bu",
+  "nr": 7,
+  "titel": "Please find attached",
+  "thema": "Angebote, Bestellungen, Rechnungen, Lieferung",
+  "ziele": ["Du fragst Preise an und verstehst ein Angebot.", "Du bestellst und klärst Lieferzeit und Zahlung.", "Du nennst Fristen so, dass niemand sie falsch versteht."],
+  "woerter": [
+    { "en": "quotation", "de": "Angebot", "auchDe": ["Preisangebot", "Kostenvoranschlag"], "auchEn": ["quote", "offer", "estimate"], "art": "n", "satz": "We've asked three painters for a quotation.", "satzDe": "Wir haben drei Maler um ein Angebot gebeten.", "tipp": "Das schriftliche Angebot mit Preisen. Kurz: „quote“. „Offer“ ist allgemeiner, auch ein Sonderangebot." },
+    { "en": "invoice", "de": "Rechnung", "auchEn": ["bill"], "art": "n", "satz": "Please put the order number on the invoice.", "satzDe": "Bitte schreiben Sie die Bestellnummer auf die Rechnung.", "tipp": "Unter Firmen „invoice“. Im Restaurant und für Strom „bill“." },
+    { "en": "purchase order", "de": "Bestellung", "auchDe": ["Bestellschein", "Auftrag"], "auchEn": ["order"], "art": "n", "satz": "We can't start without a signed purchase order.", "satzDe": "Ohne unterschriebene Bestellung können wir nicht anfangen.", "tipp": "Das offizielle Dokument, oft „PO“ abgekürzt." },
+    { "en": "delivery note", "de": "Lieferschein", "auchEn": ["packing slip"], "art": "n", "satz": "Check the delivery note before you sign it.", "satzDe": "Prüf den Lieferschein, bevor du ihn unterschreibst." },
+    { "en": "payment terms", "de": "Zahlungsbedingungen", "auchEn": ["terms of payment"], "art": "n", "satz": "Our payment terms are 30 days after delivery.", "satzDe": "Unsere Zahlungsbedingungen: 30 Tage nach Lieferung." },
+    { "en": "bulk discount", "de": "Mengenrabatt", "auchEn": ["quantity discount", "volume discount"], "art": "n", "satz": "Is there a bulk discount if we take two hundred?", "satzDe": "Gibt es einen Mengenrabatt, wenn wir zweihundert nehmen?" },
+    { "en": "VAT", "de": "Mehrwertsteuer", "auchDe": ["Umsatzsteuer", "MwSt."], "auchEn": ["value added tax"], "art": "n", "satz": "All prices exclude VAT.", "satzDe": "Alle Preise sind ohne Mehrwertsteuer.", "tipp": "Kurz für „value added tax“. In den USA gibt es stattdessen „sales tax“." },
+    { "en": "deposit", "de": "Anzahlung", "auchDe": ["Kaution"], "auchEn": ["down payment"], "art": "n", "satz": "The caterer wants a deposit of two hundred pounds.", "satzDe": "Der Partyservice möchte eine Anzahlung von zweihundert Pfund." },
+    { "en": "lead time", "de": "Lieferzeit", "auchDe": ["Vorlaufzeit", "Lieferfrist"], "auchEn": ["delivery time"], "art": "n", "satz": "The lead time for special colours is six weeks.", "satzDe": "Die Lieferzeit für Sonderfarben beträgt sechs Wochen." },
+    { "en": "sample", "de": "Muster", "auchDe": ["Probe", "Warenprobe", "Probestück"], "art": "n", "satz": "Could you send us a sample of the material?", "satzDe": "Könnten Sie uns ein Muster des Materials schicken?" },
+    { "en": "warehouse", "de": "Lager", "auchDe": ["Lagerhaus", "Lagerhalle"], "art": "n", "satz": "The new shelves are still in the warehouse.", "satzDe": "Die neuen Regale sind noch im Lager.", "tipp": "Falscher Freund: Das Warenhaus heißt „department store“." },
+    { "en": "customs", "de": "Zoll", "auchDe": ["Zollamt"], "art": "n", "satz": "The parcel has been stuck in customs for a week.", "satzDe": "Das Paket hängt seit einer Woche beim Zoll fest.", "tipp": "Immer mit s. „A custom“ ist ein Brauch." },
+    { "en": "quantity", "de": "Menge", "auchDe": ["Anzahl", "Stückzahl"], "auchEn": ["amount", "number"], "art": "n", "satz": "The quantity is right, but the colour is wrong.", "satzDe": "Die Menge stimmt, aber die Farbe ist falsch." },
+    { "en": "bank transfer", "de": "Überweisung", "auchDe": ["Banküberweisung"], "auchEn": ["transfer"], "art": "n", "satz": "Can I pay by bank transfer?", "satzDe": "Kann ich per Überweisung zahlen?" },
+    { "en": "amount", "de": "Betrag", "auchDe": ["Summe", "Menge"], "auchEn": ["sum", "total"], "art": "n", "satz": "The full amount will be taken from your account.", "satzDe": "Der volle Betrag wird von Ihrem Konto abgebucht." },
+    { "en": "dispatch", "de": "versenden", "auchDe": ["verschicken", "abschicken"], "auchEn": ["ship", "send", "send out"], "art": "v", "satz": "Your order was dispatched this morning.", "satzDe": "Ihre Bestellung wurde heute Morgen versandt." },
+    { "en": "charge", "de": "berechnen", "auchDe": ["in Rechnung stellen", "verlangen"], "auchEn": ["bill"], "art": "v", "satz": "They charge ten pounds for express delivery.", "satzDe": "Für die Expresslieferung berechnen sie zehn Pfund." },
+    { "en": "place an order", "de": "eine Bestellung aufgeben", "auchDe": ["bestellen"], "auchEn": ["order", "make an order"], "art": "wendung", "satz": "If you place an order today, it'll arrive on Friday.", "satzDe": "Wenn Sie heute eine Bestellung aufgeben, kommt sie am Freitag an." },
+    { "en": "valid", "de": "gültig", "art": "adj", "satz": "This price is only valid until Sunday.", "satzDe": "Dieser Preis ist nur bis Sonntag gültig." },
+    { "en": "due", "de": "fällig", "auchEn": ["payable"], "art": "adj", "satz": "The rent is due on the first of the month.", "satzDe": "Die Miete ist am Ersten des Monats fällig." },
+    { "en": "overdue", "de": "überfällig", "auchEn": ["past due"], "art": "adj", "satz": "Your last invoice is two weeks overdue.", "satzDe": "Ihre letzte Rechnung ist seit zwei Wochen überfällig." },
+    { "en": "in stock", "de": "auf Lager", "auchDe": ["vorrätig", "lieferbar"], "auchEn": ["available"], "art": "wendung", "satz": "We only have two of these lamps in stock.", "satzDe": "Von diesen Lampen haben wir nur zwei auf Lager.", "tipp": "Das Gegenteil heißt „out of stock“." },
+    { "en": "free of charge", "de": "kostenlos", "auchDe": ["gratis", "kostenfrei", "umsonst"], "auchEn": ["free", "for free"], "art": "wendung", "satz": "Changes are free of charge until the day before.", "satzDe": "Änderungen sind bis zum Tag davor kostenlos." },
+    { "en": "net", "de": "netto", "art": "adj", "satz": "The net price is £80, plus VAT.", "satzDe": "Der Nettopreis beträgt 80 Pfund, zuzüglich Mehrwertsteuer.", "tipp": "Das Gegenteil, brutto, heißt „gross“." },
+    { "en": "Please find attached ...", "de": "Im Anhang finden Sie ...", "auchDe": ["Anbei erhalten Sie ...", "Anbei finden Sie ...", "Anbei sende ich Ihnen ..."], "auchEn": ["I have attached ...", "Attached you will find ...", "Attached is ..."], "art": "wendung", "satz": "Please find attached our quotation for the new windows.", "satzDe": "Im Anhang finden Sie unser Angebot für die neuen Fenster.", "tipp": "Förmlich. Locker schreibst du „I've attached ...“." }
+  ],
+  "grammatik": {
+    "titel": "Fristen ohne Missverständnis: by, until, within, from",
+    "erklaerung": [
+      "Das deutsche „bis“ hat zwei Übersetzungen. **by** meint: spätestens dann ist es erledigt. *Please pay by Friday.*",
+      "**until** meint: Etwas dauert die ganze Zeit an und hört dann auf. *The offer is valid until Friday.* Probe: Passt „die ganze Zeit bis“, nimm „until“. Passt „spätestens bis“, nimm „by“.",
+      "**within** heißt „innerhalb von“: *within 30 days*. Mit **in** meinst du dagegen „in 30 Tagen“, also erst dann.",
+      "„Ab“ heißt **from**: *Our new prices apply from 1 May.*",
+      "„Spätestens“ steht hinten: *by Friday at the latest*. Zahlungen sind **due on** einem Tag oder **due within** einer Frist."
+    ],
+    "tabelle": { "kopf": ["Deutsch", "Wort", "Beispiel"], "zeilen": [["spätestens bis", "by", "Please order by Monday."], ["die ganze Zeit bis", "until", "We're closed until Monday."], ["innerhalb von", "within", "Pay within 14 days."], ["in (erst dann)", "in", "We'll deliver in two weeks."], ["ab", "from", "The new price applies from June."], ["fällig am", "due on", "The deposit is due on 3 May."]] },
+    "beispiele": [
+      { "en": "We need your purchase order by the end of the week.", "de": "Wir brauchen Ihre Bestellung bis Ende der Woche." },
+      { "en": "The quotation is valid until 30 June.", "de": "Das Angebot ist bis zum 30. Juni gültig." },
+      { "en": "The remaining amount is due within 30 days of delivery.", "de": "Der Restbetrag ist innerhalb von 30 Tagen nach Lieferung fällig." },
+      { "en": "Can you deliver by Thursday at the latest?", "de": "Können Sie spätestens bis Donnerstag liefern?" }
+    ],
+    "fallen": [
+      { "falsch": "Please pay until Friday.", "richtig": "Please pay by Friday.", "warum": "Eine Frist, die man einmal einhält, steht mit „by“." },
+      { "falsch": "I need it until latest Monday.", "richtig": "I need it by Monday at the latest.", "warum": "„Spätestens bis“ heißt „by ... at the latest“." },
+      { "falsch": "The price is valid by Sunday.", "richtig": "The price is valid until Sunday.", "warum": "Der Preis gilt die ganze Zeit, also „until“." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "Please pay the invoice ___ 31 May at the latest.", "optionen": ["until", "to", "by"], "richtig": 2, "warum": "Einmal erledigen, spätestens dann: „by“." },
+    { "t": "wahl", "frage": "The offer is valid ___ Friday. After that, the price goes up.", "optionen": ["until", "by", "within"], "richtig": 0, "warum": "Das Angebot gilt die ganze Zeit bis Freitag." },
+    { "t": "wahl", "frage": "Was ist ein „warehouse“?", "optionen": ["ein Kaufhaus", "ein Lager", "ein Zollamt"], "richtig": 1, "warum": "Das Kaufhaus heißt „department store“." },
+    { "t": "wahl", "frage": "Eine Kundin hätte vor drei Wochen zahlen müssen. Ihre Rechnung ist jetzt ...", "optionen": ["overdue", "valid", "in stock"], "richtig": 0 },
+    { "t": "luecke", "satz": "The goods will arrive ___ ten days.", "loesung": ["within"], "de": "Die Ware kommt innerhalb von zehn Tagen an." },
+    { "t": "luecke", "satz": "Our new prices apply ___ 1 January.", "loesung": ["from", "as of", "as from", "starting"], "de": "Unsere neuen Preise gelten ab dem 1. Januar." },
+    { "t": "luecke", "satz": "Delivery is free of ___ for orders over £50.", "loesung": ["charge"], "de": "Bei Bestellungen über 50 Pfund ist die Lieferung kostenlos." },
+    { "t": "luecke", "satz": "I'm on holiday ___ the end of the month.", "loesung": ["until", "till"], "de": "Ich bin bis Ende des Monats im Urlaub.", "warum": "Der Urlaub dauert die ganze Zeit an, also „until“." },
+    { "t": "ordnen", "de": "Wir brauchen die Muster spätestens bis Montag.", "satz": "We need the samples by Monday at the latest.", "stoerer": ["until"] },
+    { "t": "ordnen", "de": "Der Betrag ist innerhalb von 30 Tagen fällig.", "satz": "The amount is due within 30 days.", "stoerer": ["until"] },
+    { "t": "ordnen", "de": "Berechnen Sie etwas für die Lieferung?", "satz": "Do you charge for delivery?", "stoerer": ["cost"] },
+    { "t": "uebersetzen", "de": "Bitte bezahlen Sie bis Freitag.", "en": ["Please pay by Friday.", "Please make your payment by Friday.", "Please make the payment by Friday.", "Please make payment by Friday."], "warum": "Eine Frist steht mit „by“." },
+    { "t": "uebersetzen", "de": "Das Angebot gilt bis Ende Juni.", "en": ["The offer is valid until the end of June.", "The quotation is valid until the end of June.", "The quote is valid until the end of June.", "This offer is valid until the end of June.", "This quotation is valid until the end of June.", "This quote is valid until the end of June.", "The offer is valid till the end of June.", "The offer applies until the end of June.", "The offer runs until the end of June.", "The offer is good until the end of June."], "warum": "Es gilt die ganze Zeit, also „until“." },
+    { "t": "uebersetzen", "de": "Ich möchte eine Bestellung aufgeben.", "en": ["I would like to place an order.", "I want to place an order.", "I would like to make an order.", "I would like to put in an order."] },
+    { "t": "uebersetzen", "de": "Haben Sie dieses Modell auf Lager?", "en": ["Do you have this model in stock?", "Have you got this model in stock?", "Do you have that model in stock?", "Have you got that model in stock?", "Is this model in stock?", "Is that model in stock?"] },
+    { "t": "fehler", "satz": "Please send us your answer until Friday at the latest.", "richtig": ["Please send us your answer by Friday at the latest."], "warum": "„Spätestens bis“ heißt „by ... at the latest“." },
+    { "t": "fehler", "satz": "Please find attach our price list.", "richtig": ["Please find attached our price list.", "Please find our price list attached."], "warum": "Gemeint ist „angehängt“, also die Form mit -ed." },
+    { "t": "umformen", "aufgabe": "Sag dasselbe mit „free of charge“. Beginne mit „Repairs“.", "satz": "We don't charge for repairs.", "loesung": ["Repairs are free of charge.", "Repairs are done free of charge."] }
+  ],
+  "dialog": {
+    "titel": "Free of charge",
+    "ort": "Mias Büro in Bristol. Sie telefoniert mit Jack. In der Tür steht Tom mit einem Ladegerät.",
+    "zeilen": [
+      { "wer": "jack", "en": "I've got your quote in front of me, Mia. Can we go through it?", "de": "Ich habe Ihr Angebot vor mir, Mia. Können wir es durchgehen?" },
+      { "wer": "mia", "en": "Of course. That's forty bikes at $5,200 each, with a bulk discount of five per cent.", "de": "Natürlich. Das sind vierzig Räder zu je 5.200 Dollar, mit fünf Prozent Mengenrabatt." },
+      { "wer": "jack", "en": "I like the discount. I don't like the deposit. Thirty per cent is a lot of money.", "de": "Der Rabatt gefällt mir. Die Anzahlung nicht. Dreißig Prozent sind viel Geld." },
+      { "wer": "mia", "en": "It pays for the material. The rest isn't due until thirty days after delivery.", "de": "Damit bezahlen wir das Material. Der Rest ist erst dreißig Tage nach der Lieferung fällig." },
+      { "wer": "jack", "en": "OK. And when can I have them?", "de": "Gut. Und wann kann ich sie haben?" },
+      { "wer": "mia", "en": "If you place the order by Friday, we'll dispatch the bikes by the end of August.", "de": "Wenn Sie bis Freitag bestellen, versenden wir die Räder bis Ende August." },
+      { "wer": "jack", "en": "And then they'll sit in customs until Christmas?", "de": "Und dann stehen sie bis Weihnachten beim Zoll?" },
+      { "wer": "mia", "en": "Not if the paperwork is right. I'll check every page myself.", "de": "Nicht, wenn die Papiere stimmen. Ich prüfe jede Seite selbst." },
+      { "wer": "jack", "en": "What about the battery chargers? Do you charge for those?", "de": "Und die Ladegeräte für die Akkus? Kosten die extra?" },
+      { "wer": "mia", "en": "No. The chargers are free of charge.", "de": "Nein. Zu den Ladegeräten laden wir Sie ein." },
+      { "wer": "jack", "en": "You've been waiting all week to say that, haven't you?", "de": "Darauf haben Sie die ganze Woche gewartet, stimmt's?" },
+      { "wer": "tom", "en": "Mia, just a quick question about the plugs on those chargers ...", "de": "Mia, nur eine kurze Frage zu den Steckern an den Ladegeräten ..." },
+      { "wer": "mia", "en": "Not now, Tom, I'm on the phone! Sorry, Jack. You were saying?", "de": "Nicht jetzt, Tom, ich telefoniere! Entschuldigung, Jack. Sie wollten gerade sagen?" },
+      { "wer": "jack", "en": "I was saying yes. You'll have my purchase order by Friday.", "de": "Ich wollte Ja sagen. Meine Bestellung haben Sie bis Freitag." }
+    ],
+    "fragen": [
+      { "frage": "What doesn't Jack like about the quotation?", "optionen": ["the deposit", "the discount", "the lead time"], "richtig": 0 },
+      { "frage": "What does Jack have to do to get the bikes on time?", "optionen": ["pay the full amount now", "order by Friday", "collect them in Bristol"], "richtig": 1 },
+      { "frage": "What is Mia going to check herself?", "optionen": ["the batteries", "the warehouse", "the papers for customs"], "richtig": 2 },
+      { "frage": "What does Tom want to talk about?", "optionen": ["the price of the chargers", "the plugs", "his flight to Chicago"], "richtig": 1 }
+    ]
+  },
+  "lesen": {
+    "titel": "Quotation no. 2217",
+    "art": "Angebot",
+    "absaetze": [
+      "Tidewell Ltd, Bristol, 12 June. To: Lakeshore Delivery, Chicago. Dear Jack, thank you for your enquiry. We're pleased to offer you the following.",
+      "40 electric cargo bikes, model Carrier 2, each with one battery and one charger, at $5,200 per bike: $208,000. Bulk discount of 5 per cent: minus $10,400. Shipping and insurance from Bristol to Chicago: $9,500. Total: $207,100. All prices are net. Import duties and local taxes in the US are not included and are paid by the customer.",
+      "Delivery. The lead time is ten weeks from the date of your purchase order. If you place your order by 19 June, we'll dispatch the bikes by 31 August. Goods normally spend about three weeks at sea and a few days in customs. We'll send you the delivery note as soon as the container leaves our warehouse.",
+      "Payment terms. A deposit of 30 per cent ($62,130) is due when you place the order. The remaining amount is due within 30 days of delivery. Please pay by bank transfer and give the invoice number.",
+      "Service. Our mechanic will be in Chicago for the first week after delivery to put the bikes together and train your riders. This service is free of charge. Spare parts for the first six months are also included. Helmets, locks and repairs after accidents are not.",
+      "This quotation is valid until 30 June. If you have any questions, or if you'd like a sample of the rain cover, please give me a ring. We look forward to receiving your order. Kind regards, Mia Brandt"
+    ],
+    "hilfe": [{ "en": "shipping", "de": "Versand" }, { "en": "import duty", "de": "Einfuhrzoll" }, { "en": "goods", "de": "Waren" }, { "en": "at sea", "de": "auf See" }, { "en": "remaining", "de": "übrig, restlich" }, { "en": "lock", "de": "Schloss" }],
+    "fragen": [
+      { "frage": "What does the customer have to pay on top of the total?", "optionen": ["shipping and insurance", "spare parts for six months", "import duties and local taxes"], "richtig": 2 },
+      { "frage": "When is the rest of the money due?", "optionen": ["within 30 days of delivery", "when the order is placed", "before the bikes leave Bristol"], "richtig": 0 },
+      { "frage": "What does the mechanic do in the first week?", "optionen": ["He sells helmets and locks.", "He puts the bikes together and trains the riders.", "He repairs bikes after accidents."], "richtig": 1 },
+      { "frage": "What happens after 30 June?", "optionen": ["The bikes are dispatched.", "The deposit is due.", "The offer ends."], "richtig": 2 }
+    ]
+  },
+  "aussprache": {
+    "titel": "v und w auseinanderhalten",
+    "erklaerung": "Bei „v“ liegen die oberen Zähne auf der Unterlippe, und es summt: wie das deutsche w in „Wasser“. Bei „w“ berühren die Zähne nichts. Mach die Lippen rund wie bei „u“ und öffne sie schnell: warehouse, wheel.",
+    "paare": [["vest", "west"], ["vine", "wine"], ["veal", "wheel"], ["vet", "wet"], ["verse", "worse"]],
+    "saetze": ["VAT is not included.", "The invoice is valid until Wednesday.", "We have seven wheels in the warehouse.", "When will you deliver the wine?"]
+  },
+  "sprechen": {
+    "situation": "Dein Betrieb braucht 60 Arbeitsjacken mit Logo. Du rufst bei einem britischen Hersteller an.",
+    "deineRolle": "Du bist für den Einkauf zuständig. Du brauchst die Jacken in fünf Wochen und möchtest einen guten Preis.",
+    "rolleKi": "You are Megan, a sales adviser at a workwear company in Leeds. The normal price is £48 per jacket, the lead time is six weeks and the logo costs extra. Give information only when asked. Offer a 5 per cent discount for 50 or more jackets if the customer asks.",
+    "start": "Northern Workwear, Megan speaking. What can I do for you?",
+    "aufgaben": ["Sag, was du brauchst: Menge, Größe des Logos und Termin.", "Frag nach Preis, Mengenrabatt und Lieferzeit.", "Bitte um ein schriftliches Angebot bis zu einem festen Tag."],
+    "redemittel": [
+      { "en": "I'd like a quotation for ...", "de": "Ich hätte gern ein Angebot für ..." },
+      { "en": "Do you offer a bulk discount?", "de": "Bieten Sie einen Mengenrabatt an?" },
+      { "en": "What's the lead time?", "de": "Wie lang ist die Lieferzeit?" },
+      { "en": "We need them by ... at the latest.", "de": "Wir brauchen sie spätestens bis ..." },
+      { "en": "Is the logo included in the price?", "de": "Ist das Logo im Preis enthalten?" },
+      { "en": "Could you put that in writing for me?", "de": "Könnten Sie mir das schriftlich geben?" }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Du planst ein Firmenfest für 80 Personen und brauchst Tische, Bänke und ein Zelt. Bitte eine britische Verleihfirma um ein Angebot.",
+    "punkte": ["Sag, was du brauchst und für wann.", "Frag nach Preis, Lieferung und Rabatt.", "Nenn eine klare Frist für das Angebot.", "Schließ passend ab."],
+    "woerter": 110,
+    "muster": "Subject: Request for a quotation: tent, tables and benches, 14 September. Dear Sir or Madam, we're planning a summer party for our staff on Saturday, 14 September, and would like to hire some equipment. We need a tent for 80 people, 14 tables and 28 benches. Could you please send us a quotation, including delivery and collection? The tent has to be ready by noon at the latest, and we need everything until Sunday morning. I'd also like to know whether you offer a discount for companies and when a deposit would be due. We have to decide soon, so I'd appreciate it if you could reply by 5 July. I look forward to hearing from you. Kind regards, Jana Weber"
+  }
+}

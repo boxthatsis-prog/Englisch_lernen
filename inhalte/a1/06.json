@@ -1,0 +1,148 @@
+{
+  "stufe": "a1",
+  "nr": 6,
+  "titel": "Do you like it?",
+  "thema": "Freizeit und Vorlieben",
+  "ziele": ["Du sagst, was du gern und was du nicht gern machst.", "Du fragst andere nach ihrer Freizeit.", "Du fragst nach dem Grund und nennst selbst einen."],
+  "woerter": [
+    { "en": "like", "de": "mögen", "auchDe": ["gern haben", "gefallen"], "art": "v", "satz": "Do you like Bristol?", "satzDe": "Magst du Bristol?" },
+    { "en": "love", "de": "lieben", "art": "v", "satz": "I love old films.", "satzDe": "Ich liebe alte Filme.", "tipp": "Wird oft benutzt, auch für Kleinigkeiten: I love this song." },
+    { "en": "hate", "de": "hassen", "auchDe": ["nicht ausstehen können"], "art": "v", "satz": "Grace hates getting up early.", "satzDe": "Grace hasst es, früh aufzustehen." },
+    { "en": "play", "de": "spielen", "art": "v", "satz": "My brother plays the guitar.", "satzDe": "Mein Bruder spielt Gitarre.", "tipp": "Instrumente meist mit „the“, Sport ohne: play football." },
+    { "en": "read", "de": "lesen", "art": "v", "satz": "Do you read every day?", "satzDe": "Liest du jeden Tag?" },
+    { "en": "watch", "de": "ansehen", "auchDe": ["anschauen", "schauen", "gucken"], "auchEn": ["look at"], "art": "v", "satz": "We watch football on Saturdays.", "satzDe": "Samstags schauen wir Fußball.", "tipp": "Fernsehen heißt „watch TV“." },
+    { "en": "listen", "de": "zuhören", "auchDe": ["hören", "anhören"], "art": "v", "satz": "I listen to music at home.", "satzDe": "Zu Hause höre ich Musik.", "tipp": "Immer mit „to“: listen to music. Das t in „listen“ ist stumm." },
+    { "en": "cook", "de": "kochen", "art": "v", "satz": "Tom cooks every Sunday.", "satzDe": "Tom kocht jeden Sonntag." },
+    { "en": "swim", "de": "schwimmen", "art": "v", "satz": "Grace swims on Tuesdays.", "satzDe": "Dienstags schwimmt Grace.", "tipp": "Mit -ing und zwei m: swimming.", "bild": "🏊" },
+    { "en": "run", "de": "laufen", "auchDe": ["rennen", "joggen"], "auchEn": ["jog", "walk"], "art": "v", "satz": "I run in the park at seven.", "satzDe": "Um sieben laufe ich im Park.", "tipp": "Mit -ing und zwei n: running.", "bild": "🏃" },
+    { "en": "dance", "de": "tanzen", "art": "v", "satz": "Does your husband like dancing?", "satzDe": "Tanzt dein Mann gern?", "bild": "💃" },
+    { "en": "music", "de": "Musik", "art": "n", "satz": "What music do you like?", "satzDe": "Welche Musik magst du?", "bild": "🎵" },
+    { "en": "book", "de": "Buch", "art": "n", "satz": "She reads a book every week.", "satzDe": "Sie liest jede Woche ein Buch.", "bild": "📖" },
+    { "en": "film", "de": "Film", "auchEn": ["movie"], "art": "n", "satz": "The film starts at eight.", "satzDe": "Der Film fängt um acht an.", "tipp": "In den USA sagt man „movie“.", "bild": "🎬" },
+    { "en": "football", "de": "Fußball", "auchEn": ["soccer"], "art": "n", "satz": "Mia doesn't like football.", "satzDe": "Mia mag keinen Fußball.", "tipp": "In den USA heißt unser Fußball „soccer“.", "bild": "⚽" },
+    { "en": "bike", "de": "Fahrrad", "auchDe": ["Rad"], "auchEn": ["bicycle"], "art": "n", "satz": "I go to work by bike.", "satzDe": "Ich fahre mit dem Fahrrad zur Arbeit.", "bild": "🚲" },
+    { "en": "free time", "de": "Freizeit", "auchEn": ["spare time", "leisure time"], "art": "n", "satz": "What do you do in your free time?", "satzDe": "Was machst du in deiner Freizeit?" },
+    { "en": "weekend", "de": "Wochenende", "art": "n", "satz": "We don't work at the weekend.", "satzDe": "Am Wochenende arbeiten wir nicht.", "tipp": "Am Wochenende: at the weekend, in den USA „on the weekend“." },
+    { "en": "sometimes", "de": "manchmal", "art": "adv", "satz": "Sometimes we cook together.", "satzDe": "Manchmal kochen wir zusammen." },
+    { "en": "often", "de": "oft", "auchDe": ["häufig"], "art": "adv", "satz": "Do you often watch films?", "satzDe": "Schaust du oft Filme?" },
+    { "en": "boring", "de": "langweilig", "art": "adj", "satz": "This book is boring.", "satzDe": "Dieses Buch ist langweilig.", "tipp": "„Mir ist langweilig“ heißt „I'm bored“." },
+    { "en": "interesting", "de": "interessant", "art": "adj", "satz": "My job is very interesting.", "satzDe": "Meine Arbeit ist sehr interessant." },
+    { "en": "together", "de": "zusammen", "auchDe": ["gemeinsam"], "art": "adv", "satz": "We have lunch together.", "satzDe": "Wir essen zusammen zu Mittag." },
+    { "en": "why", "de": "warum", "auchDe": ["wieso", "weshalb"], "art": "adv", "satz": "Why don't you like football?", "satzDe": "Warum magst du keinen Fußball?" },
+    { "en": "because", "de": "weil", "auchDe": ["da"], "art": "konj", "satz": "I like Tom because he's funny.", "satzDe": "Ich mag Tom, weil er witzig ist.", "tipp": "Das Verb bleibt an seinem Platz und wandert nicht ans Ende." }
+  ],
+  "grammatik": {
+    "titel": "do und does, like mit -ing",
+    "erklaerung": [
+      "Im Deutschen drehst du für eine Frage um: „Magst du Musik?“ Im Englischen stellst du **do** nach vorn, der Rest bleibt stehen: *Do you like music?*",
+      "Bei *he, she, it* heißt es **does**. Das s steckt dann schon in *does*, das Verb verliert es: *Does she like music?*",
+      "**Verneinen** geht auch mit *do*: *I don't like football.* *He doesn't like football.* Danach kommt immer die Grundform.",
+      "Kurze Antworten: *Yes, I do. No, I don't. Yes, she does. No, she doesn't.*",
+      "**gern** übersetzt man mit *like* und einem Verb mit **-ing**: *I like cooking* heißt „Ich koche gern“. Das geht auch mit *love* und *hate*.",
+      "Bei *be* und *have got* brauchst du kein *do*: *Are you tired? Have you got a bike?*"
+    ],
+    "tabelle": { "kopf": ["Person", "Frage", "Verneinung", "Antwort"], "zeilen": [["I, you, we, they", "Do you cook?", "I don't cook.", "Yes, I do."], ["he, she, it", "Does he cook?", "He doesn't cook.", "No, he doesn't."], ["mit be", "Are you tired?", "I'm not tired.", "No, I'm not."]] },
+    "beispiele": [
+      { "en": "Do you like cooking?", "de": "Kochst du gern?" },
+      { "en": "Where does she work?", "de": "Wo arbeitet sie?" },
+      { "en": "I don't watch football.", "de": "Ich schaue keinen Fußball." },
+      { "en": "He doesn't like swimming because it's cold.", "de": "Er schwimmt nicht gern, weil es kalt ist." },
+      { "en": "We love dancing.", "de": "Wir tanzen sehr gern." }
+    ],
+    "fallen": [
+      { "falsch": "Like you music?", "richtig": "Do you like music?", "warum": "Umdrehen wie im Deutschen geht nicht. Die Frage braucht „do“." },
+      { "falsch": "Does she likes dancing?", "richtig": "Does she like dancing?", "warum": "Das s steckt schon in „does“, das Verb bleibt in der Grundform." },
+      { "falsch": "He don't play football.", "richtig": "He doesn't play football.", "warum": "Bei he, she und it heißt es „doesn't“." },
+      { "falsch": "I like swim.", "richtig": "I like swimming.", "warum": "Nach „like“ bekommt das zweite Verb ein -ing." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "___ you like music?", "optionen": ["Are", "Do", "Does"], "richtig": 1, "warum": "Bei „you“ fragt man mit „do“." },
+    { "t": "wahl", "frage": "Grace ___ like football.", "optionen": ["don't", "isn't", "doesn't"], "richtig": 2, "warum": "Grace ist „she“, also „doesn't“." },
+    { "t": "wahl", "frage": "„Do you like dancing?“ Welche Antwort ist richtig?", "optionen": ["Yes, I do.", "Yes, I like.", "Yes, I am."], "richtig": 0, "warum": "Auf eine Frage mit „do“ antwortet man mit „do“." },
+    { "t": "luecke", "satz": "___ your sister play football?", "loesung": ["Does"], "hilfe": "do oder does" },
+    { "t": "luecke", "satz": "I like ___ in summer.", "loesung": ["swimming"], "hilfe": "swim + -ing", "warum": "Nach dem kurzen i verdoppelt sich das m." },
+    { "t": "luecke", "satz": "We ___ work on Sundays. We're at home.", "loesung": ["do not"], "hilfe": "do + not" },
+    { "t": "luecke", "satz": "___ do you like this book? Because it's funny!", "loesung": ["Why"], "hilfe": "Fragewort", "warum": "Auf „because“ passt nur die Frage „Why?“." },
+    { "t": "ordnen", "de": "Was machst du in deiner Freizeit?", "satz": "What do you do in your free time?", "auch": ["In your free time, what do you do?"], "stoerer": ["does"], "warum": "Das erste „do“ macht die Frage, das zweite heißt „machen“." },
+    { "t": "ordnen", "de": "Meine Eltern kochen gern zusammen.", "satz": "My parents like cooking together.", "stoerer": ["likes"] },
+    { "t": "ordnen", "de": "Am Wochenende spielt er nicht Fußball.", "satz": "He doesn't play football at the weekend.", "auch": ["At the weekend he doesn't play football."], "stoerer": ["plays"] },
+    { "t": "uebersetzen", "de": "Magst du Hunde?", "en": ["Do you like dogs?"] },
+    { "t": "uebersetzen", "de": "Ich tanze nicht gern.", "en": ["I do not like dancing.", "I do not like to dance.", "I do not enjoy dancing."], "warum": "„Gern“ steckt in „like“." },
+    { "t": "uebersetzen", "de": "Wo arbeitet deine Schwester?", "en": ["Where does your sister work?"] },
+    { "t": "uebersetzen", "de": "Er liest oft, weil er Bücher liebt.", "en": ["He often reads because he loves books.", "He reads often because he loves books."], "warum": "Nach „because“ bleibt die normale Reihenfolge." },
+    { "t": "fehler", "satz": "Does Tom plays the guitar?", "richtig": ["Does Tom play the guitar?", "Does Tom play guitar?"], "warum": "Nach „does“ steht die Grundform." },
+    { "t": "fehler", "satz": "Like you this film?", "richtig": ["Do you like this film?"], "warum": "Die Frage braucht „do“ am Anfang." },
+    { "t": "umformen", "aufgabe": "Mach eine Frage daraus.", "satz": "She likes old films.", "loesung": ["Does she like old films?"] },
+    { "t": "umformen", "aufgabe": "Verneine den Satz.", "satz": "Tom cooks every day.", "loesung": ["Tom does not cook every day."], "warum": "Das s wandert vom Verb in „doesn't“." }
+  ],
+  "dialog": {
+    "titel": "Tom loves cooking",
+    "ort": "Mia und Grace reden im Treppenhaus. Aus Toms Wohnung riecht es seltsam.",
+    "zeilen": [
+      { "wer": "grace", "en": "So, Mia, what do you do in your free time?", "de": "Sag mal, Mia, was machst du in deiner Freizeit?" },
+      { "wer": "mia", "en": "I run, and I love reading. And you?", "de": "Ich laufe, und ich lese sehr gern. Und du?" },
+      { "wer": "grace", "en": "I swim on Tuesdays and I sing in a choir. Do you like singing?", "de": "Dienstags schwimme ich, und ich singe in einem Chor. Singst du gern?" },
+      { "wer": "mia", "en": "Yes, I do. But people don't like listening.", "de": "Ja. Aber die Leute hören nicht gern zu." },
+      { "wer": "tom", "en": "Hello, you two! Do you like fish soup?", "de": "Hallo, ihr zwei! Mögt ihr Fischsuppe?" },
+      { "wer": "mia", "en": "Fish soup? Why?", "de": "Fischsuppe? Warum?" },
+      { "wer": "tom", "en": "Because I love cooking! There's soup for six people.", "de": "Weil ich so gern koche! Es gibt Suppe für sechs Leute." },
+      { "wer": "grace", "en": "Oh, sorry, Tom. We haven't got time this evening.", "de": "Ach, tut mir leid, Tom. Wir haben heute Abend keine Zeit." },
+      { "wer": "mia", "en": "Really? I've got time.", "de": "Echt? Ich habe Zeit." },
+      { "wer": "grace", "en": "Mia, Tom loves cooking. But cooking doesn't love Tom.", "de": "Mia, Tom liebt das Kochen. Aber das Kochen liebt Tom nicht." },
+      { "wer": "mia", "en": "Is it very bad?", "de": "Ist es so schlimm?" },
+      { "wer": "grace", "en": "My cat eats old socks. He doesn't eat Tom's soup.", "de": "Mein Kater frisst alte Socken. Toms Suppe frisst er nicht." },
+      { "wer": "tom", "en": "I hear you, Grace! The soup is ready!", "de": "Ich höre dich, Grace! Die Suppe ist fertig!" },
+      { "wer": "mia", "en": "A small bowl, please, Tom. Very, very small.", "de": "Einen kleinen Teller, bitte, Tom. Einen sehr, sehr kleinen." }
+    ],
+    "fragen": [
+      { "frage": "What does Grace do on Tuesdays?", "optionen": ["She sings.", "She runs.", "She swims."], "richtig": 2 },
+      { "frage": "What does Mia love?", "optionen": ["swimming", "reading", "cooking"], "richtig": 1 },
+      { "frage": "Does Grace's cat like Tom's soup?", "optionen": ["No, he doesn't.", "Yes, he loves it.", "Only on Sundays."], "richtig": 0 },
+      { "frage": "Who has got time this evening?", "optionen": ["Grace", "Grace's cat", "Mia"], "richtig": 2 }
+    ]
+  },
+  "lesen": {
+    "titel": "The Hill Street Film Club",
+    "art": "Aushang am Schwarzen Brett",
+    "absaetze": [
+      "Do you love films? We do! We're twelve people and we watch a film together every Thursday evening. We start at half past seven in the room next to the library.",
+      "We like old films, but we don't like boring films. After the film we often have a drink and talk. Sometimes we hate the film, and that's interesting too!",
+      "You don't pay on your first evening. After that, it's three pounds. Do you like the idea? My number is 07700 900163. Anil"
+    ],
+    "hilfe": [{ "en": "library", "de": "Bücherei" }, { "en": "after", "de": "nach" }, { "en": "drink", "de": "Getränk" }, { "en": "talk", "de": "reden" }, { "en": "pay", "de": "bezahlen" }, { "en": "first", "de": "erster" }, { "en": "pound", "de": "Pfund" }],
+    "fragen": [
+      { "frage": "When does the club watch films?", "optionen": ["on Tuesdays", "on Thursdays", "at the weekend"], "richtig": 1 },
+      { "frage": "What don't they like?", "optionen": ["old films", "long films", "boring films"], "richtig": 2 },
+      { "frage": "What do they often do after the film?", "optionen": ["They have a drink.", "They cook together.", "They go home early."], "richtig": 0 },
+      { "frage": "What do you pay on your first evening?", "optionen": ["three pounds", "zero pounds", "twelve pounds"], "richtig": 1 }
+    ]
+  },
+  "aussprache": {
+    "titel": "Das scharfe th in „think“ und „Thursday“",
+    "erklaerung": "Leg die Zungenspitze locker zwischen die Zähne und blas Luft darüber. Die Stimme ist aus, du hörst nur ein Zischen. Mit einem „s“ sagst du „sink“ (sinken) statt „think“ (denken).",
+    "paare": [["think", "sink"], ["thick", "sick"], ["mouth", "mouse"], ["path", "pass"], ["thing", "sing"]],
+    "saetze": ["I think it's boring.", "On Thursday there are three films.", "Thank you, it's a nice thing."]
+  },
+  "sprechen": {
+    "situation": "Du suchst in Bristol eine Gruppe für deine Freizeit und gehst zum Nachbarschaftszentrum.",
+    "deineRolle": "Du erzählst, was du gern machst, und fragst nach einer passenden Gruppe.",
+    "rolleKi": "You are Leo. You work at a community centre in Bristol. There is a film club on Thursdays, a running group on Saturdays at nine, a cooking group on Mondays and a dance group on Fridays. Help the learner find a group. Use only the present simple.",
+    "start": "Hi there! What do you like doing in your free time?",
+    "aufgaben": ["Erzähl, was du gern machst.", "Sag, was du nicht magst und warum.", "Frag, wann die Gruppe anfängt."],
+    "redemittel": [
+      { "en": "I like ... and I love ...", "de": "Ich mag ... und ich liebe ..." },
+      { "en": "I don't like ... because ...", "de": "Ich mag ... nicht, weil ..." },
+      { "en": "I often ... at the weekend.", "de": "Am Wochenende ... ich oft." },
+      { "en": "Do you have a ... group?", "de": "Haben Sie eine Gruppe für ...?" },
+      { "en": "When does it start?", "de": "Wann fängt es an?" },
+      { "en": "That's interesting!", "de": "Das ist interessant!" }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "In einer Onlinegruppe für Neue in Bristol stellt sich jeder kurz vor. Schreib über deine Freizeit.",
+    "punkte": ["Schreib, was du gern machst und wann.", "Schreib, was du nicht magst und warum.", "Stell den anderen eine Frage."],
+    "woerter": 40,
+    "muster": "Hi! I'm Mia and I'm new in Bristol. I love reading and I often run in the park at the weekend. On Sundays I listen to music and cook. I don't like football because it's boring. What do you do in your free time? Do you like old films?"
+  }
+}

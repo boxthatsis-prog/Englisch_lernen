@@ -1,0 +1,145 @@
+{
+  "stufe": "a2",
+  "nr": 12,
+  "titel": "I've worked here for a year",
+  "thema": "Vom Arbeitsalltag erzählen",
+  "ziele": ["Du sagst, wie lange du etwas schon machst.", "Du sagst, was schon erledigt ist und was noch nicht.", "Du sprichst über deine Arbeit und deine Aufgaben."],
+  "woerter": [
+    { "en": "report", "de": "Bericht", "auchDe": ["Report"], "art": "n", "satz": "I've just finished the report.", "satzDe": "Ich bin gerade mit dem Bericht fertig geworden." },
+    { "en": "complaint", "de": "Beschwerde", "auchDe": ["Reklamation"], "art": "n", "satz": "We've had two complaints since Monday.", "satzDe": "Seit Montag hatten wir zwei Beschwerden.", "tipp": "Das Verb dazu heißt „complain“." },
+    { "en": "department", "de": "Abteilung", "art": "n", "satz": "He has moved to a different department.", "satzDe": "Er ist in eine andere Abteilung gewechselt." },
+    { "en": "meeting", "de": "Besprechung", "auchDe": ["Sitzung", "Meeting", "Treffen"], "art": "n", "satz": "The meeting hasn't started yet.", "satzDe": "Die Besprechung hat noch nicht angefangen." },
+    { "en": "contract", "de": "Vertrag", "art": "n", "satz": "I haven't read the contract yet.", "satzDe": "Ich habe den Vertrag noch nicht gelesen." },
+    { "en": "salary", "de": "Gehalt", "auchEn": ["pay"], "art": "n", "satz": "My salary comes at the end of the month.", "satzDe": "Mein Gehalt kommt am Ende des Monats." },
+    { "en": "earn", "de": "verdienen", "auchEn": ["make"], "art": "v", "satz": "She earns more than her husband.", "satzDe": "Sie verdient mehr als ihr Mann." },
+    { "en": "project", "de": "Projekt", "art": "n", "satz": "We've worked on this project since March.", "satzDe": "Wir arbeiten seit März an diesem Projekt.", "tipp": "Vorn betont: PROject." },
+    { "en": "task", "de": "Aufgabe", "auchEn": ["job"], "art": "n", "satz": "I've already finished three tasks today.", "satzDe": "Ich habe heute schon drei Aufgaben erledigt." },
+    { "en": "deadline", "de": "Frist", "auchDe": ["Abgabetermin", "Deadline", "letzter Termin"], "art": "n", "satz": "The deadline is next Friday.", "satzDe": "Die Frist ist nächsten Freitag." },
+    { "en": "training", "de": "Schulung", "auchDe": ["Ausbildung", "Fortbildung", "Training"], "art": "n", "satz": "All new colleagues get two weeks of training.", "satzDe": "Alle neuen Kollegen bekommen eine zweiwöchige Schulung." },
+    { "en": "overtime", "de": "Überstunden", "art": "n", "satz": "I've done a lot of overtime this month.", "satzDe": "Ich habe diesen Monat viele Überstunden gemacht.", "tipp": "Keine Mehrzahl. Man sagt „do overtime“ oder „work overtime“." },
+    { "en": "day off", "de": "freier Tag", "art": "n", "satz": "Tomorrow is my day off.", "satzDe": "Morgen ist mein freier Tag." },
+    { "en": "part-time", "de": "in Teilzeit", "auchDe": ["Teilzeit"], "art": "adv", "satz": "She has worked part-time since January.", "satzDe": "Sie arbeitet seit Januar in Teilzeit.", "tipp": "Das Gegenteil ist „full-time“." },
+    { "en": "responsible", "de": "verantwortlich", "auchDe": ["zuständig", "verantwortungsbewusst"], "art": "adj", "satz": "Who is responsible for this project?", "satzDe": "Wer ist für dieses Projekt verantwortlich?", "tipp": "Mit „for“. Das Wort endet auf „-ible“, nicht „-able“." },
+    { "en": "improve", "de": "verbessern", "auchDe": ["besser werden", "sich verbessern"], "art": "v", "satz": "Your English has improved a lot!", "satzDe": "Dein Englisch ist viel besser geworden!" },
+    { "en": "solve", "de": "lösen", "art": "v", "satz": "Have you solved the problem yet?", "satzDe": "Hast du das Problem schon gelöst?" },
+    { "en": "goal", "de": "Ziel", "auchDe": ["Tor"], "auchEn": ["aim", "target"], "art": "n", "satz": "What's your goal for this year?", "satzDe": "Was ist dein Ziel für dieses Jahr?", "tipp": "Beim Fußball heißt „goal“ Tor." },
+    { "en": "successful", "de": "erfolgreich", "art": "adj", "satz": "It has been a very successful year.", "satzDe": "Es war ein sehr erfolgreiches Jahr.", "tipp": "Doppeltes „c“, doppeltes „s“, am Ende nur ein „l“." },
+    { "en": "proud", "de": "stolz", "art": "adj", "satz": "I'm proud of our team.", "satzDe": "Ich bin stolz auf unser Team.", "tipp": "Immer mit „of“." },
+    { "en": "since", "de": "seit", "auchDe": ["seitdem"], "art": "präp", "satz": "Mia has lived in Bristol since last May.", "satzDe": "Mia wohnt seit letztem Mai in Bristol.", "tipp": "Nur vor einem Startpunkt: since Monday, since 2020. Vor einer Dauer steht „for“." },
+    { "en": "already", "de": "schon", "auchDe": ["bereits"], "art": "adv", "satz": "I've already had lunch.", "satzDe": "Ich habe schon zu Mittag gegessen.", "tipp": "In Fragen sagt man für „schon“ meist „yet“." },
+    { "en": "yet", "de": "noch nicht", "auchDe": ["schon", "noch"], "auchEn": ["not yet"], "art": "adv", "satz": "Tom hasn't called yet.", "satzDe": "Tom hat noch nicht angerufen.", "tipp": "Mit „not“ heißt es „noch nicht“, in Fragen „schon“. Steht am Satzende." },
+    { "en": "recently", "de": "vor Kurzem", "auchDe": ["kürzlich", "neulich", "in letzter Zeit"], "auchEn": ["lately"], "art": "adv", "satz": "Have you spoken to Jack recently?", "satzDe": "Hast du in letzter Zeit mit Jack gesprochen?" },
+    { "en": "so far", "de": "bisher", "auchDe": ["bis jetzt"], "auchEn": ["until now"], "art": "wendung", "satz": "We've had no problems so far.", "satzDe": "Bisher hatten wir keine Probleme." }
+  ],
+  "grammatik": {
+    "titel": "for, since, just, already, yet: was bis jetzt gilt",
+    "erklaerung": [
+      "Fing etwas früher an und gilt noch heute, nimmst du **have** oder **has** + **3. Form**: *I've worked here for a year.* Auf Deutsch steht da die Gegenwart: „Ich arbeite seit einem Jahr hier.“",
+      "„Seit“ hat zwei Wörter: **for** vor einer Dauer (*for two years, for a week*), **since** vor einem Startpunkt (*since Monday, since 2020*).",
+      "**just** heißt „gerade eben“, **already** heißt „schon“. Beide stehen zwischen *have* und der 3. Form: *I've just arrived.*",
+      "**yet** steht am Satzende. Mit *not* heißt es „noch nicht“, in Fragen „schon“: *Have you finished yet?*",
+      "Ist die Sache vorbei, nimmst du die einfache Vergangenheit: *I worked in Dresden for five years.* Das heißt: Heute arbeite ich dort nicht mehr."
+    ],
+    "tabelle": { "kopf": ["Wort", "Bedeutung", "Beispiel"], "zeilen": [["for", "seit (Dauer)", "I've known her for a year."], ["since", "seit (Startpunkt)", "I've known her since June."], ["just", "gerade eben", "She has just called."], ["already", "schon", "We've already eaten."], ["yet, mit not", "noch nicht", "They haven't answered yet."], ["yet, in Fragen", "schon", "Has he paid yet?"]] },
+    "beispiele": [
+      { "en": "How long have you lived here?", "de": "Wie lange wohnst du schon hier?" },
+      { "en": "Priya has been my boss since last summer.", "de": "Priya ist seit letztem Sommer meine Chefin." },
+      { "en": "I've just sent the email.", "de": "Ich habe die E-Mail gerade abgeschickt." },
+      { "en": "We haven't solved the problem yet.", "de": "Wir haben das Problem noch nicht gelöst." },
+      { "en": "Have you met the new customer yet?", "de": "Hast du die neue Kundin schon kennengelernt?" }
+    ],
+    "fallen": [
+      { "falsch": "I work here since 2022.", "richtig": "I've worked here since 2022.", "warum": "Bei „seit“ steht auf Englisch nie die einfache Gegenwart, sondern „have“ und die 3. Form." },
+      { "falsch": "She has been a nurse since ten years.", "richtig": "She has been a nurse for ten years.", "warum": "Zehn Jahre sind eine Dauer, also „for“." },
+      { "falsch": "I haven't already read it.", "richtig": "I haven't read it yet.", "warum": "„Noch nicht“ heißt „not ... yet“, und „yet“ steht am Ende." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "I've lived in Bristol ___ a year.", "optionen": ["since", "for", "from"], "richtig": 1, "warum": "Ein Jahr ist eine Dauer, also „for“." },
+    { "t": "wahl", "frage": "She has been ill ___ Monday.", "optionen": ["for", "at", "since"], "richtig": 2, "warum": "Montag ist der Startpunkt, also „since“." },
+    { "t": "wahl", "frage": "Wie sagst du „Ich arbeite seit 2022 hier“?", "optionen": ["I've worked here since 2022.", "I work here since 2022.", "I'm working here for 2022."], "richtig": 0, "warum": "Es fing früher an und gilt noch heute: „have“ und die 3. Form." },
+    { "t": "wahl", "frage": "The person who buys something from your company is your ___.", "optionen": ["colleague", "customer", "boss"], "richtig": 1 },
+    { "t": "luecke", "satz": "We've known each other ___ ten years.", "loesung": ["for"], "hilfe": "seit", "warum": "Zehn Jahre sind eine Dauer." },
+    { "t": "luecke", "satz": "How long ___ you had this job?", "loesung": ["have"], "hilfe": "have" },
+    { "t": "luecke", "satz": "Please wait. I haven't finished ___.", "loesung": ["yet"], "hilfe": "noch nicht", "warum": "Das „nicht“ steckt schon in „haven't“, am Ende steht „yet“." },
+    { "t": "luecke", "satz": "I've just ___ an email to the customer.", "loesung": ["written"], "hilfe": "write", "warum": "write, wrote, written" },
+    { "t": "ordnen", "de": "Wir haben das Problem schon gelöst.", "satz": "We have already solved the problem.", "auch": ["We have solved the problem already."], "stoerer": ["yet"] },
+    { "t": "ordnen", "de": "Wie lange arbeitest du schon hier?", "satz": "How long have you worked here?", "stoerer": ["do"] },
+    { "t": "ordnen", "de": "Priya ist gerade nach Hause gegangen.", "satz": "Priya has just gone home.", "stoerer": ["go"] },
+    { "t": "uebersetzen", "de": "Ich habe die E-Mail noch nicht gelesen.", "en": ["I have not read the email yet.", "I have not yet read the email.", "I still have not read the email."] },
+    { "t": "uebersetzen", "de": "Wir wohnen seit drei Jahren hier.", "en": ["We have lived here for three years.", "We have been living here for three years."], "warum": "Drei Jahre sind eine Dauer, also „for“." },
+    { "t": "uebersetzen", "de": "Hast du schon mit Priya gesprochen?", "en": ["Have you spoken to Priya yet?", "Have you talked to Priya yet?", "Have you spoken with Priya yet?", "Have you talked with Priya yet?", "Have you already spoken to Priya?", "Have you already talked to Priya?", "Have you already spoken with Priya?", "Have you already talked with Priya?"] },
+    { "t": "uebersetzen", "de": "Sie ist seit Mai meine Chefin.", "en": ["She has been my boss since May."], "warum": "Mai ist der Startpunkt, also „since“." },
+    { "t": "fehler", "satz": "I work here since January.", "richtig": ["I've worked here since January.", "I've been working here since January."], "warum": "Mit „since“ steht nicht die Gegenwart, sondern „have“ und die 3. Form." },
+    { "t": "fehler", "satz": "Tom has been a mechanic since ten years.", "richtig": ["Tom has been a mechanic for ten years."], "warum": "Zehn Jahre sind eine Dauer, also „for“." },
+    { "t": "umformen", "aufgabe": "Mach daraus einen Satz mit „for“. Fang mit „I've lived“ an.", "satz": "I moved to Bristol a year ago and I still live here.", "loesung": ["I've lived in Bristol for a year.", "I've lived in Bristol for one year.", "I've lived here for a year.", "I've lived here for one year."] }
+  ],
+  "dialog": {
+    "titel": "Five minutes with Priya",
+    "ort": "Freitagnachmittag bei Tidewell. Priya hat Mia in ihr Büro gebeten.",
+    "zeilen": [
+      { "wer": "priya", "en": "Come in, Mia, and sit down. Have you finished your report yet?", "de": "Komm rein, Mia, und setz dich. Bist du schon mit deinem Bericht fertig?" },
+      { "wer": "mia", "en": "Yes, I've just sent it to you. Is there a problem?", "de": "Ja, ich habe ihn dir gerade geschickt. Gibt es ein Problem?" },
+      { "wer": "priya", "en": "How long have you worked here now?", "de": "Wie lange arbeitest du jetzt hier?" },
+      { "wer": "mia", "en": "For a year. For exactly a year today!", "de": "Seit einem Jahr. Heute seit genau einem Jahr!" },
+      { "wer": "priya", "en": "I know. And since January, we've only had three complaints. I'm proud of you!", "de": "Ich weiß. Und seit Januar hatten wir nur drei Beschwerden. Ich bin stolz auf dich!" },
+      { "wer": "mia", "en": "Thank you! But one of them was from Tom.", "de": "Danke! Aber eine davon war von Tom." },
+      { "wer": "priya", "en": "That's true. The coffee is better now. And Jack Miller from Chicago has just ordered ten bikes. He only wants to talk to you. What's your secret?", "de": "Stimmt. Der Kaffee ist jetzt besser. Und Jack Miller aus Chicago hat gerade zehn Fahrräder bestellt. Er will nur mit dir sprechen. Was ist dein Geheimnis?" },
+      { "wer": "mia", "en": "Ten? That's wonderful! It's a story about a battery and a kitchen. But I've already said too much.", "de": "Zehn? Das ist ja wunderbar! Es ist eine Geschichte über einen Akku und eine Küche. Aber ich habe schon zu viel gesagt." },
+      { "wer": "tom", "en": "Sorry, have you finished yet? The candle is almost gone!", "de": "Entschuldigung, seid ihr schon fertig? Die Kerze ist fast runtergebrannt!" },
+      { "wer": "mia", "en": "A cake! For me? Tom, did you bake this?", "de": "Ein Kuchen! Für mich? Tom, hast du den gebacken?" },
+      { "wer": "tom", "en": "Yes. I've been in the kitchen since five this morning.", "de": "Ja. Ich stehe seit heute früh um fünf in der Küche." },
+      { "wer": "priya", "en": "It looks great! Have you tried it yet?", "de": "Er sieht toll aus! Hast du ihn schon probiert?" },
+      { "wer": "tom", "en": "Not yet. We have a customer service department for that.", "de": "Noch nicht. Dafür haben wir ja einen Kundendienst." }
+    ],
+    "fragen": [
+      { "frage": "What has Mia just done?", "optionen": ["She has called a customer.", "She has sent a report.", "She has made some coffee."], "richtig": 1 },
+      { "frage": "How long has Mia worked at Tidewell?", "optionen": ["for a year", "since January", "for three years"], "richtig": 0 },
+      { "frage": "What has Jack Miller done?", "optionen": ["He has complained.", "He has lost his battery.", "He has ordered ten bikes."], "richtig": 2 },
+      { "frage": "Who hasn't tried the cake yet?", "optionen": ["Tom", "only Mia", "only Priya"], "richtig": 0 }
+    ]
+  },
+  "lesen": {
+    "titel": "Meet the team: Mia Brandt",
+    "art": "Artikel in der Mitarbeiterzeitung",
+    "absaetze": [
+      "Mia has worked in our customer service department for a year. Before that, she worked for a travel company in Dresden for six years. We asked her a few questions.",
+      "What have you learned so far? “A lot! At first, I was afraid of the phone. Since then, I've answered more than three thousand calls, and my English has improved. I still haven't understood everything Tom says, but nobody here has.”",
+      "What was your most difficult day? “My first Monday. I forgot my password twice and deleted a customer's email. Luckily, he wrote again.”",
+      "And what are your goals? “I've already visited Edinburgh, but I haven't seen Wales yet. And I've had my own cargo bike since March. I'd like to ride it to the coast this summer. If it breaks, I know a good mechanic!”"
+    ],
+    "hilfe": [{ "en": "customer service", "de": "Kundendienst" }, { "en": "at first", "de": "am Anfang" }, { "en": "since then", "de": "seitdem" }, { "en": "call", "de": "Anruf" }, { "en": "own", "de": "eigen" }, { "en": "cargo bike", "de": "Lastenrad" }],
+    "fragen": [
+      { "frage": "What did Mia do before Tidewell?", "optionen": ["She was a teacher.", "She worked for a travel company.", "She was a student."], "richtig": 1 },
+      { "frage": "What was Mia afraid of at first?", "optionen": ["the phone", "her boss", "the cargo bikes"], "richtig": 0 },
+      { "frage": "What did she do on her first Monday?", "optionen": ["She came late.", "She wrote a wrong email.", "She deleted an email."], "richtig": 2 },
+      { "frage": "Where hasn't Mia been yet?", "optionen": ["Edinburgh", "Wales", "Dresden"], "richtig": 1 }
+    ]
+  },
+  "aussprache": {
+    "titel": "Die Endung -ed: worked, learned, started",
+    "erklaerung": "Für „-ed“ gibt es drei Laute. Nach harten Lauten wie k, p, s klingt es wie „t“: worked. Nach weichen Lauten und Vokalen wie ein leichtes „d“: learned, moved. Nur nach t und d hörst du eine eigene Silbe „id“: started, needed.",
+    "saetze": ["I've worked here for a year.", "She has just moved to Bristol.", "The meeting has already started.", "We've solved the problem and finished the task."]
+  },
+  "sprechen": {
+    "situation": "Eine Kollegin aus einer anderen Abteilung lernt dich in der Mittagspause kennen.",
+    "deineRolle": "Du erzählst von deiner Arbeit und fragst nach ihrer.",
+    "rolleKi": "You are Priya's new assistant, Nadia. You started two weeks ago and you are curious. Ask your colleague how long they have worked in their job, what they do every day and what they have learned so far. Tell them about one thing you haven't understood yet.",
+    "start": "Hi, I'm Nadia, I'm new here. How long have you worked in your job?",
+    "aufgaben": ["Sag, was du arbeitest und seit wann.", "Erzähl, was du heute schon gemacht hast und was noch nicht.", "Frag Nadia, wie es ihr bisher gefällt."],
+    "redemittel": [
+      { "en": "I've worked here for three years.", "de": "Ich arbeite seit drei Jahren hier." },
+      { "en": "I'm responsible for ...", "de": "Ich bin für ... verantwortlich." },
+      { "en": "I've already answered ten emails.", "de": "Ich habe schon zehn E-Mails beantwortet." },
+      { "en": "I haven't had lunch yet.", "de": "Ich habe noch nicht zu Mittag gegessen." },
+      { "en": "What have you done so far?", "de": "Was hast du bisher gemacht?" },
+      { "en": "Do you like it here?", "de": "Gefällt es dir hier?" }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Eine frühere Kollegin fragt, wie es dir bei der Arbeit geht. Schreib ihr eine E-Mail.",
+    "punkte": ["Schreib, seit wann du dort arbeitest und was du machst.", "Schreib, was du schon geschafft oder gelernt hast.", "Schreib, was du noch nicht gemacht hast.", "Frag nach ihrer Arbeit."],
+    "woerter": 75,
+    "muster": "Hi Anna, thanks for your email! I've worked at Tidewell for a year now. I'm responsible for our customers and I answer about twenty emails a day. My colleagues are helpful and my boss is fair. I've already learned a lot about bikes, and I've just finished my first training. I haven't had a real holiday yet, but I'm going to visit you in August! How is your job? Have you solved the problem with your boss yet? Love, Mia"
+  }
+}

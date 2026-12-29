@@ -1,0 +1,162 @@
+{
+  "stufe": "b2",
+  "nr": 10,
+  "titel": "Not bad at all",
+  "thema": "Britische Untertreibung, Ironie und Höflichkeit",
+  "ziele": ["Du verstehst, was Briten wirklich meinen.", "Du untertreibst selbst, wo es passt.", "Du gibst weiter, was jemand versprochen, abgelehnt oder geraten hat."],
+  "woerter": [
+    { "en": "understatement", "de": "Untertreibung", "art": "n", "satz": "\"A bit wet\" was the understatement of the year.", "satzDe": "„Ein bisschen nass“ war die Untertreibung des Jahres." },
+    { "en": "irony", "de": "Ironie", "art": "n", "satz": "The irony is that he teaches time management.", "satzDe": "Die Ironie daran ist, dass er Zeitmanagement unterrichtet." },
+    { "en": "compliment", "de": "Kompliment", "art": "n", "satz": "I'll take that as a compliment.", "satzDe": "Das nehme ich als Kompliment." },
+    { "en": "enthusiastic", "de": "begeistert", "auchDe": ["enthusiastisch"], "auchEn": ["excited"], "art": "adj", "satz": "She wasn't exactly enthusiastic about the idea.", "satzDe": "Sie war von der Idee nicht gerade begeistert." },
+    { "en": "cheeky", "de": "frech", "auchDe": ["dreist"], "auchEn": ["sassy"], "art": "adj", "satz": "That was a cheeky answer, but a good one.", "satzDe": "Das war eine freche Antwort, aber eine gute.", "tipp": "Britisch und oft liebevoll gemeint." },
+    { "en": "dreadful", "de": "furchtbar", "auchDe": ["schrecklich", "grauenhaft"], "auchEn": ["awful", "terrible"], "art": "adj", "satz": "The food was dreadful, but the company was lovely.", "satzDe": "Das Essen war furchtbar, aber die Gesellschaft war reizend." },
+    { "en": "puzzled", "de": "verwirrt", "auchDe": ["ratlos", "verdutzt"], "auchEn": ["confused"], "art": "adj", "satz": "He gave me a puzzled look.", "satzDe": "Er sah mich ratlos an." },
+    { "en": "slightly", "de": "etwas", "auchDe": ["ein wenig", "leicht", "ein bisschen"], "auchEn": ["a little", "a bit", "somewhat"], "art": "adv", "satz": "I'm slightly worried about the time.", "satzDe": "Ich mache mir etwas Sorgen wegen der Zeit." },
+    { "en": "rather", "de": "ziemlich", "auchDe": ["eher", "recht"], "auchEn": ["fairly", "quite", "pretty"], "art": "adv", "satz": "The soup is rather salty.", "satzDe": "Die Suppe ist ziemlich salzig.", "tipp": "Mit „would“ heißt es „lieber“: I'd rather stay." },
+    { "en": "literally", "de": "wörtlich", "auchDe": ["buchstäblich"], "art": "adv", "satz": "Don't take everything so literally.", "satzDe": "Nimm nicht alles so wörtlich." },
+    { "en": "fancy", "de": "Lust haben auf", "auchDe": ["mögen"], "auchEn": ["feel like"], "art": "v", "satz": "Do you fancy a cup of tea?", "satzDe": "Hast du Lust auf eine Tasse Tee?", "tipp": "Britisch und locker. Danach ein Nomen oder die ing-Form: Do you fancy going out?" },
+    { "en": "bear in mind", "de": "im Hinterkopf behalten", "auchDe": ["bedenken", "berücksichtigen"], "auchEn": ["keep in mind"], "art": "wendung", "satz": "Bear in mind that the shops close at four.", "satzDe": "Denk daran, dass die Läden um vier schließen.", "tipp": "„I'll bear it in mind“ ist oft ein höfliches Nein." },
+    { "en": "insist on", "de": "bestehen auf", "auchDe": ["darauf bestehen"], "art": "v", "satz": "My aunt insists on paying the bill.", "satzDe": "Meine Tante besteht darauf, die Rechnung zu bezahlen." },
+    { "en": "deny", "de": "abstreiten", "auchDe": ["leugnen", "bestreiten"], "art": "v", "satz": "He denies eating my yoghurt.", "satzDe": "Er streitet ab, meinen Joghurt gegessen zu haben." },
+    { "en": "refuse", "de": "sich weigern", "auchDe": ["ablehnen", "verweigern"], "art": "v", "satz": "The dog refused to leave the pub.", "satzDe": "Der Hund weigerte sich, den Pub zu verlassen." },
+    { "en": "threaten", "de": "drohen", "auchDe": ["bedrohen"], "art": "v", "satz": "She threatened to sing if we didn't leave.", "satzDe": "Sie drohte zu singen, wenn wir nicht gingen." },
+    { "en": "encourage", "de": "ermutigen", "auchDe": ["ermuntern"], "art": "v", "satz": "My teacher encouraged me to speak more.", "satzDe": "Meine Lehrerin hat mich ermutigt, mehr zu sprechen." },
+    { "en": "congratulate", "de": "gratulieren", "auchDe": ["beglückwünschen"], "art": "v", "satz": "Everyone congratulated her on the new job.", "satzDe": "Alle gratulierten ihr zur neuen Stelle.", "tipp": "Immer mit „on“. Zum Geburtstag sagt man „wish someone a happy birthday“." },
+    { "en": "go down well", "de": "gut ankommen", "art": "wendung", "satz": "Did your speech go down well?", "satzDe": "Ist deine Rede gut angekommen?" },
+    { "en": "mean well", "de": "es gut meinen", "art": "wendung", "satz": "He means well, but he talks too much.", "satzDe": "Er meint es gut, aber er redet zu viel." },
+    { "en": "miss the point", "de": "nicht verstehen, worum es geht", "auchDe": ["am Kern der Sache vorbeigehen", "das Wesentliche nicht verstehen"], "art": "wendung", "satz": "You're missing the point. It was a joke.", "satzDe": "Du verstehst nicht, worum es geht. Es war ein Witz." },
+    { "en": "to put it mildly", "de": "gelinde gesagt", "auchDe": ["milde ausgedrückt"], "art": "wendung", "satz": "He was surprised, to put it mildly.", "satzDe": "Er war, gelinde gesagt, überrascht." },
+    { "en": "with all due respect", "de": "bei allem Respekt", "auchEn": ["with respect"], "art": "wendung", "satz": "With all due respect, that's a terrible idea.", "satzDe": "Bei allem Respekt, das ist eine furchtbare Idee.", "tipp": "Danach kommt fast immer harte Kritik." },
+    { "en": "not my cup of tea", "de": "nicht mein Ding", "auchDe": ["nicht mein Fall"], "art": "wendung", "satz": "Opera is not my cup of tea.", "satzDe": "Oper ist nicht mein Ding." },
+    { "en": "You're pulling my leg.", "de": "Du nimmst mich auf den Arm.", "auchDe": ["Du veräppelst mich.", "Du machst Witze."], "auchEn": ["You're having me on.", "You're kidding me."], "art": "wendung", "satz": "Flames on every bike? You're pulling my leg.", "satzDe": "Flammen auf jedem Rad? Du nimmst mich auf den Arm." }
+  ],
+  "grammatik": {
+    "titel": "Muster nach suggest, promise, insist und Co.",
+    "erklaerung": [
+      "Wenn du berichtest, was jemand gesagt hat, entscheidet das **Verb**, wie der Satz weitergeht. Es gibt ein paar feste Muster. Lern jedes Verb gleich mit seinem Muster.",
+      "**Mit to**: *She promised to help. He refused to pay.* **Mit Person und to**: *She advised me to wait. He reminded me to call.*",
+      "**Mit ing**: *He suggested taking a taxi. She denied knowing him.* **Mit Präposition und ing**: *She insisted on paying. He apologised for being late.*",
+      "Vorsicht bei **suggest** und **recommend**: Danach steht nie eine Person mit *to*. Sag *He suggested going* oder *He suggested that I go*.",
+      "Verneinen kannst du mit **not** vor *to* oder vor der ing-Form: *She warned me not to touch it*. *He apologised for not calling.*"
+    ],
+    "tabelle": {
+      "kopf": ["Muster", "Verben", "Beispiel"],
+      "zeilen": [
+        ["to + Grundform", "agree, offer, promise, refuse, threaten", "He offered to drive."],
+        ["Person + to", "advise, encourage, remind, tell, warn", "She told me to sit down."],
+        ["ing-Form", "admit, deny, recommend, suggest", "They suggested waiting."],
+        ["Präposition + ing", "apologise for, insist on", "I insist on paying."],
+        ["Person + Präposition + ing", "accuse of, blame for, congratulate on", "He accused me of lying."]
+      ]
+    },
+    "beispiele": [
+      { "en": "She offered to pick me up at the station.", "de": "Sie hat angeboten, mich am Bahnhof abzuholen." },
+      { "en": "The doctor advised him not to drive.", "de": "Die Ärztin riet ihm, nicht Auto zu fahren." },
+      { "en": "I suggested meeting a little earlier.", "de": "Ich habe vorgeschlagen, dass wir uns etwas früher treffen." },
+      { "en": "He apologised for not answering sooner.", "de": "Er entschuldigte sich, dass er nicht früher geantwortet hatte." }
+    ],
+    "fallen": [
+      { "falsch": "He suggested me to take the train.", "richtig": "He suggested taking the train.", "warum": "Nach „suggest“ steht die ing-Form oder „that“, nie eine Person mit „to“." },
+      { "falsch": "She insisted to pay.", "richtig": "She insisted on paying.", "warum": "„Insist“ braucht „on“ und die ing-Form." },
+      { "falsch": "He explained me the rules.", "richtig": "He explained the rules to me.", "warum": "Nach „explain“ kommt erst die Sache, dann „to“ und die Person." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "She suggested ___ a taxi.", "optionen": ["to take", "taking", "me to take"], "richtig": 1, "warum": "Nach „suggest“ steht die ing-Form." },
+    { "t": "wahl", "frage": "The food was cold, so he refused ___ the bill.", "optionen": ["to pay", "paying", "on paying"], "richtig": 0, "warum": "Nach „refuse“ steht „to“ und die Grundform." },
+    { "t": "luecke", "satz": "She insisted ___ paying for everyone.", "loesung": ["on", "upon"], "hilfe": "Präposition" },
+    { "t": "ordnen", "de": "Er riet mir, einen Anwalt zu fragen.", "satz": "He advised me to ask a lawyer.", "stoerer": ["asking"] },
+    { "t": "wahl", "frage": "Deine britische Chefin sagt zu deinem Entwurf: „Not bad at all!“ Was meint sie?", "optionen": ["Er ist gerade noch in Ordnung.", "Du musst von vorn anfangen.", "Er gefällt ihr richtig gut."], "richtig": 2, "warum": "„Not bad at all“ ist echtes Lob." },
+    { "t": "luecke", "satz": "He threatened ___ the police.", "loesung": ["to call"], "hilfe": "call", "warum": "Nach „threaten“ steht „to“ und die Grundform." },
+    { "t": "fehler", "satz": "He denied to take the money.", "richtig": ["He denied taking the money.", "He denied having taken the money.", "He denied that he had taken the money.", "He denied that he took the money.", "He refused to take the money."], "warum": "Nach „deny“ steht die ing-Form oder „that“." },
+    { "t": "uebersetzen", "de": "Er hat sich geweigert, mit mir zu reden.", "en": ["He refused to talk to me.", "He refused to speak to me.", "He refused to talk with me.", "He refused to speak with me.", "He has refused to talk to me.", "He has refused to speak to me."] },
+    { "t": "wahl", "frage": "Ein britischer Gast probiert deine Suppe und sagt langsam: „Well, it's certainly ... different.“ Was meint er wohl?", "optionen": ["Sie schmeckt ihm nicht.", "Er möchte das Rezept haben.", "Er hätte gern noch einen Teller."], "richtig": 0, "warum": "„Different“ ist hier eine höfliche Umschreibung für „nicht gut“." },
+    { "t": "ordnen", "de": "Sie erinnerte mich daran, die Tür abzuschließen.", "satz": "She reminded me to lock the door.", "stoerer": ["locking"] },
+    { "t": "luecke", "satz": "They accused him of ___ the truth.", "loesung": ["hiding", "having hidden"], "hilfe": "hide", "warum": "Nach einer Präposition wie „of“ steht die ing-Form." },
+    { "t": "umformen", "aufgabe": "Berichte mit „promise“. Beginne mit „She“.", "satz": "\"I'll help you,\" she said to me.", "loesung": ["She promised to help me.", "She promised that she would help me.", "She promised she would help me.", "She promised me that she would help me.", "She promised me she would help me."] },
+    { "t": "uebersetzen", "de": "Sie bestand darauf, zu bezahlen.", "en": ["She insisted on paying.", "She insisted upon paying."], "warum": "„Insist on“ und danach die ing-Form." },
+    { "t": "fehler", "satz": "She suggested me to see a doctor.", "richtig": ["She suggested seeing a doctor.", "She suggested that I see a doctor.", "She suggested that I should see a doctor.", "She suggested I see a doctor.", "She suggested I should see a doctor.", "She suggested that I saw a doctor.", "She suggested to me that I see a doctor.", "She advised me to see a doctor."], "warum": "Nach „suggest“ steht nie eine Person mit „to“." },
+    { "t": "umformen", "aufgabe": "Berichte mit „apologise for“. Beginne mit „He“.", "satz": "\"I'm sorry I'm late,\" he said.", "loesung": ["He apologised for being late.", "He apologised for arriving late.", "He apologised for coming late.", "He apologised for having been late."] },
+    { "t": "ordnen", "de": "Das war, gelinde gesagt, eine Überraschung.", "satz": "That was a surprise, to put it mildly.", "auch": ["To put it mildly, that was a surprise.", "That was, to put it mildly, a surprise."], "stoerer": ["say"] },
+    { "t": "uebersetzen", "de": "Du nimmst mich auf den Arm!", "en": ["You are pulling my leg!", "You are having me on!", "You are kidding me!", "You are kidding!", "You are joking!", "You are taking the mickey!", "You are taking the mickey out of me!", "You are taking the mick!"], "warum": "Auf Englisch zieht man am Bein, nicht am Arm." },
+    { "t": "uebersetzen", "de": "Ich hätte nichts gegen eine Tasse Tee.", "en": ["I would not mind a cup of tea.", "I would not say no to a cup of tea.", "I would not mind having a cup of tea.", "I would have nothing against a cup of tea.", "I would not object to a cup of tea."], "warum": "„I wouldn't mind“ ist die typische Untertreibung für „sehr gern“." }
+  ],
+  "dialog": {
+    "titel": "A very brave idea",
+    "ort": "Telefongespräch zwischen Bristol und Chicago. Jack, ein Großkunde aus den USA, ist bester Laune. Tom hört über den Lautsprecher mit.",
+    "zeilen": [
+      { "wer": "jack", "en": "Mia! I had a great call with Priya yesterday. She loves my idea!", "de": "Mia! Ich hatte gestern ein super Gespräch mit Priya. Sie liebt meine Idee!" },
+      { "wer": "mia", "en": "Which idea, Jack?", "de": "Welche Idee, Jack?" },
+      { "wer": "jack", "en": "Flames! Big red flames on the side of every bike. She said it was \"quite interesting\".", "de": "Flammen! Große rote Flammen an der Seite von jedem Rad. Sie hat gesagt, das sei „recht interessant“." },
+      { "wer": "mia", "en": "Ah. Did she say anything else?", "de": "Aha. Hat sie noch etwas gesagt?" },
+      { "wer": "jack", "en": "She called it \"a very brave idea\", and she promised to bear it in mind.", "de": "Sie hat es „eine sehr mutige Idee“ genannt und versprochen, sie im Hinterkopf zu behalten." },
+      { "wer": "tom", "en": "Oh dear.", "de": "Oje." },
+      { "wer": "jack", "en": "What do you mean, \"oh dear\"? I already told my guys to order the paint!", "de": "Was heißt hier „oje“? Ich habe meinen Leuten schon gesagt, sie sollen die Farbe bestellen!" },
+      { "wer": "mia", "en": "Jack, \"quite interesting\" means she doesn't like it. \"Brave\" means she thinks you're mad. And \"I'll bear it in mind\" means she has already forgotten it.", "de": "Jack, „recht interessant“ heißt, es gefällt ihr nicht. „Mutig“ heißt, sie hält Sie für verrückt. Und „ich behalte es im Hinterkopf“ heißt, sie hat es schon vergessen." },
+      { "wer": "jack", "en": "You're pulling my leg. Why didn't she just say no?", "de": "Sie nehmen mich auf den Arm. Warum hat sie nicht einfach Nein gesagt?" },
+      { "wer": "tom", "en": "She did. Three times.", "de": "Hat sie. Dreimal." },
+      { "wer": "jack", "en": "Wow. So what does she say when she really likes something?", "de": "Wow. Und was sagt sie, wenn ihr etwas wirklich gefällt?" },
+      { "wer": "mia", "en": "\"I've heard worse.\"", "de": "„Ich habe schon Schlechteres gehört.“" },
+      { "wer": "jack", "en": "Hold on, she said that too! I suggested testing the new bike in a Chicago winter, and she said, \"I've heard worse.\"", "de": "Moment, das hat sie auch gesagt! Ich habe vorgeschlagen, das neue Rad im Winter in Chicago zu testen, und sie sagte: „Ich habe schon Schlechteres gehört.“" },
+      { "wer": "tom", "en": "She said that? I've only heard it twice in all my years here. Jack, forget the paint and send us some snow.", "de": "Das hat sie gesagt? Das habe ich in all meinen Jahren hier nur zweimal gehört. Jack, vergessen Sie die Farbe und schicken Sie uns Schnee." }
+    ],
+    "fragen": [
+      { "frage": "What did Jack want to do with the bikes?", "optionen": ["sell them at a lower price", "paint flames on them", "build them in Chicago"], "richtig": 1 },
+      { "frage": "What did Priya mean by \"brave\"?", "optionen": ["She thought the idea was crazy.", "She admired Jack.", "She wanted to hear more."], "richtig": 0 },
+      { "frage": "What has Jack already done?", "optionen": ["He has painted one bike.", "He has called Priya again.", "He has told his people to order paint."], "richtig": 2 },
+      { "frage": "Which of Jack's ideas does Priya really like?", "optionen": ["the red flames", "testing the bike in the Chicago winter", "Neither of them."], "richtig": 1 }
+    ]
+  },
+  "lesen": {
+    "titel": "Slightly British",
+    "art": "Kolumne eines Deutschen in England",
+    "absaetze": [
+      "When I moved from Cologne to York, nobody warned me about the language. I had learned English for nine years. What I hadn't learned was British.",
+      "In my second week, my boss read my report and told me it was \"a good start\". I thanked him and went to lunch. When I came back, he had rewritten the whole thing. A neighbour said that my drum practice was \"rather lively\". I took it as a compliment and bought a bigger drum. Only weeks later did a colleague explain that I had been asked to stop.",
+      "Since then I've kept a small notebook. \"With respect\" means that no respect will follow. \"You must come for dinner\" isn't an invitation unless somebody mentions a date. \"It's a bit chilly\" was said to me by a man who was standing in snow up to his knees. And when a storm took the roof off our office, the official report described the situation as \"not ideal\".",
+      "At first it drove me mad. I even accused my colleagues of hiding the truth. One of them apologised for not being clearer, which only made it worse. Today I see it differently. Understatement isn't dishonest. It leaves the other person a door, and they can walk out through it without losing face.",
+      "Last month I went back to Cologne for a weekend. In a bakery, the woman behind the counter looked at me and said, \"Wrong! The queue starts over there.\" I was shocked. How rude! I nearly wrote a letter. Then I realised what had happened to me. I had become, as my neighbour would put it, slightly British."
+    ],
+    "hilfe": [
+      { "en": "drum", "de": "Trommel" },
+      { "en": "lively", "de": "lebhaft" },
+      { "en": "chilly", "de": "kühl, frisch" },
+      { "en": "drive someone mad", "de": "jemanden verrückt machen" },
+      { "en": "lose face", "de": "das Gesicht verlieren" },
+      { "en": "counter", "de": "Theke" }
+    ],
+    "fragen": [
+      { "frage": "What did the boss really think of the report?", "optionen": ["It wasn't good enough.", "It was excellent.", "It was too short."], "richtig": 0 },
+      { "frage": "What did the neighbour want?", "optionen": ["to learn the drums", "to hear a bigger drum", "to have some peace and quiet"], "richtig": 2 },
+      { "frage": "What was described as \"not ideal\"?", "optionen": ["the cold weather", "an office without a roof", "a dinner invitation"], "richtig": 1 },
+      { "frage": "Why was the writer shocked in the bakery?", "optionen": ["The woman was so direct.", "The queue was so long.", "He had forgotten his German."], "richtig": 0 }
+    ]
+  },
+  "aussprache": {
+    "titel": "Die Stimme sagt „aber“",
+    "erklaerung": "Bei Untertreibungen fällt die Stimme auf dem wichtigsten Wort und steigt am Ende wieder leicht an. So hört man ein „aber“, das niemand ausspricht. Fällt die Stimme einfach nur, klingt derselbe Satz ernst und abgeschlossen. Sprich jeden Satz erst mit steigendem, dann mit fallendem Ende.",
+    "saetze": ["It's not bad.", "I quite like it.", "It's a bit unusual.", "Well, that's one way of doing it.", "I'm not sure that's a good idea."]
+  },
+  "sprechen": {
+    "situation": "Du hast für deine britische Chefin Fiona einen Plan für das Sommerfest geschrieben: Es soll um sechs Uhr morgens mit Yoga beginnen. Ihr sprecht darüber.",
+    "deineRolle": "Du willst herausfinden, was Fiona wirklich denkt.",
+    "rolleKi": "You are Fiona, a very polite British manager. The user has planned a staff party that starts with yoga at six in the morning. You think this is a terrible idea, but you only show it through understatement: \"quite an original idea\", \"I wonder whether six might be a tiny bit early\". If the user asks directly what you mean, admit that you don't like the early start, but praise the rest of the plan warmly.",
+    "start": "Ah, yes, your plan for the party. It's certainly ... full of energy, isn't it?",
+    "aufgaben": ["Frag höflich nach, was Fiona mit ihrer Bemerkung meint.", "Mach mindestens einen neuen Vorschlag mit „suggest“.", "Fass am Ende zusammen, worauf ihr euch geeinigt habt."],
+    "redemittel": [
+      { "en": "What exactly do you mean by ...?", "de": "Was genau meinen Sie mit ...?" },
+      { "en": "Do I take that as a compliment?", "de": "Darf ich das als Kompliment nehmen?" },
+      { "en": "I'd suggest starting at ...", "de": "Ich würde vorschlagen, um ... anzufangen." },
+      { "en": "Would that go down better?", "de": "Käme das besser an?" },
+      { "en": "So you'd advise me to ...", "de": "Sie würden mir also raten, ..." },
+      { "en": "Just to be on the safe side: ...", "de": "Nur um sicherzugehen: ..." }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Erzähl einer Freundin in einer E-Mail von einem Missverständnis mit einem sehr höflichen Menschen.",
+    "punkte": ["Beschreib, wer was gesagt hat.", "Erklär, was wirklich gemeint war.", "Benutz mindestens drei Verben wie „suggest“, „promise“ oder „apologise“.", "Sag, was du daraus gelernt hast."],
+    "woerter": 120,
+    "muster": "Hi Carla, you won't believe what happened last week. Our British colleague Simon tried the salad I had made for the office lunch. He said it was \"very unusual\" and promised to remember the recipe. I was delighted. The next day I offered to bring it again, and he went slightly pale. In the end, a colleague told me the truth: he hates garlic, and he had thrown it away in the car park! I accused him of lying, just for fun, and he apologised for not being honest. Then he insisted on taking me out for lunch, and he suggested going to a place without salad. So I've learned my lesson. When a British person says \"unusual\", don't bring any more of it. What about you? Any news? Love, Nele"
+  }
+}

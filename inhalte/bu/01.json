@@ -1,0 +1,148 @@
+{
+  "stufe": "bu",
+  "nr": 1,
+  "titel": "Nice to put a face to the name",
+  "thema": "Kontakte knüpfen, Small Talk, die eigene Rolle",
+  "ziele": ["Du kommst auf einer Messe oder Veranstaltung ins Gespräch.", "Du erklärst, wo du arbeitest und wofür du zuständig bist.", "Du beendest ein Gespräch freundlich und bleibst in Kontakt."],
+  "woerter": [
+    { "en": "trade fair", "de": "Messe", "auchDe": ["Fachmesse", "Handelsmesse"], "auchEn": ["trade show", "fair"], "art": "n", "satz": "We find most of our new customers at trade fairs.", "satzDe": "Die meisten neuen Kunden finden wir auf Messen.", "tipp": "In den USA sagt man „trade show“. Ein „mess“ ist ein Durcheinander." },
+    { "en": "stand", "de": "Messestand", "auchDe": ["Stand"], "auchEn": ["booth"], "art": "n", "satz": "Come and see us at our stand in Hall 8.", "satzDe": "Besuchen Sie uns an unserem Stand in Halle 8.", "tipp": "In den USA sagt man „booth“." },
+    { "en": "business card", "de": "Visitenkarte", "auchEn": ["card"], "art": "n", "satz": "Here's my business card. My mobile number is on the back.", "satzDe": "Hier ist meine Visitenkarte. Meine Handynummer steht auf der Rückseite." },
+    { "en": "head office", "de": "Zentrale", "auchDe": ["Hauptsitz", "Firmensitz", "Hauptverwaltung"], "auchEn": ["headquarters", "main office"], "art": "n", "satz": "Our head office is in Leeds, but I work from home.", "satzDe": "Unsere Zentrale ist in Leeds, aber ich arbeite von zu Hause." },
+    { "en": "branch", "de": "Filiale", "auchDe": ["Niederlassung", "Zweigstelle", "Zweig"], "auchEn": ["branch office"], "art": "n", "satz": "The bank is closing its branch on the high street.", "satzDe": "Die Bank schließt ihre Filiale in der Hauptstraße.", "tipp": "Falscher Freund: Die Branche heißt „industry“." },
+    { "en": "industry", "de": "Branche", "auchDe": ["Industrie", "Wirtschaftszweig"], "auchEn": ["sector"], "art": "n", "satz": "I've worked in the food industry for ten years.", "satzDe": "Ich arbeite seit zehn Jahren in der Lebensmittelbranche." },
+    { "en": "supplier", "de": "Lieferant", "auchDe": ["Lieferantin", "Zulieferer"], "auchEn": ["vendor"], "art": "n", "satz": "We need a new supplier for our packaging.", "satzDe": "Wir brauchen einen neuen Lieferanten für unsere Verpackungen." },
+    { "en": "competitor", "de": "Konkurrent", "auchDe": ["Konkurrentin", "Mitbewerber", "Wettbewerber"], "auchEn": ["rival"], "art": "n", "satz": "Our biggest competitor has just opened a shop next door.", "satzDe": "Unser größter Konkurrent hat gerade nebenan ein Geschäft eröffnet.", "tipp": "Falscher Freund: „concurrent“ heißt „gleichzeitig“." },
+    { "en": "retailer", "de": "Einzelhändler", "auchDe": ["Einzelhändlerin", "Händler"], "art": "n", "satz": "Two big retailers want to sell our products.", "satzDe": "Zwei große Einzelhändler wollen unsere Produkte verkaufen." },
+    { "en": "workforce", "de": "Belegschaft", "auchDe": ["Personal"], "auchEn": ["staff", "personnel"], "art": "n", "satz": "Half of our workforce comes to work by bike.", "satzDe": "Die Hälfte unserer Belegschaft kommt mit dem Rad zur Arbeit." },
+    { "en": "line manager", "de": "direkter Vorgesetzter", "auchDe": ["direkte Vorgesetzte", "Vorgesetzter", "Vorgesetzte"], "auchEn": ["supervisor", "direct supervisor"], "art": "n", "satz": "Please ask your line manager before you book a holiday.", "satzDe": "Frag bitte deinen direkten Vorgesetzten, bevor du Urlaub buchst." },
+    { "en": "medium-sized", "de": "mittelständisch", "auchDe": ["mittelgroß"], "auchEn": ["mid-sized", "midsize"], "art": "adj", "satz": "Most medium-sized companies can't find enough skilled workers.", "satzDe": "Die meisten mittelständischen Firmen finden nicht genug Fachkräfte." },
+    { "en": "family-run", "de": "familiengeführt", "auchDe": ["von der Familie geführt"], "auchEn": ["family-owned"], "art": "adj", "satz": "It's a small, family-run hotel with twelve rooms.", "satzDe": "Es ist ein kleines, familiengeführtes Hotel mit zwölf Zimmern." },
+    { "en": "self-employed", "de": "selbstständig", "auchDe": ["selbständig", "freiberuflich"], "auchEn": ["freelance"], "art": "adj", "satz": "My brother is a self-employed plumber.", "satzDe": "Mein Bruder ist selbstständiger Klempner." },
+    { "en": "be in charge of", "de": "verantwortlich sein für", "auchDe": ["zuständig sein für", "leiten", "die Leitung haben von"], "auchEn": ["be responsible for"], "art": "wendung", "satz": "Who is in charge of the warehouse at weekends?", "satzDe": "Wer ist am Wochenende für das Lager verantwortlich?" },
+    { "en": "report to", "de": "jemandem unterstellt sein", "auchDe": ["unterstellt sein", "unterstehen", "berichten an", "jemandem unterstehen"], "art": "v", "satz": "I report to the head of production.", "satzDe": "Ich bin dem Produktionsleiter unterstellt." },
+    { "en": "be based in", "de": "seinen Sitz haben in", "auchDe": ["sitzen in", "ansässig sein in"], "auchEn": ["be located in", "be headquartered in"], "art": "wendung", "satz": "The company is based in Hamburg.", "satzDe": "Die Firma hat ihren Sitz in Hamburg.", "tipp": "Geht auch für Menschen: „I'm based in Berlin“ heißt „Ich arbeite von Berlin aus“." },
+    { "en": "deal with", "de": "sich kümmern um", "auchDe": ["zu tun haben mit", "bearbeiten", "sich befassen mit"], "auchEn": ["take care of", "look after", "handle"], "art": "v", "satz": "Sara deals with all our foreign customers.", "satzDe": "Sara kümmert sich um alle unsere ausländischen Kunden.", "tipp": "deal, dealt, dealt. Gesprochen: „delt“." },
+    { "en": "specialise in", "de": "sich spezialisieren auf", "auchDe": ["spezialisiert sein auf"], "auchEn": ["specialize in"], "art": "v", "satz": "We specialise in kitchens for small flats.", "satzDe": "Wir sind auf Küchen für kleine Wohnungen spezialisiert." },
+    { "en": "set up", "de": "gründen", "auchDe": ["aufbauen", "einrichten"], "auchEn": ["found", "establish", "start"], "art": "v", "satz": "She set up her own business at the age of twenty-four.", "satzDe": "Sie hat mit vierundzwanzig ihre eigene Firma gegründet.", "tipp": "set, set, set. Alle drei Formen sind gleich." },
+    { "en": "expand", "de": "expandieren", "auchDe": ["wachsen", "erweitern", "ausbauen", "sich vergrößern", "vergrößern"], "auchEn": ["grow"], "art": "v", "satz": "We're hoping to expand into Poland next year.", "satzDe": "Wir hoffen, nächstes Jahr nach Polen zu expandieren." },
+    { "en": "get in touch", "de": "sich melden", "auchDe": ["Kontakt aufnehmen", "sich in Verbindung setzen"], "auchEn": ["get in contact", "make contact"], "art": "wendung", "satz": "Please get in touch if you need anything else.", "satzDe": "Bitte melden Sie sich, wenn Sie noch etwas brauchen.", "tipp": "„Stay in touch“ heißt „in Kontakt bleiben“." },
+    { "en": "Nice to put a face to the name.", "de": "Schön, Sie endlich persönlich zu treffen.", "auchDe": ["Schön, dich endlich persönlich zu treffen.", "Schön, jetzt ein Gesicht zum Namen zu haben.", "Schön, endlich ein Gesicht zum Namen zu haben."], "auchEn": ["Good to put a face to the name.", "Nice to finally meet you in person.", "Nice to meet you in person at last."], "art": "wendung", "satz": "So you're Sara! Nice to put a face to the name.", "satzDe": "Sie sind also Sara! Schön, Sie endlich persönlich zu treffen.", "tipp": "Für Menschen, mit denen du bisher nur geschrieben oder telefoniert hast." },
+    { "en": "What line of work are you in?", "de": "In welcher Branche arbeiten Sie?", "auchDe": ["In welcher Branche arbeitest du?", "In welcher Branche sind Sie tätig?", "Was machen Sie beruflich?", "Was machst du beruflich?"], "auchEn": ["What industry do you work in?", "Which industry do you work in?", "What industry are you in?", "What do you do for a living?"], "art": "wendung", "satz": "Nice to meet you, Paul. What line of work are you in?", "satzDe": "Freut mich, Paul. In welcher Branche arbeiten Sie?" },
+    { "en": "How's business?", "de": "Wie laufen die Geschäfte?", "auchDe": ["Wie läuft das Geschäft?", "Wie läuft es geschäftlich?"], "auchEn": ["How is business going?"], "art": "wendung", "satz": "Good to see you again. How's business?", "satzDe": "Schön, Sie wiederzusehen. Wie laufen die Geschäfte?", "tipp": "Eine freundliche Eröffnung. Erwartet wird eine kurze, eher positive Antwort." }
+  ],
+  "grammatik": {
+    "titel": "Beruf und Aufgaben: work for, work as, responsible for",
+    "erklaerung": [
+      "Im Deutschen arbeitest du „bei“ einer Firma. Im Englischen heißt es **for** oder **at**: *I work for Tidewell.* Niemals *by*.",
+      "Danach entscheidet das kleine Wort, was du meinst: **as** für den Beruf (*as a mechanic*), **in** für Abteilung oder Branche (*in sales*), **on** für ein Projekt (*on a new project*), **with** für Menschen und Material (*with children*, *with wood*).",
+      "Berufe brauchen den Artikel **a** oder **an**: *I'm an electrician.* Im Deutschen fällt er weg, im Englischen nicht.",
+      "Für Zuständigkeiten gibt es **be responsible for** und **be in charge of**. Das zweite klingt mehr nach Leitung. Mit **report to** sagst du, wer über dir steht.",
+      "Was du immer machst, steht in der einfachen Gegenwart: *I deal with suppliers.* Was gerade läuft, steht mit -ing: *I'm working on a project in Chicago.*"
+    ],
+    "tabelle": { "kopf": ["Du willst sagen", "Englisch", "Beispiel"], "zeilen": [["Firma", "work for / at", "I work for a small company."], ["Beruf", "work as a / an", "I work as a nurse."], ["Bereich", "work in", "I work in logistics."], ["Projekt", "work on", "I'm working on a new app."], ["Zuständigkeit", "be responsible for", "I'm responsible for training."], ["Leitung", "be in charge of", "I'm in charge of the team."], ["Vorgesetzte", "report to", "I report to Ms Shah."]] },
+    "beispiele": [
+      { "en": "I'm a carpenter and I work for a family-run company.", "de": "Ich bin Tischler und arbeite bei einem Familienbetrieb." },
+      { "en": "She's in charge of three branches.", "de": "Sie leitet drei Filialen." },
+      { "en": "At the moment we're working on a new website.", "de": "Im Moment arbeiten wir an einer neuen Website." },
+      { "en": "He works in purchasing and deals with our suppliers.", "de": "Er arbeitet im Einkauf und kümmert sich um unsere Lieferanten." },
+      { "en": "Who do you report to?", "de": "Wem bist du unterstellt?" }
+    ],
+    "fallen": [
+      { "falsch": "I work by a bank.", "richtig": "I work for a bank.", "warum": "„Bei einer Firma“ heißt „for“ oder „at“. „By“ wäre „neben“ oder „von“." },
+      { "falsch": "I'm electrician.", "richtig": "I'm an electrician.", "warum": "Vor Berufen steht im Englischen „a“ oder „an“." },
+      { "falsch": "My branch is tourism.", "richtig": "I work in tourism.", "warum": "„Branch“ ist eine Filiale. Die Branche heißt „industry“, meist reicht aber „work in“." },
+      { "falsch": "I'm responsible of the budget.", "richtig": "I'm responsible for the budget.", "warum": "„Responsible“ verlangt „for“. Nur „in charge“ steht mit „of“." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "„Meine Schwester arbeitet als Elektrikerin.“ Welcher Satz stimmt?", "optionen": ["My sister works like an electrician.", "My sister works as electrician.", "My sister works as an electrician."], "richtig": 2, "warum": "Der Beruf steht nach „as“, und davor gehört „a“ oder „an“. „Like“ würde heißen: so ähnlich wie." },
+    { "t": "wahl", "frage": "Du triffst jemanden, mit dem du bisher nur E-Mails geschrieben hast. Was sagst du?", "optionen": ["Nice to put a face to the name.", "Long time no see!", "Nice to see your face."], "richtig": 0, "warum": "„Long time no see“ sagt man zu alten Bekannten. „Nice to see your face“ klingt nach einem Flirt." },
+    { "t": "wahl", "frage": "„Ich bin im Einzelhandel tätig.“ Was passt?", "optionen": ["My branch is retail.", "I work in retail.", "I'm a retail branch."], "richtig": 1, "warum": "„Branch“ ist eine Filiale, nicht die Branche." },
+    { "t": "wahl", "frage": "I'm ___ of the night shift.", "optionen": ["responsible", "in charge", "the responsible"], "richtig": 1, "warum": "„In charge“ steht mit „of“, „responsible“ mit „for“." },
+    { "t": "luecke", "satz": "The company is based ___ Bristol.", "loesung": ["in"], "de": "Die Firma hat ihren Sitz in Bristol." },
+    { "t": "luecke", "satz": "I report ___ the head of sales.", "loesung": ["to"], "de": "Ich bin dem Vertriebsleiter unterstellt.", "warum": "„Report to“ nennt die Person über dir." },
+    { "t": "luecke", "satz": "At the moment I'm working ___ a project in Chicago.", "loesung": ["on"], "de": "Im Moment arbeite ich an einem Projekt in Chicago.", "warum": "An einem Projekt arbeitet man „on“." },
+    { "t": "luecke", "satz": "We ___ in repairing old furniture.", "loesung": ["specialise", "are specialised"], "hilfe": "specialise", "de": "Wir sind auf die Reparatur alter Möbel spezialisiert.", "warum": "Im Englischen reicht das Verb: „specialise in“." },
+    { "t": "ordnen", "de": "Ich bin für unsere Lieferanten in Asien zuständig.", "satz": "I'm responsible for our suppliers in Asia.", "stoerer": ["of"] },
+    { "t": "ordnen", "de": "Mit wem arbeitest du am meisten zusammen?", "satz": "Who do you work with most?", "auch": ["Who do you most work with?"], "stoerer": ["by"], "warum": "Das „with“ wandert in Fragen meist nach hinten." },
+    { "t": "ordnen", "de": "Sie hat die Firma vor zwölf Jahren gegründet.", "satz": "She set up the company twelve years ago.", "auch": ["She set the company up twelve years ago.", "Twelve years ago she set up the company.", "Twelve years ago she set the company up."], "stoerer": ["since"] },
+    { "t": "uebersetzen", "de": "Wie laufen die Geschäfte?", "en": ["How is business?", "How is business going?", "How is business doing?"] },
+    { "t": "uebersetzen", "de": "Unsere Zentrale ist in Leeds.", "en": ["Our head office is in Leeds.", "Our headquarters are in Leeds.", "Our headquarters is in Leeds.", "Our main office is in Leeds.", "Our head office is located in Leeds.", "Our head office is based in Leeds.", "Our headquarters are located in Leeds.", "Our headquarters are based in Leeds.", "Our headquarters is located in Leeds.", "Our headquarters is based in Leeds.", "Our main office is located in Leeds.", "Our HQ is in Leeds."] },
+    { "t": "uebersetzen", "de": "Ich bin Mechaniker und arbeite für eine kleine Firma.", "en": ["I am a mechanic and I work for a small company.", "I am a mechanic and work for a small company.", "I am a mechanic and I work for a small firm.", "I am a mechanic and work for a small firm.", "I am a mechanic and I work for a small business.", "I am a mechanic and work for a small business.", "I am a mechanic and I work at a small company.", "I am a mechanic and work at a small company."], "warum": "Vor dem Beruf steht „a“." },
+    { "t": "uebersetzen", "de": "Er kümmert sich um unsere Kunden. (mit „deal“)", "en": ["He deals with our customers.", "He deals with our clients.", "He is dealing with our customers.", "He is dealing with our clients."], "warum": "„Deal“ steht immer mit „with“." },
+    { "t": "fehler", "satz": "I work by a family-run company in Leipzig.", "richtig": ["I work for a family-run company in Leipzig.", "I work at a family-run company in Leipzig.", "I work in a family-run company in Leipzig."], "warum": "„Bei einer Firma“ heißt „for“ oder „at“." },
+    { "t": "fehler", "satz": "She is responsible of the whole workforce.", "richtig": ["She is responsible for the whole workforce.", "She is in charge of the whole workforce."], "warum": "Nach „responsible“ steht „for“." },
+    { "t": "umformen", "aufgabe": "Sag es mit „in charge“.", "satz": "I'm responsible for our stand.", "loesung": ["I'm in charge of our stand."], "warum": "„In charge“ steht mit „of“." }
+  ],
+  "dialog": {
+    "titel": "The man in the box",
+    "ort": "Auf einer Fahrradmesse in Frankfurt. In der Transportkiste des Lastenrads am Tidewell-Stand sitzt ein Mann.",
+    "zeilen": [
+      { "wer": "mia", "en": "Excuse me, sir. I'm afraid you can't sit in there. It's our only demo bike.", "de": "Entschuldigung, da können Sie leider nicht sitzen. Das ist unser einziges Vorführrad." },
+      { "wer": "jack", "en": "Sorry! My feet are killing me, and there isn't a single free chair in this hall.", "de": "Verzeihung! Meine Füße bringen mich um, und in dieser Halle gibt es keinen einzigen freien Stuhl." },
+      { "wer": "mia", "en": "I know the feeling. So, what line of work are you in?", "de": "Das kenne ich. Und in welcher Branche arbeiten Sie?" },
+      { "wer": "jack", "en": "Deliveries. I run a courier company in Chicago. About three hundred vans.", "de": "Lieferungen. Ich leite einen Kurierdienst in Chicago. Rund dreihundert Transporter." },
+      { "wer": "mia", "en": "Chicago? You're not Jack Miller, are you? We've spoken on the phone so many times!", "de": "Chicago? Sie sind nicht zufällig Jack Miller? Wir haben schon so oft telefoniert!" },
+      { "wer": "jack", "en": "That's me. And you must be Mia. Nice to put a face to the name.", "de": "Der bin ich. Und Sie müssen Mia sein. Schön, Sie endlich persönlich zu treffen." },
+      { "wer": "mia", "en": "You too! I'm so sorry. I've just thrown our most important visitor out of a box.", "de": "Gleichfalls! Es tut mir so leid. Ich habe gerade unseren wichtigsten Besucher aus einer Kiste geworfen." },
+      { "wer": "jack", "en": "Best welcome I've had all day. So what's your job these days? You seem to do everything.", "de": "Der beste Empfang des Tages. Und was machen Sie inzwischen genau? Sie scheinen ja für alles zuständig zu sein." },
+      { "wer": "mia", "en": "Nearly everything! I used to deal with complaints, but now I'm a project manager in charge of new markets.", "de": "Für fast alles! Früher habe ich mich um Beschwerden gekümmert, aber jetzt bin ich Projektleiterin und für neue Märkte zuständig." },
+      { "wer": "jack", "en": "And how big is the company these days?", "de": "Und wie groß ist die Firma inzwischen?" },
+      { "wer": "mia", "en": "Forty people, all based in Bristol. My boss, Priya, set it up twelve years ago.", "de": "Vierzig Leute, alle in Bristol. Meine Chefin Priya hat sie vor zwölf Jahren gegründet." },
+      { "wer": "jack", "en": "Forty people. I like that. The big suppliers never call me back.", "de": "Vierzig Leute. Das gefällt mir. Die großen Lieferanten rufen mich nie zurück." },
+      { "wer": "mia", "en": "We do. Here's my card. Would you like to try the bike outside?", "de": "Wir schon. Hier ist meine Karte. Möchten Sie das Rad draußen ausprobieren?" },
+      { "wer": "jack", "en": "Sure. But this time I'll ride, and you sit in the box.", "de": "Gern. Aber diesmal fahre ich, und Sie sitzen in der Kiste." }
+    ],
+    "fragen": [
+      { "frage": "Why is Jack sitting in the box?", "optionen": ["He wants to test how strong it is.", "His feet hurt and he can't find a chair.", "He is waiting for his colleagues."], "richtig": 1 },
+      { "frage": "How do Mia and Jack already know each other?", "optionen": ["from a visit to Chicago", "from an earlier trade fair", "from phone calls"], "richtig": 2 },
+      { "frage": "What is Mia's job now?", "optionen": ["She is in charge of new markets.", "She runs the company.", "She deals with complaints."], "richtig": 0 },
+      { "frage": "What does Jack like about Tidewell?", "optionen": ["It has an office in Chicago.", "Its bikes are cheap.", "It is a small company."], "richtig": 2 }
+    ]
+  },
+  "lesen": {
+    "titel": "Tidewell, Hall 8, Stand C14",
+    "art": "Firmenporträt im Messekatalog",
+    "absaetze": [
+      "Tidewell designs and builds electric cargo bikes for people who would rather not drive a van. The company is based in Bristol, in the west of England, and sells to delivery firms, tradespeople, city councils and families in eleven countries.",
+      "Priya Shah set up the business twelve years ago in a rented garage. At the time she was working as an engineer for a car manufacturer, and she built the first bike for her brother Dev, a baker who could never find anywhere to park. Today Tidewell has a workforce of forty and two workshops, but it is still family-run. Dev has sold his bakery and now looks after the company's finances.",
+      "Unlike most of its competitors, Tidewell doesn't work with retailers. Customers deal directly with the team in Bristol, which is also responsible for repairs and spare parts. \"If something breaks, you talk to the person who built it,\" says Ms Shah. \"That keeps us honest.\"",
+      "This year the company is looking beyond Europe for the first time. Project manager Mia Brandt, who joined Tidewell as a customer service adviser, is in charge of the plans. She is particularly interested in meeting delivery companies from North America.",
+      "Visit our stand and take a bike for a test ride around the car park. Our mechanic, Tom Ellis, will be there every day from 10 a.m. to 4 p.m. Please bring some ID and, if you can, something heavy to carry. To arrange a meeting, get in touch with Mia Brandt before the fair."
+    ],
+    "hilfe": [{ "en": "tradespeople", "de": "Handwerker" }, { "en": "city council", "de": "Stadtverwaltung" }, { "en": "manufacturer", "de": "Hersteller" }, { "en": "spare part", "de": "Ersatzteil" }, { "en": "adviser", "de": "Berater, Beraterin" }, { "en": "ID", "de": "Ausweis" }],
+    "fragen": [
+      { "frage": "Why did Priya build her first cargo bike?", "optionen": ["Her employer asked her to.", "Her brother needed it for his work.", "She wanted to cycle to work herself."], "richtig": 1 },
+      { "frage": "How is Tidewell different from most of its competitors?", "optionen": ["It sells directly to its customers.", "It only sells in the UK.", "It doesn't offer repairs."], "richtig": 0 },
+      { "frage": "What is new this year?", "optionen": ["The company has opened a second workshop.", "Dev is taking over the business.", "The company wants to sell outside Europe."], "richtig": 2 },
+      { "frage": "What should visitors bring for a test ride?", "optionen": ["a helmet and warm clothes", "some ID and something heavy", "a business card"], "richtig": 1 }
+    ]
+  },
+  "aussprache": {
+    "titel": "Zusammengesetzte Wörter: vorne betonen",
+    "erklaerung": "Bei Paaren wie „trade fair“ oder „business card“ liegt das Gewicht auf dem ersten Wort: TRADE fair, BUSINESS card. Das zweite sprichst du leiser und tiefer. „Business“ hat nur zwei Silben: „bis-ness“ mit summendem s.",
+    "saetze": ["Here's my business card.", "I'll see you at the trade fair.", "My line manager is on holiday.", "Could I have your phone number?"]
+  },
+  "sprechen": {
+    "situation": "Kaffeepause auf einer Fachveranstaltung in Manchester. Neben dir steht jemand, den du nicht kennst.",
+    "deineRolle": "Du bist du selbst mit deinem echten Beruf. Du möchtest ins Gespräch kommen und den Kontakt behalten.",
+    "rolleKi": "You are Daniel Price, a friendly buyer for a chain of garden centres, at a business event in Manchester. You are in the coffee queue next to somebody you have never met. Show interest in their job and ask one question at a time.",
+    "start": "The coffee's terrible, but at least it's hot. Is this your first time here?",
+    "aufgaben": ["Sag, wo du arbeitest und wofür du zuständig bist.", "Finde heraus, was Daniel beruflich macht.", "Beende das Gespräch freundlich und schlag vor, in Kontakt zu bleiben."],
+    "redemittel": [
+      { "en": "I work for a company called ...", "de": "Ich arbeite für eine Firma namens ..." },
+      { "en": "I'm in charge of ...", "de": "Ich bin zuständig für ..." },
+      { "en": "What about you? What line of work are you in?", "de": "Und Sie? In welcher Branche arbeiten Sie?" },
+      { "en": "That sounds interesting. How long have you been doing that?", "de": "Das klingt interessant. Wie lange machen Sie das schon?" },
+      { "en": "It was really nice talking to you.", "de": "Es war wirklich nett, mit Ihnen zu reden." },
+      { "en": "Let's stay in touch. Here's my card.", "de": "Lassen Sie uns in Kontakt bleiben. Hier ist meine Karte." }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Du hast gestern auf einer Messe jemanden kennengelernt. Schreib dieser Person eine kurze Nachricht in einem beruflichen Netzwerk.",
+    "punkte": ["Erinnere daran, wo ihr euch getroffen habt.", "Sag in einem Satz, wo du arbeitest und wofür du zuständig bist.", "Nimm etwas aus dem Gespräch auf.", "Schlag vor, in Kontakt zu bleiben."],
+    "woerter": 80,
+    "muster": "Hi Daniel, it was nice talking to you at the trade fair in Manchester yesterday, even if the coffee was terrible. As I mentioned, I work for a small family-run company near Leipzig. We make garden furniture, and I'm in charge of sales in Europe. You said you were looking for a new supplier for next spring, so I'd be happy to send you our catalogue. Please get in touch if you have any questions. Let's stay in contact! Best wishes, Jana Weber"
+  }
+}

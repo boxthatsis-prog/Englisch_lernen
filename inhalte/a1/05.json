@@ -1,0 +1,148 @@
+{
+  "stufe": "a1",
+  "nr": 5,
+  "titel": "My day",
+  "thema": "Tagesablauf, Uhrzeit und Wochentage",
+  "ziele": ["Du erzählst, was du jeden Tag machst.", "Du sagst, wie spät es ist und wann etwas anfängt.", "Du sagst, was du immer, meistens oder nie machst."],
+  "woerter": [
+    { "en": "Monday", "de": "Montag", "art": "n", "satz": "I start work on Monday.", "satzDe": "Ich fange am Montag an zu arbeiten.", "tipp": "Wochentage schreibt man immer groß." },
+    { "en": "Tuesday", "de": "Dienstag", "art": "n", "satz": "On Tuesday I work in the garden.", "satzDe": "Am Dienstag arbeite ich im Garten." },
+    { "en": "Wednesday", "de": "Mittwoch", "art": "n", "satz": "Grace works at home on Wednesdays.", "satzDe": "Mittwochs arbeitet Grace zu Hause.", "tipp": "Das erste d ist stumm: „Wensday“." },
+    { "en": "Thursday", "de": "Donnerstag", "art": "n", "satz": "My sister comes on Thursday.", "satzDe": "Meine Schwester kommt am Donnerstag." },
+    { "en": "Friday", "de": "Freitag", "art": "n", "satz": "On Fridays we finish at three.", "satzDe": "Freitags hören wir um drei auf." },
+    { "en": "Saturday", "de": "Samstag", "auchDe": ["Sonnabend"], "art": "n", "satz": "On Saturdays Tom gets up at ten.", "satzDe": "Samstags steht Tom um zehn auf." },
+    { "en": "Sunday", "de": "Sonntag", "art": "n", "satz": "We always have cake on Sundays.", "satzDe": "Sonntags essen wir immer Kuchen." },
+    { "en": "day", "de": "Tag", "art": "n", "satz": "My day starts at six.", "satzDe": "Mein Tag fängt um sechs an.", "tipp": "„Every day“ heißt „jeden Tag“." },
+    { "en": "get up", "de": "aufstehen", "art": "v", "satz": "I get up at half past six.", "satzDe": "Ich stehe um halb sieben auf." },
+    { "en": "go", "de": "gehen", "auchDe": ["fahren"], "auchEn": ["walk"], "art": "v", "satz": "Tom goes to work at eight.", "satzDe": "Tom geht um acht zur Arbeit.", "tipp": "Bei he, she, it: goes." },
+    { "en": "start", "de": "anfangen", "auchDe": ["beginnen", "starten"], "auchEn": ["begin"], "art": "v", "satz": "We start at nine o'clock.", "satzDe": "Wir fangen um neun Uhr an." },
+    { "en": "finish", "de": "aufhören", "auchDe": ["fertig sein", "beenden"], "auchEn": ["stop", "end"], "art": "v", "satz": "She finishes work at five.", "satzDe": "Sie hört um fünf auf zu arbeiten." },
+    { "en": "work", "de": "arbeiten", "art": "v", "satz": "I work in Bristol.", "satzDe": "Ich arbeite in Bristol.", "tipp": "Als Nomen heißt „work“ Arbeit: go to work." },
+    { "en": "breakfast", "de": "Frühstück", "art": "n", "satz": "I have breakfast in the kitchen.", "satzDe": "Ich frühstücke in der Küche.", "tipp": "Frühstücken heißt „have breakfast“." },
+    { "en": "lunch", "de": "Mittagessen", "art": "n", "satz": "We have lunch at one o'clock.", "satzDe": "Wir essen um ein Uhr zu Mittag." },
+    { "en": "dinner", "de": "Abendessen", "auchEn": ["supper", "evening meal"], "art": "n", "satz": "Dinner is at seven.", "satzDe": "Um sieben gibt es Abendessen." },
+    { "en": "o'clock", "de": "Uhr (bei der Uhrzeit)", "auchDe": ["Uhr"], "art": "adv", "satz": "It's ten o'clock.", "satzDe": "Es ist zehn Uhr.", "tipp": "Nur bei vollen Stunden. Das Gerät heißt „clock“ oder „watch“." },
+    { "en": "half past", "de": "halb (bei der Uhrzeit)", "auchDe": ["halb"], "auchEn": ["half"], "art": "wendung", "satz": "It's half past seven.", "satzDe": "Es ist halb acht.", "tipp": "Vorsicht: „half past seven“ ist 7.30 Uhr, also halb acht." },
+    { "en": "quarter", "de": "Viertel", "art": "n", "satz": "It's quarter past nine.", "satzDe": "Es ist Viertel nach neun.", "tipp": "Viertel vor neun heißt „quarter to nine“." },
+    { "en": "always", "de": "immer", "art": "adv", "satz": "She always has breakfast at home.", "satzDe": "Sie frühstückt immer zu Hause." },
+    { "en": "usually", "de": "normalerweise", "auchDe": ["meistens", "gewöhnlich"], "auchEn": ["normally"], "art": "adv", "satz": "I usually finish at four.", "satzDe": "Ich höre normalerweise um vier auf." },
+    { "en": "never", "de": "nie", "auchDe": ["niemals"], "art": "adv", "satz": "My brother never gets up at six.", "satzDe": "Mein Bruder steht nie um sechs auf." },
+    { "en": "early", "de": "früh", "art": "adv", "satz": "Priya always starts early.", "satzDe": "Priya fängt immer früh an." },
+    { "en": "late", "de": "spät", "auchDe": ["zu spät"], "art": "adv", "satz": "On Fridays I go to bed late.", "satzDe": "Freitags gehe ich spät ins Bett." },
+    { "en": "home", "de": "nach Hause", "auchDe": ["Zuhause", "zu Hause"], "art": "adv", "satz": "I go home at six.", "satzDe": "Ich gehe um sechs nach Hause.", "tipp": "Nach Hause gehen: go home, ohne „to“. Zu Hause sein: be at home." }
+  ],
+  "grammatik": {
+    "titel": "I work, she works: was regelmäßig passiert",
+    "erklaerung": [
+      "Was du regelmäßig machst oder was immer stimmt, steht in der **einfachen Gegenwart**. Bei *I, you, we, they* nimmst du die Grundform: *I work in Bristol.*",
+      "Bei *he, she, it* hängst du ein **s** an: *She works in Bristol.* Merkhilfe: he, she, it, das s muss mit.",
+      "Nach s, sh, ch und o wird daraus *es*: *he finishes, she goes*. Und *have* wird zu *has*: *he has breakfast*.",
+      "**always, usually, never** stehen **vor** dem Verb: *I always get up early.* Nur bei *am, is, are* stehen sie **dahinter**: *She is never late.*",
+      "**Uhrzeit:** *half past seven* ist halb acht, denn Englisch zählt von der vollen Stunde weiter. Oft fällt *past* weg: *half seven* ist auch halb acht. *Quarter past* ist Viertel nach, *quarter to* ist Viertel vor.",
+      "**Wann?** *at* bei der Uhrzeit: *at seven o'clock*. *on* bei Tagen: *on Monday*. Mit s heißt es jede Woche: *on Mondays* ist montags."
+    ],
+    "tabelle": { "kopf": ["I, you, we, they", "he, she, it", "Regel"], "zeilen": [["work", "works", "+ s"], ["start", "starts", "+ s"], ["get up", "gets up", "+ s"], ["finish", "finishes", "+ es"], ["go", "goes", "+ es"], ["have", "has", "eigene Form"]] },
+    "beispiele": [
+      { "en": "I get up at quarter to seven.", "de": "Ich stehe um Viertel vor sieben auf." },
+      { "en": "Tom goes home at five.", "de": "Tom geht um fünf nach Hause." },
+      { "en": "We never work on Sundays.", "de": "Sonntags arbeiten wir nie." },
+      { "en": "Grace is usually early.", "de": "Grace ist meistens früh dran." },
+      { "en": "He always has lunch at half past twelve.", "de": "Er isst immer um halb eins zu Mittag." }
+    ],
+    "fallen": [
+      { "falsch": "She work in Bristol.", "richtig": "She works in Bristol.", "warum": "Bei he, she und it braucht das Verb ein s." },
+      { "falsch": "I get up always at six.", "richtig": "I always get up at six.", "warum": "„Always“, „usually“ und „never“ stehen vor dem Verb." },
+      { "falsch": "7.30 Uhr = half past eight", "richtig": "7.30 Uhr = half past seven", "warum": "Deutsch sagt „halb acht“, Englisch „eine halbe Stunde nach sieben“." },
+      { "falsch": "I go to home at five.", "richtig": "I go home at five.", "warum": "Vor „home“ steht nach „go“ kein „to“." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "Grace ___ at eight o'clock.", "optionen": ["start", "is start", "starts"], "richtig": 2, "warum": "Grace ist „she“, also mit s." },
+    { "t": "wahl", "frage": "Wie viel Uhr ist „half past seven“?", "optionen": ["6.30 Uhr", "7.30 Uhr", "8.30 Uhr"], "richtig": 1, "warum": "Eine halbe Stunde nach sieben, auf Deutsch halb acht." },
+    { "t": "wahl", "frage": "We have lunch ___ one o'clock.", "optionen": ["at", "on", "in"], "richtig": 0, "warum": "Vor Uhrzeiten steht „at“." },
+    { "t": "luecke", "satz": "Tom ___ home at five.", "loesung": ["goes"], "hilfe": "go", "warum": "Bei he, she und it wird aus „go“ „goes“." },
+    { "t": "luecke", "satz": "She ___ breakfast in the kitchen.", "loesung": ["has"], "hilfe": "have" },
+    { "t": "luecke", "satz": "We always start early ___ Mondays.", "loesung": ["on"], "hilfe": "montags", "warum": "Vor Wochentagen steht „on“." },
+    { "t": "luecke", "satz": "My mother ___ up at six.", "loesung": ["gets"], "hilfe": "get" },
+    { "t": "ordnen", "de": "Ich stehe immer früh auf.", "satz": "I always get up early.", "stoerer": ["gets"] },
+    { "t": "ordnen", "de": "Tom ist nie zu spät.", "satz": "Tom is never late.", "stoerer": ["are"], "warum": "Bei „is“ steht „never“ dahinter." },
+    { "t": "ordnen", "de": "Am Freitag hören wir um vier Uhr auf.", "satz": "On Friday we finish at four o'clock.", "auch": ["We finish at four o'clock on Friday.", "We finish on Friday at four o'clock.", "At four o'clock on Friday we finish."], "stoerer": ["finishes"] },
+    { "t": "uebersetzen", "de": "Ich arbeite in Bristol.", "en": ["I work in Bristol."] },
+    { "t": "uebersetzen", "de": "Sie fängt um neun Uhr an.", "en": ["She starts at nine o'clock.", "She starts at nine.", "She begins at nine o'clock.", "She begins at nine."] },
+    { "t": "uebersetzen", "de": "Es ist Viertel vor acht.", "en": ["It is quarter to eight.", "It is a quarter to eight.", "It is seven forty-five."] },
+    { "t": "uebersetzen", "de": "Ich gehe normalerweise um elf ins Bett.", "en": ["I usually go to bed at eleven.", "I usually go to bed at eleven o'clock.", "Usually I go to bed at eleven.", "Usually I go to bed at eleven o'clock.", "I normally go to bed at eleven.", "I normally go to bed at eleven o'clock.", "Normally I go to bed at eleven.", "Normally I go to bed at eleven o'clock."] },
+    { "t": "fehler", "satz": "My brother work in London.", "richtig": ["My brother works in London.", "My brothers work in London."], "warum": "„My brother“ ist „he“, also „works“." },
+    { "t": "fehler", "satz": "I have always breakfast at home.", "richtig": ["I always have breakfast at home."], "warum": "„Always“ steht vor dem Verb." },
+    { "t": "umformen", "aufgabe": "Schreib den Satz mit „she“.", "satz": "I finish work at five.", "loesung": ["She finishes work at five."], "warum": "Nach sh kommt „es“." },
+    { "t": "umformen", "aufgabe": "Setz „usually“ an die richtige Stelle.", "satz": "He goes to bed at ten.", "loesung": ["He usually goes to bed at ten.", "Usually he goes to bed at ten."] }
+  ],
+  "dialog": {
+    "titel": "Half eight",
+    "ort": "Montagmorgen vor der Firma Tidewell. Es ist Mias erster Arbeitstag.",
+    "zeilen": [
+      { "wer": "priya", "en": "Good morning! You're Mia, right? I'm Priya.", "de": "Guten Morgen! Du bist Mia, oder? Ich bin Priya." },
+      { "wer": "mia", "en": "Good morning! Nice to meet you. Am I late?", "de": "Guten Morgen! Schön, dich kennenzulernen. Bin ich zu spät?" },
+      { "wer": "priya", "en": "Late? No! It's half past seven.", "de": "Zu spät? Nein! Es ist halb acht." },
+      { "wer": "mia", "en": "Yes. And we start at half eight, right?", "de": "Ja. Und wir fangen doch um „half eight“ an, oder?" },
+      { "wer": "priya", "en": "That's right. Half eight is half past eight.", "de": "Stimmt. „Half eight“ ist halb neun." },
+      { "wer": "mia", "en": "Oh no! In German, half eight is half past seven!", "de": "Oh nein! Auf Deutsch ist halb acht aber 7.30 Uhr!" },
+      { "wer": "priya", "en": "So you're an hour early. That's a very good start!", "de": "Dann bist du eine Stunde zu früh. Das ist ein sehr guter Anfang!" },
+      { "wer": "mia", "en": "But you're here too.", "de": "Aber du bist auch hier." },
+      { "wer": "priya", "en": "I always start at seven. The phone never rings at seven.", "de": "Ich fange immer um sieben an. Um sieben klingelt nie das Telefon." },
+      { "wer": "mia", "en": "And Tom? Is he usually early too?", "de": "Und Tom? Ist er normalerweise auch früh dran?" },
+      { "wer": "priya", "en": "Tom comes at eight twenty-nine. Every day.", "de": "Tom kommt um acht Uhr neunundzwanzig. Jeden Tag." },
+      { "wer": "mia", "en": "And when is lunch?", "de": "Und wann ist Mittagspause?" },
+      { "wer": "priya", "en": "At half twelve.", "de": "Um „half twelve“." },
+      { "wer": "mia", "en": "Half past twelve! Not half past eleven!", "de": "Also halb eins! Nicht halb zwölf!" }
+    ],
+    "fragen": [
+      { "frage": "Priya and Mia are at the door. What time is it?", "optionen": ["half past six", "half past seven", "half past eight"], "richtig": 1 },
+      { "frage": "Mia's work starts at ...", "optionen": ["seven o'clock", "half past seven", "half past eight"], "richtig": 2 },
+      { "frage": "Who always starts at seven?", "optionen": ["Priya", "Tom", "Mia"], "richtig": 0 },
+      { "frage": "Lunch is at ...", "optionen": ["half past eleven", "half past twelve", "twelve o'clock"], "richtig": 1 }
+    ]
+  },
+  "lesen": {
+    "titel": "Rosie's day starts at two",
+    "art": "Artikel in einer Stadtteilzeitung",
+    "absaetze": [
+      "Rosie Clark is a baker in Bristol. She gets up at two o'clock every night! She has a cup of tea and goes to work. The first bread is ready at five.",
+      "People usually come at seven. Rosie always says good morning and she never forgets a name.",
+      "At eleven she goes home. She has lunch with her husband and sleeps for an hour. On Sundays she never works. On Sundays Rosie gets up late, at six o'clock!"
+    ],
+    "hilfe": [{ "en": "baker", "de": "Bäckerin" }, { "en": "every night", "de": "jede Nacht" }, { "en": "bread", "de": "Brot" }, { "en": "ready", "de": "fertig" }, { "en": "forget", "de": "vergessen" }, { "en": "sleep", "de": "schlafen" }, { "en": "hour", "de": "Stunde" }],
+    "fragen": [
+      { "frage": "On Mondays Rosie gets up at ...", "optionen": ["two o'clock", "five o'clock", "six o'clock"], "richtig": 0 },
+      { "frage": "What is ready at five?", "optionen": ["the tea", "Rosie's lunch", "the bread"], "richtig": 2 },
+      { "frage": "At eleven Rosie ...", "optionen": ["starts work", "goes home", "has breakfast"], "richtig": 1 },
+      { "frage": "Who has lunch with Rosie?", "optionen": ["her husband", "her sister", "her colleagues"], "richtig": 0 }
+    ]
+  },
+  "aussprache": {
+    "titel": "w und v: „we“ ist kein „wie“",
+    "erklaerung": "Beim englischen w machst du einen Kussmund und öffnest ihn schnell, fast wie ein kurzes „u“. Die Zähne berühren die Lippe nicht. Das v klingt wie das deutsche w in „Wasser“, mit den Zähnen auf der Unterlippe.",
+    "paare": [["west", "vest"], ["wine", "vine"], ["wet", "vet"], ["worse", "verse"]],
+    "saetze": ["We work on Wednesday.", "Every week starts with a Monday.", "We're very happy at work."]
+  },
+  "sprechen": {
+    "situation": "Du bist neu in einer Firma in Bristol. In der Mittagspause sitzt du neben einer Kollegin.",
+    "deineRolle": "Du erzählst von deinem Tag und deiner Woche.",
+    "rolleKi": "You are Amy, a cheerful colleague at a small company in Bristol. You have lunch with a new colleague and talk about your day. You get up at five and go running. Use only the present simple in short sentences. Ask questions like 'And you?' or 'And on Sundays?'.",
+    "start": "Hi! I'm Amy. I always get up at five. And you?",
+    "aufgaben": ["Sag, wann du aufstehst und wann du anfängst zu arbeiten.", "Erzähl, was du immer oder nie machst.", "Erzähl von deinem Sonntag."],
+    "redemittel": [
+      { "en": "I usually get up at ...", "de": "Ich stehe normalerweise um ... auf." },
+      { "en": "I start work at half past ...", "de": "Ich fange um halb ... an zu arbeiten." },
+      { "en": "I always have breakfast at home.", "de": "Ich frühstücke immer zu Hause." },
+      { "en": "I never ... on Sundays.", "de": "Sonntags ... ich nie." },
+      { "en": "Then I go home.", "de": "Dann gehe ich nach Hause." },
+      { "en": "I go to bed at ...", "de": "Ich gehe um ... ins Bett." }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Eine neue Kollegin möchte wissen, wie ein normaler Arbeitstag bei dir aussieht. Schreib ihr.",
+    "punkte": ["Schreib, wann du aufstehst und zur Arbeit gehst.", "Schreib, wann du Mittag isst.", "Schreib, wann du aufhörst.", "Schreib, was du immer oder nie machst."],
+    "woerter": 40,
+    "muster": "Hi Amy! I usually get up at half past six and have breakfast in the kitchen. I go to work at eight. We have lunch at half past twelve. I finish at five and go home. I never go to bed late. But on Sundays I always get up at ten!"
+  }
+}

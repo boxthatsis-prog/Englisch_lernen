@@ -1,0 +1,161 @@
+{
+  "stufe": "b2",
+  "nr": 3,
+  "titel": "It must have been him",
+  "thema": "Schließen und vermuten",
+  "ziele": ["Du ziehst Schlüsse aus dem, was du siehst.", "Du sagst, wie sicher du dir bei einer Vermutung bist.", "Du klärst einen Irrtum, ohne jemanden zu beschuldigen."],
+  "woerter": [
+    { "en": "suspect", "de": "verdächtigen", "auchDe": ["vermuten", "den Verdacht haben"], "art": "v", "satz": "I suspect that somebody opened my letter.", "satzDe": "Ich habe den Verdacht, dass jemand meinen Brief geöffnet hat.", "tipp": "Als Nomen heißt „suspect“ der Verdächtige, dann betont man die erste Silbe." },
+    { "en": "suspicious", "de": "verdächtig", "auchDe": ["misstrauisch"], "art": "adj", "satz": "A suspicious email arrived this morning.", "satzDe": "Heute Morgen kam eine verdächtige E-Mail an." },
+    { "en": "evidence", "de": "Beweise", "auchDe": ["Beweis", "Beweismaterial", "Belege"], "auchEn": ["proof"], "art": "n", "satz": "There is no evidence that he was here.", "satzDe": "Es gibt keine Beweise, dass er hier war.", "tipp": "Keine Mehrzahl und kein „an“: some evidence, a piece of evidence." },
+    { "en": "proof", "de": "Beweis", "auchDe": ["Nachweis"], "auchEn": ["evidence"], "art": "n", "satz": "Do you have proof that you paid?", "satzDe": "Hast du einen Beweis, dass du bezahlt hast?", "tipp": "„Evidence“ spricht für etwas, „proof“ zeigt es endgültig." },
+    { "en": "clue", "de": "Hinweis", "auchDe": ["Anhaltspunkt", "Spur"], "auchEn": ["hint"], "art": "n", "satz": "The muddy shoes were an important clue.", "satzDe": "Die schlammigen Schuhe waren ein wichtiger Hinweis.", "tipp": "„I haven't got a clue“ heißt: Ich habe keine Ahnung." },
+    { "en": "witness", "de": "Zeuge", "auchDe": ["Zeugin"], "art": "n", "satz": "The only witness was a cat.", "satzDe": "Der einzige Zeuge war eine Katze." },
+    { "en": "innocent", "de": "unschuldig", "art": "adj", "satz": "He's innocent. He was with me all evening.", "satzDe": "Er ist unschuldig. Er war den ganzen Abend bei mir." },
+    { "en": "accuse", "de": "beschuldigen", "auchDe": ["vorwerfen", "anklagen"], "art": "v", "satz": "They accused me of taking the last biscuit.", "satzDe": "Sie beschuldigten mich, den letzten Keks genommen zu haben.", "tipp": "accuse someone of + ing-Form." },
+    { "en": "break-in", "de": "Einbruch", "art": "n", "satz": "There was a break-in at the office last night.", "satzDe": "Gestern Nacht gab es im Büro einen Einbruch.", "tipp": "Mehrzahl: break-ins. Das Verb schreibt man getrennt: break in." },
+    { "en": "vanish", "de": "verschwinden", "auchDe": ["spurlos verschwinden"], "auchEn": ["disappear"], "art": "v", "satz": "My umbrella has vanished without a trace.", "satzDe": "Mein Schirm ist spurlos verschwunden." },
+    { "en": "misplace", "de": "verlegen", "auchDe": ["verlieren"], "auchEn": ["mislay"], "art": "v", "satz": "I've misplaced my glasses again.", "satzDe": "Ich habe schon wieder meine Brille verlegt." },
+    { "en": "mix-up", "de": "Verwechslung", "auchDe": ["Durcheinander"], "auchEn": ["confusion"], "art": "n", "satz": "There was a mix-up with the room keys.", "satzDe": "Es gab eine Verwechslung bei den Zimmerschlüsseln." },
+    { "en": "shipment", "de": "Lieferung", "auchDe": ["Sendung", "Ladung"], "auchEn": ["delivery"], "art": "n", "satz": "The shipment should have arrived on Monday.", "satzDe": "Die Lieferung hätte am Montag ankommen sollen." },
+    { "en": "courier", "de": "Kurier", "auchDe": ["Kurierfahrer", "Kurierin", "Paketbote"], "art": "n", "satz": "The courier left the parcel with a neighbour.", "satzDe": "Der Kurier hat das Paket bei einem Nachbarn abgegeben." },
+    { "en": "warehouse", "de": "Lager", "auchDe": ["Lagerhalle", "Lagerhaus"], "auchEn": ["storeroom"], "art": "n", "satz": "Our warehouse is almost empty.", "satzDe": "Unser Lager ist fast leer.", "tipp": "Falscher Freund: Ein Warenhaus ist ein „department store“." },
+    { "en": "tracking number", "de": "Sendungsnummer", "auchDe": ["Paketnummer"], "art": "n", "satz": "Could you give me the tracking number, please?", "satzDe": "Können Sie mir bitte die Sendungsnummer geben?" },
+    { "en": "sign for", "de": "den Empfang bestätigen", "auchDe": ["unterschreiben für", "quittieren"], "art": "v", "satz": "Who signed for the parcel?", "satzDe": "Wer hat für das Paket unterschrieben?" },
+    { "en": "rule out", "de": "ausschließen", "auchEn": ["exclude"], "art": "v", "satz": "We can't rule out a technical fault.", "satzDe": "Wir können einen technischen Fehler nicht ausschließen." },
+    { "en": "figure out", "de": "herausfinden", "auchDe": ["dahinterkommen", "begreifen"], "auchEn": ["work out", "find out"], "art": "v", "satz": "I can't figure out how this happened.", "satzDe": "Ich komme nicht dahinter, wie das passiert ist." },
+    { "en": "make sense", "de": "Sinn ergeben", "auchDe": ["einleuchten", "Sinn machen"], "art": "wendung", "satz": "His story doesn't make sense.", "satzDe": "Seine Geschichte ergibt keinen Sinn." },
+    { "en": "jump to conclusions", "de": "voreilige Schlüsse ziehen", "art": "wendung", "satz": "Let's not jump to conclusions.", "satzDe": "Lass uns keine voreiligen Schlüsse ziehen." },
+    { "en": "coincidence", "de": "Zufall", "auchEn": ["chance"], "art": "n", "satz": "What a coincidence! I was just thinking of you.", "satzDe": "Was für ein Zufall! Ich habe gerade an dich gedacht." },
+    { "en": "obvious", "de": "offensichtlich", "auchDe": ["klar", "eindeutig"], "auchEn": ["clear", "evident"], "art": "adj", "satz": "It was obvious that nobody had checked the address.", "satzDe": "Es war offensichtlich, dass niemand die Adresse geprüft hatte." },
+    { "en": "apparently", "de": "anscheinend", "auchDe": ["offenbar"], "auchEn": ["seemingly"], "art": "adv", "satz": "Apparently, he left without saying goodbye.", "satzDe": "Anscheinend ist er gegangen, ohne sich zu verabschieden.", "tipp": "Oft für etwas, das man nur gehört hat." },
+    { "en": "presumably", "de": "vermutlich", "auchDe": ["wahrscheinlich"], "auchEn": ["probably"], "art": "adv", "satz": "Presumably, the train is late again.", "satzDe": "Vermutlich hat der Zug wieder Verspätung." }
+  ],
+  "grammatik": {
+    "titel": "must have, might have, can't have: Rückschlüsse auf Vergangenes",
+    "erklaerung": [
+      "Du warst nicht dabei, aber du ziehst einen Schluss? Dann nimm **must / might / can't + have + 3. Form**: *He must have forgotten*. Das Muster ist für alle Personen gleich.",
+      "**must have** heißt „muss gewesen sein“: Du bist dir ziemlich sicher. **can't have** heißt „kann nicht gewesen sein“: Du hältst es für unmöglich.",
+      "**might have**, **may have** und **could have** heißen „könnte gewesen sein“. Du weißt es nicht und lässt es offen.",
+      "Das deutsche „er kann sich geirrt haben“ heißt *he might have made a mistake*. **can have** gibt es in normalen Aussagen nicht, nur in Fragen und Verneinungen: *Where can it have gone?*"
+    ],
+    "tabelle": {
+      "kopf": ["Wie sicher?", "Englisch", "Deutsch"],
+      "zeilen": [
+        ["fast sicher: ja", "She must have left.", "Sie muss gegangen sein."],
+        ["möglich", "She might have left.", "Sie ist vielleicht gegangen."],
+        ["möglich, dass nicht", "She might not have left.", "Sie ist vielleicht noch nicht gegangen."],
+        ["fast sicher: nein", "She can't have left.", "Sie kann nicht gegangen sein."]
+      ]
+    },
+    "beispiele": [
+      { "en": "The street is wet. It must have rained.", "de": "Die Straße ist nass. Es muss geregnet haben." },
+      { "en": "They might have taken the earlier train.", "de": "Vielleicht haben sie den früheren Zug genommen." },
+      { "en": "He can't have seen the message. His phone was off.", "de": "Er kann die Nachricht nicht gesehen haben. Sein Handy war aus." },
+      { "en": "Could somebody have used your key?", "de": "Könnte jemand deinen Schlüssel benutzt haben?" }
+    ],
+    "fallen": [
+      { "falsch": "She can have missed the bus.", "richtig": "She might have missed the bus.", "warum": "„Kann verpasst haben“ heißt „might have“, „may have“ oder „could have“." },
+      { "falsch": "He must have the date forgotten.", "richtig": "He must have forgotten the date.", "warum": "„Have“ und die dritte Form bleiben zusammen, das Objekt kommt danach." },
+      { "falsch": "They found an evidence.", "richtig": "They found some evidence.", "warum": "„Evidence“ ist nicht zählbar, deshalb kein „an“ und keine Mehrzahl." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "The lights are off and the car is gone. They ___ out.", "optionen": ["must go", "can't have gone", "must have gone"], "richtig": 2, "warum": "Alles spricht dafür, und es ist schon passiert." },
+    { "t": "ordnen", "de": "Jemand muss meinen Namen benutzt haben.", "satz": "Somebody must have used my name.", "stoerer": ["has"] },
+    { "t": "wahl", "frage": "It ___ Tom. He was at the dentist's all morning.", "optionen": ["can't have been", "must have been", "should have been"], "richtig": 0, "warum": "Er war woanders, also ist es unmöglich." },
+    { "t": "luecke", "satz": "You ___ have left your keys at work. You had them here an hour ago.", "loesung": ["can't", "cannot", "couldn't"], "hilfe": "Das ist unmöglich.", "warum": "Was nicht sein kann, sagst du mit „can't have“." },
+    { "t": "fehler", "satz": "She might have went home already.", "richtig": ["She might have gone home already."], "warum": "Nach „have“ steht die dritte Form: go, went, gone." },
+    { "t": "wahl", "frage": "The police have no ___ against him, so he can go.", "optionen": ["conclusion", "evidence", "coincidence"], "richtig": 1, "warum": "„Evidence“ sind Beweise oder Hinweise auf eine Tat." },
+    { "t": "luecke", "satz": "I can't find my phone. I ___ it on the bus, but I'm not sure.", "loesung": ["might have left", "may have left", "could have left"], "hilfe": "leave, vielleicht", "warum": "Du bist unsicher, also „might“, „may“ oder „could“ mit „have left“." },
+    { "t": "uebersetzen", "de": "Sie könnte den Zug verpasst haben.", "en": ["She might have missed the train.", "She could have missed the train.", "She may have missed the train."] },
+    { "t": "umformen", "aufgabe": "Drück dasselbe mit „must“ aus.", "satz": "I'm sure she missed the train.", "loesung": ["She must have missed the train."] },
+    { "t": "ordnen", "de": "Der Kurier könnte zur falschen Adresse gefahren sein.", "satz": "The courier might have gone to the wrong address.", "stoerer": ["went"] },
+    { "t": "wahl", "frage": "The ground is completely dry. It ___ last night.", "optionen": ["must have rained", "can't have rained", "might rain"], "richtig": 1, "warum": "Trockener Boden schließt Regen aus." },
+    { "t": "fehler", "satz": "The police found an evidence in his car.", "richtig": ["The police found evidence in his car.", "The police found some evidence in his car.", "The police found a piece of evidence in his car."], "warum": "„Evidence“ ist nicht zählbar und steht ohne „an“." },
+    { "t": "uebersetzen", "de": "Das muss ein Irrtum gewesen sein.", "en": ["That must have been a mistake.", "It must have been a mistake.", "This must have been a mistake.", "That must have been an error.", "It must have been an error.", "This must have been an error.", "There must have been a mistake."] },
+    { "t": "umformen", "aufgabe": "Drück dasselbe mit „can't“ aus.", "satz": "I'm sure he didn't read the label.", "loesung": ["He can't have read the label.", "He cannot have read the label."], "warum": "Aus „ich bin sicher, dass nicht“ wird „can't have“." },
+    { "t": "uebersetzen", "de": "Zieh keine voreiligen Schlüsse.", "en": ["Do not jump to conclusions.", "Do not jump to any conclusions.", "Do not draw hasty conclusions.", "Do not draw premature conclusions."] },
+    { "t": "luecke", "satz": "They know everyone in this street. They ___ here for years.", "loesung": ["must have lived", "must have been living", "must have been"], "hilfe": "must, live", "warum": "Sicherer Schluss auf eine Zeit, die früher begann: „must have lived“." },
+    { "t": "ordnen", "de": "Das kann kein Zufall gewesen sein.", "satz": "That can't have been a coincidence.", "stoerer": ["no"], "warum": "Die Verneinung steckt in „can't“, deshalb folgt „a“ und nicht „no“." },
+    { "t": "uebersetzen", "de": "Er kann es nicht gewesen sein.", "en": ["It cannot have been him.", "It could not have been him.", "He cannot have done it.", "He could not have done it.", "That cannot have been him.", "That could not have been him."], "warum": "Englisch beginnt hier mit „it“: It can't have been him." }
+  ],
+  "dialog": {
+    "titel": "T. Ellis",
+    "ort": "Lager von Tidewell. Heute sollten die neuen Halterungen für den Rückruf kommen.",
+    "zeilen": [
+      { "wer": "mia", "en": "The new brackets must be here somewhere. The website says \"delivered at 9.14\".", "de": "Die neuen Halterungen müssen hier irgendwo sein. Auf der Website steht „zugestellt um 9.14 Uhr“." },
+      { "wer": "tom", "en": "Delivered where? I've looked everywhere. The shipment has vanished.", "de": "Zugestellt wo? Ich habe überall gesucht. Die Lieferung ist verschwunden." },
+      { "wer": "mia", "en": "Somebody signed for it, though. Look at the name: T. Ellis.", "de": "Aber jemand hat dafür unterschrieben. Schau dir den Namen an: T. Ellis." },
+      { "wer": "tom", "en": "That can't have been me. I was at the dentist's until ten.", "de": "Das kann ich nicht gewesen sein. Ich war bis zehn beim Zahnarzt." },
+      { "wer": "mia", "en": "Then somebody must have used your name. Do you think it was a break-in?", "de": "Dann muss jemand deinen Namen benutzt haben. Meinst du, das war ein Einbruch?" },
+      { "wer": "tom", "en": "Who steals a hundred and forty brackets? The burglar must have been very disappointed.", "de": "Wer klaut hundertvierzig Halterungen? Der Einbrecher muss sehr enttäuscht gewesen sein." },
+      { "wer": "mia", "en": "The courier might have gone to the wrong address.", "de": "Der Kurier könnte zur falschen Adresse gefahren sein." },
+      { "wer": "tom", "en": "He might have, but there's only one Tidewell in Bristol. Hang on, there's a call for you.", "de": "Schon möglich, aber es gibt nur ein Tidewell in Bristol. Warte, ein Anruf für dich." },
+      { "wer": "frau", "en": "Hello, this is Bev from The Tide Bell, the pub on the corner. Have you lost two very heavy boxes?", "de": "Hallo, hier ist Bev vom Tide Bell, dem Pub an der Ecke. Vermissen Sie zwei sehr schwere Kartons?" },
+      { "wer": "mia", "en": "Tide Bell! So that's what happened. But who signed for them?", "de": "Tide Bell! Das ist also passiert. Aber wer hat dafür unterschrieben?" },
+      { "wer": "frau", "en": "My new barman, Terry Ellis. Lovely lad, but he can't have read the label.", "de": "Mein neuer Barmann, Terry Ellis. Ein lieber Kerl, aber er kann das Etikett nicht gelesen haben." },
+      { "wer": "tom", "en": "There's another T. Ellis? In the same street?", "de": "Es gibt noch einen T. Ellis? In derselben Straße?" },
+      { "wer": "frau", "en": "He thought it was our crisps. He's just opened a bag, and he says they're a bit hard this week.", "de": "Er dachte, das wären unsere Chips. Er hat gerade eine Tüte aufgemacht und sagt, sie sind diese Woche etwas hart." }
+    ],
+    "namen": { "frau": "Bev" },
+    "fragen": [
+      { "frage": "What does the website say about the shipment?", "optionen": ["It is still on its way.", "It has been delivered.", "It has been sent back."], "richtig": 1 },
+      { "frage": "Why can't Tom have signed for the boxes?", "optionen": ["He was at the dentist's.", "He was at the pub.", "He had a day off."], "richtig": 0 },
+      { "frage": "Where are the boxes?", "optionen": ["in another warehouse", "at the police station", "in a pub nearby"], "richtig": 2 },
+      { "frage": "What did Terry think was in the boxes?", "optionen": ["bike parts", "something to eat", "new glasses"], "richtig": 1 }
+    ]
+  },
+  "lesen": {
+    "titel": "Mystery piano appears in Victoria Park",
+    "art": "Meldung aus der Lokalzeitung",
+    "absaetze": [
+      "Visitors to Victoria Park had a surprise on Thursday morning. Next to the pond, on the wet grass, stood a piano. It hadn't been there the evening before, and nobody had seen or heard anything unusual.",
+      "\"It can't have been one person,\" says park keeper Colin Webb, who found it at six o'clock. \"A piano like this weighs over two hundred kilos, so there must have been at least four of them. And they can't have used a van. The ground was soft after the rain, but there are no tyre marks anywhere. They must have carried it all the way from the gate.\"",
+      "The neighbours have their own theories. Some think it might have been a joke by students, because the exams finished on Wednesday. Others suspect an artist. Ruby, aged seven, believes that it fell out of a plane. \"It can't have fallen,\" her older brother told us. \"There isn't a hole.\"",
+      "The police have ruled out a theft, because nobody has reported a missing piano. The camera in the car park didn't help either: a cat had been sitting in front of it for most of the night.",
+      "There is one clue, however. Inside the piano, Mr Webb discovered a handwritten note. \"Too big for our new flat, too good for the dump,\" it said. \"Please play me.\" The council had planned to remove the piano on Friday, but it may have changed its mind. By lunchtime, more than forty people had queued up to play. And when it started to rain again, somebody ran home to fetch an umbrella. It wasn't for the pianist. It was for the piano."
+    ],
+    "hilfe": [
+      { "en": "pond", "de": "Teich" },
+      { "en": "park keeper", "de": "Parkwächter" },
+      { "en": "tyre marks", "de": "Reifenspuren" },
+      { "en": "theft", "de": "Diebstahl" },
+      { "en": "dump", "de": "Müllkippe" },
+      { "en": "queue up", "de": "Schlange stehen" },
+      { "en": "fetch", "de": "holen" }
+    ],
+    "fragen": [
+      { "frage": "Why does Mr Webb think nobody drove onto the grass?", "optionen": ["The gate was locked all night.", "A van would have been too loud.", "He couldn't find any tyre marks."], "richtig": 2 },
+      { "frage": "Why have the police ruled out a theft?", "optionen": ["Nobody has said that a piano is missing.", "The camera showed the owner.", "The piano is too old to be worth anything."], "richtig": 0 },
+      { "frage": "What was the problem with the camera?", "optionen": ["It had been switched off.", "An animal was blocking the view.", "The rain had damaged it."], "richtig": 1 },
+      { "frage": "Why did the owners probably leave the piano in the park?", "optionen": ["They didn't have enough space for it.", "It was broken.", "They wanted to play a joke on the council."], "richtig": 0 }
+    ]
+  },
+  "aussprache": {
+    "titel": "Wörter verbinden: must have been",
+    "erklaerung": "Englisch macht zwischen Wörtern keine Pause. Endet ein Wort auf einen Konsonanten und beginnt das nächste mit einem Vokal, wandert der Konsonant hinüber: „been an accident“ klingt wie „bee-na-naccident“. Setz vor den Vokal keinen Knacklaut wie im Deutschen.",
+    "saetze": ["It must have been an accident.", "He might have opened it.", "It can't have been an animal.", "Somebody must have asked about it."]
+  },
+  "sprechen": {
+    "situation": "Dein Paket wurde laut Sendungsverfolgung gestern bei deinem Nachbarn, Herrn Parker, abgegeben. Er weiß angeblich von nichts.",
+    "deineRolle": "Du klingelst bei ihm und willst das Rätsel lösen, ohne ihn zu beschuldigen.",
+    "rolleKi": "You are Mr Parker, a friendly but forgetful neighbour in your seventies. You say you haven't got any parcel. Little by little you remember that somebody rang the bell yesterday, that your grandson was visiting, and that there is a box in the hall which you thought was cat food. Let the user suggest what might have happened.",
+    "start": "Good evening. A parcel, you say? No, I don't think so. Not for you, anyway.",
+    "aufgaben": ["Erklär, warum du glaubst, dass das Paket bei ihm ist.", "Stell mindestens zwei Vermutungen an, was passiert sein könnte.", "Bitte ihn höflich, nachzusehen."],
+    "redemittel": [
+      { "en": "It says here that ...", "de": "Hier steht, dass ..." },
+      { "en": "Somebody must have signed for it.", "de": "Jemand muss dafür unterschrieben haben." },
+      { "en": "Could it have been your grandson?", "de": "Könnte es Ihr Enkel gewesen sein?" },
+      { "en": "You might not have noticed, but ...", "de": "Sie haben es vielleicht nicht bemerkt, aber ..." },
+      { "en": "There must have been a mix-up.", "de": "Es muss eine Verwechslung gegeben haben." },
+      { "en": "Would you mind having a look?", "de": "Würden Sie bitte einmal nachsehen?" }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Dein Paket ist laut Lieferdienst zugestellt, aber bei dir ist nichts angekommen. Schreib eine E-Mail an den Kundendienst.",
+    "punkte": ["Beschreib das Problem mit Datum und Uhrzeit.", "Schreib, was nicht sein kann und warum.", "Schreib, was passiert sein könnte.", "Sag, was du erwartest."],
+    "woerter": 120,
+    "muster": "Dear Sir or Madam, According to your website, my parcel was delivered on 4 March at 11.20. Unfortunately, I haven't received anything. The courier can't have rung my bell, because I was working at home all day and nobody came. He can't have left it with a neighbour either. I have asked all of them. Your website says that somebody called \"Brown\" signed for it, but nobody with that name lives in our building. I suspect that there has been a mix-up. The courier might have gone to Mill Lane instead of Mill Road, as this has happened before. Could you please ask him and let me know by Friday? If the parcel can't be found, I'd like a refund. Yours faithfully, Martin Vogel"
+  }
+}

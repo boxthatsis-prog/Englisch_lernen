@@ -1,0 +1,16 @@
+node_modules/
+out/
+ausgabe/
+dist/
+*.log
+test-results/
+playwright-report/
+*.jks
+*.keystore
+/ressourcen/laufzeit/
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/app/src/main/assets/public/
+LIZENZEN-DRITTER.txt

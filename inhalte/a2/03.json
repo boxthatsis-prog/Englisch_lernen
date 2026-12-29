@@ -1,0 +1,146 @@
+{
+  "stufe": "a2",
+  "nr": 3,
+  "titel": "Bigger, better, cheaper",
+  "thema": "Dinge vergleichen und sich entscheiden",
+  "ziele": ["Du vergleichst zwei Dinge.", "Du sagst, was dir am besten gefällt.", "Du begründest eine Entscheidung beim Kauf."],
+  "woerter": [
+    { "en": "compare", "de": "vergleichen", "art": "v", "satz": "Compare the prices before you buy a sofa.", "satzDe": "Vergleich die Preise, bevor du ein Sofa kaufst." },
+    { "en": "choose", "de": "auswählen", "auchDe": ["wählen", "aussuchen", "sich entscheiden für"], "auchEn": ["select", "pick"], "art": "v", "satz": "You can choose the colour.", "satzDe": "Du kannst die Farbe auswählen.", "tipp": "choose, chose, chosen" },
+    { "en": "choice", "de": "Auswahl", "auchDe": ["Wahl", "Entscheidung"], "auchEn": ["selection"], "art": "n", "satz": "This shop has a better choice.", "satzDe": "Dieser Laden hat eine bessere Auswahl." },
+    { "en": "difference", "de": "Unterschied", "art": "n", "satz": "What's the difference between these two lamps?", "satzDe": "Was ist der Unterschied zwischen diesen zwei Lampen?" },
+    { "en": "quality", "de": "Qualität", "art": "n", "satz": "The quality of this table is very good.", "satzDe": "Die Qualität dieses Tisches ist sehr gut." },
+    { "en": "comfortable", "de": "bequem", "auchDe": ["gemütlich"], "auchEn": ["comfy"], "art": "adj", "satz": "This is the most comfortable chair in my flat.", "satzDe": "Das ist der bequemste Stuhl in meiner Wohnung.", "tipp": "Gesprochen „kamf-tebl“. Das „or“ hört man kaum." },
+    { "en": "discount", "de": "Rabatt", "auchDe": ["Preisnachlass", "Ermäßigung"], "art": "n", "satz": "There's a ten per cent discount on all chairs.", "satzDe": "Auf alle Stühle gibt es zehn Prozent Rabatt." },
+    { "en": "light", "de": "leicht", "auchDe": ["hell"], "art": "adj", "satz": "My new bike is very light.", "satzDe": "Mein neues Fahrrad ist sehr leicht.", "tipp": "Heißt auch „hell“ und als Nomen „Licht“. Eine leichte Aufgabe ist „easy“." },
+    { "en": "wide", "de": "breit", "auchDe": ["weit"], "art": "adj", "satz": "The sofa is wider than the door.", "satzDe": "Das Sofa ist breiter als die Tür." },
+    { "en": "narrow", "de": "schmal", "auchDe": ["eng"], "art": "adj", "satz": "Our street is very narrow.", "satzDe": "Unsere Straße ist sehr schmal.", "tipp": "Enge Kleidung ist „tight“." },
+    { "en": "soft", "de": "weich", "art": "adj", "satz": "This bed is softer than my old bed.", "satzDe": "Dieses Bett ist weicher als mein altes Bett." },
+    { "en": "strong", "de": "stark", "auchDe": ["stabil", "kräftig"], "art": "adj", "satz": "Be careful, this chair isn't very strong.", "satzDe": "Sei vorsichtig, dieser Stuhl ist nicht sehr stabil." },
+    { "en": "safe", "de": "sicher", "art": "adj", "satz": "The bus is safer than the car.", "satzDe": "Der Bus ist sicherer als das Auto.", "tipp": "„Safe“ heißt ohne Gefahr. „Ich bin sicher“ heißt „I'm sure“." },
+    { "en": "popular", "de": "beliebt", "auchDe": ["populär"], "art": "adj", "satz": "It's the most popular café in town.", "satzDe": "Es ist das beliebteste Café der Stadt." },
+    { "en": "useful", "de": "nützlich", "auchDe": ["praktisch"], "art": "adj", "satz": "A big bag is more useful than a small one.", "satzDe": "Eine große Tasche ist nützlicher als eine kleine." },
+    { "en": "noisy", "de": "laut", "auchEn": ["loud"], "art": "adj", "satz": "My old street was noisier than this one.", "satzDe": "Meine alte Straße war lauter als diese hier.", "tipp": "Für Orte, Leute und Geräte, die Lärm machen. Musik ist eher „loud“." },
+    { "en": "modern", "de": "modern", "art": "adj", "satz": "Grace's kitchen is more modern than my kitchen.", "satzDe": "Graces Küche ist moderner als meine Küche." },
+    { "en": "second-hand", "de": "gebraucht", "auchDe": ["aus zweiter Hand"], "auchEn": ["used"], "art": "adj", "satz": "I bought a second-hand sofa.", "satzDe": "Ich habe ein gebrauchtes Sofa gekauft." },
+    { "en": "weigh", "de": "wiegen", "art": "v", "satz": "How much does this table weigh?", "satzDe": "Wie viel wiegt dieser Tisch?", "tipp": "Das „gh“ ist stumm. Klingt wie „way“." },
+    { "en": "measure", "de": "messen", "auchDe": ["ausmessen", "abmessen"], "art": "v", "satz": "Did you measure the kitchen window?", "satzDe": "Hast du das Küchenfenster ausgemessen?", "bild": "📏" },
+    { "en": "deliver", "de": "liefern", "auchDe": ["ausliefern"], "art": "v", "satz": "Can you deliver the sofa on Monday?", "satzDe": "Können Sie das Sofa am Montag liefern?" },
+    { "en": "than", "de": "als", "art": "konj", "satz": "Tom is older than Mia.", "satzDe": "Tom ist älter als Mia.", "tipp": "Nur beim Vergleich. „Then“ mit „e“ heißt „dann“." },
+    { "en": "the same", "de": "gleich", "auchDe": ["derselbe", "dieselbe", "dasselbe", "das Gleiche"], "art": "wendung", "satz": "The two chairs cost the same.", "satzDe": "Die zwei Stühle kosten gleich viel." },
+    { "en": "almost", "de": "fast", "auchDe": ["beinahe"], "auchEn": ["nearly"], "art": "adv", "satz": "It's almost as big as my kitchen.", "satzDe": "Es ist fast so groß wie meine Küche.", "tipp": "Falscher Freund: Das englische „fast“ heißt „schnell“." },
+    { "en": "It depends.", "de": "Das kommt darauf an.", "auchDe": ["Kommt drauf an.", "Es kommt darauf an."], "auchEn": ["That depends."], "art": "wendung", "satz": "“Is the train cheaper?” “It depends.”", "satzDe": "„Ist der Zug billiger?“ „Das kommt darauf an.“" }
+  ],
+  "grammatik": {
+    "titel": "bigger, more modern, the best: vergleichen",
+    "erklaerung": [
+      "Kurze Wörter bekommen **-er** und **-est**: *cheap, cheaper, the cheapest*. Das gilt auch für Wörter auf -y, dann wird aus y ein i: *heavy, heavier, the heaviest*.",
+      "Lange Wörter bekommen **more** und **the most** davor: *more comfortable, the most comfortable*. Nimm nie beides zusammen.",
+      "„Als“ heißt beim Vergleich **than**: *This chair is cheaper than the other one.* Für „viel billiger“ sagst du *much cheaper*.",
+      "Sind zwei Dinge gleich, sagst du **as ... as**: *It's as big as my bed.* „Nicht so groß wie“ heißt *not as big as*.",
+      "Nach einem kurzen Vokal verdoppelst du den letzten Buchstaben: *big, bigger*, *hot, hotter*. Willst du ein Nomen nicht wiederholen, sag **one**: *the green one* heißt „das grüne“."
+    ],
+    "tabelle": { "kopf": ["Art", "Grundform", "Vergleich", "Höchste Stufe"], "zeilen": [["kurz", "cheap", "cheaper", "the cheapest"], ["kurz, doppelt", "big", "bigger", "the biggest"], ["auf -y", "noisy", "noisier", "the noisiest"], ["lang", "popular", "more popular", "the most popular"], ["Ausnahme", "good", "better", "the best"], ["Ausnahme", "bad", "worse", "the worst"], ["Ausnahme", "far", "further", "the furthest"]] },
+    "beispiele": [
+      { "en": "The train is faster than the bus.", "de": "Der Zug ist schneller als der Bus." },
+      { "en": "This lamp is more expensive, but it's prettier.", "de": "Diese Lampe ist teurer, aber sie ist hübscher." },
+      { "en": "It's the best shop in Bristol.", "de": "Es ist der beste Laden in Bristol." },
+      { "en": "My room is as big as the kitchen.", "de": "Mein Zimmer ist so groß wie die Küche." },
+      { "en": "The red sofa isn't as soft as the green one.", "de": "Das rote Sofa ist nicht so weich wie das grüne." }
+    ],
+    "fallen": [
+      { "falsch": "This chair is cheaper as the other one.", "richtig": "This chair is cheaper than the other one.", "warum": "Nach einer Form auf „-er“ oder mit „more“ heißt „als“ immer „than“." },
+      { "falsch": "The blue sofa is more cheaper.", "richtig": "The blue sofa is cheaper.", "warum": "Entweder „-er“ oder „more“, nie beides." },
+      { "falsch": "It's the most big room.", "richtig": "It's the biggest room.", "warum": "Kurze Wörter bekommen „-est“, nicht „most“." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "This sofa is ___ than the old one.", "optionen": ["more big", "bigger", "biggest"], "richtig": 1, "warum": "„Big“ ist kurz und bekommt „-er“." },
+    { "t": "wahl", "frage": "Your flat is quieter ___ my flat.", "optionen": ["than", "as", "then"], "richtig": 0, "warum": "„Als“ heißt beim Vergleich „than“. „Then“ heißt „dann“." },
+    { "t": "wahl", "frage": "It's the ___ chair in the shop.", "optionen": ["more comfortable", "comfortablest", "most comfortable"], "richtig": 2, "warum": "Lange Wörter bekommen „the most“." },
+    { "t": "wahl", "frage": "The red bag is as ___ as the blue one.", "optionen": ["heavier", "heavy", "heaviest"], "richtig": 1, "warum": "Zwischen „as“ und „as“ steht die Grundform." },
+    { "t": "luecke", "satz": "The train is ___ than the bus.", "loesung": ["faster"], "hilfe": "fast" },
+    { "t": "luecke", "satz": "The first hotel was bad, but the second one was even ___.", "loesung": ["worse"], "hilfe": "bad", "warum": "„Bad“ ist eine Ausnahme: bad, worse, the worst." },
+    { "t": "luecke", "satz": "It's the ___ café in our street. It's always full.", "loesung": ["most popular"], "hilfe": "popular", "warum": "„Popular“ hat drei Silben, also „the most popular“." },
+    { "t": "luecke", "satz": "This table isn't as expensive ___ the other one.", "loesung": ["as"], "hilfe": "wie" },
+    { "t": "ordnen", "de": "Das grüne Sofa ist viel bequemer.", "satz": "The green sofa is much more comfortable.", "stoerer": ["most"] },
+    { "t": "ordnen", "de": "Deine Straße ist nicht so laut wie meine Straße.", "satz": "Your street isn't as noisy as my street.", "stoerer": ["than"] },
+    { "t": "ordnen", "de": "Es war der beste Tag der Woche.", "satz": "It was the best day of the week.", "stoerer": ["most"] },
+    { "t": "uebersetzen", "de": "Tom ist älter als Mia.", "en": ["Tom is older than Mia."] },
+    { "t": "uebersetzen", "de": "Welches Sofa ist das bequemste?", "en": ["Which sofa is the most comfortable?", "Which sofa is the most comfortable one?", "Which sofa is most comfortable?", "Which is the most comfortable sofa?", "Which couch is the most comfortable?", "What sofa is the most comfortable?"] },
+    { "t": "uebersetzen", "de": "Der Bus ist so schnell wie der Zug.", "en": ["The bus is as fast as the train.", "The bus is as quick as the train.", "The bus is just as fast as the train."] },
+    { "t": "uebersetzen", "de": "Mein neues Bett ist besser als mein altes Bett.", "en": ["My new bed is better than my old bed.", "My new bed is better than my old one.", "My new bed is better than the old one."] },
+    { "t": "fehler", "satz": "My bag is heavier as your bag.", "richtig": ["My bag is heavier than your bag.", "My bag is as heavy as your bag."], "warum": "Nach „heavier“ heißt „als“ immer „than“." },
+    { "t": "fehler", "satz": "This lamp is more cheaper.", "richtig": ["This lamp is cheaper.", "This lamp is much cheaper."], "warum": "„Cheaper“ ist schon die Vergleichsform. „More“ ist überflüssig." },
+    { "t": "umformen", "aufgabe": "Sag dasselbe mit „not as ... as“. Fang mit „The bus“ an.", "satz": "The train is faster than the bus.", "loesung": ["The bus is not as fast as the train.", "The bus is not so fast as the train."], "warum": "Zwischen „as“ und „as“ steht wieder die Grundform „fast“." }
+  ],
+  "dialog": {
+    "titel": "The perfect sofa",
+    "ort": "Samstag in einem Laden für gebrauchte Möbel. Mia sucht ein Sofa, Tom ist zum Tragen mitgekommen.",
+    "namen": { "frau": "Linda, Verkäuferin" },
+    "zeilen": [
+      { "wer": "mia", "en": "Look, Tom! So many sofas. Which one is the best?", "de": "Schau, Tom! So viele Sofas. Welches ist das beste?" },
+      { "wer": "tom", "en": "The lightest one. I'm the man with the bad back.", "de": "Das leichteste. Ich bin der Mann mit dem kaputten Rücken." },
+      { "wer": "frau", "en": "Good morning! This red one is very popular. It's only eighty pounds.", "de": "Guten Morgen! Dieses rote hier ist sehr beliebt. Es kostet nur achtzig Pfund." },
+      { "wer": "mia", "en": "It's nice, but it's as hard as a table. Do you have a softer one?", "de": "Es ist schön, aber es ist so hart wie ein Tisch. Haben Sie ein weicheres?" },
+      { "wer": "frau", "en": "Try the green one. It's the most comfortable sofa in the shop.", "de": "Probieren Sie das grüne. Es ist das bequemste Sofa im Laden." },
+      { "wer": "mia", "en": "Oh yes, that's much better! And it's prettier than the red one. How much is it?", "de": "Oh ja, das ist viel besser! Und es ist hübscher als das rote. Wie viel kostet es?" },
+      { "wer": "frau", "en": "A hundred and twenty pounds. We can deliver it this afternoon.", "de": "Hundertzwanzig Pfund. Wir können es heute Nachmittag liefern." },
+      { "wer": "mia", "en": "Perfect! What do you think, Tom? Tom?", "de": "Perfekt! Was meinst du, Tom? Tom?" },
+      { "wer": "frau", "en": "I think your friend is asleep.", "de": "Ich glaube, Ihr Freund schläft." },
+      { "wer": "mia", "en": "Tom! Wake up!", "de": "Tom! Wach auf!" },
+      { "wer": "tom", "en": "What? Oh. Yes, it's very comfortable. But did you measure your door?", "de": "Was? Oh. Ja, es ist sehr bequem. Aber hast du deine Tür ausgemessen?" },
+      { "wer": "mia", "en": "My door? No. Why?", "de": "Meine Tür? Nein. Warum?" },
+      { "wer": "tom", "en": "Because this sofa is wider than your door. It's almost as wide as your kitchen.", "de": "Weil dieses Sofa breiter ist als deine Tür. Es ist fast so breit wie deine Küche." },
+      { "wer": "frau", "en": "Don't worry, we see this every day. How big are your windows?", "de": "Keine Sorge, das erleben wir jeden Tag. Wie groß sind Ihre Fenster?" }
+    ],
+    "fragen": [
+      { "frage": "What's wrong with the red sofa?", "optionen": ["It's very expensive.", "It's very wide.", "It's very hard."], "richtig": 2 },
+      { "frage": "How much is the green sofa?", "optionen": ["£80", "£120", "£200"], "richtig": 1 },
+      { "frage": "What does Tom do in the shop?", "optionen": ["He falls asleep.", "He measures the sofa.", "He buys a chair."], "richtig": 0 },
+      { "frage": "What is the problem with the green sofa?", "optionen": ["It's heavier than the red one.", "The shop can't deliver it.", "It's wider than Mia's door."], "richtig": 2 }
+    ]
+  },
+  "lesen": {
+    "titel": "Car, bus or bike?",
+    "art": "Artikel in einer Lokalzeitung",
+    "absaetze": [
+      "Last week I tried three ways to get to work: by car, by bus and by bike. It's only six kilometres, but the differences were big.",
+      "The car was the most comfortable, but it was also the most expensive. Parking in the centre costs £15 a day! And it wasn't faster than the bus: I needed 35 minutes. The bus was cheaper, and I read a book on the way. But on Wednesday it was full and noisier than my daughter's birthday party.",
+      "The winner was the bike. It was the fastest (22 minutes) and as cheap as walking. The hills in Bristol are hard, of course. On Friday, a man with grey hair was much faster than me. Then I saw his bike: it was electric. Now I know what I want for my birthday!"
+    ],
+    "hilfe": [{ "en": "way", "de": "Weg, Möglichkeit" }, { "en": "parking", "de": "Parken" }, { "en": "full", "de": "voll" }, { "en": "winner", "de": "Sieger" }, { "en": "hill", "de": "Hügel" }, { "en": "electric", "de": "elektrisch" }],
+    "fragen": [
+      { "frage": "What was the biggest problem with the car?", "optionen": ["the price", "the noise", "the hills"], "richtig": 0 },
+      { "frage": "What did the writer do on the bus?", "optionen": ["sleep", "read", "talk to people"], "richtig": 1 },
+      { "frage": "How long did the bike ride take?", "optionen": ["35 minutes", "15 minutes", "22 minutes"], "richtig": 2 },
+      { "frage": "Why was the man on Friday so fast?", "optionen": ["He was younger.", "He had an electric bike.", "He knew a shorter way."], "richtig": 1 }
+    ]
+  },
+  "aussprache": {
+    "titel": "Das schwache „e“ in „bigger than“",
+    "erklaerung": "Die Endung „-er“ klingt wie das „e“ in „bitte“, ganz kurz und ohne „r“. Auch „than“ und „as“ sprichst du schnell und schwach, ihr „a“ hört man kaum. Betont wird nur das wichtige Wort: BIGger than, as BIG as.",
+    "saetze": ["It's cheaper than the other one.", "My room is bigger than your room.", "She's as tall as her brother.", "The weather is better than yesterday."]
+  },
+  "sprechen": {
+    "situation": "Du suchst in einem Laden für gebrauchte Möbel einen Tisch. Zwei Tische kommen infrage.",
+    "deineRolle": "Du vergleichst die Tische und entscheidest dich.",
+    "rolleKi": "You are Linda, a friendly shop assistant in a second-hand furniture shop. You have two tables: a big, heavy old one made of wood for £90, and a smaller, more modern one for £60. Help the customer to compare them. You can deliver for £10.",
+    "start": "Good morning! Are you looking for a table? We have two very nice ones.",
+    "aufgaben": ["Frag nach Größe und Preis.", "Vergleich die beiden Tische.", "Entscheide dich und frag nach der Lieferung."],
+    "redemittel": [
+      { "en": "How wide is it?", "de": "Wie breit ist er?" },
+      { "en": "Which one is stronger?", "de": "Welcher ist stabiler?" },
+      { "en": "The small one is cheaper.", "de": "Der kleine ist billiger." },
+      { "en": "It isn't as heavy as the other one.", "de": "Er ist nicht so schwer wie der andere." },
+      { "en": "I like this one better.", "de": "Der hier gefällt mir besser." },
+      { "en": "Can you deliver it?", "de": "Können Sie ihn liefern?" }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Eine Freundin fragt, wie dir deine neue Wohnung gefällt. Vergleich sie mit deiner alten.",
+    "punkte": ["Vergleich die Größe und den Preis.", "Schreib, was besser ist.", "Schreib, was nicht so gut ist wie vorher.", "Sag, was dir am besten gefällt."],
+    "woerter": 60,
+    "muster": "Hi Anna, my new flat is smaller than my old one, but it's much cheaper. The kitchen is more modern and the street is quieter. The living room isn't as light as my old living room, because the windows are narrow. My bedroom is the nicest room. It has a big window and I can see the river. I bought a second-hand sofa too. It's the most comfortable sofa in Bristol! Love, Mia"
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "stufe": "b2",
+  "nr": 4,
+  "titel": "By this time next year",
+  "thema": "Vorhaben und Prognosen",
+  "ziele": ["Du sagst, was zu einem bestimmten Zeitpunkt gerade laufen wird.", "Du sagst, was bis dahin fertig sein wird.", "Du sprichst über berufliche Pläne und wie sicher sie sind."],
+  "woerter": [
+    { "en": "forecast", "de": "Vorhersage", "auchDe": ["Prognose"], "auchEn": ["prediction"], "art": "n", "satz": "The weather forecast promises sunshine for Sunday.", "satzDe": "Die Wettervorhersage verspricht Sonne für Sonntag." },
+    { "en": "outlook", "de": "Aussichten", "auchDe": ["Ausblick", "Einstellung"], "auchEn": ["prospects"], "art": "n", "satz": "The outlook for small shops isn't good.", "satzDe": "Die Aussichten für kleine Läden sind nicht gut.", "tipp": "Meist in der Einzahl: the outlook is. Auch: eine Haltung zum Leben." },
+    { "en": "estimate", "de": "schätzen", "auchDe": ["einschätzen"], "art": "v", "satz": "We estimate that it will take six weeks.", "satzDe": "Wir schätzen, dass es sechs Wochen dauern wird.", "tipp": "Das Verb endet auf „eit“. Das Nomen (Schätzung) endet auf ein kurzes „it“." },
+    { "en": "uncertain", "de": "ungewiss", "auchDe": ["unsicher"], "auchEn": ["unclear"], "art": "adj", "satz": "The future of the project is uncertain.", "satzDe": "Die Zukunft des Projekts ist ungewiss." },
+    { "en": "milestone", "de": "Meilenstein", "art": "n", "satz": "The first hundred bikes were a real milestone.", "satzDe": "Die ersten hundert Räder waren ein echter Meilenstein." },
+    { "en": "on track", "de": "auf Kurs", "auchDe": ["im Plan"], "art": "adj", "satz": "Is the project still on track?", "satzDe": "Ist das Projekt noch auf Kurs?" },
+    { "en": "ahead of schedule", "de": "früher als geplant", "auchDe": ["dem Zeitplan voraus", "vor dem Zeitplan"], "auchEn": ["earlier than planned"], "art": "adv", "satz": "The new bridge opened ahead of schedule.", "satzDe": "Die neue Brücke wurde früher als geplant eröffnet.", "tipp": "Das Gegenteil heißt „behind schedule“, im Verzug." },
+    { "en": "ambitious", "de": "ehrgeizig", "auchDe": ["ambitioniert"], "art": "adj", "satz": "It's an ambitious plan, but it could work.", "satzDe": "Der Plan ist ehrgeizig, aber er könnte klappen." },
+    { "en": "launch", "de": "auf den Markt bringen", "auchDe": ["starten", "einführen"], "art": "v", "satz": "They're launching a new model in spring.", "satzDe": "Sie bringen im Frühjahr ein neues Modell auf den Markt." },
+    { "en": "expand", "de": "wachsen", "auchDe": ["expandieren", "vergrößern", "erweitern", "sich vergrößern"], "auchEn": ["grow"], "art": "v", "satz": "The company wants to expand to Scotland.", "satzDe": "Die Firma will nach Schottland expandieren." },
+    { "en": "take over", "de": "übernehmen", "art": "v", "satz": "Her daughter will take over the bakery.", "satzDe": "Ihre Tochter wird die Bäckerei übernehmen." },
+    { "en": "replace", "de": "ersetzen", "auchDe": ["austauschen"], "art": "v", "satz": "Nobody can replace you.", "satzDe": "Niemand kann dich ersetzen." },
+    { "en": "decline", "de": "zurückgehen", "auchDe": ["abnehmen", "sinken", "ablehnen"], "auchEn": ["fall", "drop", "decrease", "go down"], "art": "v", "satz": "Sales have declined since January.", "satzDe": "Der Umsatz ist seit Januar zurückgegangen.", "tipp": "Eine Einladung höflich ablehnen heißt auch „decline“." },
+    { "en": "long-term", "de": "langfristig", "art": "adj", "satz": "We need a long-term solution.", "satzDe": "Wir brauchen eine langfristige Lösung.", "tipp": "Das Gegenteil heißt „short-term“." },
+    { "en": "in the long run", "de": "auf lange Sicht", "auchDe": ["langfristig", "auf Dauer"], "auchEn": ["in the long term"], "art": "adv", "satz": "Good shoes are cheaper in the long run.", "satzDe": "Gute Schuhe sind auf lange Sicht billiger." },
+    { "en": "sooner or later", "de": "früher oder später", "art": "adv", "satz": "Sooner or later, everyone makes a mistake.", "satzDe": "Früher oder später macht jeder einen Fehler." },
+    { "en": "by then", "de": "bis dahin", "auchEn": ["until then"], "art": "adv", "satz": "Call me at six. I'll be home by then.", "satzDe": "Ruf mich um sechs an. Bis dahin bin ich zu Hause." },
+    { "en": "for good", "de": "endgültig", "auchDe": ["für immer"], "auchEn": ["forever", "for ever"], "art": "adv", "satz": "Is she leaving for good?", "satzDe": "Geht sie für immer?", "tipp": "Hat nichts mit „gut“ zu tun." },
+    { "en": "be bound to", "de": "mit Sicherheit tun", "auchDe": ["bestimmt tun", "garantiert tun"], "art": "wendung", "satz": "You're bound to find something better.", "satzDe": "Du findest mit Sicherheit etwas Besseres." },
+    { "en": "resign", "de": "kündigen", "auchDe": ["zurücktreten"], "auchEn": ["quit", "hand in your notice", "give notice"], "art": "v", "satz": "The manager resigned after only two months.", "satzDe": "Der Geschäftsführer trat nach nur zwei Monaten zurück.", "tipp": "Wer selbst geht, „resigns“. Die Wohnung kündigt man mit „give notice“." },
+    { "en": "hand in your notice", "de": "die Kündigung einreichen", "auchDe": ["kündigen"], "auchEn": ["resign", "give notice", "hand in one's notice"], "art": "wendung", "satz": "Tom hasn't handed in his notice yet.", "satzDe": "Tom hat seine Kündigung noch nicht eingereicht." },
+    { "en": "fresh start", "de": "Neuanfang", "auchDe": ["Neubeginn"], "auchEn": ["new start", "new beginning"], "art": "n", "satz": "After the divorce she needed a fresh start.", "satzDe": "Nach der Scheidung brauchte sie einen Neuanfang." },
+    { "en": "settle down", "de": "sich niederlassen", "auchDe": ["sesshaft werden", "zur Ruhe kommen"], "art": "v", "satz": "He wants to settle down by the sea.", "satzDe": "Er möchte sich am Meer niederlassen." },
+    { "en": "retirement", "de": "Ruhestand", "auchDe": ["Rente"], "art": "n", "satz": "My uncle is looking forward to his retirement.", "satzDe": "Mein Onkel freut sich auf seinen Ruhestand." },
+    { "en": "look back on", "de": "zurückblicken auf", "auchDe": ["zurückschauen auf"], "art": "v", "satz": "One day we'll look back on this and laugh.", "satzDe": "Eines Tages blicken wir darauf zurück und lachen." }
+  ],
+  "grammatik": {
+    "titel": "I'll be doing und I'll have done",
+    "erklaerung": [
+      "**will be + ing** zeigt, was zu einem Zeitpunkt in der Zukunft **gerade läuft**: *This time tomorrow I'll be sitting on the beach*. Du schaust in Gedanken mitten in die Situation hinein.",
+      "**will have + 3. Form** zeigt, was **bis zu einem Zeitpunkt fertig** ist: *By Friday we'll have finished*. Auf Deutsch reicht dafür oft „Bis Freitag haben wir das fertig“. Auf Englisch brauchst du *will have*.",
+      "**by** heißt „spätestens bis“, **until** heißt „die ganze Zeit bis“. *Finish it by six* nennt eine Frist. *Stay until six* nennt eine Dauer.",
+      "Mit **Will you be ...ing?** fragst du höflich nach Plänen: *Will you be using the car tonight?* So klingt es nicht nach einer Aufforderung.",
+      "Nach *by the time* und *when* steht die Gegenwart, auch wenn es um die Zukunft geht: *By the time you arrive, I'll have cooked*."
+    ],
+    "tabelle": {
+      "kopf": ["Zeitpunkt", "Form", "Bedeutung"],
+      "zeilen": [
+        ["at eight", "I'll be cooking.", "Ich stehe dann am Herd."],
+        ["by eight", "I'll have cooked.", "Dann ist das Essen fertig."],
+        ["at eight", "I'll cook.", "Dann fange ich an."],
+        ["by June", "I'll have worked here for ten years.", "Im Juni sind es zehn Jahre."]
+      ]
+    },
+    "beispiele": [
+      { "en": "This time next week we'll be flying over the Alps.", "de": "Nächste Woche um diese Zeit fliegen wir über die Alpen." },
+      { "en": "By the end of the month I'll have paid everything back.", "de": "Bis Ende des Monats habe ich alles zurückgezahlt." },
+      { "en": "Will you be needing the big table on Saturday?", "de": "Braucht ihr am Samstag den großen Tisch?" },
+      { "en": "Don't worry, they won't have noticed anything.", "de": "Keine Sorge, sie haben bestimmt nichts gemerkt." }
+    ],
+    "fallen": [
+      { "falsch": "I'll have finished it until Friday.", "richtig": "I'll have finished it by Friday.", "warum": "Eine Frist („spätestens bis“) heißt „by“, nicht „until“." },
+      { "falsch": "By the time you will arrive, we'll have eaten.", "richtig": "By the time you arrive, we'll have eaten.", "warum": "Nach „by the time“ steht die Gegenwart, kein „will“." },
+      { "falsch": "This time tomorrow I sit on the plane.", "richtig": "This time tomorrow I'll be sitting on the plane.", "warum": "Die deutsche Gegenwart reicht hier nicht, Englisch braucht „will be ...ing“." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "This time tomorrow I ___ on the beach.", "optionen": ["will be lying", "will have lain", "have been lying"], "richtig": 0, "warum": "Zu diesem Zeitpunkt läuft es gerade: „will be“ und ing-Form." },
+    { "t": "wahl", "frage": "Can I keep your book ___ Sunday? I'm still reading it.", "optionen": ["by", "until", "since"], "richtig": 1, "warum": "Es geht um die ganze Zeit bis Sonntag, also „until“." },
+    { "t": "luecke", "satz": "Don't call at eight. We ___ dinner then.", "loesung": ["will be having"], "hilfe": "have, läuft dann gerade, mit will", "warum": "Um acht sitzt ihr mitten beim Essen." },
+    { "t": "wahl", "frage": "By the end of next week we ___ all the bikes.", "optionen": ["have checked", "are checking", "will have checked"], "richtig": 2, "warum": "„By“ nennt die Frist, bis zu der alles fertig ist." },
+    { "t": "ordnen", "de": "Nächstes Jahr um diese Zeit wohnen wir in Leeds.", "satz": "This time next year we will be living in Leeds.", "auch": ["We will be living in Leeds this time next year."], "stoerer": ["are"] },
+    { "t": "fehler", "satz": "I will finish the report until Friday.", "richtig": ["I will finish the report by Friday.", "I will have finished the report by Friday."], "warum": "Eine Frist heißt „by“." },
+    { "t": "uebersetzen", "de": "Nächstes Jahr um diese Zeit arbeite ich in Rom.", "en": ["This time next year I will be working in Rome.", "I will be working in Rome this time next year.", "At this time next year I will be working in Rome.", "I will be working in Rome at this time next year.", "By this time next year I will be working in Rome.", "I will be working in Rome by this time next year."], "warum": "Du stellst dir vor, was dann gerade läuft." },
+    { "t": "wahl", "frage": "We planned three weeks for the job and finished in two. We were ___.", "optionen": ["behind schedule", "ahead of schedule", "bound to schedule"], "richtig": 1 },
+    { "t": "ordnen", "de": "Bis Juni haben wir alle Halterungen ersetzt.", "satz": "By June we will have replaced all the brackets.", "auch": ["We will have replaced all the brackets by June."], "stoerer": ["until"], "warum": "„By“ nennt die Frist, „will have“ das fertige Ergebnis." },
+    { "t": "luecke", "satz": "The shop isn't just closed for the weekend. It has closed for ___.", "loesung": ["good", "ever"], "hilfe": "endgültig", "warum": "„For good“ heißt „für immer“." },
+    { "t": "fehler", "satz": "By the time you arrive, I will have cook dinner.", "richtig": ["By the time you arrive, I will have cooked dinner."], "warum": "Nach „will have“ steht die dritte Form." },
+    { "t": "uebersetzen", "de": "Bis Montag habe ich mich entschieden.", "en": ["I will have decided by Monday.", "By Monday I will have decided.", "I will have made up my mind by Monday.", "By Monday I will have made up my mind.", "I will have made a decision by Monday.", "By Monday I will have made a decision.", "I will have made my decision by Monday.", "By Monday I will have made my decision."], "warum": "Am Montag ist die Entscheidung fertig: „will have“ und dritte Form." },
+    { "t": "umformen", "aufgabe": "Frag höflich nach dem Plan: Benutz „Will you be ...ing“.", "satz": "Are you going to use the car tonight?", "loesung": ["Will you be using the car tonight?"], "warum": "So fragst du nach einem Plan, ohne zu drängen." },
+    { "t": "luecke", "satz": "By the end of this year I ___ here for ten years.", "loesung": ["will have worked", "will have been working"], "hilfe": "work", "warum": "Am Jahresende sind die zehn Jahre voll: „will have“." },
+    { "t": "uebersetzen", "de": "Früher oder später wird sie kündigen.", "en": ["Sooner or later she will resign.", "She will resign sooner or later.", "Sooner or later she will hand in her notice.", "She will hand in her notice sooner or later.", "Sooner or later she will quit.", "She will quit sooner or later.", "Sooner or later she will quit her job.", "She will quit her job sooner or later.", "Sooner or later she is going to resign.", "She is going to resign sooner or later.", "Sooner or later she will give notice.", "She will give notice sooner or later.", "Sooner or later she is going to quit.", "She is going to quit sooner or later."] },
+    { "t": "ordnen", "de": "Es wird mit Sicherheit Ärger geben.", "satz": "There is bound to be trouble.", "stoerer": ["it"], "warum": "„Es gibt“ heißt „there is“, auch zusammen mit „bound to“." },
+    { "t": "umformen", "aufgabe": "Benutz „by“ und „will have“.", "satz": "We'll finish the work before Christmas.", "loesung": ["We will have finished the work by Christmas.", "By Christmas we will have finished the work."] },
+    { "t": "uebersetzen", "de": "Auf lange Sicht lohnt es sich.", "en": ["In the long run it is worth it.", "It is worth it in the long run.", "In the long run it pays off.", "It pays off in the long run.", "In the long run it will pay off.", "It will pay off in the long run.", "In the long run it will be worth it.", "It will be worth it in the long run.", "In the long term it is worth it.", "It is worth it in the long term.", "In the long term it pays off.", "It pays off in the long term.", "In the long term it will pay off.", "It will pay off in the long term."] }
+  ],
+  "dialog": {
+    "titel": "Your name is in every line",
+    "ort": "Freitagabend im Tide Bell. Mia hat ihren Laptop mit in den Pub gebracht.",
+    "zeilen": [
+      { "wer": "mia", "en": "Good news, we're ahead of schedule. By the end of the month we'll have replaced every single bracket.", "de": "Gute Nachrichten, wir sind früher dran als geplant. Bis Ende des Monats haben wir jede einzelne Halterung ersetzt." },
+      { "wer": "grace", "en": "Mia, it's Friday night. Put the spreadsheet away.", "de": "Mia, es ist Freitagabend. Pack die Tabelle weg." },
+      { "wer": "mia", "en": "One more minute. This time next year we'll be launching the new model, and Tom will be running the whole workshop.", "de": "Eine Minute noch. Nächstes Jahr um diese Zeit bringen wir das neue Modell heraus, und Tom leitet die ganze Werkstatt." },
+      { "wer": "tom", "en": "Will I? To be honest, I'm not sure I'll still be working at Tidewell by then.", "de": "Ach ja? Ehrlich gesagt weiß ich nicht, ob ich dann noch bei Tidewell arbeite." },
+      { "wer": "mia", "en": "What? Are you going to hand in your notice?", "de": "Was? Willst du kündigen?" },
+      { "wer": "tom", "en": "I haven't decided. In May I'll have been repairing other people's bikes for twelve years. I could do with a fresh start.", "de": "Ich habe mich noch nicht entschieden. Im Mai repariere ich seit zwölf Jahren die Räder anderer Leute. Ein Neuanfang würde mir guttun." },
+      { "wer": "grace", "en": "Doing what, exactly?", "de": "Und was genau würdest du dann machen?" },
+      { "wer": "tom", "en": "My uncle in Cornwall is retiring this summer. He wants me to take over his café by the sea.", "de": "Mein Onkel in Cornwall geht diesen Sommer in Rente. Er möchte, dass ich sein Café am Meer übernehme." },
+      { "wer": "grace", "en": "A café? Tom, you burn cereal.", "de": "Ein Café? Tom, dir brennt sogar Müsli an." },
+      { "wer": "tom", "en": "By the summer I'll have learned to make an omelette. How hard can it be?", "de": "Bis zum Sommer habe ich gelernt, wie man ein Omelett macht. So schwer kann das nicht sein." },
+      { "wer": "mia", "en": "Does Priya know about this?", "de": "Weiß Priya davon?" },
+      { "wer": "tom", "en": "Not yet, and please don't tell her. I'll have made up my mind by May.", "de": "Noch nicht, und sag ihr bitte nichts. Bis Mai habe ich mich entschieden." },
+      { "wer": "mia", "en": "And what do I do with this plan? Your name is in every line!", "de": "Und was mache ich mit diesem Plan? Dein Name steht in jeder Zeile!" },
+      { "wer": "tom", "en": "Write it in pencil.", "de": "Schreib ihn mit Bleistift." }
+    ],
+    "fragen": [
+      { "frage": "What will have happened by the end of the month?", "optionen": ["Tom will have moved to Cornwall.", "The new model will have been launched.", "All the brackets will have been replaced."], "richtig": 2 },
+      { "frage": "What has Tom been offered?", "optionen": ["his uncle's café", "a job in another workshop", "a longer holiday"], "richtig": 0 },
+      { "frage": "Why is Grace surprised by the idea?", "optionen": ["Tom hates the sea.", "Tom can't cook.", "Tom's uncle is still young."], "richtig": 1 },
+      { "frage": "When does Tom want to decide?", "optionen": ["by the end of the month", "by May", "this time next year"], "richtig": 1 }
+    ]
+  },
+  "lesen": {
+    "titel": "Ninety letters for the future",
+    "art": "Beitrag aus einem Schulmagazin",
+    "absaetze": [
+      "Next Friday our school will be burying a metal box under the new sports hall. Inside, there will be ninety letters in which the pupils of Year 9 describe a normal day thirty years from now. By the time the box is opened, the writers will be over forty. We asked if we could print a few extracts first.",
+      "Amir is optimistic. \"I'll be working three days a week, because robots will have taken over all the boring jobs. I won't be driving. My car will have learned the way to the office, and I'll be sleeping in the back.\"",
+      "Chloe is less certain about the outlook. \"Scientists estimate that the sea will have risen by then, so I won't be living near the harbour any more. I'll have moved to the top of a hill. My children will be complaining about the heat, and I'll be telling them that we used to have snow.\"",
+      "Daniel has a more practical view of things. \"My parents will have retired, and they'll be visiting me far too often.\" Not everybody thought about the big questions, however. One pupil, who didn't give a name, wrote only one sentence: \"By the time you read this, I will have finished my homework. Probably.\"",
+      "The idea came from Ms Okafor, who teaches Year 9. \"Predictions tell us very little about the future,\" she says. \"But they say a lot about what worries us today.\" She has written a letter too, although she won't say what is in it. She would only tell us that in thirty years she'll finally have learned to play the piano. Her pupils, who have heard her sing, are hoping that it will be true."
+    ],
+    "hilfe": [
+      { "en": "bury", "de": "vergraben" },
+      { "en": "Year 9", "de": "neunte Jahrgangsstufe, 13 bis 14 Jahre alt" },
+      { "en": "extract", "de": "Auszug" },
+      { "en": "rise, rose, risen", "de": "steigen" },
+      { "en": "harbour", "de": "Hafen" },
+      { "en": "prediction", "de": "Vorhersage" }
+    ],
+    "fragen": [
+      { "frage": "What is going to happen to the letters?", "optionen": ["They will be printed in a book.", "They will be put in a box under the ground.", "They will be sent to the parents."], "richtig": 1 },
+      { "frage": "What does Amir expect to be doing on the way to work?", "optionen": ["sleeping", "repairing robots", "enjoying the drive"], "richtig": 0 },
+      { "frage": "Why does Chloe think she'll have moved?", "optionen": ["because of the snow", "because her children don't like the city", "because the sea will be higher"], "richtig": 2 },
+      { "frage": "What does Ms Okafor think of predictions?", "optionen": ["They show what people are worried about now.", "They are usually correct.", "They help pupils to choose a career."], "richtig": 0 }
+    ]
+  },
+  "aussprache": {
+    "titel": "live und leave: kurzes i und langes i",
+    "erklaerung": "Das kurze i in „live“ ist locker und liegt zwischen dem deutschen „i“ und „e“. Beim langen i in „leave“ ziehst du die Lippen breit, wie in „Liebe“. Der Unterschied liegt also nicht nur in der Länge.",
+    "paare": [["live", "leave"], ["fill", "feel"], ["ship", "sheep"], ["still", "steel"], ["hit", "heat"]],
+    "saetze": ["I'll be leaving at six.", "She'll be living in Leeds.", "We'll still feel the heat this evening.", "By then he'll have eaten the meal."]
+  },
+  "sprechen": {
+    "situation": "Du triffst dich mit einer Freundin, die gerade ihre Stelle gekündigt hat. Sie fragt, wo du dich in fünf Jahren siehst.",
+    "deineRolle": "Du erzählst von deinen Plänen und fragst nach ihren.",
+    "rolleKi": "You are Naomi, an energetic friend who has just quit her job in insurance to train as a gardener. You have very precise plans and dates for the next five years. Ask the user where they will be and what they will have done by then. Gently challenge vague answers such as \"I don't know\".",
+    "start": "So I've finally done it. I've resigned! This time next year I'll be planting trees. What about you?",
+    "aufgaben": ["Sag, was du in einem Jahr um diese Zeit wahrscheinlich tust.", "Sag, was du bis in fünf Jahren erreicht haben willst.", "Frag Naomi nach einem ihrer Pläne."],
+    "redemittel": [
+      { "en": "This time next year I'll be ...", "de": "Nächstes Jahr um diese Zeit ..." },
+      { "en": "By then I'll have ...", "de": "Bis dahin habe ich ..." },
+      { "en": "I hope I'll still be ...", "de": "Ich hoffe, ich ... dann noch." },
+      { "en": "In the long run, I'd like to ...", "de": "Auf lange Sicht möchte ich ..." },
+      { "en": "It's bound to be hard at first.", "de": "Am Anfang wird es mit Sicherheit schwer." },
+      { "en": "Will you be working on your own?", "de": "Arbeitest du dann allein?" }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Schreib einen Brief an dich selbst, den du in fünf Jahren öffnest.",
+    "punkte": ["Schreib, was du jetzt gerade machst.", "Schreib, was du in fünf Jahren gerade tun wirst.", "Schreib, was du bis dahin geschafft haben willst.", "Gib dir einen Rat."],
+    "woerter": 120,
+    "muster": "Dear me in five years, I'm sitting in our small kitchen, and the washing machine is making that strange noise again. By the time you read this, I hope you'll have bought a new one. I'm sure a lot will have changed. Lena will have finished school, and she'll probably be studying in another city. The house will be very quiet. You'll be working fewer hours, because you'll have learned to say no. That's an ambitious plan, I know. You'll have run at least one marathon, or you'll have stopped talking about it. And one more thing: don't look back on everything and ask what you did wrong. Call an old friend instead. Take care of yourself! Your younger self"
+  }
+}

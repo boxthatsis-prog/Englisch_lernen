@@ -1,0 +1,148 @@
+{
+  "stufe": "b1",
+  "nr": 1,
+  "titel": "So, what do you do?",
+  "thema": "Ins Gespräch kommen",
+  "ziele": ["Du kommst mit fremden Menschen locker ins Gespräch.", "Du fragst höflich und auf Umwegen nach.", "Du hältst ein Gespräch mit Nachfragen wie „isn't it?“ am Laufen."],
+  "woerter": [
+    { "en": "introduce", "de": "vorstellen", "auchDe": ["bekannt machen"], "art": "v", "satz": "Can I introduce you to my boss?", "satzDe": "Darf ich dich meiner Chefin vorstellen?", "tipp": "Nur für Menschen, die sich kennenlernen. Sich etwas ausmalen heißt „imagine“." },
+    { "en": "host", "de": "Gastgeber", "auchDe": ["Gastgeberin"], "art": "n", "satz": "How do you know the host?", "satzDe": "Woher kennst du den Gastgeber?" },
+    { "en": "get to know", "de": "kennenlernen", "auchEn": ["meet"], "art": "v", "satz": "I'd like to get to know the team.", "satzDe": "Ich möchte das Team kennenlernen.", "tipp": "Nach und nach vertraut werden. Die erste Begegnung heißt „meet“." },
+    { "en": "have in common", "de": "gemeinsam haben", "art": "wendung", "satz": "We have a lot in common.", "satzDe": "Wir haben viel gemeinsam." },
+    { "en": "break the ice", "de": "das Eis brechen", "art": "wendung", "satz": "A small joke can break the ice.", "satzDe": "Ein kleiner Witz kann das Eis brechen." },
+    { "en": "What do you do for a living?", "de": "Was machst du beruflich?", "auchDe": ["Was machen Sie beruflich?"], "auchEn": ["What do you do?"], "art": "wendung", "satz": "So, what do you do for a living?", "satzDe": "Und, was machst du beruflich?", "tipp": "Kurz reicht auch „What do you do?“." },
+    { "en": "self-employed", "de": "selbstständig", "auchDe": ["selbständig"], "art": "adj", "satz": "My sister is self-employed.", "satzDe": "Meine Schwester ist selbstständig.", "tipp": "Nur für die Arbeit. Wer allein zurechtkommt, ist „independent“." },
+    { "en": "run a business", "de": "ein Geschäft führen", "auchDe": ["eine Firma führen", "eine Firma leiten"], "auchEn": ["manage a business", "run a shop", "run a company"], "art": "wendung", "satz": "My parents run a small business in Bath.", "satzDe": "Meine Eltern führen ein kleines Geschäft in Bath.", "tipp": "run, ran, run" },
+    { "en": "be in charge of", "de": "verantwortlich sein für", "auchDe": ["zuständig sein für", "leiten"], "auchEn": ["be responsible for"], "art": "wendung", "satz": "Priya is in charge of the whole company.", "satzDe": "Priya ist für die ganze Firma verantwortlich." },
+    { "en": "deal with", "de": "sich kümmern um", "auchDe": ["zu tun haben mit", "umgehen mit"], "auchEn": ["take care of", "look after"], "art": "v", "satz": "Can you deal with this problem, please?", "satzDe": "Kannst du dich bitte um dieses Problem kümmern?", "tipp": "deal, dealt, dealt" },
+    { "en": "involve", "de": "beinhalten", "auchDe": ["umfassen", "mit sich bringen"], "auchEn": ["include"], "art": "v", "satz": "My job involves a lot of travel.", "satzDe": "Zu meiner Arbeit gehören viele Reisen." },
+    { "en": "be based in", "de": "seinen Sitz haben in", "auchDe": ["ansässig sein in"], "art": "wendung", "satz": "My company is based in Dresden.", "satzDe": "Meine Firma hat ihren Sitz in Dresden.", "tipp": "Auch für Menschen: „I'm based in Bristol“ heißt, dass du von dort aus arbeitest." },
+    { "en": "commute", "de": "pendeln", "art": "v", "satz": "I commute from Bath by train.", "satzDe": "Ich pendle mit dem Zug aus Bath." },
+    { "en": "familiar", "de": "bekannt", "auchDe": ["vertraut"], "art": "adj", "satz": "Your face looks familiar.", "satzDe": "Dein Gesicht kommt mir bekannt vor.", "tipp": "Falscher Freund: „familiär“ im Sinn von „locker“ heißt „informal“." },
+    { "en": "originally", "de": "ursprünglich", "art": "adv", "satz": "I'm originally from Germany.", "satzDe": "Ich komme ursprünglich aus Deutschland." },
+    { "en": "actually", "de": "eigentlich", "auchDe": ["tatsächlich", "in Wirklichkeit"], "art": "adv", "satz": "Actually, I don't like big parties.", "satzDe": "Eigentlich mag ich keine großen Partys.", "tipp": "Falscher Freund: „aktuell“ heißt „current“." },
+    { "en": "curious", "de": "neugierig", "art": "adj", "satz": "I'm just curious. Where did you two meet?", "satzDe": "Ich bin nur neugierig. Wo habt ihr zwei euch kennengelernt?" },
+    { "en": "wonder", "de": "sich fragen", "auchEn": ["ask yourself"], "art": "v", "satz": "I wonder where Tom is.", "satzDe": "Ich frage mich, wo Tom ist." },
+    { "en": "mention", "de": "erwähnen", "art": "v", "satz": "Did she mention my name?", "satzDe": "Hat sie meinen Namen erwähnt?", "tipp": "„Don't mention it“ ist eine Antwort auf „thank you“: Keine Ursache." },
+    { "en": "interrupt", "de": "unterbrechen", "auchDe": ["stören"], "art": "v", "satz": "Sorry to interrupt, but the taxi is here.", "satzDe": "Entschuldigt, wenn ich unterbreche, aber das Taxi ist da." },
+    { "en": "sociable", "de": "gesellig", "auchDe": ["kontaktfreudig"], "auchEn": ["outgoing"], "art": "adj", "satz": "My neighbours are very sociable.", "satzDe": "Meine Nachbarn sind sehr gesellig." },
+    { "en": "What brings you here?", "de": "Was führt dich her?", "auchDe": ["Was führt Sie her?", "Was führt dich hierher?", "Was führt Sie hierher?"], "art": "wendung", "satz": "So, what brings you here tonight?", "satzDe": "Und, was führt dich heute Abend her?" },
+    { "en": "Do you mind if ...?", "de": "Stört es dich, wenn ...?", "auchDe": ["Stört es Sie, wenn ...?", "Macht es dir etwas aus, wenn ...?"], "art": "wendung", "satz": "Do you mind if I sit here?", "satzDe": "Stört es dich, wenn ich mich hier hinsetze?", "tipp": "„No, not at all“ heißt hier: Nein, gar nicht, setz dich ruhig." },
+    { "en": "keep in touch", "de": "in Kontakt bleiben", "auchEn": ["stay in touch"], "art": "wendung", "satz": "Let's keep in touch.", "satzDe": "Lass uns in Kontakt bleiben." },
+    { "en": "impression", "de": "Eindruck", "art": "n", "satz": "She made a good impression on us.", "satzDe": "Sie hat einen guten Eindruck auf uns gemacht." }
+  ],
+  "grammatik": {
+    "titel": "Fragen: direkt, höflich und als Anhängsel",
+    "erklaerung": [
+      "**Direkte Frage:** Das Hilfsverb steht vor der Person: *Where do you work?* Fragst du mit *who* oder *what* nach dem, der etwas tut, brauchst du kein *do*: *Who works here?*",
+      "**Indirekte Frage:** Höflicher klingt es mit einem Vorspann wie *Could you tell me ...*, *Do you know ...* oder *I wonder ...*. Danach steht die normale Wortstellung ohne *do*: *Do you know where she works?*",
+      "Gibt es kein Fragewort, nimmst du *if* für „ob“: *Do you know if he is married?*",
+      "**Anhängsel:** Das deutsche „oder?“ richtet sich im Englischen nach dem Satz davor. Ist der Satz bejaht, ist das Anhängsel verneint, und umgekehrt: *It's cold, isn't it?* und *You don't smoke, do you?*",
+      "Im Anhängsel kommt das Hilfsverb aus dem Satz wieder. Gibt es keins, nimmst du *do*, *does* oder *did*: *You live here, don't you?*"
+    ],
+    "tabelle": { "kopf": ["Satz", "Anhängsel"], "zeilen": [["You're Tom,", "aren't you?"], ["She works here,", "doesn't she?"], ["They left early,", "didn't they?"], ["He can't come,", "can he?"], ["You haven't met Priya,", "have you?"], ["I'm late,", "aren't I?"]] },
+    "beispiele": [
+      { "en": "Who invited you?", "de": "Wer hat dich eingeladen?" },
+      { "en": "Who did you invite?", "de": "Wen hast du eingeladen?" },
+      { "en": "Could you tell me where the toilets are?", "de": "Könnten Sie mir sagen, wo die Toiletten sind?" },
+      { "en": "I wonder if they know each other.", "de": "Ich frage mich, ob sie sich kennen." },
+      { "en": "It's a lovely evening, isn't it?", "de": "Ein schöner Abend, nicht wahr?" },
+      { "en": "You haven't met my boss yet, have you?", "de": "Du hast meine Chefin noch nicht kennengelernt, oder?" }
+    ],
+    "fallen": [
+      { "falsch": "Can you tell me where is the station?", "richtig": "Can you tell me where the station is?", "warum": "Nach einem Vorspann steht das Verb hinter der Person oder Sache, wie in einem normalen Satz." },
+      { "falsch": "You live here, or?", "richtig": "You live here, don't you?", "warum": "Ein angehängtes „or?“ gibt es im Englischen nicht." },
+      { "falsch": "Who did tell you that?", "richtig": "Who told you that?", "warum": "„Who“ ist hier der, der etwas tut. Dann brauchst du kein „did“." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "It's warm in here, ___?", "optionen": ["isn't it", "wasn't it", "doesn't it"], "richtig": 0, "warum": "Im Satz steht „is“, also kommt „isn't“ zurück." },
+    { "t": "wahl", "frage": "___ you about the party?", "optionen": ["Who did told", "Whom told", "Who told"], "richtig": 2, "warum": "„Who“ ist der, der es erzählt hat. Deshalb steht kein „did“." },
+    { "t": "wahl", "frage": "Auf einer Feier willst du dich zu jemandem setzen. Was klingt höflich?", "optionen": ["I want this chair.", "Do you mind if I sit here?", "I sit here, or?"], "richtig": 1, "warum": "„Do you mind if ...?“ fragt, ob es den anderen stört." },
+    { "t": "luecke", "satz": "Tom doesn't eat meat, ___ he?", "loesung": ["does"], "hilfe": "oder?", "warum": "Der Satz ist verneint, also ist das Anhängsel bejaht." },
+    { "t": "luecke", "satz": "You're new here, ___ you?", "loesung": ["aren't"], "hilfe": "nicht wahr? (verneint)", "warum": "Der Satz ist bejaht, also ist das Anhängsel verneint." },
+    { "t": "wahl", "frage": "Could you tell me ___?", "optionen": ["what time is it", "what time it is", "what time does it"], "richtig": 1, "warum": "Nach „Could you tell me“ steht die normale Wortstellung." },
+    { "t": "luecke", "satz": "Do you know ___ she speaks German?", "loesung": ["if", "whether"], "hilfe": "ob" },
+    { "t": "luecke", "satz": "Do you know where he ___?", "loesung": ["works"], "hilfe": "work", "de": "Weißt du, wo er arbeitet?", "warum": "In der indirekten Frage gibt es kein „does“, also bekommt das Verb sein -s." },
+    { "t": "ordnen", "de": "Was machst du beruflich?", "satz": "What do you do for a living?", "stoerer": ["are"] },
+    { "t": "ordnen", "de": "Könnten Sie mir sagen, wo die Küche ist?", "satz": "Could you tell me where the kitchen is?", "stoerer": ["does"], "warum": "„Is“ rutscht in der indirekten Frage ans Ende." },
+    { "t": "ordnen", "de": "Ich frage mich, wer diese Leute sind.", "satz": "I wonder who these people are.", "stoerer": ["does"] },
+    { "t": "uebersetzen", "de": "Wir haben viel gemeinsam.", "en": ["We have a lot in common.", "We have got a lot in common.", "We have lots in common.", "We have much in common."] },
+    { "t": "uebersetzen", "de": "Weißt du, wo sie wohnt?", "en": ["Do you know where she lives?", "Do you know where she is living?"], "warum": "Keine Umstellung und kein „does“ nach „Do you know“." },
+    { "t": "uebersetzen", "de": "Stört es dich, wenn ich das Fenster öffne?", "en": ["Do you mind if I open the window?", "Would you mind if I opened the window?", "Would you mind if I open the window?", "Does it bother you if I open the window?"] },
+    { "t": "uebersetzen", "de": "Du kommst aus Dresden, oder?", "en": ["You are from Dresden, aren't you?", "You come from Dresden, don't you?", "You are from Dresden, right?", "You come from Dresden, right?"], "warum": "Das Anhängsel richtet sich nach dem Verb: „are“ wird „aren't“, „come“ wird „don't“." },
+    { "t": "fehler", "satz": "Do you know where is the toilet?", "richtig": ["Do you know where the toilet is?", "Where is the toilet?"], "warum": "Nach „Do you know“ steht „is“ hinter der Sache." },
+    { "t": "fehler", "satz": "She works with you, isn't she?", "richtig": ["She works with you, doesn't she?"], "warum": "Im Satz steht kein „is“, sondern „works“. Also kommt „doesn't“." },
+    { "t": "umformen", "aufgabe": "Frag höflicher. Beginne mit „Can you tell me“.", "satz": "When does the party start?", "loesung": ["Can you tell me when the party starts?"], "warum": "„Does“ fällt weg, dafür heißt es „starts“." }
+  ],
+  "dialog": {
+    "titel": "The man in the quiet corner",
+    "ort": "Tidewell feiert den zehnten Geburtstag der Firma. Neben Mia steht ein Gast, den sie nicht kennt.",
+    "namen": { "mann": "Sam Carter" },
+    "zeilen": [
+      { "wer": "mann", "en": "Hi! Do you mind if I stand here? It's the only quiet corner.", "de": "Hallo! Stört es dich, wenn ich mich hier hinstelle? Das ist die einzige ruhige Ecke." },
+      { "wer": "mia", "en": "Not at all. It's loud tonight, isn't it?", "de": "Gar nicht. Ganz schön laut heute Abend, oder?" },
+      { "wer": "mann", "en": "Very. I'm Sam, by the way. Could you tell me who made these sandwiches?", "de": "Sehr. Ich bin übrigens Sam. Kannst du mir sagen, wer diese Sandwiches gemacht hat?" },
+      { "wer": "mia", "en": "My colleague Tom. You don't have to finish yours.", "de": "Mein Kollege Tom. Du musst deins nicht aufessen." },
+      { "wer": "mann", "en": "Thank you! So, what do you do here?", "de": "Danke! Und was machst du hier so?" },
+      { "wer": "mia", "en": "I deal with our customers. I'm originally from Dresden, but I've been in Bristol for over a year.", "de": "Ich kümmere mich um unsere Kunden. Ursprünglich komme ich aus Dresden, aber ich bin seit über einem Jahr in Bristol." },
+      { "wer": "mann", "en": "And what are your customers like?", "de": "Und wie sind eure Kunden so?" },
+      { "wer": "mia", "en": "Lovely. One man calls every Monday because he can't find his key. It's always in the bike. And what do you do for a living?", "de": "Sehr nett. Ein Mann ruft jeden Montag an, weil er seinen Schlüssel nicht findet. Er steckt immer im Fahrrad. Und was machst du beruflich?" },
+      { "wer": "mann", "en": "I write for the Harbour News. That's a great story!", "de": "Ich schreibe für die Harbour News. Das ist eine tolle Geschichte!" },
+      { "wer": "mia", "en": "Oh no. You're a journalist, aren't you?", "de": "Oh nein. Du bist Journalist, oder?" },
+      { "wer": "priya", "en": "Mia, I see you've met Sam! He's writing an article about us.", "de": "Mia, wie ich sehe, hast du Sam kennengelernt! Er schreibt einen Artikel über uns." },
+      { "wer": "mia", "en": "Lovely. Sam, you won't mention the man with the key, will you?", "de": "Wie schön. Sam, den Mann mit dem Schlüssel erwähnst du aber nicht, oder?" },
+      { "wer": "mann", "en": "Of course not. But could you tell me how he spells his name?", "de": "Natürlich nicht. Aber könntest du mir sagen, wie man seinen Namen schreibt?" }
+    ],
+    "fragen": [
+      { "frage": "Why does Sam want to stand next to Mia?", "optionen": ["It is quiet there.", "He knows her from work.", "He likes the food there."], "richtig": 0 },
+      { "frage": "What does Mia think of Tom's sandwiches?", "optionen": ["She wants the recipe.", "She made them with him.", "They are not very good."], "richtig": 2, "warum": "Sie sagt: „You don't have to finish yours.“" },
+      { "frage": "What can one of the customers never find?", "optionen": ["his bike", "his key", "his phone"], "richtig": 1 },
+      { "frage": "Why is Sam at the party?", "optionen": ["He wants to buy a bike.", "He is writing about the company.", "He works with Tom."], "richtig": 1 }
+    ]
+  },
+  "lesen": {
+    "titel": "Seven minutes with a stranger",
+    "art": "Artikel aus einem Stadtmagazin",
+    "absaetze": [
+      "Do you know what your neighbours do for a living? In big cities, many people don't even know their names. That's why Hannah Reed started the Seven Minute Table in Bristol.",
+      "The idea is simple. Every second Thursday, about forty strangers meet in a café near the harbour. You sit down opposite somebody and you talk for seven minutes. Then a bell rings and you move to the next table. There is only one rule: you can't ask about work in the first three minutes.",
+      "Why not? “When people hear that I'm a lawyer, the conversation is over,” says Hannah. Without that question, people talk about music, their grandparents or the worst meal of their lives. Most of them quickly find something that they have in common.",
+      "Are you shy? Don't worry. There is a small box of questions on every table, and they break the ice better than the weather. My first card asked: “What can you do that nobody here knows about?” The man opposite me smiled and said good morning in nine languages.",
+      "The evening is free, but you have to book online. And yes, two of Hannah's guests got married last month. They met at table four."
+    ],
+    "hilfe": [{ "en": "harbour", "de": "Hafen" }, { "en": "opposite", "de": "gegenüber" }, { "en": "bell", "de": "Glocke" }, { "en": "ring", "de": "läuten" }, { "en": "lawyer", "de": "Anwältin" }, { "en": "shy", "de": "schüchtern" }],
+    "fragen": [
+      { "frage": "What can't people do at the beginning?", "optionen": ["ask about work", "say their name", "drink coffee"], "richtig": 0 },
+      { "frage": "What does Hannah do for a living?", "optionen": ["She runs the café.", "She is a journalist.", "She is a lawyer."], "richtig": 2 },
+      { "frage": "What is there on every table?", "optionen": ["a bell", "a box of questions", "a list of names"], "richtig": 1 },
+      { "frage": "What happened at table four?", "optionen": ["A man spoke nine languages.", "A couple met there.", "Hannah met her husband."], "richtig": 1 }
+    ]
+  },
+  "aussprache": {
+    "titel": "Satzmelodie bei „isn't it?“",
+    "erklaerung": "Fällt deine Stimme am Ende, erwartest du Zustimmung: Beide wissen, dass es kalt ist. Steigt sie, fragst du wirklich nach. Im Deutschen geht die Stimme bei „oder?“ nach oben, deshalb klingen Deutsche hier schnell unsicher. Übe zuerst die fallende Melodie.",
+    "saetze": ["It's a lovely evening, isn't it?", "You're Tom, aren't you?", "She works here, doesn't she?", "They left early, didn't they?"]
+  },
+  "sprechen": {
+    "situation": "Du bist auf der Geburtstagsfeier eines Freundes und kennst kaum jemanden. Am Buffet steht eine Frau neben dir.",
+    "deineRolle": "Du willst mit ihr ins Gespräch kommen.",
+    "rolleKi": "You are Nina, a friendly guest at Paul's birthday party in Bristol. You are self-employed and make furniture. You enjoy the chat, ask questions back and want to find out what you have in common with the other person.",
+    "start": "Hi! I don't think we've met. How do you know Paul?",
+    "aufgaben": ["Erzähl, woher du Paul kennst und was du beruflich machst.", "Stell mindestens eine indirekte Frage, zum Beispiel mit „Could you tell me ...“.", "Finde etwas, das ihr gemeinsam habt, und schlag vor, in Kontakt zu bleiben."],
+    "redemittel": [
+      { "en": "So, what brings you here?", "de": "Und, was führt dich her?" },
+      { "en": "What do you do for a living?", "de": "Was machst du beruflich?" },
+      { "en": "I wonder if ...", "de": "Ich frage mich, ob ..." },
+      { "en": "You're from here, aren't you?", "de": "Du bist von hier, oder?" },
+      { "en": "What a coincidence! Me too.", "de": "So ein Zufall! Ich auch." },
+      { "en": "Let's keep in touch.", "de": "Lass uns in Kontakt bleiben." }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Du hast auf einer Feier jemanden kennengelernt. Schreib der Person am nächsten Tag eine Nachricht.",
+    "punkte": ["Sag, wer du bist und wo ihr euch getroffen habt.", "Schreib, was dir am Gespräch gefallen hat.", "Stell zwei Fragen, eine davon indirekt.", "Schlag ein Treffen vor."],
+    "woerter": 90,
+    "muster": "Hi Nina, this is Jonas. We met at Paul's party last night, next to the cheese. It was great to get to know you. We have a lot in common, don't we? I really liked your stories about your workshop, and I wonder how you learned to make furniture. Do you run the business on your own? I'm looking for a small table for my kitchen, so I'd love to see your work. Would you like to have a coffee with me next week? I'm free on Tuesday and Thursday after five. Best wishes, Jonas"
+  }
+}

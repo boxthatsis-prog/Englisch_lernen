@@ -1,0 +1,147 @@
+{
+  "stufe": "a1",
+  "nr": 8,
+  "titel": "How do I get there?",
+  "thema": "Orte in der Stadt und Wegbeschreibung",
+  "ziele": ["Du fragst nach dem Weg.", "Du erklärst jemandem den Weg.", "Du sagst, wo in der Stadt etwas ist."],
+  "woerter": [
+    { "en": "excuse me", "de": "Entschuldigung", "auchDe": ["entschuldigen Sie"], "auchEn": ["sorry"], "art": "wendung", "satz": "Excuse me, where's the station?", "satzDe": "Entschuldigung, wo ist der Bahnhof?", "tipp": "Vor einer Frage an Fremde. Nach einem Fehler sagst du „sorry“." },
+    { "en": "straight on", "de": "geradeaus", "auchEn": ["straight ahead", "straight"], "art": "adv", "satz": "Go straight on for two minutes.", "satzDe": "Geh zwei Minuten geradeaus." },
+    { "en": "on the left", "de": "links", "auchDe": ["auf der linken Seite"], "auchEn": ["left"], "art": "wendung", "satz": "The café is on the left.", "satzDe": "Das Café ist links.", "tipp": "Links abbiegen heißt „turn left“, ohne „on the“." },
+    { "en": "on the right", "de": "rechts", "auchDe": ["auf der rechten Seite"], "auchEn": ["right"], "art": "wendung", "satz": "Our house is on the right.", "satzDe": "Unser Haus ist rechts." },
+    { "en": "turn", "de": "abbiegen", "auchDe": ["drehen"], "art": "v", "satz": "Turn left at the next street.", "satzDe": "Bieg an der nächsten Straße links ab." },
+    { "en": "cross", "de": "überqueren", "art": "v", "satz": "Don't cross the street here.", "satzDe": "Geh hier nicht über die Straße." },
+    { "en": "take", "de": "nehmen", "art": "v", "satz": "Take the second street on the right.", "satzDe": "Nimm die zweite Straße rechts." },
+    { "en": "walk", "de": "zu Fuß gehen", "auchDe": ["gehen", "laufen", "spazieren"], "auchEn": ["go on foot"], "art": "v", "satz": "I walk to work every day.", "satzDe": "Ich gehe jeden Tag zu Fuß zur Arbeit.", "tipp": "Das l ist stumm.", "bild": "🚶" },
+    { "en": "station", "de": "Bahnhof", "auchEn": ["train station", "railway station"], "art": "n", "satz": "The station is in the town centre.", "satzDe": "Der Bahnhof ist im Stadtzentrum." },
+    { "en": "bus stop", "de": "Bushaltestelle", "auchDe": ["Haltestelle"], "art": "n", "satz": "The bus stop is next to the park.", "satzDe": "Die Bushaltestelle ist neben dem Park.", "bild": "🚏" },
+    { "en": "train", "de": "Zug", "art": "n", "satz": "I go to London by train.", "satzDe": "Ich fahre mit dem Zug nach London.", "tipp": "Mit dem Zug heißt „by train“, ohne „the“.", "bild": "🚆" },
+    { "en": "hospital", "de": "Krankenhaus", "art": "n", "satz": "Is there a hospital in this town?", "satzDe": "Gibt es in dieser Stadt ein Krankenhaus?", "bild": "🏥" },
+    { "en": "school", "de": "Schule", "art": "n", "satz": "Grace goes to school by bike.", "satzDe": "Grace fährt mit dem Rad zur Schule.", "bild": "🏫" },
+    { "en": "supermarket", "de": "Supermarkt", "art": "n", "satz": "Go into the supermarket and buy some milk.", "satzDe": "Geh in den Supermarkt und kauf Milch." },
+    { "en": "bridge", "de": "Brücke", "art": "n", "satz": "Walk over the bridge.", "satzDe": "Geh über die Brücke.", "bild": "🌉" },
+    { "en": "corner", "de": "Ecke", "art": "n", "satz": "There's a café on the corner.", "satzDe": "An der Ecke ist ein Café." },
+    { "en": "traffic lights", "de": "Ampel", "auchEn": ["traffic light"], "art": "n", "satz": "Stop at the traffic lights.", "satzDe": "Halt an der Ampel an.", "tipp": "Meist Mehrzahl, auch bei nur einer Ampel.", "bild": "🚦" },
+    { "en": "near", "de": "in der Nähe von", "auchDe": ["nahe", "in der Nähe"], "auchEn": ["close to"], "art": "präp", "satz": "My flat is near the park.", "satzDe": "Meine Wohnung ist in der Nähe des Parks.", "tipp": "Ohne „of“ oder „from“: near the park." },
+    { "en": "far", "de": "weit weg", "auchDe": ["weit"], "auchEn": ["far away"], "art": "adv", "satz": "Is it far from here?", "satzDe": "Ist es weit von hier?" },
+    { "en": "behind", "de": "hinter", "art": "präp", "satz": "The garden is behind the house.", "satzDe": "Der Garten ist hinter dem Haus." },
+    { "en": "opposite", "de": "gegenüber", "auchEn": ["across from"], "art": "präp", "satz": "The bus stop is opposite the school.", "satzDe": "Die Bushaltestelle ist gegenüber der Schule.", "tipp": "Direkt vor dem Ort, ohne „to“ oder „from“." },
+    { "en": "past", "de": "an ... vorbei", "auchDe": ["vorbei an", "vorbei"], "auchEn": ["by"], "art": "präp", "satz": "Walk past the station.", "satzDe": "Geh am Bahnhof vorbei." },
+    { "en": "along", "de": "entlang", "art": "präp", "satz": "Go along this street.", "satzDe": "Geh diese Straße entlang.", "tipp": "Steht vor dem Ort, nicht dahinter." },
+    { "en": "minute", "de": "Minute", "art": "n", "satz": "It's ten minutes from here.", "satzDe": "Es sind zehn Minuten von hier.", "tipp": "Das u klingt wie ein kurzes i: „minnit“." },
+    { "en": "way", "de": "Weg", "auchEn": ["path"], "art": "n", "satz": "Is this the way to the station?", "satzDe": "Ist das der Weg zum Bahnhof?" }
+  ],
+  "grammatik": {
+    "titel": "Go, turn, don't stop: Aufforderungen und Richtungen",
+    "erklaerung": [
+      "Für eine **Aufforderung** nimmst du die Grundform ohne *you*: *Turn left.* Das gilt für „bieg ab“, „biegt ab“ und „biegen Sie ab“.",
+      "**Nicht** heißt hier immer **don't**: *Don't cross the street here.*",
+      "Beim Wegerklären ist diese Form normal und nicht unhöflich. Bei einer Bitte macht *please* sie freundlich: *Please take the bus.*",
+      "**Wohin?** *to* führt bis zu einem Ort, *into* führt hinein: *Go to the station. Go into the station.* Auf Deutsch ist das der Unterschied zwischen „zum Bahnhof“ und „in den Bahnhof“.",
+      "Verkehrsmittel stehen mit **by** und ohne *the*: *by bus, by train, by bike*. Zu Fuß heißt *on foot*."
+    ],
+    "tabelle": { "kopf": ["Englisch", "Deutsch", "Beispiel"], "zeilen": [["to", "zu, nach", "Walk to the bridge."], ["into", "in ... hinein", "Go into the school."], ["out of", "aus ... heraus", "Walk out of the station."], ["along", "... entlang", "Go along the street."], ["past", "an ... vorbei", "Go past the hospital."], ["over", "über", "Walk over the bridge."], ["through", "durch", "Go through the park."]] },
+    "beispiele": [
+      { "en": "Go straight on and turn right at the corner.", "de": "Geh geradeaus und bieg an der Ecke rechts ab." },
+      { "en": "Don't take the bus. It's always late.", "de": "Nimm nicht den Bus. Der ist immer zu spät." },
+      { "en": "Walk through the park and past the school.", "de": "Geh durch den Park und an der Schule vorbei." },
+      { "en": "The supermarket is opposite the station.", "de": "Der Supermarkt ist gegenüber dem Bahnhof." },
+      { "en": "How do I get to the station?", "de": "Wie komme ich zum Bahnhof?" }
+    ],
+    "fallen": [
+      { "falsch": "I go to work with the bus.", "richtig": "I go to work by bus.", "warum": "Verkehrsmittel stehen mit „by“ und ohne „the“." },
+      { "falsch": "Go not over the bridge.", "richtig": "Don't go over the bridge.", "warum": "Eine Aufforderung verneint man mit „don't“ am Anfang." },
+      { "falsch": "Go the street along.", "richtig": "Go along the street.", "warum": "„Along“ und „past“ stehen vor dem Ort, nicht dahinter." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "___ left at the corner.", "optionen": ["Turns", "Turn", "To turn"], "richtig": 1, "warum": "Eine Aufforderung ist die Grundform." },
+    { "t": "wahl", "frage": "Du willst eine fremde Person nach dem Weg fragen. Wie fängst du an?", "optionen": ["Excuse me!", "You're welcome!", "See you later!"], "richtig": 0 },
+    { "t": "wahl", "frage": "Grace geht in die Schule hinein. Grace goes ___ the school.", "optionen": ["past", "along", "into"], "richtig": 2, "warum": "„Into“ führt in einen Ort hinein." },
+    { "t": "luecke", "satz": "___ take the bus. It's always late.", "loesung": ["Do not"], "hilfe": "do + not", "warum": "„Nimm nicht“ heißt „don't take“." },
+    { "t": "luecke", "satz": "The school isn't far. It's ten ___ from here.", "loesung": ["minutes"], "hilfe": "Minute" },
+    { "t": "luecke", "satz": "Walk ___ the hospital and then turn right.", "loesung": ["past", "by"], "hilfe": "an ... vorbei" },
+    { "t": "luecke", "satz": "I go to work ___ train.", "loesung": ["by"], "hilfe": "mit", "warum": "Verkehrsmittel stehen mit „by“." },
+    { "t": "ordnen", "de": "Nimm nicht den Zug.", "satz": "Don't take the train.", "stoerer": ["not"] },
+    { "t": "ordnen", "de": "Gibt es hier in der Nähe ein Krankenhaus?", "satz": "Is there a hospital near here?", "stoerer": ["are"] },
+    { "t": "ordnen", "de": "Geh geradeaus und dann über die Brücke.", "satz": "Go straight on and then over the bridge.", "stoerer": ["goes"] },
+    { "t": "uebersetzen", "de": "Entschuldigung, wo ist der Bahnhof?", "en": ["Excuse me, where is the station?", "Excuse me, where is the train station?", "Excuse me, where is the railway station?", "Sorry, where is the station?", "Sorry, where is the train station?"], "warum": "Vor einer Frage an Fremde passt „excuse me“ am besten." },
+    { "t": "uebersetzen", "de": "Bieg an der Ampel links ab.", "en": ["Turn left at the traffic lights.", "Turn left at the traffic light.", "Turn left at the lights.", "Go left at the traffic lights.", "Go left at the traffic light.", "Take a left at the traffic lights.", "At the traffic lights, turn left.", "At the traffic light, turn left.", "At the traffic lights, go left.", "At the traffic light, go left.", "Take a left at the traffic light."] },
+    { "t": "uebersetzen", "de": "Der Supermarkt ist gegenüber der Schule.", "en": ["The supermarket is opposite the school.", "The supermarket is across from the school."] },
+    { "t": "uebersetzen", "de": "Geh nicht nach Hause!", "en": ["Do not go home!"], "warum": "Vor „home“ steht kein „to“." },
+    { "t": "fehler", "satz": "I go to Bath with the train.", "richtig": ["I go to Bath by train.", "I go to Bath on the train.", "I take the train to Bath."], "warum": "Mit dem Zug heißt „by train“." },
+    { "t": "fehler", "satz": "Turn not right here.", "richtig": ["Don't turn right here."], "warum": "„Don't“ steht am Anfang, danach kommt die Grundform." },
+    { "t": "umformen", "aufgabe": "Mach eine Aufforderung daraus.", "satz": "You go past the station.", "loesung": ["Go past the station.", "Please go past the station.", "Go past the station, please."], "warum": "Bei einer Aufforderung fällt „you“ weg." },
+    { "t": "umformen", "aufgabe": "Sag, dass man es nicht tun soll.", "satz": "Cross the street here.", "loesung": ["Do not cross the street here."] }
+  ],
+  "dialog": {
+    "titel": "Left, right, over the bridge",
+    "ort": "Mia bringt ein neues Lastenrad zu einer Schule. Sie findet den Weg nicht und fragt einen Mann.",
+    "namen": { "mann": "George" },
+    "zeilen": [
+      { "wer": "mia", "en": "Excuse me! How do I get to Park Road School?", "de": "Entschuldigung! Wie komme ich zur Park Road School?" },
+      { "wer": "mann", "en": "No problem! Go straight on and turn left at the traffic lights.", "de": "Kein Problem! Fahren Sie geradeaus und biegen Sie an der Ampel links ab." },
+      { "wer": "mia", "en": "Left at the traffic lights. Okay.", "de": "An der Ampel links. Gut." },
+      { "wer": "mann", "en": "Then go over the bridge and past the hospital.", "de": "Dann über die Brücke und am Krankenhaus vorbei." },
+      { "wer": "mia", "en": "Past the hospital. Is it far?", "de": "Am Krankenhaus vorbei. Ist es weit?" },
+      { "wer": "mann", "en": "Twenty minutes. The school is opposite a big supermarket.", "de": "Zwanzig Minuten. Die Schule ist gegenüber von einem großen Supermarkt." },
+      { "wer": "mia", "en": "There's a big supermarket here, behind you.", "de": "Hier ist ein großer Supermarkt, hinter Ihnen." },
+      { "wer": "mann", "en": "Oh. Yes. That's interesting.", "de": "Oh. Ja. Das ist interessant." },
+      { "wer": "mia", "en": "Do you live in Bristol?", "de": "Wohnen Sie in Bristol?" },
+      { "wer": "mann", "en": "No, I'm from Leeds. But I love helping people!", "de": "Nein, ich bin aus Leeds. Aber ich helfe so gern!" },
+      { "wer": "grace", "en": "Mia! Turn around! I'm here, at the school door!", "de": "Mia! Dreh dich um! Ich bin hier, an der Schultür!" },
+      { "wer": "mia", "en": "Grace! Is this your school?", "de": "Grace! Ist das deine Schule?" },
+      { "wer": "grace", "en": "Yes! Don't stand there, come in!", "de": "Ja! Steh nicht da herum, komm rein!" },
+      { "wer": "mann", "en": "You see? It isn't far.", "de": "Sehen Sie? Es ist gar nicht weit." }
+    ],
+    "fragen": [
+      { "frage": "Mia would like to go to ...", "optionen": ["a hospital", "a school", "a supermarket"], "richtig": 1 },
+      { "frage": "What is opposite the school?", "optionen": ["a supermarket", "a hospital", "a bridge"], "richtig": 0 },
+      { "frage": "Where is the man from?", "optionen": ["from Bristol", "from Bath", "from Leeds"], "richtig": 2 },
+      { "frage": "Who works at the school?", "optionen": ["Grace", "George", "Mia"], "richtig": 0 }
+    ]
+  },
+  "lesen": {
+    "titel": "Visit Tidewell",
+    "art": "Wegbeschreibung auf einer Webseite",
+    "absaetze": [
+      "Do you like cargo bikes? Then come to Tidewell! We're open on Saturday from ten to four.",
+      "By train: Walk out of the main station and turn right. Go along the river for ten minutes. Don't cross the bridge. We're on the left, opposite an old church.",
+      "By bus: Take bus number 8 and get off at Mill Street. Our door is next to the bus stop.",
+      "By car: Please don't! We haven't got a car park. We've got bikes!"
+    ],
+    "hilfe": [{ "en": "cargo bike", "de": "Lastenrad" }, { "en": "open", "de": "geöffnet" }, { "en": "main station", "de": "Hauptbahnhof" }, { "en": "river", "de": "Fluss" }, { "en": "church", "de": "Kirche" }, { "en": "get off", "de": "aussteigen" }, { "en": "car park", "de": "Parkplatz" }],
+    "fragen": [
+      { "frage": "When is Tidewell open?", "optionen": ["on Friday", "on Sunday", "on Saturday"], "richtig": 2 },
+      { "frage": "You are at the station. What do you do?", "optionen": ["I walk along the river.", "I go over the bridge.", "I turn left."], "richtig": 0 },
+      { "frage": "What is opposite Tidewell?", "optionen": ["a bus stop", "a church", "a car park"], "richtig": 1 },
+      { "frage": "Bus number 8 goes to ...", "optionen": ["Mill Street", "Church Street", "Bridge Street"], "richtig": 0 }
+    ]
+  },
+  "aussprache": {
+    "titel": "Stumme Buchstaben: walk, right, know",
+    "erklaerung": "Viele englische Wörter haben Buchstaben, die du nicht hörst: das l in „walk“ und „half“, das gh in „right“ und „straight“, das k in „know“, das w in „wrong“ und das t in „listen“. Sprich sie einfach nicht mit.",
+    "saetze": ["Walk straight on and turn right.", "Listen! It's half past eight.", "I know the way, but it's the wrong street."]
+  },
+  "sprechen": {
+    "situation": "Du stehst in einer fremden Stadt und dein Telefon ist leer. Du sprichst eine Frau auf der Straße an.",
+    "deineRolle": "Du suchst den Bahnhof und fragst nach dem Weg.",
+    "rolleKi": "You are Margaret, a friendly woman in the street. The learner needs the station. The way is: straight on, left at the traffic lights, past the hospital, then the station is on the right, ten minutes on foot. Give one step at a time and use short sentences like 'Turn left at ...'.",
+    "start": "Hello! Are you okay? Is this your first time here?",
+    "aufgaben": ["Frag nach dem Weg zum Bahnhof.", "Frag, ob es weit ist.", "Wiederhol den Weg und bedank dich."],
+    "redemittel": [
+      { "en": "Excuse me, where's the ...?", "de": "Entschuldigung, wo ist ...?" },
+      { "en": "How do I get to ...?", "de": "Wie komme ich zu ...?" },
+      { "en": "Is it far?", "de": "Ist es weit?" },
+      { "en": "So I turn left at ...", "de": "Also biege ich bei ... links ab." },
+      { "en": "Is it on the left or on the right?", "de": "Ist es links oder rechts?" },
+      { "en": "Thank you very much!", "de": "Vielen Dank!" }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Eine Freundin besucht dich am Freitag mit dem Zug. Erklär ihr den Weg vom Bahnhof zu deiner Wohnung.",
+    "punkte": ["Schreib, wo sie losgeht.", "Beschreib den Weg in zwei oder drei Schritten.", "Schreib, wo dein Haus ist.", "Schreib, was sie nicht tun soll."],
+    "woerter": 40,
+    "muster": "Hi Anna! It isn't far. Walk out of the station and turn left. Go straight on for five minutes and go over the bridge. Then turn right at the traffic lights. My house is opposite the supermarket. Don't take the bus, it's always late. See you on Friday! Mia"
+  }
+}

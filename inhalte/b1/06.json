@@ -1,0 +1,147 @@
+{
+  "stufe": "b1",
+  "nr": 6,
+  "titel": "In the news",
+  "thema": "Nachrichten und Ereignisse",
+  "ziele": ["Du verstehst kurze Zeitungsmeldungen.", "Du berichtest, was passiert ist, auch wenn du nicht weißt, wer es war.", "Du sprichst über Verbrechen, Wetter und Politik."],
+  "woerter": [
+    { "en": "headline", "de": "Schlagzeile", "auchDe": ["Überschrift"], "art": "n", "satz": "Did you read today's headlines?", "satzDe": "Hast du die Schlagzeilen von heute gelesen?" },
+    { "en": "article", "de": "Artikel", "art": "n", "satz": "I read an interesting article about Norway.", "satzDe": "Ich habe einen interessanten Artikel über Norwegen gelesen." },
+    { "en": "report", "de": "berichten", "auchDe": ["melden"], "art": "v", "satz": "All the papers reported the accident.", "satzDe": "Alle Zeitungen berichteten über den Unfall." },
+    { "en": "crime", "de": "Verbrechen", "auchDe": ["Kriminalität", "Straftat"], "art": "n", "satz": "There isn't much crime in our town.", "satzDe": "In unserer Stadt gibt es nicht viele Verbrechen." },
+    { "en": "thief", "de": "Dieb", "auchDe": ["Diebin"], "art": "n", "satz": "The thief ran out of the shop.", "satzDe": "Der Dieb rannte aus dem Laden.", "tipp": "Mehrzahl: thieves." },
+    { "en": "rob", "de": "ausrauben", "auchDe": ["berauben", "überfallen"], "art": "v", "satz": "Two men tried to rob a bank.", "satzDe": "Zwei Männer haben versucht, eine Bank auszurauben.", "tipp": "Man „robs“ eine Person oder Bank, aber man „steals“ eine Sache: steal, stole, stolen." },
+    { "en": "break into", "de": "einbrechen in", "art": "v", "satz": "Two men tried to break into our office.", "satzDe": "Zwei Männer haben versucht, in unser Büro einzubrechen.", "tipp": "break, broke, broken" },
+    { "en": "arrest", "de": "festnehmen", "auchDe": ["verhaften"], "art": "v", "satz": "The police arrested two men.", "satzDe": "Die Polizei nahm zwei Männer fest." },
+    { "en": "witness", "de": "Zeuge", "auchDe": ["Zeugin"], "art": "n", "satz": "The police are looking for witnesses.", "satzDe": "Die Polizei sucht Zeugen.", "tipp": "„The police“ ist im Englischen immer Mehrzahl: the police are here." },
+    { "en": "investigate", "de": "untersuchen", "auchDe": ["ermitteln"], "art": "v", "satz": "The police are investigating the case.", "satzDe": "Die Polizei untersucht den Fall." },
+    { "en": "evidence", "de": "Beweise", "auchDe": ["Beweismaterial", "Beweis"], "auchEn": ["proof"], "art": "n", "satz": "There was no evidence against him.", "satzDe": "Es gab keine Beweise gegen ihn.", "tipp": "Immer Einzahl und ohne „an“: The evidence is clear." },
+    { "en": "victim", "de": "Opfer", "art": "n", "satz": "The victim was a young man from Leeds.", "satzDe": "Das Opfer war ein junger Mann aus Leeds." },
+    { "en": "injured", "de": "verletzt", "auchEn": ["hurt", "wounded"], "art": "adj", "satz": "Luckily, nobody was injured.", "satzDe": "Zum Glück wurde niemand verletzt." },
+    { "en": "flood", "de": "Überschwemmung", "auchDe": ["Hochwasser", "Flut"], "art": "n", "satz": "The flood destroyed several houses.", "satzDe": "Die Überschwemmung zerstörte mehrere Häuser." },
+    { "en": "rescue", "de": "retten", "auchEn": ["save"], "art": "v", "satz": "They rescued a dog from the river.", "satzDe": "Sie retteten einen Hund aus dem Fluss." },
+    { "en": "fire brigade", "de": "Feuerwehr", "auchEn": ["fire service", "fire department"], "art": "n", "satz": "Call the fire brigade!", "satzDe": "Ruf die Feuerwehr!", "tipp": "In den USA heißt sie „fire department“.", "bild": "🚒" },
+    { "en": "election", "de": "Wahl", "art": "n", "satz": "The election is in May.", "satzDe": "Die Wahl ist im Mai.", "tipp": "Nur in der Politik. Die Wahl zwischen zwei Dingen ist „a choice“." },
+    { "en": "government", "de": "Regierung", "art": "n", "satz": "The government has a new plan for schools.", "satzDe": "Die Regierung hat einen neuen Plan für die Schulen." },
+    { "en": "vote", "de": "abstimmen", "auchDe": ["wählen", "seine Stimme abgeben"], "art": "v", "satz": "Did you vote on Sunday?", "satzDe": "Hast du am Sonntag abgestimmt?", "tipp": "Für eine Partei stimmen: vote for a party." },
+    { "en": "strike", "de": "Streik", "art": "n", "satz": "There are no trains because of a strike.", "satzDe": "Wegen eines Streiks fahren keine Züge.", "tipp": "Streiken heißt „go on strike“." },
+    { "en": "cause", "de": "verursachen", "auchDe": ["auslösen"], "art": "v", "satz": "The storm caused a lot of problems.", "satzDe": "Der Sturm verursachte viele Probleme." },
+    { "en": "announce", "de": "bekannt geben", "auchDe": ["ankündigen", "verkünden"], "art": "v", "satz": "They announced the winner last night.", "satzDe": "Sie gaben gestern Abend den Gewinner bekannt." },
+    { "en": "publish", "de": "veröffentlichen", "art": "v", "satz": "The paper published her letter.", "satzDe": "Die Zeitung veröffentlichte ihren Brief." },
+    { "en": "source", "de": "Quelle", "art": "n", "satz": "Check the source before you share the news.", "satzDe": "Prüf die Quelle, bevor du die Nachricht teilst." },
+    { "en": "disaster", "de": "Katastrophe", "art": "n", "satz": "The storm was a disaster for the town.", "satzDe": "Der Sturm war für die Stadt eine Katastrophe." }
+  ],
+  "grammatik": {
+    "titel": "Was gemacht wird: das Passiv",
+    "erklaerung": [
+      "Das **Passiv** nimmst du, wenn die Sache wichtiger ist als die Person, die etwas tut, oder wenn du nicht weißt, wer es war: *My bike was stolen.*",
+      "Es besteht aus einer Form von **be** und der dritten Form des Verbs. Das deutsche „werden“ heißt hier *be*, nie *become*: *The paper is printed at night.*",
+      "Die Zeit steckt in *be*: *is stolen* (wird gestohlen), *was stolen* (wurde gestohlen), *has been stolen* (ist gestohlen worden). Nach *will*, *can* und *must* steht einfach *be*: *It must be repaired.*",
+      "Wer es getan hat, hängst du mit **by** an: *The dog was found by a child.* Weiß man es nicht oder ist es egal, lässt du es weg.",
+      "Für das deutsche „man“ passt oft das Passiv: *English is spoken here.* heißt „Hier spricht man Englisch.“"
+    ],
+    "tabelle": { "kopf": ["Zeit", "Beispiel", "deutsch"], "zeilen": [["heute, immer", "Bikes are built here.", "werden gebaut"], ["vorbei", "Two bikes were stolen.", "wurden gestohlen"], ["gerade passiert", "They have been found.", "sind gefunden worden"], ["Zukunft", "They will be repaired.", "werden repariert"], ["mit can", "They can be saved.", "können gerettet werden"]] },
+    "beispiele": [
+      { "en": "Two men were arrested last night.", "de": "Letzte Nacht wurden zwei Männer festgenommen." },
+      { "en": "The bridge has been closed since Monday.", "de": "Die Brücke ist seit Montag gesperrt." },
+      { "en": "Where was this photo taken?", "de": "Wo wurde dieses Foto aufgenommen?" },
+      { "en": "The winner will be announced tomorrow.", "de": "Der Gewinner wird morgen bekannt gegeben." },
+      { "en": "The letter was written by a teacher.", "de": "Der Brief wurde von einer Lehrerin geschrieben." }
+    ],
+    "fallen": [
+      { "falsch": "The house became built in 1990.", "richtig": "The house was built in 1990.", "warum": "„Wurde gebaut“ heißt „was built“. „Become“ gibt es im Passiv nicht." },
+      { "falsch": "The article was written from a student.", "richtig": "The article was written by a student.", "warum": "Das deutsche „von“ heißt im Passiv „by“." },
+      { "falsch": "My bike has been stolen yesterday.", "richtig": "My bike was stolen yesterday.", "warum": "Mit „yesterday“ steht immer die einfache Vergangenheit, auch im Passiv." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "My wallet ___ on the bus.", "optionen": ["was stolen", "stole", "became stolen"], "richtig": 0, "warum": "„Wurde gestohlen“ heißt „was stolen“." },
+    { "t": "wahl", "frage": "This article was written ___ a student.", "optionen": ["from", "of", "by"], "richtig": 2, "warum": "Im Passiv heißt „von“ immer „by“." },
+    { "t": "wahl", "frage": "This paper ___ by two million people.", "optionen": ["reads", "is read", "is reading"], "richtig": 1, "warum": "Die Zeitung liest nicht, sie wird gelesen: „is read“." },
+    { "t": "wahl", "frage": "The bridge ___ last week because of the flood.", "optionen": ["was closed", "has been closed", "is closed"], "richtig": 0, "warum": "„Last week“ ist vorbei, also „was closed“." },
+    { "t": "luecke", "satz": "Nobody ___ injured in the fire yesterday.", "loesung": ["was"], "hilfe": "be" },
+    { "t": "luecke", "satz": "This castle was ___ in 1480.", "loesung": ["built"], "hilfe": "build", "warum": "Im Passiv steht die dritte Form: build, built, built." },
+    { "t": "luecke", "satz": "The results will ___ announced tonight.", "loesung": ["be"], "hilfe": "Passiv", "warum": "Nach „will“ steht „be“ in der Grundform." },
+    { "t": "luecke", "satz": "The two thieves ___ arrested last Tuesday.", "loesung": ["were"], "hilfe": "be", "warum": "Zwei Diebe sind Mehrzahl, also „were“." },
+    { "t": "ordnen", "de": "Hier wird Englisch gesprochen.", "satz": "English is spoken here.", "auch": ["Here English is spoken."], "stoerer": ["becomes"], "warum": "„Wird gesprochen“ heißt „is spoken“." },
+    { "t": "ordnen", "de": "Das Feuer wurde von einem Nachbarn bemerkt.", "satz": "The fire was noticed by a neighbour.", "stoerer": ["from"] },
+    { "t": "ordnen", "de": "Zwei Zeugen sind bereits befragt worden.", "satz": "Two witnesses have already been interviewed.", "auch": ["Two witnesses have been interviewed already."], "stoerer": ["become"] },
+    { "t": "uebersetzen", "de": "Niemand wurde verletzt.", "en": ["Nobody was injured.", "No one was injured.", "Nobody was hurt.", "No one was hurt.", "Nobody got hurt.", "No one got hurt.", "Nobody got injured.", "No one got injured."] },
+    { "t": "uebersetzen", "de": "Mein Fahrrad wurde gestern gestohlen.", "en": ["My bike was stolen yesterday.", "My bicycle was stolen yesterday.", "Yesterday my bike was stolen.", "Yesterday my bicycle was stolen.", "My bike got stolen yesterday.", "Yesterday my bike got stolen.", "My bicycle got stolen yesterday."] },
+    { "t": "uebersetzen", "de": "Das Foto wurde in Bristol gemacht.", "en": ["The photo was taken in Bristol.", "The picture was taken in Bristol.", "The photograph was taken in Bristol."], "warum": "Ein Foto „macht“ man mit „take“: take, took, taken." },
+    { "t": "uebersetzen", "de": "Die Polizei hat zwei Männer festgenommen.", "en": ["The police have arrested two men.", "The police arrested two men.", "The police have arrested 2 men.", "The police arrested 2 men."], "warum": "„The police“ ist Mehrzahl, also „have“." },
+    { "t": "fehler", "satz": "The house was build in 1920.", "richtig": ["The house was built in 1920."], "warum": "Im Passiv steht die dritte Form: built." },
+    { "t": "fehler", "satz": "The police is looking for the thief.", "richtig": ["The police are looking for the thief."], "warum": "„The police“ ist im Englischen immer Mehrzahl." },
+    { "t": "umformen", "aufgabe": "Setz den Satz ins Passiv. Lass weg, wer es getan hat.", "satz": "Somebody broke the window last night.", "loesung": ["The window was broken last night.", "Last night the window was broken.", "The window got broken last night."], "warum": "break, broke, broken" }
+  ],
+  "dialog": {
+    "titel": "Not very far",
+    "ort": "Montag, acht Uhr morgens. Mia und Tom kommen in die Werkstatt, Priya ist schon da.",
+    "zeilen": [
+      { "wer": "mia", "en": "Morning, Priya. Why is the back door open?", "de": "Morgen, Priya. Warum steht die Hintertür offen?" },
+      { "wer": "priya", "en": "We had thieves last night. Two bikes have been stolen. And the coffee machine.", "de": "Letzte Nacht waren Diebe hier. Zwei Räder sind gestohlen worden. Und die Kaffeemaschine." },
+      { "wer": "tom", "en": "The coffee machine? Have the police been called?", "de": "Die Kaffeemaschine? Ist die Polizei gerufen worden?" },
+      { "wer": "priya", "en": "Yes, they've just left. The lock was cut, but nobody was seen.", "de": "Ja, die sind gerade gegangen. Das Schloss wurde aufgeschnitten, aber niemand wurde gesehen." },
+      { "wer": "mia", "en": "Which bikes were taken?", "de": "Welche Räder wurden mitgenommen?" },
+      { "wer": "priya", "en": "The two blue ones by the door.", "de": "Die zwei blauen an der Tür." },
+      { "wer": "tom", "en": "The blue ones? Really?", "de": "Die blauen? Wirklich?" },
+      { "wer": "mia", "en": "Tom, why are you smiling?", "de": "Tom, warum lächelst du?" },
+      { "wer": "tom", "en": "They were brought back on Friday because of their batteries. They stop after five hundred metres.", "de": "Die wurden am Freitag wegen der Akkus zurückgebracht. Sie bleiben nach fünfhundert Metern stehen." },
+      { "wer": "priya", "en": "Wait, that's my phone. Yes, speaking. Really? Thank you very much!", "de": "Moment, mein Telefon. Ja, am Apparat. Wirklich? Vielen Dank!" },
+      { "wer": "mia", "en": "What is it?", "de": "Was ist los?" },
+      { "wer": "priya", "en": "The bikes have been found at the bottom of Park Hill. Two men were arrested. They were trying to push them up the hill.", "de": "Die Räder sind unten am Park Hill gefunden worden. Zwei Männer wurden festgenommen. Sie wollten sie gerade den Berg hochschieben." },
+      { "wer": "mia", "en": "Poor men. Each bike weighs forty kilos!", "de": "Die Ärmsten. Jedes Rad wiegt vierzig Kilo!" },
+      { "wer": "tom", "en": "Never mind that. Has the coffee machine been found?", "de": "Das ist doch egal. Ist die Kaffeemaschine gefunden worden?" }
+    ],
+    "fragen": [
+      { "frage": "What was stolen?", "optionen": ["two bikes and a coffee machine", "three bikes", "a phone and some tools"], "richtig": 0 },
+      { "frage": "Why does Tom smile?", "optionen": ["He never liked the blue bikes.", "He knows that the bikes don't go far.", "He has seen the thieves."], "richtig": 1 },
+      { "frage": "Where were the bikes found?", "optionen": ["behind the workshop", "at the police station", "at the bottom of a hill"], "richtig": 2 },
+      { "frage": "What does Tom want to know at the end?", "optionen": ["if the coffee machine is back", "if the men were injured", "if the bikes are broken"], "richtig": 0 }
+    ]
+  },
+  "lesen": {
+    "titel": "School becomes hotel for one night",
+    "art": "Zeitungsartikel",
+    "absaetze": [
+      "More than sixty people were rescued on Tuesday night after a storm had caused serious floods near the small town of Westbury Mill. The main road was blocked by fallen trees, and the bridge was closed at 9 p.m.",
+      "Twenty-four drivers, a school class and a whole football team were stuck between the river and the railway line. They were brought to the primary school by the fire brigade. Blankets were collected in the neighbourhood, and soup was cooked in the school kitchen until two in the morning.",
+      "“The phone rang at half past ten, and ten minutes later the first bus arrived,” says head teacher Alan Moss. “Our chairs are made for seven-year-olds. The football players looked very funny.”",
+      "Nobody was seriously injured. A 78-year-old man was taken to hospital with a broken arm, but he has already been sent home. About 300 homes had no electricity until Wednesday afternoon.",
+      "The bridge will be checked this week and will probably be opened again on Monday. The school was cleaned on Thursday by an unusual team: all eleven football players came back with mops and buckets."
+    ],
+    "hilfe": [{ "en": "serious", "de": "schwer, ernst" }, { "en": "be stuck", "de": "festsitzen" }, { "en": "railway line", "de": "Bahnstrecke" }, { "en": "blanket", "de": "Decke" }, { "en": "head teacher", "de": "Schulleiter" }, { "en": "mop", "de": "Wischmopp" }],
+    "fragen": [
+      { "frage": "Why were the people brought to the school?", "optionen": ["They couldn't get out of the area.", "Their homes were on fire.", "There was a football match."], "richtig": 0 },
+      { "frage": "Why did the football players look funny?", "optionen": ["They were wearing blankets.", "The chairs were too small for them.", "They were cooking soup."], "richtig": 1 },
+      { "frage": "What happened to the old man?", "optionen": ["He is still in hospital.", "He was never found.", "He is at home again."], "richtig": 2 },
+      { "frage": "Who cleaned the school?", "optionen": ["the pupils", "the football team", "the fire brigade"], "richtig": 1 }
+    ]
+  },
+  "aussprache": {
+    "titel": "Betonung bei Wörtern auf -tion",
+    "erklaerung": "Bei Wörtern auf -tion liegt die Betonung immer auf der Silbe direkt vor der Endung: eLECtion, inforMAtion, investiGAtion. Die Endung selbst ist ganz schwach und klingt wie „schn“. Deutsche betonen gern das Ende, wie in „Information“.",
+    "saetze": ["We need more information about the election.", "The investigation will take weeks.", "There's a demonstration near the station.", "There was a collection for the victims."]
+  },
+  "sprechen": {
+    "situation": "Bei deinen Nachbarn wurde nachts eingebrochen. Du hast Lärm gehört und aus dem Fenster gesehen. Eine Polizistin befragt dich.",
+    "deineRolle": "Du bist Zeuge und beschreibst, was du gesehen und gehört hast.",
+    "rolleKi": "You are Sergeant Wills, a calm and polite police officer in Bristol. You ask a witness what they saw and heard last night, what the person looked like and which way he went. You can say that a laptop and some jewellery were stolen and that nobody was injured.",
+    "start": "Thank you for your time. Could you tell me what you saw last night?",
+    "aufgaben": ["Sag, wann du aufgewacht bist und was du gehört hast.", "Beschreib die Person, die du gesehen hast.", "Frag, was gestohlen wurde und ob jemand verletzt wurde."],
+    "redemittel": [
+      { "en": "I was woken up by a loud noise.", "de": "Ich wurde von einem lauten Geräusch geweckt." },
+      { "en": "It was about ... o'clock.", "de": "Es war ungefähr ... Uhr." },
+      { "en": "I saw a man who ...", "de": "Ich sah einen Mann, der ..." },
+      { "en": "I'm not completely sure, but ...", "de": "Ich bin nicht ganz sicher, aber ..." },
+      { "en": "Was anything stolen?", "de": "Wurde etwas gestohlen?" },
+      { "en": "Was anybody injured?", "de": "Wurde jemand verletzt?" }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Schreib eine kurze Meldung für die Lokalzeitung über ein kleines Ereignis in deiner Stadt.",
+    "punkte": ["Gib der Meldung eine Überschrift.", "Schreib, was wann und wo passiert ist.", "Benutze mindestens drei Sätze im Passiv.", "Schreib, wie es weitergeht."],
+    "woerter": 90,
+    "muster": "Dog rescued from town hall roof. A young dog was rescued from the roof of the town hall on Saturday morning. It was noticed by a woman who was waiting for the bus. The fire brigade was called at 8.15, and the dog was brought down twenty minutes later. Nobody knows how it got up there. The dog was not injured, but it was very hungry, so it was given two sausages. The owner has not been found yet. If you know this dog, please call the town hall."
+  }
+}

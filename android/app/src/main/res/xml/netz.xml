@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Der Abgleich spricht den PC im eigenen WLAN über http an. Sein Inhalt ist mit dem Code vom Bildschirm verschlüsselt (src/kern/umschlag.ts).
+     Alles andere geht über https. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>

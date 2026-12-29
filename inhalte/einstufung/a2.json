@@ -1,0 +1,12 @@
+[
+  { "frage": "What time ___ you get home last night?", "optionen": ["do", "were", "did", "have"], "richtig": 2, "kann": "Fragen in der Vergangenheit mit did" },
+  { "frage": "I'm sorry, I can't come tonight. I ___ Grace at seven.", "optionen": ["'m meeting", "meeting", "met", "was meet"], "richtig": 0, "kann": "feste Verabredungen in der Zukunft" },
+  { "frage": "This hotel is much ___ than the last one.", "optionen": ["comfortabler", "more comfortable", "most comfortable", "as comfortable"], "richtig": 1, "kann": "vergleichen und steigern" },
+  { "frage": "The museum is free on Sundays, so you ___ pay.", "optionen": ["mustn't", "have to", "must", "don't have to"], "richtig": 3, "kann": "nicht müssen und nicht dürfen unterscheiden" },
+  { "frage": "Tom ___ to Scotland last summer. He loved it!", "optionen": ["has been", "went", "has gone", "goes"], "richtig": 1, "kann": "Erfahrung und Zeitpunkt in der Vergangenheit unterscheiden" },
+  { "frage": "I can't eat this soup. There's ___ salt in it.", "optionen": ["too much", "too many", "not enough of", "a few"], "richtig": 0, "kann": "Mengen: too much und too many" },
+  { "frage": "I ___ a shower when the phone rang.", "optionen": ["am having", "have", "was having", "have had"], "richtig": 2, "kann": "sagen, was gerade im Gange war" },
+  { "frage": "If it ___ tomorrow, we'll stay at home.", "optionen": ["will rain", "rained", "raining", "rains"], "richtig": 3, "kann": "Bedingungen mit if" },
+  { "frage": "The woman ___ lives upstairs is a nurse.", "optionen": ["who", "which", "where", "she"], "richtig": 0, "kann": "Personen mit who genauer beschreiben" },
+  { "frage": "Mia ___ in Bristol since last May.", "optionen": ["lives", "is living", "has lived", "lived"], "richtig": 2, "kann": "seit wann etwas gilt" }
+]

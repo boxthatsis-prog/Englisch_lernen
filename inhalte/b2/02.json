@@ -1,0 +1,160 @@
+{
+  "stufe": "b2",
+  "nr": 2,
+  "titel": "What if ...?",
+  "thema": "Verpasste Gelegenheiten und Folgen",
+  "ziele": ["Du sagst, was unter anderen Umständen passiert wäre.", "Du beschreibst, wie eine alte Entscheidung bis heute wirkt.", "Du sprichst über Fehler, ohne nur Schuldige zu suchen."],
+  "woerter": [
+    { "en": "miss out on", "de": "verpassen", "auchDe": ["sich entgehen lassen"], "auchEn": ["miss"], "art": "v", "satz": "I don't want to miss out on this offer.", "satzDe": "Ich will mir dieses Angebot nicht entgehen lassen.", "tipp": "Für Chancen und schöne Dinge. Den Bus verpasst man einfach mit „miss“." },
+    { "en": "in hindsight", "de": "im Nachhinein", "auchDe": ["rückblickend", "hinterher betrachtet"], "auchEn": ["with hindsight"], "art": "adv", "satz": "In hindsight, we were too optimistic.", "satzDe": "Im Nachhinein waren wir zu optimistisch." },
+    { "en": "turn down", "de": "ablehnen", "auchDe": ["ausschlagen"], "auchEn": ["reject", "decline", "refuse"], "art": "v", "satz": "She turned down a job in Dublin.", "satzDe": "Sie hat eine Stelle in Dublin abgelehnt.", "tipp": "Beim Radio heißt „turn down“ leiser stellen." },
+    { "en": "hesitate", "de": "zögern", "art": "v", "satz": "Don't hesitate to call me.", "satzDe": "Zögere nicht, mich anzurufen." },
+    { "en": "settle for", "de": "sich zufriedengeben mit", "auchDe": ["sich begnügen mit"], "art": "v", "satz": "Why should we settle for second best?", "satzDe": "Warum sollten wir uns mit dem Zweitbesten zufriedengeben?" },
+    { "en": "end up", "de": "am Ende landen", "auchDe": ["landen", "enden", "schließlich etwas tun"], "art": "v", "satz": "We missed the last bus and ended up walking home.", "satzDe": "Wir verpassten den letzten Bus und liefen am Ende nach Hause.", "tipp": "Danach steht ein Ort oder die ing-Form: end up in hospital, end up paying." },
+    { "en": "put off", "de": "aufschieben", "auchDe": ["verschieben"], "auchEn": ["postpone", "delay"], "art": "v", "satz": "Stop putting off that phone call.", "satzDe": "Schieb diesen Anruf nicht länger auf." },
+    { "en": "snap", "de": "durchbrechen", "auchDe": ["brechen", "abbrechen", "reißen"], "auchEn": ["break"], "art": "v", "satz": "The key snapped in the lock.", "satzDe": "Der Schlüssel ist im Schloss abgebrochen.", "tipp": "Plötzlich und mit einem Knack. Bei Menschen: jemanden anfahren." },
+    { "en": "component", "de": "Bauteil", "auchDe": ["Bestandteil", "Teil"], "auchEn": ["part"], "art": "n", "satz": "One small component stopped the whole machine.", "satzDe": "Ein kleines Bauteil hat die ganze Maschine zum Stehen gebracht." },
+    { "en": "faulty", "de": "defekt", "auchDe": ["fehlerhaft"], "auchEn": ["defective"], "art": "adj", "satz": "They sent me a faulty phone.", "satzDe": "Sie haben mir ein defektes Handy geschickt." },
+    { "en": "crack", "de": "Riss", "auchDe": ["Sprung"], "art": "n", "satz": "There's a crack in this cup.", "satzDe": "In dieser Tasse ist ein Sprung." },
+    { "en": "recall", "de": "zurückrufen", "auchDe": ["sich erinnern"], "auchEn": ["call back"], "art": "v", "satz": "The company recalled ten thousand cars.", "satzDe": "Die Firma rief zehntausend Autos zurück.", "tipp": "Für Produkte. Menschen ruft man mit „call back“ zurück." },
+    { "en": "supplier", "de": "Zulieferer", "auchDe": ["Lieferant", "Lieferantin"], "art": "n", "satz": "Our supplier has raised its prices again.", "satzDe": "Unser Zulieferer hat schon wieder die Preise erhöht." },
+    { "en": "spot", "de": "entdecken", "auchDe": ["erkennen", "bemerken"], "auchEn": ["discover", "notice"], "art": "v", "satz": "Can you spot the mistake in this sentence?", "satzDe": "Kannst du den Fehler in diesem Satz entdecken?" },
+    { "en": "overlook", "de": "übersehen", "auchEn": ["miss"], "art": "v", "satz": "We overlooked an important detail.", "satzDe": "Wir haben ein wichtiges Detail übersehen.", "tipp": "overlook, overlooked, overlooked. „A room overlooking the sea“ hat Blick aufs Meer." },
+    { "en": "warning sign", "de": "Warnzeichen", "auchDe": ["Warnsignal"], "auchEn": ["warning signal"], "art": "n", "satz": "The strange noise was a warning sign.", "satzDe": "Das seltsame Geräusch war ein Warnzeichen." },
+    { "en": "close call", "de": "knappe Sache", "auchDe": ["das war knapp"], "auchEn": ["near miss"], "art": "n", "satz": "That was a close call! The car nearly hit us.", "satzDe": "Das war knapp! Das Auto hätte uns fast erwischt." },
+    { "en": "prevent", "de": "verhindern", "auchDe": ["vorbeugen"], "art": "v", "satz": "A simple test could have prevented the accident.", "satzDe": "Ein einfacher Test hätte den Unfall verhindern können." },
+    { "en": "blame", "de": "die Schuld geben", "auchDe": ["beschuldigen", "verantwortlich machen"], "art": "v", "satz": "Don't blame me for the weather.", "satzDe": "Gib mir nicht die Schuld am Wetter.", "tipp": "blame someone for something. Eine Blamage ist „an embarrassment“." },
+    { "en": "consequence", "de": "Folge", "auchDe": ["Konsequenz", "Auswirkung"], "art": "n", "satz": "Every decision has consequences.", "satzDe": "Jede Entscheidung hat Folgen." },
+    { "en": "outcome", "de": "Ergebnis", "auchDe": ["Ausgang"], "auchEn": ["result"], "art": "n", "satz": "Nobody expected this outcome.", "satzDe": "Niemand hat dieses Ergebnis erwartet." },
+    { "en": "sensible", "de": "vernünftig", "auchEn": ["reasonable"], "art": "adj", "satz": "It was a sensible decision at the time.", "satzDe": "Es war damals eine vernünftige Entscheidung.", "tipp": "Falscher Freund: „sensibel“ heißt „sensitive“." },
+    { "en": "better off", "de": "besser dran", "art": "adj", "satz": "You're better off without him.", "satzDe": "Ohne ihn bist du besser dran." },
+    { "en": "otherwise", "de": "sonst", "auchDe": ["andernfalls", "ansonsten"], "auchEn": ["or else"], "art": "adv", "satz": "Write it down, otherwise you'll forget it.", "satzDe": "Schreib es auf, sonst vergisst du es." },
+    { "en": "cut corners", "de": "an der falschen Stelle sparen", "auchDe": ["pfuschen", "schludern"], "art": "wendung", "satz": "You can't cut corners when safety is involved.", "satzDe": "Wenn es um Sicherheit geht, darf man nicht pfuschen." }
+  ],
+  "grammatik": {
+    "titel": "if-Sätze über Vergangenes: Typ 3 und Mischformen",
+    "erklaerung": [
+      "Mit **Typ 3** stellst du dir eine andere Vergangenheit vor. Im if-Teil steht **had + 3. Form**, im anderen Teil **would have + 3. Form**: *If you had called, I would have come*.",
+      "Im if-Teil steht **kein would**. Auf Deutsch sagst du zweimal „hätte“ oder „wäre“, auf Englisch sehen die beiden Teile verschieden aus.",
+      "Statt *would* geht auch *could* (hätte können) oder *might* (hätte vielleicht): *If we had tested it, we might have seen the crack*.",
+      "Wirkt etwas Vergangenes **bis heute**, mischst du: if-Teil wie bei Typ 3, der andere Teil mit **would + Grundform**. *If I had slept more, I wouldn't be so tired now*. Wörter wie *now* und *today* verraten diese Mischform.",
+      "Gesprochen wird fast immer verkürzt: *If I'd known, I'd have told you*. Das erste *'d* ist *had*, das zweite *would*."
+    ],
+    "tabelle": {
+      "kopf": ["Was ist gemeint?", "if-Teil", "anderer Teil"],
+      "zeilen": [
+        ["damals anders, damalige Folge", "If I had left earlier,", "I would have caught the train."],
+        ["damals anders, heutige Folge", "If I had taken the job,", "I would live in London now."],
+        ["immer anders, damalige Folge", "If I were more patient,", "I would have waited."]
+      ]
+    },
+    "beispiele": [
+      { "en": "If we had tested it in winter, we would have spotted the problem.", "de": "Wenn wir es im Winter getestet hätten, hätten wir das Problem entdeckt." },
+      { "en": "I wouldn't be here today if my car hadn't broken down in this village.", "de": "Ich wäre heute nicht hier, wenn mein Auto nicht in diesem Dorf liegen geblieben wäre." },
+      { "en": "What would you have done in my place?", "de": "Was hättest du an meiner Stelle getan?" },
+      { "en": "If she'd asked, I might have said yes.", "de": "Wenn sie gefragt hätte, hätte ich vielleicht Ja gesagt." }
+    ],
+    "fallen": [
+      { "falsch": "If I would have known, I would have called.", "richtig": "If I had known, I would have called.", "warum": "Im if-Teil steht „had“ und die dritte Form, nie „would have“." },
+      { "falsch": "I would have nearly forgotten your birthday.", "richtig": "I nearly forgot your birthday.", "warum": "„Ich hätte fast ...“ heißt auf Englisch einfach „I nearly“ mit der Vergangenheit." },
+      { "falsch": "If I had moved to Spain, I would have been happier now.", "richtig": "If I had moved to Spain, I would be happier now.", "warum": "Geht es um heute, steht „would“ mit der Grundform." }
+    ]
+  },
+  "uebungen": [
+    { "t": "wahl", "frage": "If you ___ me, I would have helped you.", "optionen": ["would have asked", "had asked", "have asked"], "richtig": 1, "warum": "Im if-Teil steht „had“ und die dritte Form." },
+    { "t": "luecke", "satz": "She would have got the job if she ___ on time.", "loesung": ["had been", "had arrived", "had come", "had turned up"], "hilfe": "pünktlich gewesen wäre", "warum": "„Wäre gewesen“ im if-Teil heißt „had been“." },
+    { "t": "ordnen", "de": "Wenn du mich gewarnt hättest, wäre das nicht passiert.", "satz": "If you had warned me, this would not have happened.", "auch": ["This would not have happened if you had warned me."], "stoerer": ["has"] },
+    { "t": "luecke", "satz": "If we had left ten minutes earlier, we ___ the train.", "loesung": ["would have caught", "could have caught", "might have caught", "would have been able to catch"], "hilfe": "catch", "warum": "Der Hauptteil braucht „would have“ und die dritte Form: caught." },
+    { "t": "wahl", "frage": "We missed the last bus and ended up ___ home.", "optionen": ["walk", "to walk", "walking"], "richtig": 2, "warum": "Nach „end up“ steht die ing-Form." },
+    { "t": "fehler", "satz": "If I would have known that, I would have called you.", "richtig": ["If I had known that, I would have called you.", "Had I known that, I would have called you."], "warum": "Im if-Teil steht kein „would“." },
+    { "t": "uebersetzen", "de": "Du hättest mich fragen können.", "en": ["You could have asked me.", "You might have asked me."], "warum": "„Hättest können“ heißt „could have“ und die dritte Form." },
+    { "t": "wahl", "frage": "In ___, it was a mistake to change suppliers.", "optionen": ["hindsight", "outcome", "warning sign"], "richtig": 0, "warum": "„In hindsight“ heißt „im Nachhinein“." },
+    { "t": "wahl", "frage": "If I had taken that job, I ___ in London now.", "optionen": ["would have lived", "had lived", "would live"], "richtig": 2, "warum": "„Now“ zeigt: Die Folge gilt heute, also „would“ mit Grundform." },
+    { "t": "luecke", "satz": "I wouldn't be so tired now if I ___ to bed earlier last night.", "loesung": ["had gone"], "hilfe": "go", "warum": "Der if-Teil liegt in der Vergangenheit: last night." },
+    { "t": "ordnen", "de": "Ich hätte fast das falsche Rad gekauft.", "satz": "I nearly bought the wrong bike.", "stoerer": ["would"], "warum": "„Hätte fast“ ist im Englischen einfach „nearly“ mit der Vergangenheit." },
+    { "t": "uebersetzen", "de": "Wenn ich Zeit gehabt hätte, wäre ich gekommen.", "en": ["If I had had time, I would have come.", "I would have come if I had had time.", "If I had had the time, I would have come.", "I would have come if I had had the time.", "Had I had time, I would have come.", "Had I had the time, I would have come."], "warum": "„Gehabt hätte“ heißt „had had“." },
+    { "t": "fehler", "satz": "If she had studied medicine, she would have been a doctor now.", "richtig": ["If she had studied medicine, she would be a doctor now.", "If she had studied medicine, she might be a doctor now.", "If she had studied medicine, she could be a doctor now.", "If she had studied medicine, she would have been a doctor."], "warum": "Es geht um heute, also „would be“." },
+    { "t": "umformen", "aufgabe": "Verbinde beides in einem Satz mit „if“ und sag, was sonst anders gelaufen wäre.", "satz": "I didn't see the crack. I rode the bike.", "loesung": ["If I had seen the crack, I would not have ridden the bike.", "I would not have ridden the bike if I had seen the crack.", "Had I seen the crack, I would not have ridden the bike.", "If I had seen the crack, I would never have ridden the bike.", "I would never have ridden the bike if I had seen the crack."], "warum": "Beides ist vorbei, also Typ 3. Aus „nicht“ wird „doch“ und umgekehrt." },
+    { "t": "uebersetzen", "de": "Was hättest du an meiner Stelle getan?", "en": ["What would you have done in my place?", "What would you have done in my position?", "What would you have done in my shoes?", "What would you have done if you had been me?", "What would you have done if you were me?", "What would you have done if you had been in my place?", "What would you have done if you had been in my position?"] },
+    { "t": "ordnen", "de": "Ohne diesen Fehler wären wir jetzt besser dran.", "satz": "Without this mistake we would be better off now.", "auch": ["We would be better off now without this mistake.", "Without this mistake we would now be better off.", "We would now be better off without this mistake.", "Now we would be better off without this mistake."], "stoerer": ["had"] },
+    { "t": "uebersetzen", "de": "Ohne dich hätte ich es nicht geschafft.", "en": ["I would not have managed it without you.", "Without you I would not have managed it.", "I could not have done it without you.", "Without you I could not have done it.", "I would not have done it without you.", "Without you I would not have done it.", "I would not have made it without you.", "Without you I would not have made it.", "I could not have managed it without you.", "Without you I could not have managed it.", "I would not have been able to do it without you.", "Without you I would not have been able to do it.", "I would not have managed without you.", "Without you I would not have managed.", "I could not have managed without you.", "Without you I could not have managed."] },
+    { "t": "umformen", "aufgabe": "Verbinde beides in einem Satz mit „if“. Achtung: Die Folge gilt jetzt.", "satz": "I ate too much. I feel sick now.", "loesung": ["If I had not eaten too much, I would not feel sick now.", "I would not feel sick now if I had not eaten too much.", "If I had not eaten so much, I would not feel sick now.", "I would not feel sick now if I had not eaten so much.", "If I had not eaten too much, I would not be feeling sick now.", "I would not be feeling sick now if I had not eaten too much.", "If I had not eaten so much, I would not be feeling sick now.", "I would not be feeling sick now if I had not eaten so much.", "If I had eaten less, I would not feel sick now.", "I would not feel sick now if I had eaten less.", "If I had eaten less, I would not be feeling sick now.", "I would not be feeling sick now if I had eaten less."], "warum": "Damals gegessen, heute schlecht: Hier mischst du die Formen." }
+  ],
+  "dialog": {
+    "titel": "Two pounds cheaper",
+    "ort": "Werkstatt von Tidewell, ein eiskalter Dienstag. Auf Toms Tisch liegt eine gebrochene Halterung.",
+    "zeilen": [
+      { "wer": "tom", "en": "Here it is. This bracket holds the battery. It snapped on Park Street this morning.", "de": "Hier ist sie. Diese Halterung hält den Akku. Sie ist heute Morgen auf der Park Street gebrochen." },
+      { "wer": "mia", "en": "Snapped? Was anybody hurt?", "de": "Gebrochen? Ist jemand verletzt worden?" },
+      { "wer": "tom", "en": "No. Mrs Hughes stopped in time, and the battery rolled straight into a flower shop.", "de": "Nein. Frau Hughes hat rechtzeitig angehalten, und der Akku ist direkt in einen Blumenladen gerollt." },
+      { "wer": "mia", "en": "Thank goodness. If it had happened on the main road, it could have caused an accident.", "de": "Gott sei Dank. Wenn das auf der Hauptstraße passiert wäre, hätte es einen Unfall geben können." },
+      { "wer": "tom", "en": "Look at this crack. If I had checked the brackets more carefully, I would have spotted it.", "de": "Schau dir diesen Riss an. Wenn ich die Halterungen genauer geprüft hätte, hätte ich ihn entdeckt." },
+      { "wer": "mia", "en": "Don't blame yourself. If I hadn't changed suppliers, we would still have the old ones.", "de": "Gib dir nicht die Schuld. Wenn ich den Zulieferer nicht gewechselt hätte, hätten wir noch die alten." },
+      { "wer": "tom", "en": "They were heavy and ugly. But they never broke.", "de": "Die waren schwer und hässlich. Aber sie sind nie gebrochen." },
+      { "wer": "priya", "en": "I've just heard. How many bikes have got this part?", "de": "Ich habe es gerade gehört. Wie viele Räder haben dieses Teil?" },
+      { "wer": "mia", "en": "A hundred and forty. I chose the new supplier because they were two pounds cheaper.", "de": "Hundertvierzig. Ich habe den neuen Zulieferer genommen, weil er zwei Pfund billiger war." },
+      { "wer": "priya", "en": "And I agreed. If I had asked more questions, we wouldn't be standing here now.", "de": "Und ich war einverstanden. Wenn ich mehr Fragen gestellt hätte, würden wir jetzt nicht hier stehen." },
+      { "wer": "mia", "en": "In hindsight, we cut corners in the wrong place. I think we have to recall all of them.", "de": "Im Nachhinein haben wir an der falschen Stelle gespart. Ich glaube, wir müssen alle zurückrufen." },
+      { "wer": "priya", "en": "I agree. Safety first. And what does poor Mrs Hughes say?", "de": "Sehe ich auch so. Sicherheit geht vor. Und was sagt die arme Frau Hughes?" },
+      { "wer": "mia", "en": "She's delighted. If the battery hadn't rolled into the shop, she would never have met the florist.", "de": "Sie ist begeistert. Wenn der Akku nicht in den Laden gerollt wäre, hätte sie den Blumenhändler nie kennengelernt." },
+      { "wer": "tom", "en": "They're having dinner on Friday. Shall we put that in the brochure?", "de": "Am Freitag gehen sie essen. Sollen wir das in den Prospekt schreiben?" }
+    ],
+    "fragen": [
+      { "frage": "Where did the battery end up?", "optionen": ["on the main road", "in a flower shop", "under a parked car"], "richtig": 1 },
+      { "frage": "Why did Mia choose the new supplier?", "optionen": ["Their parts looked better.", "Their parts were lighter.", "Their parts cost less."], "richtig": 2 },
+      { "frage": "What are they going to do now?", "optionen": ["call back all the bikes with this part", "check only Mrs Hughes's bike", "wait until another bracket breaks"], "richtig": 0 },
+      { "frage": "What good thing came out of the accident for Mrs Hughes?", "optionen": ["She got a new bike.", "She met somebody she likes.", "She won free flowers."], "richtig": 1 }
+    ]
+  },
+  "lesen": {
+    "titel": "The flat I didn't buy",
+    "art": "Kolumne aus einer Wochenendzeitung",
+    "absaetze": [
+      "In 2009 I could have bought a flat with a view of the harbour for ninety thousand pounds. I went to see it on a rainy Tuesday. The kitchen was orange, the bathroom was brown, and the man next door was learning the trumpet. I hesitated for three days, then I turned it down. Last month the same flat was sold for four hundred and twenty thousand. The kitchen is white now.",
+      "For years I told this story at parties as the greatest mistake of my life. If I had been braver, I would be rich today. If I had just closed my eyes and signed, I wouldn't be paying rent to a landlord who calls me \"Susan\". My name is Sandra.",
+      "Then my friend Leila asked a question that annoyed me for a week. \"And what would you have missed?\" So I sat down and made a list. If I had bought the flat, I would never have rented the cheap room in Miller Street. I wouldn't have met Leila, who lived upstairs. I wouldn't have started to bake either. That only happened because my room was so cold that I needed a reason to use the oven. And without the baking, I wouldn't have the small café that I run today.",
+      "That's the trouble with \"what if\". We only ever imagine the better version. Nobody lies awake at night and thinks: if I had taken that other job, I might have hated my boss.",
+      "I walked past the harbour flat again on Sunday. It looked wonderful in the sun. I waited to feel something terrible, but it didn't happen. And then, through an open window, I heard a trumpet. He still hasn't learned to play it."
+    ],
+    "hilfe": [
+      { "en": "harbour", "de": "Hafen" },
+      { "en": "trumpet", "de": "Trompete" },
+      { "en": "sign", "de": "unterschreiben" },
+      { "en": "landlord", "de": "Vermieter" },
+      { "en": "annoy", "de": "ärgern, nerven" },
+      { "en": "lie awake", "de": "wach liegen" }
+    ],
+    "fragen": [
+      { "frage": "How did the writer decide about the flat in 2009?", "optionen": ["She said no after a few days.", "She offered less money than they wanted.", "She was too slow, and someone else bought it."], "richtig": 0 },
+      { "frage": "How did Leila and the writer meet?", "optionen": ["They worked in the same café.", "They met at a party.", "They lived in the same house."], "richtig": 2 },
+      { "frage": "Why did the writer begin to bake?", "optionen": ["She wanted to open a café.", "It kept her warm.", "Leila taught her."], "richtig": 1 },
+      { "frage": "What does the writer say about \"what if\" thoughts?", "optionen": ["We only picture how things could have gone better.", "They help us to make good decisions.", "They are a sign that we aren't brave enough."], "richtig": 0 }
+    ]
+  },
+  "aussprache": {
+    "titel": "„would have“ klingt wie „wudev“",
+    "erklaerung": "Nach „would“, „could“ und „should“ ist „have“ fast unhörbar. Das h fällt weg, übrig bleibt ein kurzes „ev“ mit schwachem e. Die Betonung liegt auf dem Verb danach: I would have KNOWN.",
+    "saetze": ["I would have called you.", "You could have asked me.", "It wouldn't have made any difference.", "If I'd known, I'd have told you."]
+  },
+  "sprechen": {
+    "situation": "Du triffst nach Jahren eine alte Freundin. Vor fünf Jahren wolltet ihr zusammen nach Kanada auswandern, du hast damals abgesagt.",
+    "deineRolle": "Du erklärst deine Entscheidung und überlegst mit ihr, was anders gelaufen wäre.",
+    "rolleKi": "You are Hannah, an old friend. Five years ago you and the user planned to move to Canada together, but the user changed their mind. You went alone, stayed for two years and came back. You are not angry any more, just curious. Ask what would have happened if the user had come, and tell funny stories about bears and snow.",
+    "start": "I still can't believe we're sitting here! Do you ever think about Canada?",
+    "aufgaben": ["Erklär, warum du damals abgesagt hast.", "Sag, was passiert wäre, wenn du mitgegangen wärst.", "Sag, was heute in deinem Leben anders wäre."],
+    "redemittel": [
+      { "en": "In hindsight, ...", "de": "Im Nachhinein ..." },
+      { "en": "If I had come with you, ...", "de": "Wenn ich mitgekommen wäre, ..." },
+      { "en": "I would never have ...", "de": "Ich hätte nie ..." },
+      { "en": "I'd probably be ... now.", "de": "Ich wäre jetzt wahrscheinlich ..." },
+      { "en": "At the time it seemed sensible.", "de": "Damals kam es mir vernünftig vor." },
+      { "en": "What would you have done?", "de": "Was hättest du getan?" }
+    ]
+  },
+  "schreiben": {
+    "auftrag": "Ein Magazin sammelt Leserbeiträge zum Thema „Die Chance, die ich verpasst habe“. Schreib deinen Beitrag.",
+    "punkte": ["Beschreib die Gelegenheit und deine Entscheidung.", "Schreib, was sonst passiert wäre.", "Schreib, was heute anders wäre.", "Sag, wie du jetzt darüber denkst."],
+    "woerter": 120,
+    "muster": "When I was twenty-four, a friend asked me to open a small bike shop with him. I thought about it for a week and then turned it down, because my job at the bank was safe. If I had said yes, I would have earned less, but I would have learned much more. A year later the bank closed our office, so the safe job wasn't safe at all. If I had joined my friend, I would probably be my own boss today. On the other hand, I wouldn't have moved to Leipzig, and I wouldn't have met my wife there. In hindsight, it wasn't a mistake. It was simply a different road. My friend still repairs my bike, by the way, and he never lets me pay."
+  }
+}
