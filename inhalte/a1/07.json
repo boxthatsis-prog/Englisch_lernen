@@ -111,6 +111,11 @@
       "There are two problems. The café is small, so there aren't any free tables after eleven o'clock. And they haven't got any oat milk for my coffee.",
       "But the people are very friendly. My daughter is three and she always gets an apple and a big smile. We love it!"
     ],
+    "deutsch": [
+      "Wir gehen sonntags oft ins Harbour Café. Das Essen ist toll. Ich bestelle immer Eier und Gemüse auf Toast. Mein Mann liebt den Apfelkuchen.",
+      "Es gibt zwei Probleme. Das Café ist klein, deshalb gibt es nach elf Uhr keine freien Tische. Und sie haben keine Hafermilch für meinen Kaffee.",
+      "Aber die Leute sind sehr freundlich. Meine Tochter ist drei und bekommt immer einen Apfel und ein breites Lächeln. Wir lieben es!"
+    ],
     "hilfe": [{ "en": "harbour", "de": "Hafen" }, { "en": "so", "de": "deshalb" }, { "en": "free", "de": "frei" }, { "en": "oat milk", "de": "Hafermilch" }, { "en": "friendly", "de": "freundlich" }, { "en": "smile", "de": "Lächeln" }],
     "fragen": [
       { "frage": "When do they go to the café?", "optionen": ["on Fridays", "on Saturdays", "on Sundays"], "richtig": 2 },

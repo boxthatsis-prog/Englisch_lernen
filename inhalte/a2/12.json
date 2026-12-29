@@ -108,6 +108,12 @@
       "What was your most difficult day? “My first Monday. I forgot my password twice and deleted a customer's email. Luckily, he wrote again.”",
       "And what are your goals? “I've already visited Edinburgh, but I haven't seen Wales yet. And I've had my own cargo bike since March. I'd like to ride it to the coast this summer. If it breaks, I know a good mechanic!”"
     ],
+    "deutsch": [
+      "Mia arbeitet seit einem Jahr in unserem Kundendienst. Davor hat sie sechs Jahre für ein Reiseunternehmen in Dresden gearbeitet. Wir haben ihr ein paar Fragen gestellt.",
+      "Was hast du bisher gelernt? „Eine Menge! Am Anfang hatte ich Angst vor dem Telefon. Seitdem habe ich mehr als dreitausend Anrufe beantwortet, und mein Englisch ist besser geworden. Ich habe immer noch nicht alles verstanden, was Tom sagt, aber das hat hier niemand.“",
+      "Was war dein schwierigster Tag? „Mein erster Montag. Ich habe zweimal mein Passwort vergessen und die E-Mail eines Kunden gelöscht. Zum Glück hat er noch einmal geschrieben.“",
+      "Und was sind deine Ziele? „Edinburgh habe ich schon besucht, aber Wales habe ich noch nicht gesehen. Und seit März habe ich mein eigenes Lastenrad. Damit würde ich diesen Sommer gern an die Küste fahren. Wenn es kaputtgeht, kenne ich einen guten Mechaniker!“"
+    ],
     "hilfe": [{ "en": "customer service", "de": "Kundendienst" }, { "en": "at first", "de": "am Anfang" }, { "en": "since then", "de": "seitdem" }, { "en": "call", "de": "Anruf" }, { "en": "own", "de": "eigen" }, { "en": "cargo bike", "de": "Lastenrad" }],
     "fragen": [
       { "frage": "What did Mia do before Tidewell?", "optionen": ["She was a teacher.", "She worked for a travel company.", "She was a student."], "richtig": 1 },

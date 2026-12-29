@@ -106,3 +106,14 @@ test('Wer gerade nicht sprechen kann, schreibt weiter und verliert nichts', asyn
     await s.getByRole('button', { name: 'Weiter' }).click();
   }
 });
+
+test('Im Lesetext lässt sich jeder Absatz übersetzen', async ({ page: s }) => {
+  const l = lektion('a1-01');
+  await anfangen(s);
+  await gehe(s, 'lektion/a1-01/lesen');
+  await expect(s.locator('.lesetext .deutsch')).toHaveCount(0);
+  for (const d of l.lesen.deutsch!) {
+    await s.locator('.lesetext').getByRole('button', { name: 'Deutsch' }).first().click();
+    await expect(s.getByText(d)).toBeVisible();
+  }
+});

@@ -104,6 +104,11 @@
       "Tom is my neighbour. He's from London. Grace is my neighbour too. She's a teacher. They're great!",
       "I'm tired today, but I'm very happy. How are you? See you soon, Mia"
     ],
+    "deutsch": [
+      "Hallo Anna! Ich bin jetzt in Bristol. Meine Wohnung ist klein, aber sehr schön.",
+      "Tom ist mein Nachbar. Er kommt aus London. Grace ist auch meine Nachbarin. Sie ist Lehrerin. Die beiden sind toll!",
+      "Ich bin heute müde, aber sehr glücklich. Wie geht es dir? Bis bald, Mia"
+    ],
     "hilfe": [{ "en": "now", "de": "jetzt" }, { "en": "small", "de": "klein" }, { "en": "teacher", "de": "Lehrerin" }, { "en": "soon", "de": "bald" }],
     "fragen": [
       { "frage": "Where is Mia?", "optionen": ["in London", "in Bristol", "in Berlin"], "richtig": 1 },

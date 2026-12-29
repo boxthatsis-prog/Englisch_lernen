@@ -110,6 +110,11 @@
       "We like old films, but we don't like boring films. After the film we often have a drink and talk. Sometimes we hate the film, and that's interesting too!",
       "You don't pay on your first evening. After that, it's three pounds. Do you like the idea? My number is 07700 900163. Anil"
     ],
+    "deutsch": [
+      "Liebst du Filme? Wir schon! Wir sind zwölf Leute und sehen jeden Donnerstagabend zusammen einen Film. Wir fangen um halb acht an, im Raum neben der Bücherei.",
+      "Wir mögen alte Filme, aber keine langweiligen. Nach dem Film trinken wir oft etwas und reden. Manchmal finden wir den Film furchtbar, und auch das ist interessant!",
+      "An deinem ersten Abend zahlst du nichts. Danach kostet es drei Pfund. Gefällt dir die Idee? Meine Nummer ist 07700 900163. Anil"
+    ],
     "hilfe": [{ "en": "library", "de": "Bücherei" }, { "en": "after", "de": "nach" }, { "en": "drink", "de": "Getränk" }, { "en": "talk", "de": "reden" }, { "en": "pay", "de": "bezahlen" }, { "en": "first", "de": "erster" }, { "en": "pound", "de": "Pfund" }],
     "fragen": [
       { "frage": "When does the club watch films?", "optionen": ["on Tuesdays", "on Thursdays", "at the weekend"], "richtig": 1 },

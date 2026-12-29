@@ -110,6 +110,11 @@
       "My husband is reading the newspaper and our sons are playing outside. They're very wet and they're laughing. The weather changes every hour here. At the moment the sun is shining, so I'm eating an ice cream.",
       "Is it raining in Bristol? Is Tom working, or is he having a break? See you on Monday! Priya"
     ],
+    "deutsch": [
+      "Ihr Lieben, es ist Dienstag, und wir sitzen in einem kleinen Café am Meer. Es ist windig und nur neun Grad warm, aber wir sind glücklich!",
+      "Mein Mann liest gerade die Zeitung, und unsere Söhne spielen draußen. Sie sind sehr nass und lachen. Das Wetter ändert sich hier jede Stunde. Im Moment scheint die Sonne, also esse ich ein Eis.",
+      "Regnet es in Bristol? Arbeitet Tom, oder macht er gerade Pause? Bis Montag! Priya"
+    ],
     "hilfe": [{ "en": "Scotland", "de": "Schottland" }, { "en": "Dear all", "de": "Ihr Lieben" }, { "en": "by the sea", "de": "am Meer" }, { "en": "newspaper", "de": "Zeitung" }, { "en": "laugh", "de": "lachen" }, { "en": "change", "de": "sich ändern" }, { "en": "ice cream", "de": "Eis" }],
     "fragen": [
       { "frage": "Where is Priya sitting?", "optionen": ["outside", "on a train", "in a café"], "richtig": 2 },

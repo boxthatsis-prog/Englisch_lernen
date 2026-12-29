@@ -109,6 +109,11 @@
       "Are you from England? Is your Spanish okay? Then you're my new language partner!",
       "I'm free in the evening. I'm not a teacher, but I'm a nice man. My phone number is 07700 900142."
     ],
+    "deutsch": [
+      "Hi! Ich heiße Carlos und komme aus Spanien. Ich bin neunundzwanzig Jahre alt und neu in Bristol. Mein Spanisch ist natürlich perfekt, aber mein Englisch ist nicht sehr gut.",
+      "Kommst du aus England? Ist dein Spanisch ganz okay? Dann bist du mein neuer Sprachpartner!",
+      "Ich habe abends Zeit. Ich bin kein Lehrer, aber ein netter Mann. Meine Telefonnummer ist 07700 900142."
+    ],
     "hilfe": [{ "en": "Spain", "de": "Spanien" }, { "en": "Spanish", "de": "Spanisch" }, { "en": "of course", "de": "natürlich" }, { "en": "then", "de": "dann" }, { "en": "I'm free", "de": "ich habe Zeit" }],
     "fragen": [
       { "frage": "Where is Carlos from?", "optionen": ["England", "Germany", "Spain"], "richtig": 2 },

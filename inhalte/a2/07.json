@@ -109,6 +109,12 @@
       "The best part was the dessert: warm chocolate cake with a lot of cream. One piece was enough for two people.",
       "And the prices? Too high! We paid £210, and then we bought chips on the way home. Go there for a coffee and a cake, but eat your dinner at home."
     ],
+    "deutsch": [
+      "Letzten Freitag waren wir zum Geburtstag meines Mannes im Old Boathouse. Wir waren zu sechst. Die Kellner waren freundlich, unser Tisch war bereit, und der Blick auf den Hafen war wunderschön.",
+      "Die Vorspeisen waren ausgezeichnet. Ich hatte Ziegenkäse mit ein paar Nüssen und etwas Honig. Leider waren die Hauptgerichte nicht groß genug. Mein Fisch schmeckte gut, aber auf meinem Teller lagen nur drei Kartoffeln. Drei! Das Steak meines Mannes war größer, aber es war zu viel Salz darauf.",
+      "Das Beste war der Nachtisch: warmer Schokoladenkuchen mit viel Sahne. Ein Stück reichte für zwei Personen.",
+      "Und die Preise? Zu hoch! Wir haben 210 £ bezahlt, und dann haben wir uns auf dem Heimweg Pommes gekauft. Geht dort auf einen Kaffee und ein Stück Kuchen hin, aber esst zu Hause zu Abend."
+    ],
     "hilfe": [{ "en": "excellent", "de": "ausgezeichnet" }, { "en": "goat's cheese", "de": "Ziegenkäse" }, { "en": "nut", "de": "Nuss" }, { "en": "honey", "de": "Honig" }, { "en": "cream", "de": "Sahne" }, { "en": "chips", "de": "Pommes frites" }],
     "fragen": [
       { "frage": "What was wrong with the fish?", "optionen": ["It tasted bad.", "It was too spicy.", "There weren't many potatoes with it."], "richtig": 2 },

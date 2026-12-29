@@ -109,6 +109,12 @@
       "“Sorry,” said my brother. “Can we have our ball back?”",
       "Mr Webb looked at him and started to laugh. After that day, he always gave my brother extra sweets. I never got any! Derek Hobbs, 71"
     ],
+    "deutsch": [
+      "Als ich ein Junge war, sah unsere Straße ganz anders aus. Es gab nur zwei Autos, deshalb spielten wir immer mitten auf der Straße Fußball. Jeden Samstag gab mir meine Großmutter ein paar Münzen, und ich kaufte Süßigkeiten in Mr Webbs Laden. Wir hatten alle Angst vor ihm, weil er nie lächelte.",
+      "An einen Abend im Jahr 1964 erinnere ich mich sehr gut. Wir spielten gerade Fußball, als der Ball plötzlich durch Mr Webbs Fenster flog. Alle rannten weg, und ich versteckte mich hinter der Kirche. Aber mein kleiner Bruder rannte nicht. Er stand immer noch da, als Mr Webb herauskam.",
+      "„Entschuldigung“, sagte mein Bruder. „Können wir unseren Ball zurückhaben?“",
+      "Mr Webb sah ihn an und fing an zu lachen. Von diesem Tag an gab er meinem Bruder immer ein paar Süßigkeiten extra. Ich habe nie welche bekommen! Derek Hobbs, 71"
+    ],
     "hilfe": [{ "en": "coin", "de": "Münze" }, { "en": "sweets", "de": "Süßigkeiten" }, { "en": "smile", "de": "lächeln" }, { "en": "fly, flew", "de": "fliegen, flog" }, { "en": "run away, ran away", "de": "weglaufen, lief weg" }, { "en": "laugh", "de": "lachen" }],
     "fragen": [
       { "frage": "Why did the children play in the road?", "optionen": ["There weren't many cars.", "The park was closed.", "Mr Webb liked it."], "richtig": 0 },

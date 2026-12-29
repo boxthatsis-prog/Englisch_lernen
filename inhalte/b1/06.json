@@ -110,6 +110,13 @@
       "Nobody was seriously injured. A 78-year-old man was taken to hospital with a broken arm, but he has already been sent home. About 300 homes had no electricity until Wednesday afternoon.",
       "The bridge will be checked this week and will probably be opened again on Monday. The school was cleaned on Thursday by an unusual team: all eleven football players came back with mops and buckets."
     ],
+    "deutsch": [
+      "Mehr als sechzig Menschen wurden am Dienstagabend gerettet, nachdem ein Sturm in der Nähe der Kleinstadt Westbury Mill schwere Überschwemmungen verursacht hatte. Die Hauptstraße war durch umgestürzte Bäume blockiert, und die Brücke wurde um 21 Uhr gesperrt.",
+      "Vierundzwanzig Autofahrer, eine Schulklasse und eine ganze Fußballmannschaft saßen zwischen dem Fluss und der Bahnstrecke fest. Die Feuerwehr brachte sie in die Grundschule. In der Nachbarschaft wurden Decken gesammelt, und in der Schulküche wurde bis zwei Uhr morgens Suppe gekocht.",
+      "„Um halb elf klingelte das Telefon, und zehn Minuten später kam der erste Bus“, sagt Schulleiter Alan Moss. „Unsere Stühle sind für Siebenjährige gemacht. Die Fußballspieler sahen sehr lustig aus.“",
+      "Niemand wurde ernsthaft verletzt. Ein 78-jähriger Mann kam mit einem gebrochenen Arm ins Krankenhaus, wurde aber schon wieder nach Hause geschickt. Etwa 300 Haushalte hatten bis Mittwochnachmittag keinen Strom.",
+      "Die Brücke wird diese Woche geprüft und wahrscheinlich am Montag wieder geöffnet. Die Schule wurde am Donnerstag von einem ungewöhnlichen Team geputzt: Alle elf Fußballspieler kamen mit Wischmopps und Eimern zurück."
+    ],
     "hilfe": [{ "en": "serious", "de": "schwer, ernst" }, { "en": "be stuck", "de": "festsitzen" }, { "en": "railway line", "de": "Bahnstrecke" }, { "en": "blanket", "de": "Decke" }, { "en": "head teacher", "de": "Schulleiter" }, { "en": "mop", "de": "Wischmopp" }],
     "fragen": [
       { "frage": "Why were the people brought to the school?", "optionen": ["They couldn't get out of the area.", "Their homes were on fire.", "There was a football match."], "richtig": 0 },

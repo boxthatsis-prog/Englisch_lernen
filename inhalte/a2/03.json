@@ -109,6 +109,11 @@
       "The car was the most comfortable, but it was also the most expensive. Parking in the centre costs £15 a day! And it wasn't faster than the bus: I needed 35 minutes. The bus was cheaper, and I read a book on the way. But on Wednesday it was full and noisier than my daughter's birthday party.",
       "The winner was the bike. It was the fastest (22 minutes) and as cheap as walking. The hills in Bristol are hard, of course. On Friday, a man with grey hair was much faster than me. Then I saw his bike: it was electric. Now I know what I want for my birthday!"
     ],
+    "deutsch": [
+      "Letzte Woche habe ich drei Wege zur Arbeit ausprobiert: mit dem Auto, mit dem Bus und mit dem Fahrrad. Es sind nur sechs Kilometer, aber die Unterschiede waren groß.",
+      "Das Auto war am bequemsten, aber auch am teuersten. Parken in der Innenstadt kostet 15 £ am Tag! Und es war nicht schneller als der Bus: Ich habe 35 Minuten gebraucht. Der Bus war billiger, und unterwegs habe ich ein Buch gelesen. Aber am Mittwoch war er voll und lauter als der Geburtstag meiner Tochter.",
+      "Gewonnen hat das Fahrrad. Es war am schnellsten (22 Minuten) und so billig wie zu Fuß gehen. Die Hügel in Bristol sind natürlich anstrengend. Am Freitag war ein Mann mit grauen Haaren viel schneller als ich. Dann sah ich sein Fahrrad: Es war elektrisch. Jetzt weiß ich, was ich mir zum Geburtstag wünsche!"
+    ],
     "hilfe": [{ "en": "way", "de": "Weg, Möglichkeit" }, { "en": "parking", "de": "Parken" }, { "en": "full", "de": "voll" }, { "en": "winner", "de": "Sieger" }, { "en": "hill", "de": "Hügel" }, { "en": "electric", "de": "elektrisch" }],
     "fragen": [
       { "frage": "What was the biggest problem with the car?", "optionen": ["the price", "the noise", "the hills"], "richtig": 0 },

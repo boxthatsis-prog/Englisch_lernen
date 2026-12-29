@@ -110,6 +110,12 @@
       "“Grey Water” by Colin Marsh: Everybody I know loves this crime novel, which has sold more than a million copies. I don't understand why. The detective drinks too much, his wife has left him, and it rains on every page. The plot is so predictable that I knew the murderer after three chapters. If you can't sleep, this is the book you're looking for.",
       "Our next meeting is on 5 March in the library. Bring a book you love, or one you couldn't finish."
     ],
+    "deutsch": [
+      "„The Night Ferry“ von Nora Quinn: Anna, die ihre Insel noch nie verlassen hat, findet auf der letzten Fähre des Jahres einen Koffer. Darin liegen vierzig Briefe, und alle sind an sie. Es ist der spannendste Roman, den ich seit Jahren gelesen habe. Ich habe um neun Uhr abends angefangen und war um vier Uhr morgens fertig, also fang nicht an einem Sonntag an.",
+      "„My Mother's Kitchen“ von Samir Haddad: Der Autor, dessen Eltern aus dem Libanon kamen, erzählt die Geschichte seiner Familie in zwölf Rezepten. Manche Kapitel sind bewegend, andere zum Schreien komisch. Allein die Szene, in der sein Onkel für die ganze Straße kocht, ist das Geld wert. Von den Rezepten, die ich ausprobiert habe, war ich etwas enttäuscht, aber das lag wahrscheinlich an mir.",
+      "„Grey Water“ von Colin Marsh: Alle, die ich kenne, lieben diesen Krimi, der sich mehr als eine Million Mal verkauft hat. Ich verstehe nicht, warum. Der Kommissar trinkt zu viel, seine Frau hat ihn verlassen, und auf jeder Seite regnet es. Die Handlung ist so vorhersehbar, dass ich nach drei Kapiteln den Mörder kannte. Wenn du nicht schlafen kannst, ist das genau das richtige Buch für dich.",
+      "Unser nächstes Treffen ist am 5. März in der Bücherei. Bring ein Buch mit, das du liebst, oder eines, das du nicht zu Ende lesen konntest."
+    ],
     "hilfe": [{ "en": "ferry", "de": "Fähre" }, { "en": "Lebanon", "de": "Libanon" }, { "en": "fault", "de": "Schuld" }, { "en": "copy", "de": "Exemplar" }, { "en": "murderer", "de": "Mörder" }],
     "fragen": [
       { "frage": "What does Anna find in the suitcase?", "optionen": ["letters", "money", "an old map"], "richtig": 0 },

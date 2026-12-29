@@ -108,6 +108,11 @@
       "His name is Biscuit. He's six years old. He's got short brown hair, green eyes and a very long tail. He's a bit fat, but he's friendly.",
       "Is Biscuit in your flat? My phone number is 07700 900118. Thank you! Grace"
     ],
+    "deutsch": [
+      "Hallo Nachbarn! Ich heiße Grace Okafor. Ich wohne in Wohnung 3. Ich habe eine Katze, einen Kater, aber er ist nicht zu Hause und ich bin sehr traurig.",
+      "Er heißt Biscuit. Er ist sechs Jahre alt. Er hat kurzes braunes Fell, grüne Augen und einen sehr langen Schwanz. Er ist ein bisschen dick, aber er ist freundlich.",
+      "Ist Biscuit in eurer Wohnung? Meine Telefonnummer ist 07700 900118. Danke! Grace"
+    ],
     "hilfe": [{ "en": "at home", "de": "zu Hause" }, { "en": "sad", "de": "traurig" }, { "en": "tail", "de": "Schwanz" }, { "en": "a bit", "de": "ein bisschen" }, { "en": "fat", "de": "dick" }, { "en": "friendly", "de": "freundlich" }],
     "fragen": [
       { "frage": "What is the number of Grace's flat?", "optionen": ["three", "six", "eighteen"], "richtig": 0 },

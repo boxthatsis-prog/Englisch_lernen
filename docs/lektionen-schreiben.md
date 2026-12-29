@@ -25,7 +25,7 @@ Gelernt wird von Erwachsenen mit Deutsch als Muttersprache. Vieles sprechen sie 
   - `umformen`: eine kurze Aufgabe auf Deutsch, ein Satz, die Lösung.
   - `warum`: ein Satz, der den Grund nennt. Weglassen, wenn es nichts zu erklären gibt.
 - `dialog`: 12 bis 14 Zeilen, eine kleine Szene mit Anlass, Wendung und etwas Humor, 2 bis 3 Personen. Für Nebenfiguren `frau` oder `mann` und den Namen unter `namen`.
-- `lesen`: eine Textsorte aus dem Leben (Nachricht, Aushang, Bewertung, Artikel, E-Mail). Länge: A1 50 bis 90 Wörter, A2 90 bis 140, B1 150 bis 220, B2 und Business 220 bis 320.
+- `lesen`: eine Textsorte aus dem Leben (Nachricht, Aushang, Bewertung, Artikel, E-Mail). Länge: A1 50 bis 90 Wörter, A2 90 bis 140, B1 150 bis 220, B2 und Business 220 bis 320. `deutsch` übersetzt jeden Absatz, Pflicht bis B1.
 - Fragen zu Dialog und Text stehen auf Englisch. Die Antwort muss im Text stehen und darf nicht zu erraten sein.
 - `aussprache`: ein Laut oder Betonungsmuster, das Deutschsprachigen schwerfällt, über die Stufe verteilt: th (stimmhaft, stimmlos), w und v, r, æ und e, stimmhafte Enden (bad, dogs), i und iː, ʌ und ɑː, stummes h und Buchstaben, -ed-Endungen, Wortbetonung, schwache Formen (to, of, a), verbundenes Sprechen, Satzmelodie. `paare` sind echte Wortpaare, die sich nur in diesem Laut unterscheiden, sonst weglassen.
 - `sprechen`: ein Rollenspiel. `situation`, `deineRolle` und `aufgaben` auf Deutsch, `rolleKi` und `start` auf Englisch.

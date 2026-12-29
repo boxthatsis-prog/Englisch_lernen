@@ -109,6 +109,11 @@
       "Paul can repair your bike and Nina can help you with your phone. You can ask them questions, and you can have a coffee with us too. Sorry, we can't repair fridges. They're very heavy!",
       "You can find us at the school in Mill Street, on Saturdays from ten to two. It doesn't cost any money, but you can always bring us a cake."
     ],
+    "deutsch": [
+      "Ist deine Lampe kaputt? Gibt es ein Problem mit deinem Handy? Bring es ins Repair-Café! Wir sind zwölf Leute und reparieren sehr gern alte Sachen.",
+      "Paul kann dein Fahrrad reparieren, und Nina kann dir mit deinem Handy helfen. Du kannst ihnen Fragen stellen, und du kannst auch einen Kaffee mit uns trinken. Leider können wir keine Kühlschränke reparieren. Sie sind sehr schwer!",
+      "Du findest uns in der Schule in der Mill Street, samstags von zehn bis zwei. Es kostet kein Geld, aber einen Kuchen kannst du uns immer mitbringen."
+    ],
     "hilfe": [{ "en": "broken", "de": "kaputt" }, { "en": "bring", "de": "mitbringen" }, { "en": "thing", "de": "Ding" }],
     "fragen": [
       { "frage": "Who can repair a bike?", "optionen": ["Nina", "Paul", "Paul and Nina"], "richtig": 1 },

@@ -74,6 +74,8 @@ export const lektionSchema = z.strictObject({
     titel: text,
     art: text,
     absaetze: z.array(text).min(2).max(6),
+    /** Übersetzung je Absatz. Pflicht bis B1, danach reichen die Worthilfen. */
+    deutsch: z.array(text).optional(),
     hilfe: z.array(paar).min(3).max(10),
     fragen: z.array(frageSchema).length(4),
   }),

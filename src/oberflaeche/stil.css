@@ -261,6 +261,7 @@ tbody th { font-weight: 600; }
 .stumm li { display: grid; grid-template-columns: 5.5em 1fr; align-items: center; gap: 10px; padding: 6px 12px; }
 .stumm i { height: 10px; border-radius: 5px; background: var(--strich); }
 .stumm .spielt i { background: var(--linie); }
+.lesetext > div { margin-bottom: 14px; } .lesetext > div > p { margin: 0 0 2px; } .lesetext .deutsch { font-size: 1rem; }
 .lesetext { font-size: 1.12rem; line-height: 1.65; background: var(--tafel); border: 1px solid var(--strich); padding: 18px 20px 8px; border-radius: var(--radius); }
 .hilfen { margin: 18px 0; }
 .hilfen dl { margin: 10px 0 0; display: grid; gap: 4px 24px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }

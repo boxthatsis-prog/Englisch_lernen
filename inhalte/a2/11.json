@@ -110,6 +110,12 @@
       "Who are we looking for? Someone who is honest, reliable and a little bit tidy. You don't have to be cheerful before nine in the morning, because we aren't either. But if you argue about every spoon, this isn't the flat for you.",
       "The rent is £620 a month. Do you play the drums? Then we're sorry, the man who lives downstairs is very nice, but he isn't that patient!"
     ],
+    "deutsch": [
+      "Wir sind Sam und Aisha, zwei Freunde, die sich eine sonnige Wohnung in Bristol teilen. Wir suchen eine dritte Person, die gern mit uns wohnen möchte.",
+      "Dein Zimmer ist klein, aber es hat ein großes Fenster zum Garten. In der Küche verbringen wir die meiste Zeit. Sonntags kochen wir zusammen, und alle, die mitessen, müssen beim Abwasch helfen!",
+      "Wen suchen wir? Jemanden, der ehrlich, zuverlässig und ein kleines bisschen ordentlich ist. Du musst nicht vor neun Uhr morgens fröhlich sein, denn das sind wir auch nicht. Aber wenn du über jeden Löffel streitest, ist das nicht die richtige Wohnung für dich.",
+      "Die Miete beträgt 620 £ im Monat. Spielst du Schlagzeug? Dann tut es uns leid. Der Mann, der unter uns wohnt, ist sehr nett, aber so geduldig ist er nicht!"
+    ],
     "hilfe": [{ "en": "sunny", "de": "sonnig" }, { "en": "third", "de": "dritter" }, { "en": "look onto", "de": "hinausgehen auf" }, { "en": "spend time", "de": "Zeit verbringen" }, { "en": "washing-up", "de": "Abwasch" }, { "en": "tidy", "de": "ordentlich" }, { "en": "rent", "de": "Miete" }, { "en": "drums", "de": "Schlagzeug" }],
     "fragen": [
       { "frage": "Where do Sam and Aisha spend most of their time?", "optionen": ["in the garden", "in the living room", "in the kitchen"], "richtig": 2 },

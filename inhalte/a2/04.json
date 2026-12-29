@@ -110,6 +110,12 @@
       "Your seats won't change: you have numbers 21 and 22 in coach B. Please be at the bus stop early, because the bus will be full. There will be no space for bikes.",
       "Would you like to travel on a different day? Call us before Thursday evening and we'll change your ticket for free. We're sorry for the delay. Western Trains"
     ],
+    "deutsch": [
+      "Sehr geehrte Frau Brandt, vielen Dank für Ihre Buchung. Wir haben wichtige Informationen zu Ihrer Reise am Freitag, dem 10. April.",
+      "Auf der Strecke zwischen Bristol und Birmingham wird gebaut, deshalb fährt Ihr Zug um 12.15 Uhr nicht. Stattdessen bringt Sie ein Bus nach Birmingham. Er fährt um 11.30 Uhr an der Bushaltestelle C vor dem Bahnhof ab. In Birmingham steigen Sie in den Zug um 13.45 Uhr nach Edinburgh um. Er fährt von Gleis 7 ab.",
+      "Ihre Plätze ändern sich nicht: Sie haben die Nummern 21 und 22 in Wagen B. Bitte seien Sie früh an der Bushaltestelle, denn der Bus wird voll sein. Für Fahrräder wird kein Platz sein.",
+      "Möchten Sie an einem anderen Tag reisen? Rufen Sie uns vor Donnerstagabend an, dann ändern wir Ihre Fahrkarte kostenlos. Wir bitten um Entschuldigung für die Verspätung. Western Trains"
+    ],
     "hilfe": [{ "en": "line", "de": "Bahnstrecke" }, { "en": "run", "de": "hier: fahren" }, { "en": "bus stop", "de": "Bushaltestelle" }, { "en": "coach", "de": "hier: Wagen" }, { "en": "space", "de": "Platz" }, { "en": "for free", "de": "kostenlos" }],
     "fragen": [
       { "frage": "How will Mia travel to Birmingham?", "optionen": ["by train", "by bus", "by car"], "richtig": 1 },

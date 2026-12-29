@@ -65,6 +65,20 @@ Modell: Pocket TTS von Kyutai (138 MB, CC-BY-4.0). Vier Testsätze hat die Sprac
 - **Laute:** In 480 zufälligen Aufnahmen ab sieben Lauten hörte das Lautmodell im Mittel 5 % andere Laute als erwartet. Eine Aufnahme wich um 40 % ab („predictable“, der Anfang ist undeutlich).
 - **Aussprache nach Wörterbuch:** Eigennamen, Wörter mit zwei Aussprachen und die sechs Wörter ohne Eintrag wurden einzeln durchgesehen. Dabei fielen 27 falsche Aufnahmen auf, etwa „live“ wie in „live music“ im Lautpaar mit „leave“. Sie sind neu gesprochen, die Korrekturen stehen in `werkzeuge/ton.py`.
 
+## Wie der Kurs ansteigt
+
+Mittelwerte je Stufe. „Noch nicht dran“ zählt Wörter aus Dialog und Lesetext, die bis dahin weder in Wortliste, Beispielen und Redemitteln noch in früheren Texten vorkamen. Gebeugte Formen sind nur grob zugeordnet, unregelmäßige wie „fell“ zählen als neu.
+
+| Stufe | Wörter im Lesetext | Wörter je Satz | noch nicht dran |
+| --- | --- | --- | --- |
+| A1 | 62 | 6,9 | 10,6 % |
+| A2 | 112 | 9,2 | 6,2 % |
+| B1 | 176 | 10,5 | 4,1 % |
+| B2 | 251 | 11,2 | 4,3 % |
+| Business | 218 | 10,3 | 2,2 % |
+
+Am höchsten ist der Anteil in der allerersten Lektion mit 24,1 %. Deshalb hat jede Dialogzeile eine Übersetzung, dazu bis B1 jeder Absatz der Lesetexte.
+
 ## Nicht gemessen
 
 - Klang auf echten Handys, Kopfhörern und Mikrofonen

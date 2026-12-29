@@ -111,6 +111,13 @@
       "How can you get involved? Come to our next clean-up on Saturday 14 June at 9 a.m. We meet at the footbridge. We'll bring gloves and bags; you only need old shoes. You can also donate. Since January, we've been saving up for a small boat. It costs £2,000, and we've already raised £1,150.",
       "And tell your neighbours! Most of our volunteers came because a friend had asked them. Thank you for your support! Grace Okafor and the team"
     ],
+    "deutsch": [
+      "Liebe Freunde, es war ein arbeitsreicher Frühling! Seit März säubern wir jeden Samstag den Fluss, und den Unterschied sieht man schon. Bisher haben wir 340 Säcke Müll, 17 Einkaufswagen und ein Hochzeitskleid gesammelt. Wenn es dir gehört, ruf uns bitte an.",
+      "Auch die Tiere kommen zurück. Schüler der Hill Road School zählen seit zehn Wochen Vögel. Letzten Monat haben sie zum ersten Mal seit Jahren einen Eisvogel gesehen.",
+      "Aber ein Problem gibt es noch. Jemand wirft in der Nähe der alten Mühle Bauschutt ins Wasser, immer nachts. Das schadet den Fischen und ist gefährlich für Kinder. Wir haben es der Stadt gemeldet, und sie geht der Sache seit April nach. Wenn dir etwas aufgefallen ist, melde dich bitte.",
+      "Wie kannst du mitmachen? Komm zu unserer nächsten Aufräumaktion am Samstag, dem 14. Juni, um 9 Uhr. Wir treffen uns an der Fußgängerbrücke. Handschuhe und Säcke bringen wir mit, du brauchst nur alte Schuhe. Du kannst auch spenden. Seit Januar sparen wir auf ein kleines Boot. Es kostet 2.000 £, und 1.150 £ haben wir schon gesammelt.",
+      "Und sag es deinen Nachbarn! Die meisten unserer Freiwilligen sind gekommen, weil eine Freundin oder ein Freund sie gefragt hat. Danke für eure Unterstützung! Grace Okafor und das Team"
+    ],
     "hilfe": [{ "en": "shopping trolley", "de": "Einkaufswagen" }, { "en": "pupil", "de": "Schüler" }, { "en": "kingfisher", "de": "Eisvogel" }, { "en": "building waste", "de": "Bauschutt" }, { "en": "mill", "de": "Mühle" }, { "en": "footbridge", "de": "Fußgängerbrücke" }, { "en": "gloves", "de": "Handschuhe" }],
     "fragen": [
       { "frage": "What have the pupils been doing?", "optionen": ["collecting shopping trolleys", "counting birds", "building a boat"], "richtig": 1 },

@@ -108,6 +108,12 @@
       "Please bring a salad or a cake, and a chair. Don't bring your car: there's no parking in the street after 2 pm. And don't worry about rain. We can use the school hall instead.",
       "Are you coming? Please call Helen on 07700 900127 before 6 September. We're looking forward to seeing you!"
     ],
+    "deutsch": [
+      "Liebe Nachbarn, am Samstag, dem 13. September, feiern wir ein Straßenfest! Wir treffen uns um 15 Uhr vor der Nummer 12.",
+      "Was haben wir vor? Um 16 Uhr spielt die Schulband. Grace aus unserem Haus organisiert Spiele für die Kinder. Am Abend bringt Herr Lopez seinen Grill und seine berühmten Würstchen mit. Um 22 Uhr hören wir auf, denn kleine Kinder müssen schlafen. Ihre Eltern auch!",
+      "Bitte bringt einen Salat oder einen Kuchen mit und einen Stuhl. Bringt nicht euer Auto mit: Ab 14 Uhr kann man in der Straße nicht parken. Und macht euch keine Sorgen wegen Regen. Wir können stattdessen die Schulhalle nutzen.",
+      "Kommt ihr? Bitte ruft Helen vor dem 6. September unter 07700 900127 an. Wir freuen uns auf euch!"
+    ],
     "hilfe": [{ "en": "in front of", "de": "vor" }, { "en": "barbecue", "de": "Grill" }, { "en": "famous", "de": "berühmt" }, { "en": "sausage", "de": "Wurst" }, { "en": "So do their parents.", "de": "Ihre Eltern auch." }, { "en": "school hall", "de": "Aula, Schulsaal" }],
     "fragen": [
       { "frage": "What is happening at four o'clock?", "optionen": ["The barbecue starts.", "A band is playing.", "The party finishes."], "richtig": 1 },

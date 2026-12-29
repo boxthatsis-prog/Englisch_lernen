@@ -109,6 +109,13 @@
       "I was terrible. My first bread looked like a shoe. But on the way home, I noticed that I hadn't looked at my phone for two hours. I went back the next week, and the week after that.",
       "Three years later, I quit my job at the bank. Today I run a small bakery in Cardiff. I still can't use a spreadsheet. Luckily, my wife can. We met in room 12, and she still tells me when I'm late."
     ],
+    "deutsch": [
+      "2014 war ich zweiunddreißig und gelangweilt. Ich hatte Wirtschaft studiert, eine gute Stelle bei einer Bank gefunden und eine Wohnung gekauft. Auf dem Papier war alles perfekt.",
+      "Eines Abends ging ich zu einem Computerkurs in die Volkshochschule. Der Bus war liegen geblieben, und ich war zwanzig Minuten zu spät. Ich rannte die Treppe hinauf, öffnete die Tür von Raum 12 und setzte mich nach hinten. Zuerst fiel mir nichts auf. Dann merkte ich, dass niemand einen Laptop mitgebracht hatte. Die anderen trugen Schürzen.",
+      "Ich war aus Versehen in einen Backkurs geraten. Der Computerkurs war in Raum 21. Ich wollte gerade gehen, als mir die Lehrerin eine Schüssel in die Hände drückte. „Sie sind zu spät“, sagte sie. „Fangen Sie mit der Butter an.“",
+      "Ich war furchtbar. Mein erstes Brot sah aus wie ein Schuh. Aber auf dem Heimweg fiel mir auf, dass ich zwei Stunden lang nicht auf mein Handy geschaut hatte. In der nächsten Woche ging ich wieder hin, und in der Woche danach auch.",
+      "Drei Jahre später kündigte ich bei der Bank. Heute führe ich eine kleine Bäckerei in Cardiff. Mit Tabellenkalkulation kann ich immer noch nicht umgehen. Zum Glück kann es meine Frau. Wir haben uns in Raum 12 kennengelernt, und sie sagt mir immer noch, wenn ich zu spät bin."
+    ],
     "hilfe": [{ "en": "economics", "de": "Wirtschaftswissenschaften" }, { "en": "on paper", "de": "auf dem Papier" }, { "en": "college", "de": "Volkshochschule, Berufsschule" }, { "en": "apron", "de": "Schürze" }, { "en": "bowl", "de": "Schüssel" }, { "en": "bakery", "de": "Bäckerei" }, { "en": "spreadsheet", "de": "Tabelle am Computer" }],
     "fragen": [
       { "frage": "Why was the writer late for his course?", "optionen": ["He had to work longer.", "The bus had broken down.", "He had gone to the wrong college."], "richtig": 1 },

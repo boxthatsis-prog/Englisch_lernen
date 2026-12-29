@@ -111,6 +111,13 @@
       "Are you shy? Don't worry. There is a small box of questions on every table, and they break the ice better than the weather. My first card asked: “What can you do that nobody here knows about?” The man opposite me smiled and said good morning in nine languages.",
       "The evening is free, but you have to book online. And yes, two of Hannah's guests got married last month. They met at table four."
     ],
+    "deutsch": [
+      "Weißt du, womit deine Nachbarn ihr Geld verdienen? In großen Städten kennen viele nicht einmal ihre Namen. Deshalb hat Hannah Reed in Bristol den Sieben-Minuten-Tisch gegründet.",
+      "Die Idee ist einfach. Jeden zweiten Donnerstag treffen sich etwa vierzig Fremde in einem Café in der Nähe des Hafens. Man setzt sich jemandem gegenüber und redet sieben Minuten lang. Dann läutet eine Glocke, und man wechselt an den nächsten Tisch. Es gibt nur eine Regel: In den ersten drei Minuten darf man nicht nach der Arbeit fragen.",
+      "Warum nicht? „Wenn die Leute hören, dass ich Anwältin bin, ist das Gespräch vorbei“, sagt Hannah. Ohne diese Frage reden die Leute über Musik, ihre Großeltern oder das schlechteste Essen ihres Lebens. Die meisten finden schnell etwas, das sie gemeinsam haben.",
+      "Bist du schüchtern? Keine Sorge. Auf jedem Tisch steht eine kleine Schachtel mit Fragen, und die brechen das Eis besser als das Wetter. Auf meiner ersten Karte stand: „Was kannst du, wovon hier niemand weiß?“ Der Mann mir gegenüber lächelte und sagte in neun Sprachen Guten Morgen.",
+      "Der Abend ist kostenlos, aber man muss online buchen. Und ja, zwei von Hannahs Gästen haben letzten Monat geheiratet. Sie haben sich an Tisch vier kennengelernt."
+    ],
     "hilfe": [{ "en": "harbour", "de": "Hafen" }, { "en": "opposite", "de": "gegenüber" }, { "en": "bell", "de": "Glocke" }, { "en": "ring", "de": "läuten" }, { "en": "lawyer", "de": "Anwältin" }, { "en": "shy", "de": "schüchtern" }],
     "fragen": [
       { "frage": "What can't people do at the beginning?", "optionen": ["ask about work", "say their name", "drink coffee"], "richtig": 0 },

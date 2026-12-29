@@ -48,6 +48,7 @@ function pruefen(l: Lektion, wo: string): void {
     if (new Set(fr.map((q) => q.richtig)).size < 2) h(wo, `${art}fragen: Lösung steht immer an derselben Stelle`);
   }
   for (const z of l.dialog.zeilen) if ((z.wer === 'frau' || z.wer === 'mann') && !l.dialog.namen?.[z.wer]) f(wo, `Name für „${z.wer}“ fehlt`);
+  if (l.lesen.deutsch ? l.lesen.deutsch.length !== l.lesen.absaetze.length : ['a1', 'a2', 'b1'].includes(l.stufe)) f(wo, 'Lesetext: Jeder Absatz braucht eine Übersetzung');
   const n = worte(l.lesen.absaetze.join(' ')).length;
   const [von, bis] = SPANNE[l.stufe]!;
   if (n < von || n > bis) h(wo, `Lesetext hat ${n} Wörter, vorgesehen ${von} bis ${bis}`);

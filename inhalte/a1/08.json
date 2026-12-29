@@ -110,6 +110,12 @@
       "By bus: Take bus number 8 and get off at Mill Street. Our door is next to the bus stop.",
       "By car: Please don't! We haven't got a car park. We've got bikes!"
     ],
+    "deutsch": [
+      "Magst du Lastenräder? Dann komm zu Tidewell! Wir haben am Samstag von zehn bis vier geöffnet.",
+      "Mit dem Zug: Geh aus dem Hauptbahnhof hinaus und nach rechts. Geh zehn Minuten am Fluss entlang. Geh nicht über die Brücke. Wir sind links, gegenüber einer alten Kirche.",
+      "Mit dem Bus: Nimm den Bus Nummer 8 und steig an der Mill Street aus. Unsere Tür ist neben der Bushaltestelle.",
+      "Mit dem Auto: Bitte nicht! Wir haben keinen Parkplatz. Wir haben Fahrräder!"
+    ],
     "hilfe": [{ "en": "cargo bike", "de": "Lastenrad" }, { "en": "open", "de": "geöffnet" }, { "en": "main station", "de": "Hauptbahnhof" }, { "en": "river", "de": "Fluss" }, { "en": "church", "de": "Kirche" }, { "en": "get off", "de": "aussteigen" }, { "en": "car park", "de": "Parkplatz" }],
     "fragen": [
       { "frage": "When is Tidewell open?", "optionen": ["on Friday", "on Sunday", "on Saturday"], "richtig": 2 },

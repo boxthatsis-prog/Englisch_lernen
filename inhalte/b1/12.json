@@ -111,6 +111,13 @@
       "Tom and I get on better than ever. We had a silly misunderstanding in the autumn, but we sorted it out, and now he's part of my team. Grace is still saving the river.",
       "Next month I might have to fly to Chicago. I can't tell you more yet, otherwise Priya will never trust me again. Come and visit me soon! Tell me early so that I can take a few days off. Unless you're afraid of cats, you can have my sofa. Love, Mia"
     ],
+    "deutsch": [
+      "Hi Anna, ich schiebe diese E-Mail seit Wochen vor mir her, also fange ich jetzt einfach an.",
+      "Das Projekt hat endlich begonnen! Am ersten Tag ging ein Fahrrad kaputt, und uns gingen die Akkus aus. Trotzdem gab niemand auf, und bis zum Abend hatten alle zwölf Läden ihre Waren bekommen. Priya, die nie viel sagt, brachte uns einen Kuchen. Ich glaube, das war eine Rede.",
+      "Erinnerst du dich an den Ärger mit meinem Vermieter? Er hat endlich das Bad repariert, auch wenn er drei Monate dafür gebraucht hat. Außerdem ist die Katze offiziell eingezogen. Ich habe es angesprochen, als Mr Pike gute Laune hatte, und er sagte, ich könne sie behalten, solange sie nicht die Türen zerkratzt. Bisher hat sie nur Tom gekratzt.",
+      "Tom und ich verstehen uns besser denn je. Im Herbst hatten wir ein dummes Missverständnis, aber das haben wir geklärt, und jetzt gehört er zu meinem Team. Grace rettet immer noch den Fluss.",
+      "Nächsten Monat muss ich vielleicht nach Chicago fliegen. Mehr kann ich dir noch nicht sagen, sonst vertraut mir Priya nie wieder. Komm mich bald besuchen! Sag mir früh Bescheid, damit ich ein paar Tage freinehmen kann. Wenn du keine Angst vor Katzen hast, kannst du mein Sofa haben. Alles Liebe, Mia"
+    ],
     "hilfe": [{ "en": "goods", "de": "Waren" }, { "en": "speech", "de": "Rede" }, { "en": "officially", "de": "offiziell" }, { "en": "be in a good mood", "de": "gute Laune haben" }, { "en": "scratch", "de": "zerkratzen, kratzen" }],
     "fragen": [
       { "frage": "How did the first day of the project end?", "optionen": ["Priya gave a long speech.", "All the shops got their goods.", "They had to stop at lunchtime."], "richtig": 1 },

@@ -110,6 +110,11 @@
       "I arrived here three months ago. In the first week I was tired and a bit sad. Now I've got friends, a good job and a cat on my bed every evening. He isn't my cat, but he doesn't know that.",
       "How was your birthday? Love, Mia"
     ],
+    "deutsch": [
+      "Liebe Lena, mein Wochenende war toll! Am Samstag war ich mit Grace und Tom am Strand. Das Meer war sehr kalt, aber Grace ist zwanzig Minuten geschwommen. Dann haben wir Fisch mit Pommes gegessen. Ein großer weißer Vogel hat Tom den Fisch weggenommen!",
+      "Ich bin vor drei Monaten hier angekommen. In der ersten Woche war ich müde und ein bisschen traurig. Jetzt habe ich Freunde, eine gute Arbeit und jeden Abend eine Katze auf meinem Bett. Es ist nicht meine Katze, aber das weiß sie nicht.",
+      "Wie war dein Geburtstag? Alles Liebe, Mia"
+    ],
     "hilfe": [{ "en": "swam", "de": "schwamm (von „swim“)" }, { "en": "bird", "de": "Vogel" }, { "en": "month", "de": "Monat" }, { "en": "a bit sad", "de": "ein bisschen traurig" }, { "en": "Love, Mia", "de": "Alles Liebe, Mia" }],
     "fragen": [
       { "frage": "Who swam in the sea?", "optionen": ["Mia", "Grace", "Tom"], "richtig": 1 },

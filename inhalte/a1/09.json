@@ -110,6 +110,11 @@
       "Also for sale: black shoes, size 6. These shoes are new and they're beautiful. But they're very small, and my feet are not! They're £20.",
       "Would you like the jacket and the shoes? Together they only cost £50. Please pay in cash, I don't take cards. Sam, flat 9"
     ],
+    "deutsch": [
+      "Zu verkaufen: eine Winterjacke. Sie ist dunkelblau, Größe 12 und sehr warm. Ich habe zwei und trage nur eine. Diese Jacke ist ein Jahr alt. Der Preis ist 35 £.",
+      "Auch zu verkaufen: schwarze Schuhe, Größe 6. Diese Schuhe sind neu und wunderschön. Aber sie sind sehr klein, und meine Füße sind es nicht! Sie kosten 20 £.",
+      "Möchtest du die Jacke und die Schuhe? Zusammen kosten sie nur 50 £. Bitte bar zahlen, ich nehme keine Karten. Sam, Wohnung 9"
+    ],
     "hilfe": [{ "en": "for sale", "de": "zu verkaufen" }, { "en": "dark blue", "de": "dunkelblau" }, { "en": "warm", "de": "warm" }, { "en": "also", "de": "auch" }, { "en": "feet", "de": "Füße" }, { "en": "in cash", "de": "bar" }],
     "fragen": [
       { "frage": "How much is the jacket?", "optionen": ["£20", "£35", "£50"], "richtig": 1 },

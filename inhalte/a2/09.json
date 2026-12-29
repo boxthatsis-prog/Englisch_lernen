@@ -110,6 +110,12 @@
       "Nobody has to stay at home. But the plumber has to look at the pipes in flats 3 and 4. Would you please leave your keys with Helen in flat 1?",
       "And one more thing: there's an old sofa in the hall and nobody can get past it. Could someone please take it somewhere else? Thank you for your help. Mr Pike"
     ],
+    "deutsch": [
+      "Liebe alle, irgendwo im zweiten Stock ist ein Leck. Am Donnerstag, dem 7. Mai, kommt jemand von Clear Pipes und repariert es. Zwischen 9 und 13 Uhr gibt es kein Wasser.",
+      "Könnten bitte alle drei Dinge tun? Erstens: Schaltet eure Waschmaschine vor neun Uhr aus. Zweitens: Füllt einen Eimer mit Wasser für die Toilette. Drittens: Lasst nichts vor der Kellertür stehen.",
+      "Niemand muss zu Hause bleiben. Aber der Klempner muss sich die Rohre in den Wohnungen 3 und 4 ansehen. Würdet ihr bitte eure Schlüssel bei Helen in Wohnung 1 abgeben?",
+      "Und noch etwas: Im Hausflur steht ein altes Sofa, und niemand kommt daran vorbei. Könnte es bitte jemand woanders hinbringen? Danke für eure Hilfe. Mr Pike"
+    ],
     "hilfe": [{ "en": "leak", "de": "undichte Stelle" }, { "en": "second floor", "de": "zweiter Stock" }, { "en": "fill", "de": "füllen" }, { "en": "cellar", "de": "Keller" }, { "en": "hall", "de": "Hausflur" }, { "en": "get past", "de": "vorbeikommen an" }],
     "fragen": [
       { "frage": "What's the problem in the house?", "optionen": ["Someone lost their keys.", "There's a leak.", "The lift is broken."], "richtig": 1 },

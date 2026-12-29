@@ -111,6 +111,13 @@
       "There's also a third way. You could give him a smaller amount as a present, for example £500. He'd get a little help, and you'd sleep better.",
       "And please talk to him about the old £300. Perhaps he has simply forgotten it. People who borrow money often forget. People who lend it never do."
     ],
+    "deutsch": [
+      "Liebe Nora, mein Bruder hat mich um ein Darlehen von 2.000 £ gebeten. Er will einen Lieferwagen kaufen und sich selbstständig machen. Ich habe das Geld auf meinem Sparkonto, aber ich mache mir Sorgen. Vor drei Jahren hat er sich 300 £ von mir geliehen, und ich warte immer noch darauf. Wenn ich Nein sagen würde, wäre er verletzt. Wenn ich Ja sagen würde, würde ich das Geld wahrscheinlich nie wiedersehen. Was würdest du tun? Kate, Plymouth",
+      "Liebe Kate, an deiner Stelle würde ich mich zuerst eines fragen: Könnte ich ohne dieses Geld leben? Wenn die Antwort Nein ist, leih es ihm nicht. Das ist nicht egoistisch.",
+      "Wenn du es dir leisten kannst, mach es wie eine Bank. Schreib auf, wie viel er jeden Monat zurückzahlt. Das klingt kalt, aber es würde euch beide schützen. Ohne Plan würdest du jedes Mal an das Geld denken, wenn er sich einen Kaffee kauft.",
+      "Es gibt noch einen dritten Weg. Du könntest ihm einen kleineren Betrag schenken, zum Beispiel 500 £. Er bekäme ein wenig Hilfe, und du würdest besser schlafen.",
+      "Und bitte sprich mit ihm über die alten 300 £. Vielleicht hat er sie einfach vergessen. Wer sich Geld leiht, vergisst es oft. Wer es verleiht, vergisst es nie."
+    ],
     "hilfe": [{ "en": "van", "de": "Lieferwagen" }, { "en": "hurt", "de": "gekränkt" }, { "en": "selfish", "de": "egoistisch" }, { "en": "protect", "de": "schützen" }, { "en": "amount", "de": "Betrag" }],
     "fragen": [
       { "frage": "What does Kate's brother need the money for?", "optionen": ["a van", "a flat", "an old loan"], "richtig": 0 },

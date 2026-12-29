@@ -110,6 +110,12 @@
       "Step 2: Turn the router off, wait for thirty seconds and turn it on again. Please don't press the small button on the back. If you press it, you'll lose your password and all your settings!",
       "Step 3: Is the light still red? Then something is wrong outside your home. Call us on 08081 570 111. We're there day and night. If you call before 8 am, you won't have to wait long. Please have your customer number ready."
     ],
+    "deutsch": [
+      "Ihr Internet geht nicht? Keine Sorge. Wenn Sie diese Schritte befolgen, sind Sie in ein paar Minuten wieder online.",
+      "Schritt 1: Sehen Sie sich Ihren Router an. Wenn das Licht grün ist, gibt es kein Problem mit der Leitung. Starten Sie in diesem Fall Ihr Handy oder Ihren Computer neu. Wenn das Licht rot ist, gehen Sie zu Schritt 2.",
+      "Schritt 2: Schalten Sie den Router aus, warten Sie dreißig Sekunden und schalten Sie ihn wieder ein. Drücken Sie bitte nicht den kleinen Knopf auf der Rückseite. Wenn Sie ihn drücken, verlieren Sie Ihr Passwort und alle Einstellungen!",
+      "Schritt 3: Ist das Licht immer noch rot? Dann stimmt etwas außerhalb Ihrer Wohnung nicht. Rufen Sie uns unter 08081 570 111 an. Wir sind Tag und Nacht da. Wenn Sie vor 8 Uhr anrufen, müssen Sie nicht lange warten. Halten Sie bitte Ihre Kundennummer bereit."
+    ],
     "hilfe": [{ "en": "follow", "de": "befolgen" }, { "en": "step", "de": "Schritt" }, { "en": "line", "de": "Leitung" }, { "en": "settings", "de": "Einstellungen" }, { "en": "outside", "de": "außerhalb" }, { "en": "customer number", "de": "Kundennummer" }],
     "fragen": [
       { "frage": "What should you do if the light is green?", "optionen": ["restart your phone or computer", "call the company", "turn off the router"], "richtig": 0 },

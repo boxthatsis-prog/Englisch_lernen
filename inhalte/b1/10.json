@@ -111,6 +111,13 @@
       "Reply from Nestwell: Dear Olivia, we're so sorry about the delay and the wrong colour. The missing leg was sent to you this morning. We'd like to offer you two solutions: we can exchange the sofa for a green one, or you can keep the blue one and get a refund of £150. Please call our new service number. There's no music any more.",
       "Kind regards, Peter Dunn, Customer Service. PS: Which cookbooks are you using? My wife needs a birthday present."
     ],
+    "deutsch": [
+      "Zwei Sterne. Im März habe ich bei Nestwell ein grünes Sofa bestellt. Die Website versprach Lieferung innerhalb von zehn Tagen. Nach sechs Wochen saß ich immer noch auf dem Boden. Als ich anrief, musste ich so lange warten, dass ich die Musik auswendig konnte.",
+      "Im Mai kam das Sofa endlich an. Es war blau. Der Fahrer war so ein netter Mann, dass er mir leidtat. Er sagte mir, dass das ständig passiert.",
+      "Das Sofa selbst ist toll. Es ist so bequem, dass ich jeden Abend darauf einschlafe. Aber ein Bein fehlte, deshalb benutze ich seitdem drei Kochbücher. Ich wünschte, die Firma wäre so gut wie ihre Sofas! Olivia M., Bath",
+      "Antwort von Nestwell: Liebe Olivia, die Verspätung und die falsche Farbe tun uns sehr leid. Das fehlende Bein haben wir Ihnen heute Morgen geschickt. Wir möchten Ihnen zwei Lösungen anbieten: Wir können das Sofa gegen ein grünes tauschen, oder Sie behalten das blaue und bekommen 150 £ zurück. Bitte rufen Sie unsere neue Servicenummer an. Musik gibt es dort keine mehr.",
+      "Mit freundlichen Grüßen, Peter Dunn, Kundendienst. PS: Welche Kochbücher benutzen Sie? Meine Frau braucht ein Geburtstagsgeschenk."
+    ],
     "hilfe": [{ "en": "by heart", "de": "auswendig" }, { "en": "feel sorry for somebody", "de": "Mitleid mit jemandem haben" }, { "en": "leg", "de": "Bein" }, { "en": "delay", "de": "Verspätung" }, { "en": "solution", "de": "Lösung" }],
     "fragen": [
       { "frage": "What colour did Olivia order?", "optionen": ["blue", "green", "grey"], "richtig": 1 },

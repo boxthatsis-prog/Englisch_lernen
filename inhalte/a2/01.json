@@ -110,6 +110,12 @@
       "I called lost property this morning, but they didn't have it. Were you on the 76 yesterday? Did you see my bag? Please call me on 07700 900145. You can keep the chocolate, but we need the elephant!",
       "Thank you! Ruth from Park Street"
     ],
+    "deutsch": [
+      "Hallo Nachbarn! Ich habe gestern Nachmittag meine blaue Tasche verloren. Ich glaube, ich habe sie im Bus Nummer 76 liegen lassen. Ich bin um halb fünf am Krankenhaus eingestiegen und am Park ausgestiegen. Plötzlich fing es an zu regnen, und ich rannte nach Hause. An meine Tasche habe ich nicht gedacht!",
+      "Zum Glück war mein Portemonnaie nicht in der Tasche. Aber meine Schlüssel waren darin und das Lieblingsspielzeug meiner Tochter, ein kleiner grauer Elefant. Sie hat letzte Nacht nicht geschlafen, also haben wir auch nicht geschlafen.",
+      "Ich habe heute Morgen beim Fundbüro angerufen, aber dort war sie nicht. Wart ihr gestern in der 76? Habt ihr meine Tasche gesehen? Bitte ruft mich unter 07700 900145 an. Die Schokolade könnt ihr behalten, aber den Elefanten brauchen wir!",
+      "Danke! Ruth aus der Park Street"
+    ],
     "hilfe": [{ "en": "get on, got on", "de": "einsteigen, stieg ein" }, { "en": "get off, got off", "de": "aussteigen, stieg aus" }, { "en": "favourite toy", "de": "Lieblingsspielzeug" }, { "en": "so", "de": "deshalb, also" }, { "en": "not ... either", "de": "auch nicht" }, { "en": "keep", "de": "behalten" }],
     "fragen": [
       { "frage": "Where did Ruth leave her bag?", "optionen": ["at the hospital", "in the park", "on the bus"], "richtig": 2 },

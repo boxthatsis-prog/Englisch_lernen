@@ -110,6 +110,13 @@
       "The trick also works the other way round. Ben, a cook from Leeds, wanted to buy a restaurant. He noticed that only the first answer was good: the next ten minutes. So he turned down the offer and kept his money.",
       "Of course, nobody can see the future. Some of your decisions will be wrong, and that's normal. But if you know what is important to you, you'll sleep better. And if all three answers are the same, you probably don't need a trick at all."
     ],
+    "deutsch": [
+      "Soll ich die neue Stelle annehmen? Sollen wir aufs Land ziehen? Große Entscheidungen halten uns nachts wach. Wir schreiben Listen, fragen Freunde und lesen alles im Internet. Und dann können wir uns immer noch nicht entscheiden.",
+      "Hier ist ein einfacher Trick. Stell dir drei Fragen: Wie werde ich diese Entscheidung in zehn Minuten finden? Wie in zehn Monaten? Und in zehn Jahren?",
+      "Nehmen wir Laura, eine Krankenschwester aus Exeter. Letzten Herbst machte ihr ein Krankenhaus in Kanada ein Angebot. In zehn Minuten, dachte sie, werde ich nervös sein. In zehn Monaten vermisse ich vielleicht meine Familie, aber wahrscheinlich habe ich neue Freunde. In zehn Jahren bin ich wahrscheinlich stolz auf mich. Sie nahm an.",
+      "Der Trick klappt auch andersherum. Ben, ein Koch aus Leeds, wollte ein Restaurant kaufen. Er merkte, dass nur die erste Antwort gut war: die nächsten zehn Minuten. Also lehnte er das Angebot ab und behielt sein Geld.",
+      "Natürlich kann niemand in die Zukunft sehen. Manche deiner Entscheidungen werden falsch sein, und das ist normal. Aber wenn du weißt, was dir wichtig ist, schläfst du besser. Und wenn alle drei Antworten gleich sind, brauchst du wahrscheinlich gar keinen Trick."
+    ],
     "hilfe": [{ "en": "awake", "de": "wach" }, { "en": "nurse", "de": "Krankenschwester" }, { "en": "miss somebody", "de": "jemanden vermissen" }, { "en": "proud", "de": "stolz" }, { "en": "the other way round", "de": "andersherum" }],
     "fragen": [
       { "frage": "What is the trick?", "optionen": ["You ask yourself three questions.", "You write a list of advantages.", "You talk to three friends."], "richtig": 0 },

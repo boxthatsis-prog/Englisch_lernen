@@ -111,6 +111,13 @@
       "For a moment, nobody spoke. Then Helen started to laugh. She admitted that she had been afraid of a boring afternoon.",
       "Later, we tried to find out who had made the mistake. Dan said that he had been busy. Meera said that Dan had talked too fast. Luke said that he had only tried to help. Helen said that it was the best misunderstanding of her life. But she also asked us to do one thing next time: write it down."
     ],
+    "deutsch": [
+      "Letzten Monat sagte unsere Chefin Helen ihrem Assistenten, dass sie zu ihrem fünfzigsten Geburtstag keine große Feier wolle. Sie sagte, ein kleiner Kuchen in der Küche würde reichen.",
+      "Der Assistent, Dan, war in Eile. Er sagte Meera aus dem Verkauf, dass Helen eine Feier wolle, aber keine große. Er bat sie, einen Kuchen zu besorgen. Meera gab es an Luke weiter. Sie sagte ihm, es gebe eine Feier und sie bräuchten Kuchen. Luke fragte, wie viele Leute kämen. Niemand wusste es, also schätzte er.",
+      "Als Helen am Freitag die Küchentür öffnete, fand sie sechzig Leute, vierzig Luftballons, fünf Kuchen und einen Mann mit einer Gitarre vor. Er sagte ihr, er sei für zwei Stunden gebucht.",
+      "Einen Moment lang sagte niemand etwas. Dann fing Helen an zu lachen. Sie gab zu, dass sie sich vor einem langweiligen Nachmittag gefürchtet hatte.",
+      "Später versuchten wir herauszufinden, wer den Fehler gemacht hatte. Dan sagte, er habe viel zu tun gehabt. Meera sagte, Dan habe zu schnell geredet. Luke sagte, er habe nur helfen wollen. Helen sagte, es sei das schönste Missverständnis ihres Lebens. Aber sie bat uns auch, beim nächsten Mal eines zu tun: es aufzuschreiben."
+    ],
     "hilfe": [{ "en": "assistant", "de": "Assistent" }, { "en": "be in a hurry", "de": "es eilig haben" }, { "en": "sales", "de": "Vertrieb" }, { "en": "guess", "de": "raten" }, { "en": "balloon", "de": "Luftballon" }],
     "fragen": [
       { "frage": "What did Helen want at first?", "optionen": ["a big party", "a small cake", "a free day"], "richtig": 1 },

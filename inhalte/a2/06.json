@@ -110,6 +110,12 @@
       "My best adventure was in 2019. I went from London to Singapore by train and bus. The journey took 32 days and I met people from all over the world. I lost my glasses in Mongolia, but the bus driver found them under his seat.",
       "People often ask me: “Have you ever been lonely?” No, never. But I've never seen America. A ship leaves Southampton in May, and I bought my ticket last week!"
     ],
+    "deutsch": [
+      "Ich heiße Margaret Hill und bin 68. Ich habe schon 31 Länder besucht, aber ich habe noch nie in einem Flugzeug gesessen. Ich hasse Fliegen, deshalb reise ich mit Zug, Bus und Schiff.",
+      "Ich habe in der Wüste in einem Zelt geschlafen und mehrere Berge bestiegen. Ich habe auch schon Insekten gegessen. Ich habe sie 2016 in Thailand probiert. Sie schmeckten wie Chips!",
+      "Mein schönstes Abenteuer war 2019. Ich bin mit Zug und Bus von London nach Singapur gereist. Die Reise dauerte 32 Tage, und ich habe Menschen aus der ganzen Welt getroffen. In der Mongolei habe ich meine Brille verloren, aber der Busfahrer fand sie unter seinem Sitz.",
+      "Man fragt mich oft: „Warst du jemals einsam?“ Nein, nie. Aber Amerika habe ich noch nie gesehen. Im Mai legt ein Schiff in Southampton ab, und letzte Woche habe ich meine Fahrkarte gekauft!"
+    ],
     "hilfe": [{ "en": "without", "de": "ohne" }, { "en": "insect", "de": "Insekt" }, { "en": "taste like", "de": "schmecken nach" }, { "en": "crisps", "de": "Kartoffelchips" }, { "en": "from all over the world", "de": "aus der ganzen Welt" }, { "en": "lonely", "de": "einsam" }],
     "fragen": [
       { "frage": "How does Margaret never travel?", "optionen": ["by ship", "by plane", "by bus"], "richtig": 1 },

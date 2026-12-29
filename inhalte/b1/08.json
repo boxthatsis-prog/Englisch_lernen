@@ -110,6 +110,13 @@
       "Day 19: I failed. I had a terrible day at work and took the phone to bed. I didn't fall asleep before two, and the next morning I was exhausted.",
       "Day 30: I fall asleep faster now, and I've stopped checking my messages before breakfast. Would I encourage others to try it? Yes, but don't expect to enjoy the first week. And the man with the clocks? I still watch him, but only at lunchtime."
     ],
+    "deutsch": [
+      "Tag 1: Früher habe ich jeden Abend mein Handy mit ins Bett genommen. Ich wollte nur nach dem Wetter sehen, und eine Stunde später sah ich einem Mann zu, der in Finnland alte Uhren repariert. Schlafmangel war für mich normal. Also habe ich beschlossen, das Handy dreißig Nächte lang in der Küche zu lassen.",
+      "Tag 4: Ich halte es nicht aus, mit meinen Gedanken allein zu sein. Ich habe zweimal die Rückseite meiner Shampooflasche gelesen. Mir fehlt das Handy auch als Wecker, also habe ich einen richtigen gekauft. Er klingt wie ein Lastwagen.",
+      "Tag 11: Ich habe wieder angefangen zu lesen. Ich mache Fortschritte: Gestern habe ich ein ganzes Kapitel geschafft. Meine Freundin hat vorgeschlagen, Karten zu spielen, statt vor einem Bildschirm zu sitzen. Sie gewinnt immer.",
+      "Tag 19: Ich habe es nicht geschafft. Ich hatte einen furchtbaren Tag bei der Arbeit und nahm das Handy mit ins Bett. Ich schlief erst nach zwei ein, und am nächsten Morgen war ich erschöpft.",
+      "Tag 30: Ich schlafe jetzt schneller ein, und ich schaue nicht mehr vor dem Frühstück nach meinen Nachrichten. Würde ich anderen dazu raten? Ja, aber erwartet nicht, dass die erste Woche Spaß macht. Und der Mann mit den Uhren? Dem sehe ich immer noch zu, aber nur in der Mittagspause."
+    ],
     "hilfe": [{ "en": "thought", "de": "Gedanke" }, { "en": "alarm clock", "de": "Wecker" }, { "en": "lorry", "de": "Lastwagen" }, { "en": "chapter", "de": "Kapitel" }, { "en": "screen", "de": "Bildschirm" }, { "en": "fall asleep", "de": "einschlafen" }],
     "fragen": [
       { "frage": "What did the writer often do in bed before?", "optionen": ["watch videos", "answer work emails", "read novels"], "richtig": 0 },

@@ -230,6 +230,7 @@ function Grammatik({ l, id }: SchrittArt) {
 function Lesen({ l, id }: SchrittArt) {
   const t = l.lesen;
   const [fragen, setFragen] = useState(false);
+  const [deutsch, setDeutsch] = useState<Set<number>>(new Set());
   useEffect(() => zeitZaehlen(), []);
   if (fragen)
     return (
@@ -241,7 +242,12 @@ function Lesen({ l, id }: SchrittArt) {
   return (
     <div className="seite text">
       <Kopf titel={t.titel} zurueck={`lektion/${id}`} klein={t.art} />
-      <article className="lesetext" lang="en">{t.absaetze.map((a, i) => <p key={i}>{a} <Nurbild symbol="ton" name="Absatz anhören" onClick={() => void hoerbar(a, { lektion: id })} /></p>)}</article>
+      <article className="lesetext" lang="en">{t.absaetze.map((a, i) => (
+        <div key={i}>
+          <p>{a} <Nurbild symbol="ton" name="Absatz anhören" onClick={() => void hoerbar(a, { lektion: id })} /></p>
+          {t.deutsch && (deutsch.has(i) ? <p className="deutsch" lang="de">{t.deutsch[i]}</p> : <button type="button" className="aufdecken" lang="de" onClick={() => setDeutsch(new Set([...deutsch, i]))}>Deutsch</button>)}
+        </div>
+      ))}</article>
       <details className="hilfen" open><summary>Worthilfen</summary><dl>{t.hilfe.map((h) => <div key={h.en}><dt lang="en">{h.en}</dt><dd>{h.de}</dd></div>)}</dl></details>
       <div className="unten"><Knopf art="haupt" hinten="weiter" onClick={() => setFragen(true)}>Zu den Fragen</Knopf></div>
     </div>

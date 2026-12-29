@@ -109,6 +109,12 @@
       "When should you call a doctor? You should call when you have a temperature for more than three days or when it's difficult to breathe. Small children and older people should always ask a doctor.",
       "Do you have questions? You don't need an appointment to talk to us. We're open from 8.30 to 6, Monday to Saturday. Your team at Harbour Chemist's"
     ],
+    "deutsch": [
+      "Eine Erkältung ist nicht schön, aber sie ist nicht gefährlich. Sie müssen nicht zum Arzt gehen. Nach sieben bis zehn Tagen geht es Ihnen besser.",
+      "Was sollten Sie tun? Bleiben Sie zu Hause und ruhen Sie sich aus. Trinken Sie viel Wasser oder Tee mit Honig. Sie müssen nicht viel essen, aber Obst und heiße Suppe tun immer gut. Tabletten können gegen Kopfschmerzen helfen, aber Sie müssen zuerst die Packungsbeilage lesen.",
+      "Wann sollten Sie einen Arzt anrufen? Wenn Sie länger als drei Tage Fieber haben oder wenn das Atmen schwerfällt. Kleine Kinder und ältere Menschen sollten immer einen Arzt fragen.",
+      "Haben Sie Fragen? Sie brauchen keinen Termin, um mit uns zu sprechen. Wir haben von 8.30 bis 18 Uhr geöffnet, Montag bis Samstag. Ihr Team der Apotheke am Hafen"
+    ],
     "hilfe": [{ "en": "dangerous", "de": "gefährlich" }, { "en": "honey", "de": "Honig" }, { "en": "instructions", "de": "hier: Packungsbeilage" }, { "en": "difficult", "de": "schwierig" }, { "en": "breathe", "de": "atmen" }],
     "fragen": [
       { "frage": "When will you feel better?", "optionen": ["after one or two days", "after about a week", "after about a month"], "richtig": 1 },

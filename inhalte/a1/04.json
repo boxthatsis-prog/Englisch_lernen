@@ -110,6 +110,12 @@
       "The garden is for all the neighbours. There are two apple trees and a table with six chairs.",
       "Questions? My phone number is 07700 900127. Helen Brown"
     ],
+    "deutsch": [
+      "In unserem Haus gibt es eine schöne Wohnung. Sie ist oben, im zweiten Stock. Sie hat zwei Zimmer: ein kleines Schlafzimmer und ein großes Wohnzimmer.",
+      "Die Küche ist neu. Es gibt einen Herd und einen Kühlschrank, aber keine Waschmaschine. Das Bad ist klein. Es gibt eine Dusche, aber keine Badewanne.",
+      "Der Garten ist für alle Nachbarn da. Dort stehen zwei Apfelbäume und ein Tisch mit sechs Stühlen.",
+      "Fragen? Meine Telefonnummer ist 07700 900127. Helen Brown"
+    ],
     "hilfe": [{ "en": "house", "de": "Haus" }, { "en": "second floor", "de": "zweiter Stock" }, { "en": "washing machine", "de": "Waschmaschine" }, { "en": "bath", "de": "Badewanne" }, { "en": "all", "de": "alle" }, { "en": "apple tree", "de": "Apfelbaum" }],
     "fragen": [
       { "frage": "What is big?", "optionen": ["the bedroom", "the bathroom", "the living room"], "richtig": 2 },

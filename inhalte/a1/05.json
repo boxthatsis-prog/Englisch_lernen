@@ -110,6 +110,11 @@
       "People usually come at seven. Rosie always says good morning and she never forgets a name.",
       "At eleven she goes home. She has lunch with her husband and sleeps for an hour. On Sundays she never works. On Sundays Rosie gets up late, at six o'clock!"
     ],
+    "deutsch": [
+      "Rosie Clark ist Bäckerin in Bristol. Sie steht jede Nacht um zwei Uhr auf! Sie trinkt eine Tasse Tee und geht zur Arbeit. Das erste Brot ist um fünf fertig.",
+      "Die Leute kommen meistens um sieben. Rosie sagt immer Guten Morgen, und sie vergisst nie einen Namen.",
+      "Um elf geht sie nach Hause. Sie isst mit ihrem Mann zu Mittag und schläft eine Stunde. Sonntags arbeitet sie nie. Sonntags steht Rosie spät auf, um sechs Uhr!"
+    ],
     "hilfe": [{ "en": "baker", "de": "Bäckerin" }, { "en": "every night", "de": "jede Nacht" }, { "en": "bread", "de": "Brot" }, { "en": "ready", "de": "fertig" }, { "en": "forget", "de": "vergessen" }, { "en": "sleep", "de": "schlafen" }, { "en": "hour", "de": "Stunde" }],
     "fragen": [
       { "frage": "On Mondays Rosie gets up at ...", "optionen": ["two o'clock", "five o'clock", "six o'clock"], "richtig": 0 },

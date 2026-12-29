@@ -112,6 +112,14 @@
       "Repairs: Please report any damage within two days. You don't have to repair anything yourself. After last month's accident with the washing machine, I insist on this.",
       "Guests: Friends are welcome for up to two weeks. If somebody stays longer, you need my written permission. My office is open on Tuesdays from 4 to 6 p.m. Karen Walsh, landlady"
     ],
+    "deutsch": [
+      "An alle Mieter: Sie haben diese Regeln alle unterschrieben, aber einige von Ihnen haben sie anscheinend vergessen. Bitte lesen Sie sie noch einmal.",
+      "Müll: Sie sollen Ihre Mülltonnen am Sonntagabend nach draußen stellen, nicht am Donnerstag. Letzte Woche hat die Stadt sie nicht mitgenommen, und wir mussten alle mit dem Gestank leben.",
+      "Lärm: Sie dürfen Partys feiern, aber Sie müssen es Ihren Nachbarn mindestens drei Tage vorher sagen. Nach 23 Uhr dürfen Sie keine Musik machen. Ja, das gilt auch für die Trompete im zweiten Stock.",
+      "Fahrräder: Sie dürfen keine Fahrräder im Hausflur abstellen. Im Keller gibt es dafür einen trockenen Raum. Ich kann Ihnen einen Schlüssel geben, und Sie müssen nichts dafür bezahlen.",
+      "Reparaturen: Bitte melden Sie Schäden innerhalb von zwei Tagen. Sie müssen nichts selbst reparieren. Nach dem Unfall mit der Waschmaschine im letzten Monat bestehe ich darauf.",
+      "Gäste: Freunde sind bis zu zwei Wochen willkommen. Wenn jemand länger bleibt, brauchen Sie meine schriftliche Erlaubnis. Mein Büro ist dienstags von 16 bis 18 Uhr geöffnet. Karen Walsh, Vermieterin"
+    ],
     "hilfe": [{ "en": "bin", "de": "Mülltonne" }, { "en": "smell", "de": "Gestank" }, { "en": "trumpet", "de": "Trompete" }, { "en": "hall", "de": "Hausflur" }, { "en": "basement", "de": "Keller" }, { "en": "report", "de": "melden" }],
     "fragen": [
       { "frage": "When should the bins be outside?", "optionen": ["on Sunday evening", "on Tuesday afternoon", "on Thursday"], "richtig": 0 },
