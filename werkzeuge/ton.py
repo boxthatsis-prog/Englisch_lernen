@@ -57,9 +57,20 @@ def sprechtext(t):
     t = t.replace('₤', '£').replace(' / ', ', ').replace('*', '')
     return re.sub(r'\bMs\b\.?', '[Ms](/mˈɪz/)', re.sub(r'\s+', ' ', t).strip())
 
+# Hier liegt das Wörterbuch daneben, oder es kennt den Satz nicht. Laute in britischer Schreibung.
+RICHTIG = [(re.compile(m), l) for m, l in [
+    (r'\bSabine\b', 'səbˈiːnə'), (r'\bKaren\b', 'kˈaɹən'), (r'\bSamir\b', 'səmˈɪə'), (r'\bAisha\b', 'Iˈiːʃə'), (r'\bFarida\b', 'fəɹˈiːdə'),
+    (r'(?<=")Sie(?=")', 'zˈiː'), (r"\bthere'll\b", 'ðɛːl'),
+    (r'^live$', 'lˈɪv'), (r'\bread(?= between the lines)', 'ɹˈiːd'), (r'(?<=shops )close\b', 'klˈQz'),
+    (r"(?:(?<=[Dd]id )|(?<=[Dd]idn't )|(?<=[Dd]id you ))use(?= to\b)", 'jˈuːs'), (r'(?:(?<=get )|(?<=got )|(?<=getting ))used(?= to\b)', 'jˈuːst')]]
+def sprechlaute(t, brit):
+    t = sprechtext(t)
+    for m, l in RICHTIG: t = m.sub(lambda x: f"[{x[0]}](/{l if brit else l.replace('ː', '').replace('Q', 'O').replace('a', 'æ')}/)", t)
+    return g2p(brit)(t)
+
 def lautworte(t, brit):
     """Wort für Wort: [Schreibweise, Laute]"""
-    _, toks = g2p(brit)(sprechtext(t))
+    _, toks = sprechlaute(t, brit)
     aus = []; neu = True
     for x in toks:
         if neu: aus.append(['', ''])
@@ -71,7 +82,7 @@ def laute(t, brit, satz=None):
     if satz and t.lower() in MEHRDEUTIG:
         for w, p in lautworte(satz, brit):
             if re.sub(r'\W', '', w).lower() == t.lower() and p: return re.sub(r'[^\w\sˈˌː]', '', p)
-    return g2p(brit)(sprechtext(t))[0]
+    return sprechlaute(t, brit)[0]
 
 def clips(l):
     """Alles, was in einer Lektion zu hören ist: (Text, Stimme, Beispielsatz für mehrdeutige Wörter)"""

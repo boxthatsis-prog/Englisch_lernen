@@ -49,13 +49,21 @@ Modell: Parakeet TDT 0.6B v3 von NVIDIA, verkleinert (660 MB, CC-BY-4.0). Gemess
 
 Bei starkem Akzent wird also fast jedes zweite Wort falsch aufgeschrieben. Darum zeigt die App in Gesprächen den erkannten Text zum Ändern an, und die KI weiß, dass Verhörer vorkommen.
 
-Tempo: 6,4-mal so schnell wie das Gesprochene mit zwei Kernen. Im fertigen Programm dauerten Sätze von 2 bis 2,6 Sekunden 1,5 bis 2,5 Sekunden, während die Tonerzeugung nebenher zwei Kerne belegte.
+Tempo: 6,4-mal so schnell wie das Gesprochene mit zwei Kernen. Im fertigen Programm waren acht Sätze von 2,0 bis 2,6 Sekunden nach 0,8 bis 1,3 Sekunden erkannt, alle richtig (Linux, vier Kerne). Bis das Modell beim ersten Mal bereit ist, vergehen etwa 9 Sekunden.
 
 Ohne Stille am Ende erfand das Modell manchmal ein Satzende. Mit 0,8 Sekunden angehängter Stille wichen von 40 Kurssätzen 7 statt 12 vom Text ab, meist weil Ziffern statt Zahlwörtern dastanden.
 
 ## Vorlesestimme am PC
 
-Modell: Pocket TTS von Kyutai (138 MB, CC-BY-4.0). Vier Testsätze hat die Spracherkennung alle richtig zurückerkannt. Der erste Ton kam nach 1,4 bis 4,2 Sekunden, ein Satz von 3,5 bis 4,4 Sekunden war nach 8 bis 12 Sekunden fertig, beides mit der Tonerzeugung nebenher.
+Modell: Pocket TTS von Kyutai (138 MB, CC-BY-4.0). Vier Testsätze hat die Spracherkennung alle richtig zurückerkannt. Der erste Ton kam nach 0,9 bis 1,8 Sekunden, Sätze von 3,4 bis 4,2 Sekunden waren nach 3,9 bis 5,3 Sekunden fertig (Linux, vier Kerne).
+
+## Tonaufnahmen des Kurses
+
+6.056 Aufnahmen, zusammen 4,34 Stunden, gesprochen von Kokoro-82M (Apache-2.0). Kein Mensch hat sie durchgehört. Geprüft ist:
+
+- **Länge:** Bei allen passt die Dauer zur Zahl der Laute. Keine ist kürzer als 60 % des Erwarteten, also abgeschnitten.
+- **Laute:** In 480 zufälligen Aufnahmen ab sieben Lauten hörte das Lautmodell im Mittel 5 % andere Laute als erwartet. Eine Aufnahme wich um 40 % ab („predictable“, der Anfang ist undeutlich).
+- **Aussprache nach Wörterbuch:** Eigennamen, Wörter mit zwei Aussprachen und die sechs Wörter ohne Eintrag wurden einzeln durchgesehen. Dabei fielen 27 falsche Aufnahmen auf, etwa „live“ wie in „live music“ im Lautpaar mit „leave“. Sie sind neu gesprochen, die Korrekturen stehen in `werkzeuge/ton.py`.
 
 ## Nicht gemessen
 

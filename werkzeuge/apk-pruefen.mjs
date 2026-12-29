@@ -55,27 +55,28 @@ const steht = (text, ms) => bis(`Text „${text}“`, () => drin((t) => document
 const gehe = (weg) => drin((w) => { location.hash = `#/${w}`; return true; }, weg);
 const gut = (bedingung, was) => { if (!bedingung) throw new Error(was); console.log(`In Ordnung: ${was}`); };
 
-/** Dunkelster Wert in der Statusleiste, 0 bis 255. Auf hellem Grund müssen Uhr und Akku dunkel sein. */
-const dunkelstes = () => drin(async (b64) => {
-  const b = await createImageBitmap(new Blob([Uint8Array.from(atob(b64), (c) => c.charCodeAt(0))]));
-  const f = new OffscreenCanvas(b.width, 100).getContext('2d');
-  f.drawImage(b, 0, 0);
-  const d = f.getImageData(0, 0, b.width, 100).data;
-  let m = 255;
-  for (let i = 0; i < d.length; i += 4) m = Math.min(m, Math.max(d[i], d[i + 1], d[i + 2]));
-  return m;
-}, execFileSync('adb', ['exec-out', 'screencap', '-p'], { maxBuffer: 50e6 }).toString('base64'));
+/** Was wirklich auf dem Schirm ist, nicht nur im Speicher: Zeilen von oben als Farbwerte */
+const schirm = () => {
+  const r = execFileSync('adb', ['exec-out', 'screencap'], { maxBuffer: 50e6 });
+  const [breit, hoch] = [r.readUInt32LE(0), r.readUInt32LE(4)];
+  const p = r.subarray(r.length - breit * hoch * 4);
+  return { breit, hoch, irgendwo: (von, bis, fn) => { for (let i = von * breit * 4; i < bis * breit * 4; i += 4) if (fn(p[i], p[i + 1], p[i + 2])) return true; return false; } };
+};
+/** Auf hellem Grund müssen Uhr und Akku dunkel sein. */
+const uhrLesbar = () => schirm().irgendwo(0, 100, (r, g, b) => Math.max(r, g, b) < 160);
+/** Der gelbe Knopf auf der Anzeigetafel der Startseite */
+const tafelDa = () => { const s = schirm(); return s.irgendwo(100, s.hoch, (r, g, b) => r > 240 && g > 190 && g < 225 && b < 90); };
 
 await steht('Los geht’s');
 const seit = Date.now();
-await bis('Uhr und Akku sind lesbar', async () => (await dunkelstes()) < 160, 90_000);
+await bis('Uhr und Akku sind lesbar', uhrLesbar, 90_000);
 gut(true, `Uhr und Akku sind lesbar (nach ${Math.round((Date.now() - seit) / 1000)} s, beim ersten Start richtet der Emulator seine Leiste noch ein)`);
 bild('1-start');
 await klick('Los geht’s');
 await klick('Weiter');
 await klick('Ganz von vorn');
 await steht('Fahrplan für heute');
-await warte(2000);
+await bis('Startseite auf dem Schirm', tafelDa);
 bild('2-heute');
 gut((await drin(() => `${document.documentElement.dataset.geraet} ${isSecureContext} ${location.origin}`)) === 'android true https://localhost', 'Die App erkennt Android und läuft abgesichert');
 console.log(`WebView: ${await drin(() => /Chrome\/(\d+)/.exec(navigator.userAgent)?.[1])}, Rand oben: ${await drin(() => getComputedStyle(document.body).paddingTop)}`);
@@ -91,7 +92,7 @@ await gehe('kurs');
 await steht('Ankommen');
 await warte(1000);
 bild('4-kurs');
-gut((await dunkelstes()) < 160, 'Uhr und Akku bleiben beim Blättern lesbar');
+gut(uhrLesbar(), 'Uhr und Akku bleiben beim Blättern lesbar');
 await gehe('fortschritt');
 await warte(500);
 adb('shell', 'input', 'keyevent', '4');
@@ -154,7 +155,9 @@ const text = await bis('Startseite nach dem Neustart', () => new Promise((ok) =>
   ws2.send(JSON.stringify({ id: 1, method: 'Runtime.evaluate', params: { expression: 'document.body.innerText' } }));
 }));
 gut(text.includes('Fahrplan'), 'Der Lernstand übersteht einen Neustart');
-await warte(1000);
+const ab = Date.now();
+await bis('Startseite nach dem Neustart auf dem Schirm', tafelDa);
+console.log(`Auf dem Schirm ${((Date.now() - ab) / 1000).toFixed(1)} s später (der Emulator zeichnet ohne Grafikkarte)`);
 bild('7-neustart');
 if (fehler.length) throw new Error(fehler.join('\n'));
 console.log('Android-App in Ordnung.');
