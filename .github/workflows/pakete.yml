@@ -18,7 +18,6 @@ jobs:
         include:
           - { system: windows-latest, ziel: win, programm: ausgabe/pakete/win-unpacked/Englisch-Werkstatt.exe }
           - { system: ubuntu-latest, ziel: linux, programm: ausgabe/pakete/linux-unpacked/englisch-werkstatt }
-          - { system: macos-latest, ziel: mac, programm: ausgabe/pakete/mac-arm64/Englisch-Werkstatt.app/Contents/MacOS/Englisch-Werkstatt }
     runs-on: ${{ matrix.system }}
     timeout-minutes: 45
     steps:
@@ -46,7 +45,6 @@ jobs:
           path: |
             ausgabe/pakete/*.exe
             ausgabe/pakete/*.AppImage
-            ausgabe/pakete/*.dmg
           if-no-files-found: error
 
   handy:
@@ -112,7 +110,7 @@ jobs:
       url: ${{ steps.seite.outputs.page_url }}
     steps:
       - run: |
-          gh run download "$GITHUB_RUN_ID" --dir pakete -n PC-win -n PC-linux -n PC-mac -n Android
+          gh run download "$GITHUB_RUN_ID" --dir pakete -n PC-win -n PC-linux -n Android
           gh release create "$GITHUB_REF_NAME" pakete/*/* --title "Englisch-Werkstatt $GITHUB_REF_NAME"
         env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}' }
       - id: seite

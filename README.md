@@ -36,10 +36,8 @@ Zur Wahl stehen Claude, ChatGPT, Gemini, Mistral, Ollama und jeder Dienst mit Op
 Fertige Pakete liegen unter „Releases“, sobald eine Fassung veröffentlicht ist. Bis dahin hängen sie als „Artifacts“ am letzten grünen Lauf unter „Actions“ (Anmeldung bei GitHub nötig).
 
 - **Windows:** `Englisch-Werkstatt-Installation-….exe`, oder die Fassung ohne Installation. Das Programm hat kein gekauftes Zertifikat. Windows warnt deshalb beim ersten Start: „Weitere Informationen“, dann „Trotzdem ausführen“.
-- **Mac:** `.dmg` öffnen und das Programm nach „Programme“ ziehen. Beim ersten Start blockt macOS. In den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ gehen.
 - **Linux:** `.AppImage` ausführbar machen und starten.
-- **Android:** `.apk` öffnen und die Installation aus dieser Quelle erlauben.
-- **iPhone:** Die Web-App in Safari öffnen, dann „Teilen“ und „Zum Home-Bildschirm“. Dafür muss sie veröffentlicht sein, siehe unten.
+- **Samsung und andere Android-Handys (ab Android 8):** `.apk` öffnen und die Installation aus dieser Quelle erlauben. Bei Samsung verhindert das der [Auto Blocker](https://www.samsung.com/us/support/answer/ANS10003636/), solange er eingeschaltet ist. Er steht unter „Einstellungen“, „Sicherheit und Datenschutz“, „Auto Blocker“. Zum Installieren kurz ausschalten und danach wieder einschalten.
 
 PC und Handy gleichen den Lernstand im selben WLAN ab: „Einstellungen“, dann „Abgleich“. Alternativ über eine Sicherungsdatei.
 
