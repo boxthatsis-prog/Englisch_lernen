@@ -499,3 +499,28 @@ i.lernt { background: var(--diagramm2); }
 .meldung .nurbild:hover { background: rgb(255 255 255 / .14); }
 @media (min-width: 900px) { .meldungen { bottom: 24px; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; } }
+
+/* Standtest */
+.testkopf { display: flex; align-items: center; gap: 12px; margin-bottom: 22px; }
+.testkopf ol { flex: 1; display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; list-style: none; margin: 0; padding: 0; font-size: .82rem; line-height: 1.25; color: var(--matt); }
+.testkopf li i { display: block; height: 6px; border-radius: 3px; background: var(--strich); margin-bottom: 6px; }
+.testkopf li.fertig i, .testkopf li.hier i { background: var(--linie); }
+.testkopf li.hier { color: inherit; font-weight: 600; }
+.standtest h1 { font-size: 1.5rem; line-height: 1.25; margin-bottom: 10px; }
+.standtest h1.frage { font: 600 1.4rem/1.45 var(--textschrift); }
+.standtest .option { min-height: 48px; font-weight: 500; }
+.testfrage .option + .option { margin-top: 8px; }
+.testfrage { border: 0; padding: 0; margin: 24px 0 0; min-width: 0; }
+.testfrage legend { font-weight: 650; padding: 0; margin-bottom: 8px; }
+.testluecke { margin-top: 22px; }
+.testluecke > span[lang] { font-weight: 400; font-size: 1.1rem; }
+.testluecke b { padding: 0 .5em; color: var(--matt); }
+.hoertext { background: var(--tafel); border: 1px solid var(--strich); border-radius: var(--radius); padding: 14px 18px 18px; margin-bottom: 8px; }
+.standlinien { list-style: none; margin: 18px 0; padding: 0; }
+.standlinien li { display: grid; grid-template-columns: 1fr auto; gap: 4px 14px; padding: 10px 0; border-top: 1px solid var(--strich); }
+.standlinien .halte { display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px; grid-column: 1 / -1; grid-row: 2; }
+.standlinien .halte i { height: 9px; border-radius: 4px; background: var(--strich); }
+.standlinien .halte i.an { background: var(--linie); }
+.standlinien small { grid-column: 1 / -1; color: var(--matt); }
+.einstieg { border-left: 6px solid var(--linie); background: var(--tafel); padding: 12px 18px 16px; margin: 20px 0; }
+.rollbar { overflow-x: auto; }

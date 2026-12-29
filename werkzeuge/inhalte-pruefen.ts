@@ -1,7 +1,9 @@
 /** Prüft alle Lektionen. Aufruf: node werkzeuge/inhalte-pruefen.ts [stufe] */
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import path from 'node:path';
-import { einstufungSchema, lektionSchema, STUFEN, type Lektion } from '../src/kern/inhalt.ts';
+import { pruefen as antwortPruefen } from '../src/kern/antwort.ts';
+import { eingesetzt } from '../src/kern/standtest.ts';
+import { einstufungSchema, lektionSchema, standtestSchema, STUFEN, type Lektion } from '../src/kern/inhalt.ts';
 
 const wurzel = path.join(import.meta.dirname, '../inhalte');
 const nur = process.argv[2];
@@ -93,6 +95,17 @@ for (const s of STUFEN) {
     uebungen += r.data.uebungen.length;
   }
   if (da.length !== 12) h(s, `${da.length} von 12 Lektionen`);
+  const st = standtestSchema.safeParse(JSON.parse(readFileSync(path.join(wurzel, 'standtest', `${s}.json`), 'utf8')));
+  if (!st.success) for (const i of st.error.issues.slice(0, 8)) f(`standtest/${s}`, `${i.path.join('.')}: ${i.message}`);
+  else
+    st.data.forEach((x, i) => {
+      const wo = `standtest/${s} Fassung ${i + 1}`;
+      for (const q of [...x.hoeren.fragen, ...x.lesen.fragen]) if (new Set(q.optionen).size !== 3) f(wo, `doppelte Antworten: ${q.frage}`);
+      for (const q of x.schreiben) {
+        if (q.satz.split('___').length !== 2) f(wo, `braucht genau eine Lücke: ${q.satz}`);
+        for (const l of q.loesungen) for (const a of [l, eingesetzt(q.satz, l)]) if (antwortPruefen(a, [...q.loesungen, ...q.loesungen.map((y) => eingesetzt(q.satz, y))]).urteil !== 'richtig') f(wo, `Lösung wird nicht erkannt: ${a}`);
+      }
+    });
   const e = path.join(wurzel, 'einstufung', `${s}.json`);
   if (!existsSync(e)) h(s, 'Einstufungsfragen fehlen');
   else {

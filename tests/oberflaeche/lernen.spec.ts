@@ -1,4 +1,6 @@
-import { expect, test } from '@playwright/test';
+import { readFileSync } from 'node:fs';
+import { expect, test, type Page } from '@playwright/test';
+import type { Fassung } from '../../src/kern/inhalt.ts';
 import { anfangen, gehe, lektion, rundeLoesen } from './hilfe.ts';
 
 const l = lektion('a1-01');
@@ -49,21 +51,83 @@ test('Abschlusstest wertet und merkt sich das Ergebnis', async ({ page: s }) => 
   await expect(s.getByRole('heading', { name: lektion('a1-02').titel })).toBeVisible();
 });
 
-test('Einstufung führt Könner nach oben', async ({ page: s }) => {
-  const { readFileSync } = await import('node:fs');
-  const alle = ['a1', 'a2', 'b1', 'b2', 'bu'].flatMap((x) => JSON.parse(readFileSync(new URL(`../../inhalte/einstufung/${x}.json`, import.meta.url), 'utf8')) as { frage: string; optionen: string[]; richtig: number }[]);
+/** Beantwortet den Standtest. `kann` sagt je Stufe, ob richtig geantwortet wird. */
+async function standtestMachen(s: Page, kann: (stufe: string) => boolean): Promise<void> {
+  const stufen = ['a1', 'a2', 'b1', 'b2', 'bu'];
+  const lies = <T>(ordner: string) => stufen.map((x) => JSON.parse(readFileSync(new URL(`../../inhalte/${ordner}/${x}.json`, import.meta.url), 'utf8')) as T);
+  const fragen = lies<{ frage: string; richtig: number }[]>('einstufung').flatMap((l, i) => l.map((f) => ({ ...f, stufe: stufen[i]! })));
+  const texte = lies<Fassung[]>('standtest').flatMap((l, i) => l.map((f) => ({ ...f, stufe: stufen[i]! })));
+  for (let i = 0; i < 80; i++) {
+    const kopf = s.locator('.standtest h1');
+    if (!(await kopf.count())) return;
+    const titel = await kopf.innerText();
+    const f = fragen.find((x) => x.frage === titel);
+    if (f) {
+      if (kann(f.stufe)) await s.locator('.option').nth(f.richtig).click();
+      else await s.getByRole('button', { name: 'Weiß ich nicht' }).click();
+      continue;
+    }
+    const block = texte.find((t) => titel === `Hören: ${t.hoeren.titel}` || titel === `Lesen: ${t.lesen.titel}`);
+    if (block) {
+      const l = titel.startsWith('Hören') ? block.hoeren.fragen : block.lesen.fragen;
+      if (kann(block.stufe)) for (const [n, q] of l.entries()) await s.locator('.testfrage').nth(n).locator('.option').nth(q.richtig).click();
+    } else {
+      const satz = await s.locator('.testluecke > span').first().innerText();
+      const t = texte.find((x) => x.schreiben[0]!.de === satz)!;
+      if (kann(t.stufe)) for (const [n, q] of t.schreiben.entries()) await s.locator('.testluecke input').nth(n).fill(q.loesungen[0]!);
+    }
+    await s.getByRole('button', { name: 'Weiter', exact: true }).click();
+  }
+}
+
+test('Standtest führt Könner beim ersten Start nach oben', async ({ page: s }) => {
   await s.goto('');
   await s.getByRole('button', { name: 'Los geht’s' }).click();
   await s.getByRole('button', { name: 'Weiter' }).click();
-  await s.getByRole('button', { name: /Einstufung machen/ }).click();
-  for (let i = 0; i < 45 && !(await s.getByRole('button', { name: 'Hier einsteigen' }).isVisible()); i++) {
-    const frage = await s.locator('h1.frage').innerText();
-    const f = alle.find((x) => x.frage === frage)!;
-    await s.locator('.option').nth(f.richtig).click();
-  }
-  await expect(s.getByRole('heading', { name: /Dein Einstieg: Business/ })).toBeVisible();
+  await s.getByRole('button', { name: /Standtest machen/ }).click();
+  await expect(s.locator('.standtest h1')).toBeVisible();
+  await standtestMachen(s, () => true);
+  await expect(s.getByRole('heading', { name: 'Dein Stand: Business' })).toBeVisible();
   await s.getByRole('button', { name: 'Hier einsteigen' }).click();
   await expect(s.getByText('Fahrplan für heute')).toBeVisible();
+});
+
+test('Standtest misst, merkt sich den Stand, lässt sich unterbrechen und vergleicht mit früher', async ({ page: s }) => {
+  await anfangen(s);
+  await s.getByRole('link', { name: /Auf welchem Stand bist du/ }).click();
+  await s.getByRole('button', { name: 'Test starten' }).click();
+  await s.locator('.option').first().click();
+  await expect(s.getByText('Frage 2')).toBeVisible();
+  await s.getByRole('button', { name: 'Test unterbrechen' }).click();
+  // Der Stand überlebt ein Neuladen.
+  await s.waitForTimeout(600);
+  await s.reload();
+  await s.getByRole('button', { name: 'Test fortsetzen' }).click();
+  await expect(s.getByText('Frage 2')).toBeVisible();
+  await standtestMachen(s, (x) => x === 'a1');
+  await expect(s.getByRole('heading', { name: 'Dein Stand: A1' })).toBeVisible();
+  await s.getByRole('button', { name: 'Kurs dort fortsetzen' }).click();
+  await expect(s.locator('.anzeige')).toContainText('A2');
+  await gehe(s, 'standtest/los');
+  await expect(s.locator('.standtest h1')).toBeVisible();
+  await standtestMachen(s, (x) => x === 'a1' || x === 'a2');
+  await expect(s.getByRole('heading', { name: 'Dein Stand: A2' })).toBeVisible();
+  await expect(s.getByText('letztes Mal A1')).toHaveCount(4);
+  await expect(s.getByRole('table')).toContainText('A1');
+  await s.waitForTimeout(600);
+  await s.reload();
+  await expect(s.getByRole('heading', { name: 'Dein Stand: A2' })).toBeVisible();
+});
+
+test('Der Hörtext im Standtest läuft höchstens zweimal', async ({ page: s }) => {
+  await anfangen(s);
+  await gehe(s, 'standtest/los');
+  while (!(await s.getByRole('heading', { name: /^Hören/ }).count())) await s.getByRole('button', { name: 'Weiß ich nicht' }).click();
+  await s.getByRole('button', { name: 'Abspielen' }).click();
+  await s.getByRole('button', { name: 'Noch einmal hören' }).click({ timeout: 40_000 });
+  await expect(s.getByRole('button', { name: 'Zweimal gehört' })).toBeDisabled({ timeout: 40_000 });
+  await s.getByRole('button', { name: /Bereich überspringen/ }).click();
+  await expect(s.getByRole('heading', { name: /^Lesen/ })).toBeVisible();
 });
 
 test('Aufnahmen spielen ab', async ({ page: s }) => {

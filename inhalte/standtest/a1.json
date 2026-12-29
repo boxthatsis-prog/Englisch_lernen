@@ -1,0 +1,294 @@
+[
+  {
+    "hoeren": {
+      "titel": "Nachricht auf dem Handy",
+      "zeilen": [
+        {
+          "wer": "grace",
+          "en": "Hi Tom, this is Grace. I'm at the supermarket. We need milk and bread, but we've got eggs at home. Can you buy some apples? The shop here hasn't got any good ones. I'm home at half past six. See you later!"
+        }
+      ],
+      "fragen": [
+        {
+          "frage": "Wo ist Grace gerade?",
+          "optionen": [
+            "bei der Arbeit",
+            "zu Hause",
+            "im Supermarkt"
+          ],
+          "richtig": 2
+        },
+        {
+          "frage": "Was soll Tom kaufen?",
+          "optionen": [
+            "Äpfel",
+            "Milch",
+            "Eier"
+          ],
+          "richtig": 0
+        },
+        {
+          "frage": "Was ist zu Hause schon da?",
+          "optionen": [
+            "Brot",
+            "Eier",
+            "Äpfel"
+          ],
+          "richtig": 1
+        },
+        {
+          "frage": "Wann ist Grace zu Hause?",
+          "optionen": [
+            "um sechs Uhr",
+            "um halb sieben",
+            "um halb sechs"
+          ],
+          "richtig": 1
+        }
+      ]
+    },
+    "lesen": {
+      "titel": "A new neighbour",
+      "art": "Zettel im Briefkasten",
+      "absaetze": [
+        "Hi Ben, I'm Laura, your new neighbour. I live in flat 8 with my husband and our two sons. We're from Canada.",
+        "I work in a hospital and I often work at night, so I sleep in the morning. Please don't play loud music before twelve o'clock.",
+        "On Sunday we're having coffee and cake in the garden at three. Would you like to come? Laura"
+      ],
+      "fragen": [
+        {
+          "frage": "Woher kommt Laura?",
+          "optionen": [
+            "aus England",
+            "aus Irland",
+            "aus Kanada"
+          ],
+          "richtig": 2
+        },
+        {
+          "frage": "Wann schläft Laura oft?",
+          "optionen": [
+            "am Nachmittag",
+            "am Abend",
+            "am Morgen"
+          ],
+          "richtig": 2
+        },
+        {
+          "frage": "Worum bittet sie Ben?",
+          "optionen": [
+            "vormittags keine laute Musik zu spielen",
+            "ihr beim Umzug zu helfen",
+            "auf ihre Söhne aufzupassen"
+          ],
+          "richtig": 0
+        },
+        {
+          "frage": "Was gibt es am Sonntag?",
+          "optionen": [
+            "ein Konzert im Krankenhaus",
+            "Kaffee und Kuchen im Garten",
+            "ein Abendessen in Wohnung 8"
+          ],
+          "richtig": 1
+        }
+      ]
+    },
+    "schreiben": [
+      {
+        "de": "Mein Bruder arbeitet in Berlin.",
+        "satz": "My brother ___ in Berlin.",
+        "loesungen": [
+          "works"
+        ],
+        "kann": "über den Alltag sprechen, mit dem s bei he und she"
+      },
+      {
+        "de": "Hast du einen Hund?",
+        "satz": "___ a dog?",
+        "loesungen": [
+          "Do you have",
+          "Have you got"
+        ],
+        "kann": "Fragen mit do und have got stellen"
+      },
+      {
+        "de": "Es gibt keine Milch.",
+        "satz": "There ___ any milk.",
+        "loesungen": [
+          "isn't",
+          "is not"
+        ],
+        "kann": "sagen, was es nicht gibt"
+      },
+      {
+        "de": "Ich war gestern müde.",
+        "satz": "I ___ yesterday.",
+        "loesungen": [
+          "was tired"
+        ],
+        "kann": "sagen, wie es gestern war"
+      }
+    ]
+  },
+  {
+    "hoeren": {
+      "titel": "Im Café",
+      "zeilen": [
+        {
+          "wer": "frau",
+          "en": "Good morning! What would you like?"
+        },
+        {
+          "wer": "mann",
+          "en": "A cup of tea and a cheese sandwich, please."
+        },
+        {
+          "wer": "frau",
+          "en": "Sorry, we haven't got any cheese today. We've got egg or chicken."
+        },
+        {
+          "wer": "mann",
+          "en": "Chicken, please. How much is that?"
+        },
+        {
+          "wer": "frau",
+          "en": "That's six pounds forty."
+        },
+        {
+          "wer": "mann",
+          "en": "Here you are. Is there a toilet here?"
+        },
+        {
+          "wer": "frau",
+          "en": "Yes, it's upstairs, next to the window."
+        }
+      ],
+      "fragen": [
+        {
+          "frage": "Was trinkt der Mann?",
+          "optionen": [
+            "Wasser",
+            "Tee",
+            "Kaffee"
+          ],
+          "richtig": 1
+        },
+        {
+          "frage": "Was gibt es heute nicht?",
+          "optionen": [
+            "Hähnchen",
+            "Ei",
+            "Käse"
+          ],
+          "richtig": 2
+        },
+        {
+          "frage": "Was kostet es zusammen?",
+          "optionen": [
+            "6,40 £",
+            "4,60 £",
+            "6,14 £"
+          ],
+          "richtig": 0
+        },
+        {
+          "frage": "Wo ist die Toilette?",
+          "optionen": [
+            "oben",
+            "draußen",
+            "unten"
+          ],
+          "richtig": 0
+        }
+      ]
+    },
+    "lesen": {
+      "titel": "Swimming for beginners",
+      "art": "Aushang",
+      "absaetze": [
+        "Can't you swim? That's no problem! Our teacher Maria helps you.",
+        "The lessons are on Tuesdays and Thursdays from seven to eight in the evening. One lesson costs £9. Children can't come to this course, but there's a children's course on Saturdays.",
+        "Please bring a towel. You can find us behind the train station. There isn't a car park, so please come by bus or by bike."
+      ],
+      "fragen": [
+        {
+          "frage": "Für wen ist der Kurs am Dienstag?",
+          "optionen": [
+            "für Kinder, die nicht schwimmen können",
+            "für Erwachsene, die nicht schwimmen können",
+            "für Erwachsene, die gut schwimmen"
+          ],
+          "richtig": 1
+        },
+        {
+          "frage": "Zu welcher Tageszeit ist der Kurs?",
+          "optionen": [
+            "abends",
+            "morgens",
+            "nachmittags"
+          ],
+          "richtig": 0
+        },
+        {
+          "frage": "Was soll man mitbringen?",
+          "optionen": [
+            "etwas zu trinken",
+            "einen Ausweis",
+            "ein Handtuch"
+          ],
+          "richtig": 2
+        },
+        {
+          "frage": "Wo findet der Kurs statt?",
+          "optionen": [
+            "hinter dem Bahnhof",
+            "in einer Schule",
+            "neben dem Parkplatz"
+          ],
+          "richtig": 0
+        }
+      ]
+    },
+    "schreiben": [
+      {
+        "de": "Meine Schwester wohnt in London.",
+        "satz": "My sister ___ in London.",
+        "loesungen": [
+          "lives"
+        ],
+        "kann": "über den Alltag sprechen, mit dem s bei he und she"
+      },
+      {
+        "de": "Wie viel kostet das?",
+        "satz": "How ___?",
+        "loesungen": [
+          "much is it",
+          "much is that",
+          "much is this",
+          "much does it cost",
+          "much does that cost",
+          "much does this cost"
+        ],
+        "kann": "nach dem Preis fragen"
+      },
+      {
+        "de": "Ich koche gerade.",
+        "satz": "I ___ at the moment.",
+        "loesungen": [
+          "am cooking",
+          "'m cooking"
+        ],
+        "kann": "sagen, was gerade passiert"
+      },
+      {
+        "de": "Wir sind gestern ins Kino gegangen.",
+        "satz": "We ___ the cinema yesterday.",
+        "loesungen": [
+          "went to"
+        ],
+        "kann": "von gestern und früher erzählen"
+      }
+    ]
+  }
+]

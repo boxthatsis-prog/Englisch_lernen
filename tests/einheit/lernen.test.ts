@@ -5,6 +5,7 @@ import { aktuelleLektion } from '../../src/kern/kurs.ts';
 import { antworten, beginnen, empfehlung } from '../../src/kern/einstufung.ts';
 import { dochRichtig, eigeneListe, fehlerId, fehlerMerken, schrittAbschliessen, verbuchen, versuchVerbuchen, wortLoeschen, wortMerken, type Versuch } from '../../src/kern/lernen.ts';
 import { leererStand, serie, standSchema, stufenPunkte, tagPlus, tagSumme, zusammenfuehren, type Stand } from '../../src/kern/stand.ts';
+import { auswerten, blockBeantwortet, frageBeantwortet, laufBeginnen, testverlauf, ueberspringen, type Bereich, type Lauf } from '../../src/kern/standtest.ts';
 import { ausFehler, ausUebung, nochmal, ohneSprechen, testRunde, wortAufgabe, woerterRunde, type Aufgabe } from '../../src/kern/uebungen.ts';
 import { abfrage, benoten, faellige, neueKarte, sitzt } from '../../src/kern/wiederholung.ts';
 import { alleLektionen, einstufungsFragen, lektion, wuerfel } from './hilfe.ts';
@@ -76,6 +77,47 @@ describe('Einstufung', () => {
     expect(empfehlung(lauf((s) => STUFEN.indexOf(s as 'a1') <= STUFEN.indexOf(bis as 'a1')).e)).toBe(start);
   });
   it('kommt auch bei Alleskönnern zum Ende', () => expect(lauf(() => true).e.fertig).toBe(true));
+});
+
+describe('Standtest', () => {
+  const fragen = einstufungsFragen();
+  /** Jemand, der in jedem Bereich alle Stufen bis zu einer Grenze beherrscht (0 = keine, 5 = alle) */
+  const lauf = (kann: Record<Bereich, number>, ohneTon = false): Lauf => {
+    let l = laufBeginnen(fragen, 0, JETZT, wuerfel());
+    for (let n = 0; !l.fertig && n < 80; n++) {
+      const weiss = (s: string) => STUFEN.indexOf(s as 'a1') < kann[l.bereich];
+      l = l.bereich === 'sprache' ? frageBeantwortet(l, weiss(l.sprache.stufe), fragen, wuerfel(n)) : ohneTon && l.bereich === 'hoeren' ? ueberspringen(l) : blockBeantwortet(l, weiss(l.stufe) ? 4 : 1, weiss(l.stufe) ? [] : ['etwas']);
+    }
+    return l;
+  };
+  const namen = ['', ...STUFEN];
+  it('findet in jedem Bereich die Grenze, egal wie weit die Bereiche auseinanderliegen', () => {
+    for (let a = 0; a <= 5; a++) for (let b = 0; b <= 5; b++) for (let c = 0; c <= 5; c++) {
+      const l = lauf({ sprache: a, hoeren: b, lesen: c, schreiben: a });
+      const t = auswerten(l, JETZT);
+      expect([l.fertig, t.sprache, t.hoeren, t.lesen, t.schreiben]).toEqual([true, namen[a], namen[b], namen[c], namen[a]]);
+      expect(t.gesamt).toBe(namen[[a, b, c, a].sort()[1]!]);
+      expect(t.einstieg).toMatch(/^(a1|a2|b1|b2|bu)-(01|05|07)$/);
+    }
+  });
+  it('dauert bei gleichmäßigem Können 15 bis 51 Antworten', () => expect([0, 1, 2, 3, 4, 5].map((n) => lauf({ sprache: n, hoeren: n, lesen: n, schreiben: n }).gestellt)).toEqual([15, 33, 39, 45, 51, 42]));
+  it('steigt nie über einer Grammatik ein, die noch nicht sitzt', () => {
+    expect(auswerten(lauf({ sprache: 0, hoeren: 3, lesen: 3, schreiben: 3 })).einstieg).toBe('a1-01');
+    expect(auswerten(lauf({ sprache: 4, hoeren: 1, lesen: 1, schreiben: 1 })).einstieg).toBe('a2-01');
+  });
+  it('kommt ohne Ton aus', () => expect(auswerten(lauf({ sprache: 2, hoeren: 0, lesen: 2, schreiben: 3 }, true))).toMatchObject({ hoeren: 'aus', gesamt: 'a2' }));
+  it('bleibt beim Abgleich erhalten, und alte Sicherungen lassen sich noch lesen', () => {
+    const [x, y] = [auswerten(lauf({ sprache: 1, hoeren: 1, lesen: 1, schreiben: 1 }), JETZT), auswerten(lauf({ sprache: 2, hoeren: 2, lesen: 2, schreiben: 2 }), JETZT + TAG)];
+    const s = zusammenfuehren({ ...leererStand(), standtests: { [x.zeit]: x } }, { ...leererStand(), standtests: { [y.zeit]: y } });
+    expect(testverlauf(standSchema.parse(JSON.parse(JSON.stringify(s))).standtests)).toEqual([y, x]);
+    const { standtests: _, ...alt } = leererStand();
+    expect(standSchema.parse(alt).standtests).toEqual({});
+  });
+  it('ein neu gewählter Einstieg geht vor die zuletzt offene Lektion', () => {
+    const s = schrittAbschliessen(leererStand(), 'a1-01', 'dialog', 100, JETZT);
+    expect(aktuelleLektion(s)).toBe('a1-01');
+    expect(aktuelleLektion({ ...s, profil: { ...s.profil, start: 'b1-01', eingestuft: JETZT + 1 } })).toBe('b1-01');
+  });
 });
 
 describe('Übungen aus dem Kurs', () => {

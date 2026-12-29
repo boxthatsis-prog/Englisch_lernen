@@ -86,6 +86,7 @@ def laute(t, brit, satz=None):
 
 def clips(l):
     """Alles, was in einer Lektion zu hören ist: (Text, Stimme, Beispielsatz für mehrdeutige Wörter)"""
+    if 'standtest' in l: return list(dict.fromkeys((z['en'], z['wer'], None) for x in l['standtest'] for z in x['hoeren']['zeilen']))
     aus = []
     dazu = lambda t, s, satz=None: aus.append((t, s, satz))
     for i, w in enumerate(l['woerter']):
@@ -110,6 +111,7 @@ def clips(l):
 def lektionen():
     for f in sorted(glob.glob(os.path.join(HIER, 'inhalte', '*', '[0-9][0-9].json'))):
         l = json.load(open(f, encoding='utf8')); yield f"{l['stufe']}-{l['nr']:02d}", l
+    for s in TEMPO: yield f'test-{s}', {'stufe': s, 'standtest': json.load(open(os.path.join(HIER, 'inhalte', 'standtest', s + '.json'), encoding='utf8'))}
 
 def name(text, stimme, tempo, ph): return hashlib.sha1(f'{text}|{stimme}|{tempo}|{ph}'.encode()).hexdigest()
 
@@ -189,12 +191,12 @@ def packen(nur=()):
             s = STIMMEN[wer]; t = TEMPO[l['stufe']]
             m = open(os.path.join(LAGER, name(text, s, t, laute(text, s[0] == 'b', satz)) + '.mp3'), 'rb').read()
             v.append([text, wer, len(daten), len(m)]); daten += m
-        saetze = {}
-        for t in dict.fromkeys([w['en'] for w in l['woerter']] + [w['satz'] for w in l['woerter']] + [z['en'] for z in l['dialog']['zeilen']] + l['aussprache']['saetze'] + [x for p in l['aussprache'].get('paare', []) for x in p]):
+        saetze = {}; schrift = {}
+        for t in () if 'standtest' in l else dict.fromkeys([w['en'] for w in l['woerter']] + [w['satz'] for w in l['woerter']] + [z['en'] for z in l['dialog']['zeilen']] + l['aussprache']['saetze'] + [x for p in l['aussprache'].get('paare', []) for x in p]):
             satz = next((w['satz'] for w in l['woerter'] if w['en'] == t), None)
             if satz and t.lower() in MEHRDEUTIG: saetze[t] = [[t, ' '.join(arpabet(laute(t, False, satz)))]]
             else: saetze[t] = [[w, ' '.join(arpabet(p))] for w, p in lautworte(t, False)]
-        schrift = {w['en']: ipa(laute(w['en'], True, w['satz'])) for w in l['woerter']}
+        if 'standtest' not in l: schrift = {w['en']: ipa(laute(w['en'], True, w['satz'])) for w in l['woerter']}
         open(os.path.join(ZIEL, lid + '.mp3'), 'wb').write(daten)
         json.dump({'clips': v, 'laute': saetze, 'ipa': schrift}, open(os.path.join(ZIEL, lid + '.json'), 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
         gesamt += len(daten); print(lid, len(v), 'Aufnahmen', round(len(daten) / 1e6, 2), 'MB', flush=True)

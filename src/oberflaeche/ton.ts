@@ -24,7 +24,7 @@ const basis = new URL('ton/', document.baseURI);
 export function verzeichnis(lektion: string): Promise<Verzeichnis | null> {
   let v = verzeichnisse.get(lektion);
   if (!v) {
-    v = /^(a1|a2|b1|b2|bu)-\d\d$/.test(lektion) ? fetch(new URL(`${lektion}.json`, basis)).then((r) => (r.ok ? (r.json() as Promise<Verzeichnis>) : null)).catch(() => null) : Promise.resolve(null);
+    v = /^((a1|a2|b1|b2|bu)-\d\d|test-(a1|a2|b1|b2|bu))$/.test(lektion) ? fetch(new URL(`${lektion}.json`, basis)).then((r) => (r.ok ? (r.json() as Promise<Verzeichnis>) : null)).catch(() => null) : Promise.resolve(null);
     void v.then((x) => x ?? verzeichnisse.delete(lektion));
     verzeichnisse.set(lektion, v);
   }

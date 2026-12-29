@@ -20,7 +20,7 @@ export const profilSchema = z.object({
   ziel: z.string().max(300),
   beruf: z.string().max(120),
   minuten: zahl,
-  /** Lektion, ab der es losgeht */
+  /** Lektion, ab der es losgeht, und wann sie gewählt wurde */
   start: z.string(),
   eingestuft: zahl,
   geaendert: zahl,
@@ -34,6 +34,10 @@ export type Eigenes = z.infer<typeof eigenes>;
 const text = z.object({ lektion: z.string(), auftrag: z.string(), text: z.string(), rueckmeldung: z.string(), zeit: zahl });
 export type Schreibtext = z.infer<typeof text>;
 
+const erreicht = z.enum(['', 'aus', 'a1', 'a2', 'b1', 'b2', 'bu']);
+const standtest = z.object({ zeit: zahl, fassung: zahl, sprache: erreicht, hoeren: erreicht, lesen: erreicht, schreiben: erreicht, gesamt: z.enum(['', 'a1', 'a2', 'b1', 'b2', 'bu']), einstieg: z.string(), schwach: z.array(z.string()) });
+export type Standtest = z.infer<typeof standtest>;
+
 export const standSchema = z.object({
   version: z.literal(1),
   profil: profilSchema,
@@ -46,10 +50,12 @@ export const standSchema = z.object({
   fehler: z.record(z.string(), fehler),
   eigene: z.record(z.string(), eigenes),
   texte: z.record(z.string(), text),
+  /** Schlüssel: Zeitpunkt. Ältere Sicherungen kennen den Standtest noch nicht. */
+  standtests: z.record(z.string(), standtest).default({}),
 });
 export type Stand = z.infer<typeof standSchema>;
 
-export const leererStand = (): Stand => ({ version: 1, profil: { name: '', ziel: '', beruf: '', minuten: 15, start: '', eingestuft: 0, geaendert: 0 }, karten: {}, schritte: {}, tage: {}, fehler: {}, eigene: {}, texte: {} });
+export const leererStand = (): Stand => ({ version: 1, profil: { name: '', ziel: '', beruf: '', minuten: 15, start: '', eingestuft: 0, geaendert: 0 }, karten: {}, schritte: {}, tage: {}, fehler: {}, eigene: {}, texte: {}, standtests: {} });
 
 const vereint = <T>(a: Record<string, T>, b: Record<string, T>, beide: (x: T, y: T) => T): Record<string, T> => {
   const r = { ...a };
@@ -72,6 +78,7 @@ export function zusammenfuehren(a: Stand, b: Stand): Stand {
     fehler: vereint<Fehler>(a.fehler, b.fehler, (x, y) => ({ ...(y.zeit > x.zeit ? y : x), erledigt: Math.max(x.erledigt, y.erledigt) })),
     eigene: vereint<Eigenes>(a.eigene, b.eigene, (x, y) => ({ ...(y.zeit > x.zeit ? y : x), geloescht: Math.max(x.geloescht, y.geloescht) })),
     texte: vereint<Schreibtext>(a.texte, b.texte, (x, y) => (y.zeit > x.zeit ? y : x)),
+    standtests: { ...a.standtests, ...b.standtests },
   };
 }
 

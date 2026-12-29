@@ -108,3 +108,15 @@ export const einstufungSchema = z.array(z.strictObject({ frage: text, optionen: 
 export type EinstufungsFrage = z.infer<typeof einstufungSchema>[number];
 
 export const lektionId = (l: { stufe: StufeId; nr: number }): string => `${l.stufe}-${String(l.nr).padStart(2, '0')}`;
+
+/** Standtest: je Stufe zwei Fassungen, jede mit einem Hörtext, einem Lesetext und vier Sätzen zum Ergänzen */
+export const standtestSchema = z
+  .array(
+    z.strictObject({
+      hoeren: z.strictObject({ titel: text, zeilen: z.array(z.strictObject({ wer: figur, en: text })).min(1).max(10), fragen: z.array(frageSchema).length(4) }),
+      lesen: z.strictObject({ titel: text, art: text, absaetze: z.array(text).min(2).max(5), fragen: z.array(frageSchema).length(4) }),
+      schreiben: z.array(z.strictObject({ de: text, satz: text, loesungen: z.array(text).min(1), kann: text })).length(4),
+    }),
+  )
+  .length(2);
+export type Fassung = z.infer<typeof standtestSchema>[number];

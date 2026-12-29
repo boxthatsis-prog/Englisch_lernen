@@ -2,10 +2,11 @@ import { useEffect, useRef, useState } from 'react';
 import { STUFEN } from '../../kern/inhalt.ts';
 import { LEKTIONEN, STUFEN_NAMEN, stufeVon } from '../../kern/kurs.ts';
 import { lektionFertig, punkteGesamt, serie, stufenPunkte, tagPlus, tagSumme, tagVon, type Stand } from '../../kern/stand.ts';
+import { testverlauf } from '../../kern/standtest.ts';
 import { sitzt } from '../../kern/wiederholung.ts';
 import { PLAN } from '../inhalte.ts';
 import { useStand } from '../zustand.ts';
-import { Kopf, linie, Marke } from '../teile/teile.tsx';
+import { gehe, Knopf, Kopf, linie, Marke } from '../teile/teile.tsx';
 
 const dauer = (s: number): string => (s < 3600 ? `${Math.round(s / 60)} min` : `${Math.floor(s / 3600)} h ${Math.round((s % 3600) / 60)} min`);
 
@@ -18,6 +19,7 @@ export function Fortschritt() {
   const tage = Object.keys(s.tage);
   const zeit = tage.reduce((n, t) => n + tagSumme(s, t).sekunden, 0);
   const punkte = punkteGesamt(s);
+  const test = testverlauf(s.standtests)[0];
   const p = stufenPunkte(punkte);
   const texte = Object.entries(s.texte).sort(([, a], [, b]) => b.zeit - a.zeit);
   // Eigene Wörter gehören nicht zu den 1500 des Kurses.
@@ -31,6 +33,7 @@ export function Fortschritt() {
         <div><dt>Lektionen bestanden</dt><dd>{bestanden.length}</dd><dd className="dazu">von {LEKTIONEN.length}</dd></div>
         <div><dt>Punkte</dt><dd>{punkte.toLocaleString('de-DE')}</dd><dd className="dazu">Rang {p.stufe}, noch {p.bis - punkte} bis Rang {p.stufe + 1}</dd></div>
       </dl>
+      <section><h2>Dein Stand</h2><div className="reihe"><p>{test ? <>Im Standtest vom {new Date(test.zeit).toLocaleDateString('de-DE')}: <strong>{test.gesamt ? STUFEN_NAMEN[test.gesamt].kurz : 'noch vor A1'}</strong></> : 'Du hast noch keinen Standtest gemacht.'}</p><Knopf onClick={() => gehe('standtest')}>{test ? 'Ergebnis ansehen' : 'Zum Standtest'}</Knopf></div></section>
       <Zeitbild s={s} />
       <section>
         <h2>Wörter</h2>

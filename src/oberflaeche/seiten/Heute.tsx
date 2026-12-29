@@ -1,5 +1,6 @@
 import { SCHRITTE, serie, tagSumme, tagVon, type Schritt } from '../../kern/stand.ts';
 import { aktuelleLektion, naechsterSchritt, STUFEN_NAMEN, stufeVon } from '../../kern/kurs.ts';
+import { testverlauf } from '../../kern/standtest.ts';
 import { faellige } from '../../kern/wiederholung.ts';
 import { schrittFertig } from '../../kern/stand.ts';
 import { PLAN } from '../inhalte.ts';
@@ -22,6 +23,9 @@ export function Heute() {
     { name: 'Wörter wiederholen', dazu: offen ? `${offen} ${offen === 1 ? 'Wort ist' : 'Wörter sind'} dran` : 'Gerade nichts fällig', weg: 'ueben/wiederholen', symbol: 'karten', fertig: !offen },
     ...SCHRITTE.slice(SCHRITTE.indexOf(schritt), SCHRITTE.indexOf(schritt) + 3).map((x: Schritt) => ({ name: SCHRITT_NAMEN[x].name, dazu: SCHRITT_NAMEN[x].dazu, weg: `lektion/${id}/${x}`, symbol: SCHRITT_NAMEN[x].symbol, fertig: schrittFertig(s, id, x) })),
   ];
+  // Angeboten wird der Standtest, solange es keinen gibt und dann wieder nach sechs Wochen.
+  const letzter = testverlauf(s.standtests)[0]?.zeit;
+  if (!letzter || Date.now() - letzter > 42 * 86_400_000) fahrplan.push({ name: letzter ? 'Standtest wiederholen' : 'Standtest', dazu: letzter ? 'Sieh nach, was sich verbessert hat' : 'Auf welchem Stand bist du?', weg: 'standtest', symbol: 'suche' });
   const stunde = new Date().getHours();
   return (
     <div className="seite heute">

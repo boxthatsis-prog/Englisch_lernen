@@ -5,7 +5,7 @@ import { anfangen, gehe, kiEinrichten, kiNachstellen } from './hilfe.ts';
 /* Bedienbar für alle: Kontraste, Beschriftungen und Aufbau nach WCAG 2.2 AA, geprüft mit axe in Hell und Dunkel, und nichts ragt aus dem Bild. */
 
 const axe = createRequire(import.meta.url).resolve('axe-core/axe.min.js');
-const SEITEN = ['heute', 'kurs/a1', 'kurs/b1', 'kurs/bu', 'lektion/a1-01', 'lektion/b2-03', 'lektion/a1-01/woerter', 'lektion/a1-01/dialog', 'lektion/a1-01/grammatik', 'lektion/a2-02/grammatik', 'lektion/a1-01/lesen', 'lektion/a1-01/aussprache', 'lektion/a1-01/schreiben', 'ueben', 'ueben/fehler', 'ueben/wortschatz', 'lehrer', 'fortschritt', 'einstellungen', 'mehr'];
+const SEITEN = ['heute', 'standtest', 'standtest/los', 'kurs/a1', 'kurs/b1', 'kurs/bu', 'lektion/a1-01', 'lektion/b2-03', 'lektion/a1-01/woerter', 'lektion/a1-01/dialog', 'lektion/a1-01/grammatik', 'lektion/a2-02/grammatik', 'lektion/a1-01/lesen', 'lektion/a1-01/aussprache', 'lektion/a1-01/schreiben', 'ueben', 'ueben/fehler', 'ueben/wortschatz', 'lehrer', 'fortschritt', 'einstellungen', 'mehr'];
 
 for (const farben of ['light', 'dark'] as const)
   test(`Alle Seiten in ${farben === 'light' ? 'Hell' : 'Dunkel'}`, async ({ page: s }) => {

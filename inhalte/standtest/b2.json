@@ -1,0 +1,317 @@
+[
+  {
+    "hoeren": {
+      "titel": "Die Umfrage",
+      "zeilen": [
+        {
+          "wer": "grace",
+          "en": "You look worried, Jack. Is it the survey?"
+        },
+        {
+          "wer": "jack",
+          "en": "Yes. At first glance, the results look brilliant. Ninety per cent of our customers say they're satisfied."
+        },
+        {
+          "wer": "grace",
+          "en": "But?"
+        },
+        {
+          "wer": "jack",
+          "en": "But only one in twenty actually replied. I suspect that the unhappy ones didn't even bother to open the email."
+        },
+        {
+          "wer": "grace",
+          "en": "So the figure is practically worthless?"
+        },
+        {
+          "wer": "jack",
+          "en": "I wouldn't go that far. It's just that we shouldn't build the whole campaign on it. What I'd rather do is ring fifty people who cancelled last year."
+        },
+        {
+          "wer": "grace",
+          "en": "The board won't be thrilled. They've already seen the ninety per cent."
+        },
+        {
+          "wer": "jack",
+          "en": "That's precisely what bothers me. Had they asked me beforehand, I'd have told them to wait."
+        }
+      ],
+      "fragen": [
+        {
+          "frage": "Was stört Jack an den Ergebnissen?",
+          "optionen": [
+            "Die Fragen waren unklar.",
+            "Viele Kunden sind unzufrieden.",
+            "Nur wenige haben geantwortet."
+          ],
+          "richtig": 2
+        },
+        {
+          "frage": "Was hält er von der Zahl?",
+          "optionen": [
+            "Sie ist völlig wertlos.",
+            "Sie ist absolut verlässlich.",
+            "Sie ist nur begrenzt brauchbar."
+          ],
+          "richtig": 2
+        },
+        {
+          "frage": "Was würde er am liebsten tun?",
+          "optionen": [
+            "die Kampagne sofort starten",
+            "frühere Kunden anrufen",
+            "die Umfrage noch einmal verschicken"
+          ],
+          "richtig": 1
+        },
+        {
+          "frage": "Was macht die Sache mit dem Vorstand schwierig?",
+          "optionen": [
+            "Er kennt die Zahl bereits.",
+            "Er hat das Budget gekürzt.",
+            "Er wollte keine Umfrage."
+          ],
+          "richtig": 0
+        }
+      ]
+    },
+    "lesen": {
+      "titel": "Six glass boxes",
+      "art": "Meinungsartikel",
+      "absaetze": [
+        "Open-plan offices were supposed to make us talk to each other. Remove the walls, the argument went, and ideas will flow. It sounds convincing, which may be why so few companies bothered to check.",
+        "When our firm moved into a single large room last spring, I kept a diary. In the first week, conversations doubled. By the fourth, most of my colleagues were wearing headphones, and people sitting three metres apart had started sending each other messages. It wasn't rudeness. With thirty listeners, even a harmless question feels like a speech.",
+        "Management, to be fair, noticed. Rather than admitting that the move had been a mistake, however, they installed six glass boxes “for focused work”. These were so popular that they had to be booked days in advance. In other words, we had rebuilt our old offices, only smaller and with a waiting list.",
+        "I'm not arguing for a return to long, dark corridors. Nevertheless, privacy isn't the enemy of cooperation; it may well be what makes it possible. We speak most freely when we can choose who is listening."
+      ],
+      "fragen": [
+        {
+          "frage": "Warum schrieben sich Leute Nachrichten, die nah beieinandersaßen?",
+          "optionen": [
+            "Die Leitung hatte Gespräche verboten.",
+            "Sie konnten sich nicht leiden.",
+            "Bei jedem Gespräch hörten alle mit."
+          ],
+          "richtig": 2
+        },
+        {
+          "frage": "Wie sieht der Text die Glaskabinen?",
+          "optionen": [
+            "als kleinere Ausgabe der alten Büros",
+            "als gelungene Lösung",
+            "als Kabinen, die niemand wollte"
+          ],
+          "richtig": 0
+        },
+        {
+          "frage": "Was wird der Leitung vorgeworfen?",
+          "optionen": [
+            "Sie bemerkte das Problem nicht.",
+            "Sie gab den Fehler nicht zu.",
+            "Sie wollte Geld sparen."
+          ],
+          "richtig": 1
+        },
+        {
+          "frage": "Was ist die Hauptaussage?",
+          "optionen": [
+            "Großraumbüros fördern den Austausch auf Dauer.",
+            "Wer sich zurückziehen kann, arbeitet besser zusammen.",
+            "Einzelbüros an langen Fluren sind die beste Lösung."
+          ],
+          "richtig": 1
+        }
+      ]
+    },
+    "schreiben": [
+      {
+        "de": "Wenn ich das gewusst hätte, wäre ich gekommen.",
+        "satz": "If I ___ that, I would have come.",
+        "loesungen": [
+          "had known",
+          "'d known"
+        ],
+        "kann": "sagen, was gewesen wäre, wenn"
+      },
+      {
+        "de": "Er muss den Schlüssel verloren haben.",
+        "satz": "He ___ the key.",
+        "loesungen": [
+          "must have lost",
+          "must've lost"
+        ],
+        "kann": "Vermutungen über Vergangenes äußern"
+      },
+      {
+        "de": "Trotz des Regens gingen wir spazieren.",
+        "satz": "___ the rain, we went for a walk.",
+        "loesungen": [
+          "Despite",
+          "In spite of"
+        ],
+        "kann": "Gegensätze mit despite ausdrücken"
+      },
+      {
+        "de": "Ich habe mir die Haare schneiden lassen.",
+        "satz": "I ___.",
+        "loesungen": [
+          "had my hair cut",
+          "have had my hair cut",
+          "'ve had my hair cut",
+          "got my hair cut"
+        ],
+        "kann": "sagen, dass man etwas machen lässt"
+      }
+    ]
+  },
+  {
+    "hoeren": {
+      "titel": "Ein Vortrag",
+      "zeilen": [
+        {
+          "wer": "tom",
+          "en": "Good evening, everyone. I was asked to talk about success, but I'd rather tell you how I nearly ruined a perfectly good company. In my second year, orders were pouring in, and I was convinced that growing quickly was the same as doing well. I hired twenty people in three months. What I failed to do was ask who would train them."
+        },
+        {
+          "wer": "tom",
+          "en": "Before long, our most experienced colleagues spent all day answering questions, and they were the first to leave. By the time I realised what was happening, we'd lost not just them but our two biggest clients. People often ask whether I regret it. Strangely enough, I don't. If I hadn't made that mistake with forty employees, I'd have made it with four hundred."
+        }
+      ],
+      "fragen": [
+        {
+          "frage": "Was hielt der Redner damals für Erfolg?",
+          "optionen": [
+            "schnelles Wachstum",
+            "zufriedene Kollegen",
+            "hohe Gewinne"
+          ],
+          "richtig": 0
+        },
+        {
+          "frage": "Was hatte er versäumt?",
+          "optionen": [
+            "genug Leute einzustellen",
+            "zu klären, wer die Neuen einarbeitet",
+            "neue Aufträge zu gewinnen"
+          ],
+          "richtig": 1
+        },
+        {
+          "frage": "Wer verließ die Firma als Erstes?",
+          "optionen": [
+            "die neuen Leute",
+            "die Leute mit dem höchsten Gehalt",
+            "die erfahrensten Leute"
+          ],
+          "richtig": 2
+        },
+        {
+          "frage": "Warum bereut er den Fehler nicht?",
+          "optionen": [
+            "Später wäre er größer ausgefallen.",
+            "Er war nicht daran schuld.",
+            "Er hat am Ende daran verdient."
+          ],
+          "richtig": 0
+        }
+      ]
+    },
+    "lesen": {
+      "titel": "The 7.42",
+      "art": "Reportage",
+      "absaetze": [
+        "For eleven years, Walter Finch wrote letters to the railway company complaining about the 7.42. Not once did he receive a reply that went beyond three polite sentences. He carried on regardless, always by hand, always on a Friday.",
+        "When a new head of customer service took over last autumn, she came across two thick folders. Most people would have thrown them away. She took them home for the weekend and realised that what she was holding was, in effect, the most accurate record of delays the company possessed. Its own computer system only counted trains that were more than ten minutes late. Walter had written down every single minute.",
+        "Having compared the letters with the timetable, her team found that the trouble almost always began at the same signal. Replacing it cost less than the company had spent on vouchers for angry passengers the year before.",
+        "Walter was invited to press the button on the day the new signal went into service. He came, shook hands and pointed out that the ceremony had started four minutes late."
+      ],
+      "fragen": [
+        {
+          "frage": "Wie reagierte die Bahn elf Jahre lang auf die Briefe?",
+          "optionen": [
+            "mit Gutscheinen",
+            "mit kurzen, höflichen Antworten",
+            "überhaupt nicht"
+          ],
+          "richtig": 1
+        },
+        {
+          "frage": "Was machte die Briefe so wertvoll?",
+          "optionen": [
+            "Sie enthielten einen Plan zur Lösung.",
+            "Viele Fahrgäste hatten unterschrieben.",
+            "Sie waren genauer als die Daten der Bahn."
+          ],
+          "richtig": 2
+        },
+        {
+          "frage": "Wo lag die Ursache der Verspätungen?",
+          "optionen": [
+            "an einem Signal",
+            "am Computersystem",
+            "am Fahrplan"
+          ],
+          "richtig": 0
+        },
+        {
+          "frage": "Was zeigt das Ende?",
+          "optionen": [
+            "Walter achtet weiter auf jede Minute.",
+            "Walter ist noch immer wütend auf die Leiterin.",
+            "Walter bereut seine Briefe."
+          ],
+          "richtig": 0
+        }
+      ]
+    },
+    "schreiben": [
+      {
+        "de": "Ich wünschte, ich hätte mehr gelernt.",
+        "satz": "I wish I ___ more.",
+        "loesungen": [
+          "had studied",
+          "had learned",
+          "had learnt",
+          "'d studied",
+          "'d learned",
+          "'d learnt"
+        ],
+        "kann": "sagen, was man bereut"
+      },
+      {
+        "de": "Du hättest mich anrufen sollen.",
+        "satz": "You ___ me.",
+        "loesungen": [
+          "should have called",
+          "should've called",
+          "should have phoned",
+          "should've phoned",
+          "should have rung",
+          "ought to have called"
+        ],
+        "kann": "sagen, was besser gewesen wäre"
+      },
+      {
+        "de": "Je früher wir anfangen, desto besser.",
+        "satz": "___ we start, the better.",
+        "loesungen": [
+          "The sooner",
+          "The earlier"
+        ],
+        "kann": "je und desto ausdrücken"
+      },
+      {
+        "de": "Es lohnt sich nicht, darüber zu streiten.",
+        "satz": "It's not worth ___ about it.",
+        "loesungen": [
+          "arguing",
+          "fighting",
+          "quarrelling",
+          "quarreling",
+          "having an argument"
+        ],
+        "kann": "feste Wendungen mit der ing-Form benutzen"
+      }
+    ]
+  }
+]

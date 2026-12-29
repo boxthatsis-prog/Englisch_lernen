@@ -43,7 +43,7 @@ function Lernen() {
         <label className="feld"><span>Wofür lernst du?</span><input defaultValue={profil.ziel} maxLength={300} onBlur={(e) => aendern({ ziel: e.target.value.trim() })} /></label>
         <label className="feld"><span>Beruf und Hobbys</span><input defaultValue={profil.beruf} maxLength={120} onBlur={(e) => aendern({ beruf: e.target.value.trim() })} /></label>
       </div>
-      <div className="reihe"><Knopf onClick={() => gehe('start')}>Einstufung oder Startlektion ändern</Knopf></div>
+      <div className="reihe"><Knopf onClick={() => gehe('standtest')}>Zum Standtest</Knopf><Knopf onClick={() => gehe('start')}>Startlektion ändern</Knopf></div>
     </Teil>
   );
 }

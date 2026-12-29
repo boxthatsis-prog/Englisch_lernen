@@ -79,6 +79,17 @@ Mittelwerte je Stufe. „Noch nicht dran“ zählt Wörter aus Dialog und Lesete
 
 Am höchsten ist der Anteil in der allerersten Lektion mit 24,1 %. Deshalb hat jede Dialogzeile eine Übersetzung, dazu bis B1 jeder Absatz der Lesetexte.
 
+## Standtest
+
+Vier Bereiche: Grammatik und Wortschatz, Hören, Lesen, Schreiben. Je Stufe acht Fragen zur Grammatik (sechs müssen stimmen) und in den anderen Bereichen Blöcke zu vier Aufgaben (drei müssen stimmen). Der Test geht Stufe für Stufe weiter, bis die Grenze gefunden ist.
+
+- Durchgerechnet für alle 216 Kombinationen aus drei unabhängigen Bereichen: Der Test findet bei fehlerfreien Antworten bis zur Grenze jedes Mal die richtige Stufe.
+- Länge bei gleichem Können in allen Bereichen: 15, 33, 39, 45, 51 und 42 Antworten (vor A1 bis Business).
+- Raten: Bei drei Antworten zur Wahl gelingen mit reinem Raten drei oder mehr von vier in 9 von 81 Fällen (11 %).
+- Aufnahmen: Eine Spracherkennung (Moonshine) hat alle 50 gegengehört, 28 von 974 Wörtern wichen ab (2,9 %), meist durch andere Schreibweise wie „90%“.
+
+Die Aufgaben hat eine KI geschrieben. Sie sind nicht an Lernenden mit bekanntem Niveau geeicht. Das Ergebnis ist deshalb eine Orientierung und kein Zeugnis.
+
 ## Nicht gemessen
 
 - Klang auf echten Handys, Kopfhörern und Mikrofonen

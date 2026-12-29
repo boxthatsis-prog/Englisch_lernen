@@ -1,0 +1,308 @@
+[
+  {
+    "hoeren": {
+      "titel": "Die neue Wohnung",
+      "zeilen": [
+        {
+          "wer": "jack",
+          "en": "So, have you decided about the flat?"
+        },
+        {
+          "wer": "mia",
+          "en": "Almost. I was about to sign, but then the landlord told me that the rent would go up in January."
+        },
+        {
+          "wer": "jack",
+          "en": "By how much?"
+        },
+        {
+          "wer": "mia",
+          "en": "Eighty pounds a month. I could afford it, but I'd have to stop saving for my course."
+        },
+        {
+          "wer": "jack",
+          "en": "If I were you, I'd ask him to keep the rent the same for a year. You're a reliable tenant."
+        },
+        {
+          "wer": "mia",
+          "en": "I thought about that. My sister suggested looking for a flatmate instead, but I've got used to living alone."
+        },
+        {
+          "wer": "jack",
+          "en": "Then talk to him first. The worst thing he can say is no."
+        },
+        {
+          "wer": "mia",
+          "en": "You're right. I'll call him tonight, before I look at anything else."
+        }
+      ],
+      "fragen": [
+        {
+          "frage": "Warum hat Mia noch nicht unterschrieben?",
+          "optionen": [
+            "Der Vermieter hat abgesagt.",
+            "Die Wohnung ist ihr zu klein.",
+            "Die Miete soll steigen."
+          ],
+          "richtig": 2
+        },
+        {
+          "frage": "Was müsste sie bei der höheren Miete aufgeben?",
+          "optionen": [
+            "ihre Arbeit",
+            "das Sparen für ihren Kurs",
+            "ihren nächsten Urlaub"
+          ],
+          "richtig": 1
+        },
+        {
+          "frage": "Was hat ihre Schwester vorgeschlagen?",
+          "optionen": [
+            "eine Mitbewohnerin oder einen Mitbewohner zu suchen",
+            "mit dem Vermieter zu verhandeln",
+            "aufs Land zu ziehen"
+          ],
+          "richtig": 0
+        },
+        {
+          "frage": "Was macht Mia als Nächstes?",
+          "optionen": [
+            "den Vermieter anrufen",
+            "den Vertrag unterschreiben",
+            "andere Wohnungen ansehen"
+          ],
+          "richtig": 0
+        }
+      ]
+    },
+    "lesen": {
+      "titel": "The shop that came back",
+      "art": "Zeitungsartikel",
+      "absaetze": [
+        "When the only shop in the village of Elmsby closed three years ago, most people simply drove to the next town. Older residents, however, depended on their neighbours for every pint of milk. “I felt like a child who has to ask for everything,” says Edith Moore, 84.",
+        "Then a group of villagers had an idea. They borrowed money, painted the old building themselves and opened a shop that is run by volunteers. Nobody is paid, except for one manager, who works part-time. Everyone else gives two hours a week.",
+        "At first, the plan nearly failed. Too many people offered to help on Saturdays, and hardly anyone wanted the early shift on weekdays. The problem was solved by accident: a bakery started delivering fresh rolls at half past six, and the first volunteer of the day was allowed to have breakfast for free.",
+        "Today the shop makes a small profit. It is spent on a minibus which takes people to the hospital. Edith, by the way, now works in the shop every Tuesday. “The other way round is much nicer,” she says."
+      ],
+      "fragen": [
+        {
+          "frage": "Was störte Edith Moore?",
+          "optionen": [
+            "dass alles teurer wurde",
+            "dass sie so weit fahren musste",
+            "dass sie ständig andere bitten musste"
+          ],
+          "richtig": 2
+        },
+        {
+          "frage": "Wer bekommt für die Arbeit im Laden Geld?",
+          "optionen": [
+            "alle, die dort helfen",
+            "nur die Person, die ihn leitet",
+            "niemand"
+          ],
+          "richtig": 1
+        },
+        {
+          "frage": "Warum gab es am Ende genug Leute für die frühe Schicht?",
+          "optionen": [
+            "Die Schicht wurde besser bezahlt.",
+            "Der Laden öffnete später.",
+            "Es gab ein kostenloses Frühstück."
+          ],
+          "richtig": 2
+        },
+        {
+          "frage": "Wofür wird der Gewinn ausgegeben?",
+          "optionen": [
+            "für einen Kleinbus",
+            "für ein neues Gebäude",
+            "für die Helfer"
+          ],
+          "richtig": 0
+        }
+      ]
+    },
+    "schreiben": [
+      {
+        "de": "Wenn ich mehr Zeit hätte, würde ich Spanisch lernen.",
+        "satz": "If I ___ more time, I would learn Spanish.",
+        "loesungen": [
+          "had"
+        ],
+        "kann": "sagen, was wäre, wenn"
+      },
+      {
+        "de": "Das Haus wurde 1920 gebaut.",
+        "satz": "The house ___ in 1920.",
+        "loesungen": [
+          "was built"
+        ],
+        "kann": "das Passiv benutzen"
+      },
+      {
+        "de": "Ich wohne seit fünf Jahren hier.",
+        "satz": "I ___ here for five years.",
+        "loesungen": [
+          "have lived",
+          "'ve lived",
+          "have been living",
+          "'ve been living"
+        ],
+        "kann": "sagen, seit wann etwas so ist"
+      },
+      {
+        "de": "Er hat vor zwei Jahren mit dem Rauchen aufgehört.",
+        "satz": "He ___ two years ago.",
+        "loesungen": [
+          "stopped smoking",
+          "quit smoking",
+          "gave up smoking"
+        ],
+        "kann": "nach Verben wie stop die richtige Form setzen"
+      }
+    ]
+  },
+  {
+    "hoeren": {
+      "titel": "Nachrichten aus der Stadt",
+      "zeilen": [
+        {
+          "wer": "priya",
+          "en": "And now some local news. The open-air concert in Castle Park, which was planned for this evening, has been moved to the town hall because of strong winds. Tickets are still valid, but there are fewer seats, so the organisers advise visitors to arrive at least an hour early. If you can't get in, you'll get your money back."
+        },
+        {
+          "wer": "priya",
+          "en": "Meanwhile, the library in Queen Street, which has been closed since last summer, will finally reopen on Monday. The roof has been repaired, and a café has been added on the ground floor. Visitors used to complain about the heating, and the director admits that it still isn't perfect. She recommends bringing a jumper."
+        }
+      ],
+      "fragen": [
+        {
+          "frage": "Warum findet das Konzert an einem anderen Ort statt?",
+          "optionen": [
+            "wegen des starken Windes",
+            "weil zu wenige Karten verkauft wurden",
+            "wegen Bauarbeiten"
+          ],
+          "richtig": 0
+        },
+        {
+          "frage": "Was wird den Besuchern geraten?",
+          "optionen": [
+            "lieber zu Hause zu bleiben",
+            "neue Karten zu kaufen",
+            "mindestens eine Stunde früher zu kommen"
+          ],
+          "richtig": 2
+        },
+        {
+          "frage": "Was ist in der Bücherei neu?",
+          "optionen": [
+            "ein Lesesaal",
+            "ein Café",
+            "eine Heizung"
+          ],
+          "richtig": 1
+        },
+        {
+          "frage": "Welches Problem hat die Bücherei immer noch?",
+          "optionen": [
+            "Es ist nicht richtig warm.",
+            "Es regnet durchs Dach.",
+            "Es ist zu laut."
+          ],
+          "richtig": 0
+        }
+      ]
+    },
+    "lesen": {
+      "titel": "Three hours on the stairs",
+      "art": "Erfahrungsbericht",
+      "absaetze": [
+        "I had always believed that I was bad at languages. At school, I was so afraid of making mistakes that I hardly ever spoke. When my company sent me to Lisbon for six months, I hadn't said a word of Portuguese in my life.",
+        "For the first few weeks, I used English everywhere. Then my neighbour, a retired fisherman called Rui, locked himself out. He spoke no English at all. We spent three hours on the stairs, and by the time the locksmith arrived, I knew the words for key, door and idiot.",
+        "After that, we met every Thursday. Rui never corrected me unless he really couldn't understand what I meant. Instead, he simply repeated my sentence the right way and went on talking. It took me a while to notice what he was doing.",
+        "I've been back in Leeds for two years now. I still make mistakes, and my accent makes people smile. But I ring Rui every Thursday, and last month he told me that I had finally stopped talking like a textbook."
+      ],
+      "fragen": [
+        {
+          "frage": "Warum wurde in der Schule kaum gesprochen?",
+          "optionen": [
+            "aus Angst vor Fehlern",
+            "weil die Klasse zu groß war",
+            "weil der Unterricht langweilig war"
+          ],
+          "richtig": 0
+        },
+        {
+          "frage": "Wie kam es zur Bekanntschaft mit Rui?",
+          "optionen": [
+            "Er gab einen Sprachkurs.",
+            "Er hatte sich ausgesperrt.",
+            "Er arbeitete in derselben Firma."
+          ],
+          "richtig": 1
+        },
+        {
+          "frage": "Wie ging Rui meistens mit Fehlern um?",
+          "optionen": [
+            "Er erklärte die Regel.",
+            "Er sprach danach Englisch.",
+            "Er wiederholte den Satz richtig."
+          ],
+          "richtig": 2
+        },
+        {
+          "frage": "Wie halten die beiden heute Kontakt?",
+          "optionen": [
+            "Rui kommt jedes Jahr nach Leeds.",
+            "Sie telefonieren jede Woche.",
+            "Sie schreiben sich Briefe."
+          ],
+          "richtig": 1
+        }
+      ]
+    },
+    "schreiben": [
+      {
+        "de": "Ich freue mich darauf, dich zu sehen.",
+        "satz": "I'm looking forward ___ you.",
+        "loesungen": [
+          "to seeing",
+          "to meeting"
+        ],
+        "kann": "nach look forward to die richtige Form setzen"
+      },
+      {
+        "de": "Als wir ankamen, war der Zug schon abgefahren.",
+        "satz": "When we arrived, the train ___.",
+        "loesungen": [
+          "had already left",
+          "had left already",
+          "had already gone",
+          "had already departed"
+        ],
+        "kann": "sagen, was vorher schon geschehen war"
+      },
+      {
+        "de": "Früher habe ich geraucht.",
+        "satz": "I ___ smoke.",
+        "loesungen": [
+          "used to"
+        ],
+        "kann": "über frühere Gewohnheiten sprechen"
+      },
+      {
+        "de": "Das Auto wird gerade repariert.",
+        "satz": "The car ___ at the moment.",
+        "loesungen": [
+          "is being repaired",
+          "'s being repaired",
+          "is being fixed",
+          "'s being fixed"
+        ],
+        "kann": "das Passiv benutzen"
+      }
+    ]
+  }
+]

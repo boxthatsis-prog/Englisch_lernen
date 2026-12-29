@@ -5,6 +5,7 @@ export const Mehr = () => (
   <div className="seite">
     <Kopf titel="Mehr" />
     <ul className="menue">
+      <li><a href="#/standtest"><Symbol name="suche" /><span><strong>Standtest</strong><small>Auf welchem Stand bist du?</small></span><Symbol name="weiter" /></a></li>
       <li><a href="#/fortschritt"><Symbol name="fortschritt" /><span><strong>Fortschritt</strong><small>Was du schon kannst und wie viel du gelernt hast</small></span><Symbol name="weiter" /></a></li>
       <li><a href="#/ueben/wortschatz"><Symbol name="buch" /><span><strong>Wortschatz</strong><small>Alle gelernten und eigenen Wörter</small></span><Symbol name="weiter" /></a></li>
       <li><a href="#/ueben/fehler"><Symbol name="fehler" /><span><strong>Fehlerheft</strong><small>Deine letzten Fehler mit Erklärung</small></span><Symbol name="weiter" /></a></li>

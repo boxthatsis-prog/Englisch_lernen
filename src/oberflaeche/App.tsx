@@ -13,6 +13,7 @@ import { Start } from './seiten/Start.tsx';
 import { LektionSeite, SchrittSeite } from './seiten/Lektion.tsx';
 import { Ueben } from './seiten/Ueben.tsx';
 import { Mehr } from './seiten/Mehr.tsx';
+import { StandtestSeite } from './seiten/Standtest.tsx';
 
 const spaeter = <P extends object>(holen: () => Promise<ComponentType<P>>) => lazy(() => holen().then((x) => ({ default: x })));
 const Lehrer = spaeter(() => import('./seiten/Lehrer.tsx').then((m) => m.Lehrer));
@@ -33,7 +34,7 @@ export function useWeg(): string[] {
 const HAUPT: { id: string; name: string; symbol: SymbolName }[] = [
   { id: 'heute', name: 'Heute', symbol: 'heute' }, { id: 'kurs', name: 'Kurs', symbol: 'kurs' }, { id: 'ueben', name: 'Üben', symbol: 'ueben' }, { id: 'lehrer', name: 'Lehrer', symbol: 'lehrer' },
 ];
-const NEBEN: typeof HAUPT = [{ id: 'fortschritt', name: 'Fortschritt', symbol: 'fortschritt' }, { id: 'einstellungen', name: 'Einstellungen', symbol: 'zahnrad' }];
+const NEBEN: typeof HAUPT = [{ id: 'standtest', name: 'Standtest', symbol: 'suche' }, { id: 'fortschritt', name: 'Fortschritt', symbol: 'fortschritt' }, { id: 'einstellungen', name: 'Einstellungen', symbol: 'zahnrad' }];
 
 export function App() {
   const bereit = useApp((a) => a.bereit);
@@ -51,7 +52,7 @@ export function App() {
 
   const [seite = 'heute', zwei = '', drei = ''] = w;
   // Beim Üben stört die Navigation nur.
-  const still = (seite === 'lektion' && !!drei) || (seite === 'ueben' && !!zwei && !['wortschatz', 'fehler'].includes(zwei));
+  const still = (seite === 'lektion' && !!drei) || (seite === 'ueben' && !!zwei && !['wortschatz', 'fehler'].includes(zwei)) || (seite === 'standtest' && zwei === 'los');
   const offen = faellige(Object.values(stand.karten).map((karte) => ({ karte }))).length;
   const unter = seite === 'lektion' ? 'kurs' : seite;
   const punkt = (p: (typeof HAUPT)[number]) => (
@@ -62,7 +63,7 @@ export function App() {
       <nav className="leiste" aria-label="Bereiche">
         <p className="wortmarke">Englisch<br />Werkstatt</p>
         {HAUPT.map(punkt)}
-        <a className="nur-schmal" href="#/mehr" aria-current={['mehr', 'fortschritt', 'einstellungen'].includes(seite) ? 'page' : undefined}><Symbol name="mehr" /><span>Mehr</span></a>
+        <a className="nur-schmal" href="#/mehr" aria-current={['mehr', 'standtest', 'fortschritt', 'einstellungen'].includes(seite) ? 'page' : undefined}><Symbol name="mehr" /><span>Mehr</span></a>
         <div className="nur-breit abstand">{NEBEN.map(punkt)}</div>
       </nav>
       <main>
@@ -71,6 +72,7 @@ export function App() {
             : seite === 'lektion' && gibtEs(zwei) ? (drei ? <SchrittSeite key={w.join('/')} id={zwei} schritt={drei} /> : <LektionSeite key={zwei} id={zwei} />)
             : seite === 'ueben' ? <Ueben key={w.join('/')} was={zwei} />
             : seite === 'lehrer' ? <Lehrer reiter={zwei} />
+            : seite === 'standtest' ? <StandtestSeite was={zwei} />
             : seite === 'fortschritt' ? <Fortschritt />
             : seite === 'einstellungen' ? <Einstellungen abschnitt={zwei} />
             : seite === 'mehr' ? <Mehr />

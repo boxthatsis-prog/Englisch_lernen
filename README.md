@@ -12,7 +12,7 @@ Englisch lernen von null bis Business English, am PC und am Handy. 60 Lektionen 
 
 ## So lernst du
 
-Beim ersten Start sucht ein kurzer Test die passende Lektion. Wer mag, beginnt ganz vorn. Jede Lektion hat acht Schritte: Wörter, Dialog, Grammatik, Lesen, Aussprache, Sprechen, Schreiben und Abschlusstest. Unter „Heute“ steht immer der nächste sinnvolle Schritt.
+Der Standtest zeigt für Grammatik, Hören, Lesen und Schreiben, auf welcher Stufe du stehst, und schlägt die passende Lektion vor. Er läuft beim ersten Start oder jederzeit unter „Standtest“ und vergleicht mit früheren Ergebnissen. Wer mag, beginnt ganz vorn. Jede Lektion hat acht Schritte: Wörter, Dialog, Grammatik, Lesen, Aussprache, Sprechen, Schreiben und Abschlusstest. Unter „Heute“ steht immer der nächste sinnvolle Schritt.
 
 - **Verstehen:** Alle Wörter, Sätze und Dialoge sind vertont, britisch und amerikanisch.
 - **Sprechen:** Satz nachsprechen, die App markiert unklare Wörter. In Rollenspielen redest du mit der KI.

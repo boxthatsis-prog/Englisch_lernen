@@ -1,12 +1,12 @@
 import { useEffect, useRef, useState } from 'react';
-import { antworten, beginnen, empfehlung, type Einstufung } from '../../kern/einstufung.ts';
-import { STUFEN, type EinstufungsFrage, type StufeId } from '../../kern/inhalt.ts';
-import { STUFEN_NAMEN, stufeVon } from '../../kern/kurs.ts';
-import { einstufungHolen, PLAN } from '../inhalte.ts';
-import { gehe, Knopf, Laden, linie, Marke, useLaden } from '../teile/teile.tsx';
-import { fehlerMelden, standAendern, useStand } from '../zustand.ts';
+import { STUFEN } from '../../kern/inhalt.ts';
+import { STUFEN_NAMEN } from '../../kern/kurs.ts';
+import type { Standtest } from '../../kern/stand.ts';
+import { gehe, Knopf, linie, Marke } from '../teile/teile.tsx';
+import { standAendern, useStand } from '../zustand.ts';
+import { einstiegText, Ergebnis, Standtestlauf } from './Standtest.tsx';
 
-/* Erster Start: Ziel und Zeit, dann Einstufung oder eigener Startpunkt */
+/* Erster Start: Ziel und Zeit, dann Standtest oder eigener Startpunkt */
 
 const ZIELE = ['Beruf', 'Reisen', 'Filme und Serien', 'Familie und Freunde', 'Prüfung', 'Einfach so'];
 export function Start({ nochmal }: { nochmal: boolean }) {
@@ -16,16 +16,16 @@ export function Start({ nochmal }: { nochmal: boolean }) {
   const [ziele, setZiele] = useState<string[]>([]);
   const [beruf, setBeruf] = useState(profil.beruf);
   const [minuten, setMinuten] = useState(profil.minuten);
-  const [vorschlag, setVorschlag] = useState('');
+  const [test, setTest] = useState<Standtest | null>(null);
   const kopf = useRef<HTMLHeadingElement>(null);
   useEffect(() => void kopf.current?.focus(), [seite]);
-  const los = (start: string, eingestuft = 0) => {
-    standAendern((s) => ({ ...s, profil: { ...s.profil, name: name.trim(), ziel: ziele.join(', ') || s.profil.ziel, beruf: beruf.trim(), minuten, start, eingestuft: eingestuft || s.profil.eingestuft, geaendert: Date.now() } }));
+  const los = (start: string) => {
+    standAendern((s) => ({ ...s, profil: { ...s.profil, name: name.trim(), ziel: ziele.join(', ') || s.profil.ziel, beruf: beruf.trim(), minuten, start, eingestuft: Date.now(), geaendert: Date.now() } }));
     gehe('heute');
   };
   const h = (t: string) => <h1 ref={kopf} tabIndex={-1}>{t}</h1>;
   return (
-    <main className="start" style={linie(vorschlag || 'a1')}>
+    <main className="start" style={linie(test?.einstieg ?? 'a1')}>
       {seite === 'hallo' && (
         <>
           <div className="netz" aria-hidden="true">{STUFEN.map((s) => <i key={s} style={linie(s)} />)}</div>
@@ -50,23 +50,24 @@ export function Start({ nochmal }: { nochmal: boolean }) {
       {seite === 'wo' && (
         <>
           {h('Wo steigst du ein?')}
-          <p className="gross-text">Kennst du die Grundlagen schon ein wenig? Dann findet die Einstufung die passende Haltestelle.</p>
+          <p className="gross-text">Kennst du die Grundlagen schon ein wenig? Dann zeigt dir der Standtest, wo du stehst und welche Lektion passt.</p>
           <div className="wahlkarten">
-            <button type="button" onClick={() => setSeite('test')}><strong>Einstufung machen</strong><span>Höchstens 40 kurze Fragen. Schluss ist, sobald dein Niveau feststeht. Raten ist nicht nötig.</span></button>
-            <button type="button" onClick={() => los('a1-01')}><strong>Ganz von vorn</strong><span>Mit A1, Lektion 1. Tests lassen sich vorziehen, wenn dir etwas zu leicht ist.</span></button>
+            <button type="button" onClick={() => setSeite('test')}><strong>Standtest machen</strong><span>Grammatik, Hören, Lesen und Schreiben, meist 15 bis 50 Antworten. Schluss ist, sobald deine Grenze gefunden ist.</span></button>
+            <button type="button" onClick={() => los('a1-01')}><strong>Ganz von vorn</strong><span>Mit A1, Lektion 1. Den Standtest kannst du jederzeit nachholen.</span></button>
             <button type="button" onClick={() => setSeite('selbst')}><strong>Selbst auswählen</strong><span>Du kennst dein Niveau schon.</span></button>
           </div>
           {nochmal && <Knopf art="text" onClick={() => gehe('heute')}>Abbrechen</Knopf>}
         </>
       )}
-      {seite === 'test' && <Test fertig={(l) => (setVorschlag(l), setSeite('fertig'))} />}
-      {seite === 'fertig' && (
+      {seite === 'test' && <Standtestlauf fertig={(t) => (setTest(t), setSeite('fertig'))} zu={() => setSeite('wo')} />}
+      {seite === 'fertig' && test && (
         <>
-          <Marke stufe={stufeVon(vorschlag)} />
-          {h(`Dein Einstieg: ${STUFEN_NAMEN[stufeVon(vorschlag)].kurz}, Lektion ${Number(vorschlag.slice(3))}`)}
-          <p className="gross-text">„{PLAN.lektionen.find((l) => l.id === vorschlag)?.titel}“: {PLAN.lektionen.find((l) => l.id === vorschlag)?.thema}.</p>
-          <p>Das ist ein Vorschlag aus wenigen Fragen, kein geprüftes Zeugnis. Alle anderen Lektionen stehen dir trotzdem offen, und du kannst jederzeit wechseln.</p>
-          <div className="reihe"><Knopf art="haupt" onClick={() => los(vorschlag, Date.now())}>Hier einsteigen</Knopf><Knopf onClick={() => setSeite('selbst')}>Andere Lektion wählen</Knopf></div>
+          {h('Geschafft!')}
+          <Ergebnis t={test} />
+          <h2>Dein Einstieg</h2>
+          <p className="gross-text">{einstiegText(test.einstieg)}</p>
+          <p>Alle anderen Lektionen stehen dir trotzdem offen, und du kannst jederzeit wechseln.</p>
+          <div className="reihe"><Knopf art="haupt" onClick={() => los(test.einstieg)}>Hier einsteigen</Knopf><Knopf onClick={() => setSeite('selbst')}>Andere Lektion wählen</Knopf></div>
         </>
       )}
       {seite === 'selbst' && (
@@ -77,32 +78,5 @@ export function Start({ nochmal }: { nochmal: boolean }) {
         </>
       )}
     </main>
-  );
-}
-
-function Test({ fertig }: { fertig: (lektion: string) => void }) {
-  const { da: fragen, fehler } = useLaden('einstufung', einstufungHolen);
-  const [e, setE] = useState<Einstufung | null>(null);
-  const [zahl, setZahl] = useState(0);
-  useEffect(() => {
-    if (fragen && !e) setE(beginnen(fragen));
-    if (fehler) fehlerMelden(new Error(fehler));
-  }, [fragen, fehler]);
-  if (!e || !fragen) return <Laden />;
-  const f: EinstufungsFrage | undefined = e.offen[0];
-  if (!f) return null;
-  const weiter = (war: boolean) => {
-    const n = antworten(e, war, fragen as Record<StufeId, EinstufungsFrage[]>);
-    setZahl(zahl + 1);
-    if (n.fertig) fertig(empfehlung(n));
-    else setE(n);
-  };
-  return (
-    <div style={linie(e.stufe)}>
-      <p className="klein">Frage {zahl + 1} · Bereich {STUFEN_NAMEN[e.stufe].kurz}</p>
-      <h1 className="frage" lang="en">{f.frage}</h1>
-      <div className="optionen" lang="en">{f.optionen.map((o, i) => <button key={`${zahl}${i}`} type="button" className="option" onClick={() => weiter(i === f.richtig)}><span>{o}</span></button>)}</div>
-      <Knopf art="text" onClick={() => weiter(false)}>Weiß ich nicht</Knopf>
-    </div>
   );
 }

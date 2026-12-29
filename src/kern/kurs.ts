@@ -15,7 +15,8 @@ export const stufeVon = (lektion: string): StufeId => lektion.slice(0, 2) as Stu
 export function aktuelleLektion(s: Stand): string {
   const ab = Math.max(0, LEKTIONEN.indexOf(s.profil.start));
   // Zuletzt bearbeitete, noch offene Lektion hat Vorrang: Wer springt, will dort weitermachen.
-  const zuletzt = Object.entries(s.schritte).map(([k, v]) => ({ l: k.split('/')[0]!, zeit: v.zeit })).sort((a, b) => b.zeit - a.zeit)[0]?.l;
+  // Ein danach neu gewählter Einstieg geht aber vor.
+  const zuletzt = Object.entries(s.schritte).filter(([, v]) => v.zeit > s.profil.eingestuft).map(([k, v]) => ({ l: k.split('/')[0]!, zeit: v.zeit })).sort((a, b) => b.zeit - a.zeit)[0]?.l;
   if (zuletzt && !lektionFertig(s, zuletzt)) return zuletzt;
   const nach = zuletzt ? LEKTIONEN.indexOf(zuletzt) : ab;
   return LEKTIONEN.slice(Math.max(ab, nach)).find((l) => !lektionFertig(s, l)) ?? LEKTIONEN.slice(ab).find((l) => !lektionFertig(s, l)) ?? LEKTIONEN.find((l) => !lektionFertig(s, l)) ?? LEKTIONEN.at(-1)!;

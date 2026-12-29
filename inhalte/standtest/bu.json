@@ -1,0 +1,341 @@
+[
+  {
+    "hoeren": {
+      "titel": "Besprechung",
+      "zeilen": [
+        {
+          "wer": "priya",
+          "en": "Right, let's get started. The only item on the agenda is the delivery contract with Halden. Jack, could you bring us up to date?"
+        },
+        {
+          "wer": "jack",
+          "en": "Sure. They've offered us a six per cent discount, provided that we commit to three years. Our target was eight."
+        },
+        {
+          "wer": "priya",
+          "en": "What's our leverage?"
+        },
+        {
+          "wer": "jack",
+          "en": "Volume, mainly. We're their second-largest customer. On the other hand, two of their competitors have just raised their prices, so I wouldn't push too hard."
+        },
+        {
+          "wer": "priya",
+          "en": "And if we settled for two years?"
+        },
+        {
+          "wer": "jack",
+          "en": "They'd go down to four per cent. Personally, I'd accept the three years but insist on a break clause after eighteen months."
+        },
+        {
+          "wer": "priya",
+          "en": "That sounds reasonable. Let's put that forward. Could you draft the email by Wednesday? And please copy in the legal team."
+        }
+      ],
+      "fragen": [
+        {
+          "frage": "Unter welcher Bedingung gibt es sechs Prozent Rabatt?",
+          "optionen": [
+            "bei drei Jahren Laufzeit",
+            "bei Vorauszahlung",
+            "bei größeren Mengen"
+          ],
+          "richtig": 0
+        },
+        {
+          "frage": "Warum rät Jack, nicht zu viel Druck zu machen?",
+          "optionen": [
+            "Die Firma ist für Halden ein kleiner Kunde.",
+            "Halden ist der einzige Anbieter.",
+            "Andere Anbieter sind gerade teurer geworden."
+          ],
+          "richtig": 2
+        },
+        {
+          "frage": "Worauf will Jack bestehen?",
+          "optionen": [
+            "auf acht Prozent Rabatt",
+            "auf kostenloser Lieferung",
+            "auf einer Ausstiegsmöglichkeit nach 18 Monaten"
+          ],
+          "richtig": 2
+        },
+        {
+          "frage": "Was soll bis Mittwoch passieren?",
+          "optionen": [
+            "Der Vertrag wird unterschrieben.",
+            "Eine E-Mail wird entworfen.",
+            "Andere Angebote werden eingeholt."
+          ],
+          "richtig": 1
+        }
+      ]
+    },
+    "lesen": {
+      "titel": "Invoice 4471",
+      "art": "Geschäftliche E-Mail",
+      "absaetze": [
+        "Dear Ms Ortega, Thank you for your email of 3 June regarding invoice 4471. Having looked into the matter, I can confirm that you were charged for 240 units although only 204 were delivered. We apologise for this oversight on our part.",
+        "A credit note for the difference is attached. As the invoice has not been settled yet, please simply deduct this amount when you pay. The payment deadline has been extended to 30 June.",
+        "As for the missing 36 units, our warehouse is currently out of stock. We expect to dispatch them in the week commencing 16 June, and they will be invoiced separately. Should this be too late for you, we would be happy to offer model B at the same price, which is available immediately.",
+        "I would be grateful if you could let me know by Friday which option you prefer. Kind regards, Daniel Reeve, Accounts"
+      ],
+      "fragen": [
+        {
+          "frage": "Was war an der Rechnung falsch?",
+          "optionen": [
+            "Sie wurde doppelt verschickt.",
+            "Es wurden zu viele Stück berechnet.",
+            "Der Stückpreis war zu hoch."
+          ],
+          "richtig": 1
+        },
+        {
+          "frage": "Was soll Ms Ortega mit der Gutschrift tun?",
+          "optionen": [
+            "auf eine Überweisung warten",
+            "sie unterschrieben zurückschicken",
+            "den Betrag bei der Zahlung abziehen"
+          ],
+          "richtig": 2
+        },
+        {
+          "frage": "Warum fehlen 36 Stück?",
+          "optionen": [
+            "Sie sind nicht auf Lager.",
+            "Sie wurden beschädigt.",
+            "Sie gingen auf dem Transport verloren."
+          ],
+          "richtig": 0
+        },
+        {
+          "frage": "Was erwartet Mr Reeve bis Freitag?",
+          "optionen": [
+            "dass die Rechnung bezahlt ist",
+            "eine Bestätigung der Lieferung",
+            "ob sie wartet oder Modell B nimmt"
+          ],
+          "richtig": 2
+        }
+      ]
+    },
+    "schreiben": [
+      {
+        "de": "Im Anhang finden Sie unser Angebot.",
+        "satz": "Please ___ our offer.",
+        "loesungen": [
+          "find attached",
+          "find enclosed"
+        ],
+        "kann": "auf Anhänge hinweisen"
+      },
+      {
+        "de": "Ich schreibe Ihnen bezüglich Ihrer Bestellung.",
+        "satz": "I am writing ___ your order.",
+        "loesungen": [
+          "regarding",
+          "with regard to",
+          "concerning",
+          "about",
+          "with reference to",
+          "in reference to",
+          "in regard to",
+          "in connection with"
+        ],
+        "kann": "den Grund eines Schreibens nennen"
+      },
+      {
+        "de": "Könnten wir den Termin auf Montag verschieben?",
+        "satz": "Could we ___ the meeting to Monday?",
+        "loesungen": [
+          "move",
+          "postpone",
+          "reschedule",
+          "shift",
+          "change",
+          "push back",
+          "put off"
+        ],
+        "kann": "Termine verschieben"
+      },
+      {
+        "de": "Wir müssen die Frist einhalten.",
+        "satz": "We need to ___ the deadline.",
+        "loesungen": [
+          "meet",
+          "keep to",
+          "stick to",
+          "keep",
+          "observe"
+        ],
+        "kann": "über Fristen sprechen"
+      }
+    ]
+  },
+  {
+    "hoeren": {
+      "titel": "Rückfrage zum Angebot",
+      "zeilen": [
+        {
+          "wer": "mia",
+          "en": "Good afternoon, this is Mia Brandt from Northline. I'm calling about the quote you sent us on Monday."
+        },
+        {
+          "wer": "mann",
+          "en": "Yes, of course. Is there anything you'd like to go through?"
+        },
+        {
+          "wer": "mia",
+          "en": "Two things, actually. The price per unit is fine, but the quote doesn't mention installation. Is that included?"
+        },
+        {
+          "wer": "mann",
+          "en": "I'm afraid not. Installation is charged separately, at a flat rate of nine hundred pounds."
+        },
+        {
+          "wer": "mia",
+          "en": "I see. That takes us slightly over budget. Would you be able to waive the fee if we placed the order before the end of the month?"
+        },
+        {
+          "wer": "mann",
+          "en": "I can't promise that without checking with my manager, but I could certainly halve it."
+        },
+        {
+          "wer": "mia",
+          "en": "That would help. My second point is the warranty. Twelve months is rather short for equipment like this."
+        },
+        {
+          "wer": "mann",
+          "en": "We can extend it to three years free of charge. I'll send you a revised quote by tomorrow noon."
+        }
+      ],
+      "fragen": [
+        {
+          "frage": "Was stand nicht im Angebot?",
+          "optionen": [
+            "die Dauer der Garantie",
+            "die Kosten der Montage",
+            "der Stückpreis"
+          ],
+          "richtig": 1
+        },
+        {
+          "frage": "Was sagt der Mann bei der Gebühr sofort zu?",
+          "optionen": [
+            "gar nichts",
+            "sie ganz zu streichen",
+            "sie zu halbieren"
+          ],
+          "richtig": 2
+        },
+        {
+          "frage": "Was wird mit der Garantie?",
+          "optionen": [
+            "Sie wird gegen Aufpreis verlängert.",
+            "Sie wird kostenlos auf drei Jahre verlängert.",
+            "Sie bleibt bei zwölf Monaten."
+          ],
+          "richtig": 1
+        },
+        {
+          "frage": "Was passiert bis morgen Mittag?",
+          "optionen": [
+            "Mia bekommt ein neues Angebot.",
+            "Der Vorgesetzte ruft Mia an.",
+            "Mia gibt die Bestellung auf."
+          ],
+          "richtig": 0
+        }
+      ]
+    },
+    "lesen": {
+      "titel": "Executive summary",
+      "art": "Quartalsbericht",
+      "absaetze": [
+        "Sales in the second quarter rose by 4 per cent compared with the previous year. This figure, however, masks two opposing trends. While online sales grew by almost a fifth, revenue in our stores fell for the third quarter in a row.",
+        "The decline is largely due to two factors. First, three stores were closed for several weeks during building work. Second, customers increasingly try products in the shop and then order them from a competitor on the way home. Staff shortages, which were blamed in last year's report, no longer play a significant role.",
+        "We therefore recommend that the company refrain from opening new stores this year. Instead, the existing ones should be turned into service points where online orders can be collected and faulty products repaired. The cost is estimated at £1.2 million and should be recovered within two years.",
+        "The board is asked to approve a trial in two locations by the end of September. A decision on the remaining stores would then be based on the results."
+      ],
+      "fragen": [
+        {
+          "frage": "Was verdeckt das Plus von vier Prozent?",
+          "optionen": [
+            "dass die Preise gestiegen sind",
+            "dass der Onlinehandel schrumpft",
+            "dass die Läden weniger einnehmen"
+          ],
+          "richtig": 2
+        },
+        {
+          "frage": "Was spielt laut Bericht kaum noch eine Rolle?",
+          "optionen": [
+            "die Konkurrenz",
+            "der Mangel an Personal",
+            "die Bauarbeiten"
+          ],
+          "richtig": 1
+        },
+        {
+          "frage": "Was wird empfohlen?",
+          "optionen": [
+            "die vorhandenen Läden umzuwandeln",
+            "alle Läden zu schließen",
+            "weitere Läden zu eröffnen"
+          ],
+          "richtig": 0
+        },
+        {
+          "frage": "Was soll der Vorstand genehmigen?",
+          "optionen": [
+            "einen neuen Bericht",
+            "einen Versuch an zwei Standorten",
+            "den Umbau aller Läden"
+          ],
+          "richtig": 1
+        }
+      ]
+    },
+    "schreiben": [
+      {
+        "de": "Ich freue mich darauf, von Ihnen zu hören.",
+        "satz": "I look forward to ___ you.",
+        "loesungen": [
+          "hearing from"
+        ],
+        "kann": "Geschäftsbriefe abschließen"
+      },
+      {
+        "de": "Der Umsatz ist um 5 Prozent gestiegen.",
+        "satz": "Sales have risen ___ 5 per cent.",
+        "loesungen": [
+          "by"
+        ],
+        "kann": "Zahlen und Entwicklungen beschreiben"
+      },
+      {
+        "de": "Wir würden den Preis senken, sofern Sie mehr bestellen.",
+        "satz": "We would lower the price, ___ you order more.",
+        "loesungen": [
+          "provided that",
+          "provided",
+          "providing that",
+          "providing",
+          "as long as",
+          "so long as",
+          "on condition that",
+          "if"
+        ],
+        "kann": "Bedingungen in Verhandlungen nennen"
+      },
+      {
+        "de": "Vielen Dank, dass Sie sich die Zeit genommen haben.",
+        "satz": "Thank you for ___ the time.",
+        "loesungen": [
+          "taking"
+        ],
+        "kann": "sich förmlich bedanken"
+      }
+    ]
+  }
+]

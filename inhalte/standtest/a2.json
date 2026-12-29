@@ -1,0 +1,295 @@
+[
+  {
+    "hoeren": {
+      "titel": "Nach dem Urlaub",
+      "zeilen": [
+        {
+          "wer": "tom",
+          "en": "How was your holiday, Priya?"
+        },
+        {
+          "wer": "priya",
+          "en": "Lovely, but it started badly. Our flight was four hours late, and when we arrived, our suitcases weren't there."
+        },
+        {
+          "wer": "tom",
+          "en": "Oh no! Did you get them back?"
+        },
+        {
+          "wer": "priya",
+          "en": "Yes, two days later. Luckily, I had my swimsuit in my hand luggage. The hotel was cheaper than last year's, and the food was much better."
+        },
+        {
+          "wer": "tom",
+          "en": "Are you going to go back?"
+        },
+        {
+          "wer": "priya",
+          "en": "Not next year. We're going to visit my aunt in Canada."
+        }
+      ],
+      "fragen": [
+        {
+          "frage": "Was ging am Anfang schief?",
+          "optionen": [
+            "Priya wurde krank.",
+            "Das Flugzeug hatte Verspätung.",
+            "Das Hotel war voll."
+          ],
+          "richtig": 1
+        },
+        {
+          "frage": "Wann kamen die Koffer?",
+          "optionen": [
+            "nach zwei Tagen",
+            "gar nicht",
+            "nach vier Stunden"
+          ],
+          "richtig": 0
+        },
+        {
+          "frage": "Wie war das Hotel im Vergleich zum letzten Jahr?",
+          "optionen": [
+            "teurer, und das Essen war besser",
+            "billiger, aber das Essen war schlechter",
+            "billiger, und das Essen war besser"
+          ],
+          "richtig": 2
+        },
+        {
+          "frage": "Was hat Priya nächstes Jahr vor?",
+          "optionen": [
+            "zu Hause bleiben",
+            "in dasselbe Hotel fahren",
+            "ihre Tante besuchen"
+          ],
+          "richtig": 2
+        }
+      ]
+    },
+    "lesen": {
+      "titel": "Welcome to Northside Gym",
+      "art": "Hinweise für neue Mitglieder",
+      "absaetze": [
+        "You have to wear clean sports shoes inside. You don't have to bring a lock: you can get one at the front desk for free.",
+        "You mustn't use the machines before your first training session. Our team will show you how they work. The session takes about an hour, and you can book it online or by phone.",
+        "We're usually open until ten, but the gym will close at six on Friday because we're going to paint the changing rooms. If you want to end your membership, you have to tell us a month before."
+      ],
+      "fragen": [
+        {
+          "frage": "Was bekommt man am Empfang umsonst?",
+          "optionen": [
+            "Sportschuhe",
+            "ein Schloss",
+            "ein Handtuch"
+          ],
+          "richtig": 1
+        },
+        {
+          "frage": "Was ist vor der ersten Trainingsstunde verboten?",
+          "optionen": [
+            "die Umkleiden zu betreten",
+            "online zu buchen",
+            "die Geräte zu benutzen"
+          ],
+          "richtig": 2
+        },
+        {
+          "frage": "Warum schließt das Studio am Freitag früher?",
+          "optionen": [
+            "Neue Geräte werden geliefert.",
+            "Das Team hat frei.",
+            "Die Umkleiden werden gestrichen."
+          ],
+          "richtig": 2
+        },
+        {
+          "frage": "Was gilt, wenn man aufhören will?",
+          "optionen": [
+            "Man sagt einen Monat vorher Bescheid.",
+            "Man kann jederzeit online kündigen.",
+            "Man muss mindestens ein Jahr bleiben."
+          ],
+          "richtig": 0
+        }
+      ]
+    },
+    "schreiben": [
+      {
+        "de": "Dieses Buch ist interessanter als der Film.",
+        "satz": "This book is ___ the film.",
+        "loesungen": [
+          "more interesting than"
+        ],
+        "kann": "vergleichen"
+      },
+      {
+        "de": "Du musst nicht warten.",
+        "satz": "You ___ wait.",
+        "loesungen": [
+          "don't have to",
+          "do not have to",
+          "don't need to",
+          "do not need to",
+          "needn't",
+          "need not"
+        ],
+        "kann": "sagen, was man nicht tun muss"
+      },
+      {
+        "de": "Warst du schon einmal in Schottland?",
+        "satz": "___ to Scotland?",
+        "loesungen": [
+          "Have you ever been",
+          "Have you been",
+          "Have you already been"
+        ],
+        "kann": "nach Erfahrungen fragen"
+      },
+      {
+        "de": "Wenn es regnet, bleiben wir zu Hause.",
+        "satz": "If it ___, we'll stay at home.",
+        "loesungen": [
+          "rains",
+          "is raining"
+        ],
+        "kann": "Bedingungen mit if sagen"
+      }
+    ]
+  },
+  {
+    "hoeren": {
+      "titel": "Nachricht auf dem Anrufbeantworter",
+      "zeilen": [
+        {
+          "wer": "mann",
+          "en": "Hello, this is a message for Mrs Carter. It's about your washing machine. I wanted to come tomorrow morning, but my van has broken down, so I can't come before Thursday. I'll be at your house between two and four in the afternoon. Could you please move the boxes in front of the machine? And don't use it until then, because water could run onto the floor. If Thursday isn't a good day for you, please call my office, not my mobile. Thank you!"
+        }
+      ],
+      "fragen": [
+        {
+          "frage": "Worum geht es?",
+          "optionen": [
+            "um eine Reparatur",
+            "um einen Arzttermin",
+            "um einen Umzug"
+          ],
+          "richtig": 0
+        },
+        {
+          "frage": "Warum kommt der Mann nicht morgen?",
+          "optionen": [
+            "Ihm fehlt ein Teil.",
+            "Er ist krank.",
+            "Sein Lieferwagen ist kaputt."
+          ],
+          "richtig": 2
+        },
+        {
+          "frage": "Was soll Mrs Carter vorher tun?",
+          "optionen": [
+            "die Maschine noch einmal testen",
+            "die Kisten wegräumen",
+            "den Boden wischen"
+          ],
+          "richtig": 1
+        },
+        {
+          "frage": "Was soll sie tun, wenn der Donnerstag nicht passt?",
+          "optionen": [
+            "eine E-Mail schreiben",
+            "im Büro anrufen",
+            "auf dem Handy anrufen"
+          ],
+          "richtig": 1
+        }
+      ]
+    },
+    "lesen": {
+      "titel": "My first week without a car",
+      "art": "Blog",
+      "absaetze": [
+        "I sold my car last Monday. It was old and the repairs were too expensive. My friends think I'm crazy, because I live in a village.",
+        "The first two days were easy, because a colleague gave me a lift. But on Thursday she was ill, so I had to take the bus at ten past six. I've never been at work so early! I was drinking my second coffee when my boss came in. She was quite surprised.",
+        "On Saturday I bought too much food and had to carry it up the hill. Next time I'll take a smaller bag. I'm going to try it for three months. If it doesn't work, I'll buy a small electric car."
+      ],
+      "fragen": [
+        {
+          "frage": "Warum wurde das Auto verkauft?",
+          "optionen": [
+            "Die Reparaturen waren zu teuer.",
+            "Ein Umzug in die Stadt stand an.",
+            "Eine Kollegin brauchte es."
+          ],
+          "richtig": 0
+        },
+        {
+          "frage": "Wie ging es an den ersten beiden Tagen zur Arbeit?",
+          "optionen": [
+            "mit dem Bus",
+            "im Auto einer Kollegin",
+            "zu Fuß"
+          ],
+          "richtig": 1
+        },
+        {
+          "frage": "Was überraschte die Chefin?",
+          "optionen": [
+            "dass jemand zu spät kam",
+            "dass der Kaffee leer war",
+            "dass schon so früh jemand da war"
+          ],
+          "richtig": 2
+        },
+        {
+          "frage": "Was ist geplant, wenn es ohne Auto nicht klappt?",
+          "optionen": [
+            "in die Stadt ziehen",
+            "das alte Auto zurückkaufen",
+            "ein kleines Elektroauto kaufen"
+          ],
+          "richtig": 2
+        }
+      ]
+    },
+    "schreiben": [
+      {
+        "de": "Er ist so groß wie sein Vater.",
+        "satz": "He is ___ his father.",
+        "loesungen": [
+          "as tall as",
+          "as big as"
+        ],
+        "kann": "vergleichen"
+      },
+      {
+        "de": "Ich las gerade, als du angerufen hast.",
+        "satz": "I ___ when you called.",
+        "loesungen": [
+          "was reading",
+          "was just reading"
+        ],
+        "kann": "sagen, was gerade im Gange war"
+      },
+      {
+        "de": "Das ist die Frau, die hier arbeitet.",
+        "satz": "That's the woman ___ here.",
+        "loesungen": [
+          "who works",
+          "that works",
+          "who is working"
+        ],
+        "kann": "Personen mit who genauer beschreiben"
+      },
+      {
+        "de": "Ich habe ihn noch nicht gesehen.",
+        "satz": "I ___ yet.",
+        "loesungen": [
+          "haven't seen him",
+          "have not seen him"
+        ],
+        "kann": "sagen, was noch nicht geschehen ist"
+      }
+    ]
+  }
+]

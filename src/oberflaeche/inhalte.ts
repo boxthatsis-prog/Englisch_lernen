@@ -1,5 +1,5 @@
 import plan from 'virtual:kursplan';
-import type { Lektion, StufeId, EinstufungsFrage, Wort } from '../kern/inhalt.ts';
+import type { Fassung, Lektion, StufeId, EinstufungsFrage, Wort } from '../kern/inhalt.ts';
 import { LEKTIONEN } from '../kern/kurs.ts';
 import { glatt } from '../kern/antwort.ts';
 import { eigeneListe } from '../kern/lernen.ts';
@@ -10,6 +10,7 @@ import type { Stand } from '../kern/stand.ts';
 export const PLAN = plan;
 const dateien = import.meta.glob<Lektion>('../../inhalte/{a1,a2,b1,b2,bu}/*.json', { import: 'default' });
 const einstufung = import.meta.glob<EinstufungsFrage[]>('../../inhalte/einstufung/*.json', { import: 'default' });
+const standtest = import.meta.glob<Fassung[]>('../../inhalte/standtest/*.json', { import: 'default' });
 const da = new Map<string, Promise<Lektion>>();
 export function lektionHolen(id: string): Promise<Lektion> {
   let l = da.get(id);
@@ -24,6 +25,10 @@ export function lektionHolen(id: string): Promise<Lektion> {
 export const gibtEs = (id: string): boolean => LEKTIONEN.includes(id);
 export async function einstufungHolen(): Promise<Record<StufeId, EinstufungsFrage[]>> {
   return Object.fromEntries(await Promise.all((['a1', 'a2', 'b1', 'b2', 'bu'] as const).map(async (s) => [s, await einstufung[`../../inhalte/einstufung/${s}.json`]!()]))) as Record<StufeId, EinstufungsFrage[]>;
+}
+export async function standtestHolen(): Promise<{ fragen: Record<StufeId, EinstufungsFrage[]>; texte: Record<StufeId, Fassung[]> }> {
+  const texte = Object.fromEntries(await Promise.all((['a1', 'a2', 'b1', 'b2', 'bu'] as const).map(async (s) => [s, await standtest[`../../inhalte/standtest/${s}.json`]!()]))) as Record<StufeId, Fassung[]>;
+  return { fragen: await einstufungHolen(), texte };
 }
 
 /** Wörter, die es gibt: Wer eins davon statt des richtigen schreibt, hat sich nicht vertippt. */
