@@ -89,3 +89,34 @@ test('Ohne KI bleibt der Weg offen', async ({ page: s }) => {
   await s.getByRole('button', { name: 'Rollenspiel beginnen' }).click();
   await expect(s.getByRole('heading', { name: 'Oder ohne KI üben' })).toBeVisible();
 });
+
+test('Modell und Denkaufwand sind an jeder Stelle vor der ersten Anfrage wählbar', async ({ page: s }) => {
+  test.setTimeout(90_000);
+  const anfragen = await kiNachstellen(s, () => 'Gut.');
+  await anfangen(s);
+  await gehe(s, 'lehrer');
+  await kiEinrichten(s);
+  // Jede Stelle bekommt eine andere Wahl, sonst bewiese die zweite nur, dass die erste gespeichert ist.
+  const waehlen = async (modell: string, aufwand: string) => {
+    await s.getByTitle('Modell und Denkaufwand wählen').click();
+    await s.getByRole('combobox', { name: /^Modell/ }).selectOption(modell);
+    await s.getByRole('combobox', { name: /^Denkaufwand/ }).selectOption(aufwand);
+    await s.getByRole('button', { name: 'Fertig' }).click();
+  };
+  const [opus, sonnet, haiku] = ['claude-opus-5-6', 'claude-sonnet-5-6', 'claude-haiku-5-5'];
+  const stellen: [weg: string, modell: string, aufwand: string, los: () => Promise<void>][] = [
+    ['lehrer', opus!, 'max', async () => { await s.getByRole('textbox').last().fill('Wann sagt man since?'); await s.getByRole('button', { name: 'Senden' }).click(); }],
+    ['lehrer/gespraech', sonnet!, 'low', () => s.getByRole('button', { name: 'Smalltalk' }).click()],
+    ['lehrer/text', haiku!, 'high', async () => { await s.getByLabel('Dein Text').fill('I has a cat.'); await s.getByRole('button', { name: 'Prüfen', exact: true }).click(); }],
+    ['lektion/a1-01/schreiben', opus!, 'low', async () => { await s.getByLabel('Dein Text').fill('Hello, my name is Kim.'); await s.getByRole('button', { name: 'Vom Lehrer korrigieren lassen' }).click(); }],
+    ['ueben/ki', sonnet!, 'max', () => s.getByRole('button', { name: 'Übungen schreiben lassen' }).click()],
+  ];
+  for (const [weg, modell, aufwand, los] of stellen) {
+    await gehe(s, weg);
+    await waehlen(modell, aufwand);
+    const vorher = anfragen.length;
+    await los();
+    await expect.poll(() => anfragen.length, { message: weg }).toBeGreaterThan(vorher);
+    expect(anfragen[vorher], weg).toMatchObject({ model: modell, effort: aufwand });
+  }
+});

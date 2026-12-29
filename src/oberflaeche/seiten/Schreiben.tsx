@@ -8,13 +8,14 @@ import { KiTor } from '../teile/KiTor.tsx';
 import { ModellWahl } from '../teile/ModellWahl.tsx';
 import { Knopf, Kopf, Laden } from '../teile/teile.tsx';
 import { Symbol } from '../teile/symbole.tsx';
-import { buchen, fehlerMelden, lesen, standAendern, zeitZaehlen } from '../zustand.ts';
+import { buchen, fehlerMelden, lesen, standAendern, useEinst, zeitZaehlen } from '../zustand.ts';
 import { abschliessen, Danach, type SchrittArt } from './Lektion.tsx';
 
 const zaehlen = (t: string): number => t.trim().split(/\s+/).filter(Boolean).length;
 
 export function SchreibSchritt({ l, id }: SchrittArt) {
   const a = l.schreiben;
+  const { ki } = useEinst();
   const [text, setText] = useState('');
   const [seite, setSeite] = useState<'schreiben' | 'ki' | 'selbst'>('schreiben');
   const uhr = useRef<ReturnType<typeof setTimeout>>(undefined);
@@ -42,6 +43,8 @@ export function SchreibSchritt({ l, id }: SchrittArt) {
         <>
           <textarea className="schreibfeld" lang="en" rows={10} value={text} spellCheck={false} aria-label="Dein Text" placeholder="Start writing here" onChange={(e) => tippen(e.target.value)} />
           <p className="klein zahl">{n} {n === 1 ? 'Wort' : 'Wörter'}, Ziel sind etwa {a.woerter}</p>
+          {/* Vor der Einrichtung steht die Auswahl dort, danach hier: Modell und Denkaufwand gehören vor die erste Anfrage. */}
+          {ki.erlaubt.includes(ki.anbieter) && <div className="reihe"><ModellWahl /></div>}
           <div className="reihe"><Knopf art="haupt" disabled={n < 5} onClick={() => setSeite('ki')}>Vom Lehrer korrigieren lassen</Knopf><Knopf disabled={n < 5} onClick={() => setSeite('selbst')}>Mit Mustertext vergleichen</Knopf></div>
         </>
       ) : seite === 'ki' ? (

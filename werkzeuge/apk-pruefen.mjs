@@ -105,6 +105,23 @@ const plugins = await drin(async () => {
 });
 gut(typeof plugins.hoeren.available === 'boolean', `Spracherkennung und Vorlesen antworten (${JSON.stringify(plugins)}; ob sie wirklich gehen, hängt vom Handy ab)`);
 
+// KI am Handy: Modell und Denkaufwand sind wählbar und bleiben nach einem Neustart.
+await gehe('einstellungen/ki');
+const wahl = `(() => { const f = (n) => [...document.querySelectorAll('label.feld')].find((x) => x.firstChild.textContent === n)?.querySelector('select'); return { modell: f('Modell'), aufwand: f('Denkaufwand') }; })()`;
+const stellen = (name, wert) => bis(`${name} ${wert}`, () => drin((w, n, v) => {
+  const f = (0, eval)(w)[n];
+  if (![...(f?.options ?? [])].some((o) => o.value === v)) return false;
+  Object.getOwnPropertyDescriptor(HTMLSelectElement.prototype, 'value').set.call(f, v);
+  return f.dispatchEvent(new Event('change', { bubbles: true }));
+}, wahl, name, wert));
+await stellen('modell', 'claude-sonnet-5-6');
+await stellen('aufwand', 'high');
+await warte(800);
+const gewaehlt = await drin((w) => { const f = (0, eval)(w); f.modell.scrollIntoView({ block: 'center' }); return `${f.modell.value} ${f.aufwand.value}`; }, wahl);
+gut(gewaehlt === 'claude-sonnet-5-6 high', `Modell und Denkaufwand sind in der App wählbar (${gewaehlt})`);
+await warte(1000);
+bild('8-modell-und-denkaufwand');
+
 // Abgleich im WLAN: Dieser Rechner spielt den PC. Vom Emulator aus heißt er 10.0.2.2.
 const code = neuerCode();
 let gekommen;
@@ -159,6 +176,11 @@ const ab = Date.now();
 await bis('Startseite nach dem Neustart auf dem Schirm', tafelDa);
 console.log(`Auf dem Schirm ${((Date.now() - ab) / 1000).toFixed(1)} s später (der Emulator zeichnet ohne Grafikkarte)`);
 bild('7-neustart');
+const danach = await bis('Wahl nach dem Neustart', () => new Promise((ok) => {
+  ws2.onmessage = (e) => ok(JSON.parse(e.data).result?.result?.value);
+  ws2.send(JSON.stringify({ id: 2, method: 'Runtime.evaluate', params: { expression: `location.hash = '#/einstellungen/ki'; (() => { const f = ${wahl}; return f.modell && f.aufwand ? f.modell.value + ' ' + f.aufwand.value : ''; })()` } }));
+}));
+gut(danach === 'claude-sonnet-5-6 high', `Die Wahl übersteht einen Neustart (${danach})`);
 if (fehler.length) throw new Error(fehler.join('\n'));
 console.log('Android-App in Ordnung.');
 process.exit(0);

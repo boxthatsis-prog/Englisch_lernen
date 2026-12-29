@@ -4,6 +4,7 @@ import { frageWeg, gemerkte } from '../merker.ts';
 import { Gespraech, type GespraechsArt } from '../teile/Gespraech.tsx';
 import { KiTor } from '../teile/KiTor.tsx';
 import { gehe, Knopf, Kopf, Laden, Nurbild } from '../teile/teile.tsx';
+import { ModellWahl } from '../teile/ModellWahl.tsx';
 import { Symbol } from '../teile/symbole.tsx';
 import { Korrigieren } from './Schreiben.tsx';
 
@@ -56,6 +57,7 @@ function Frei() {
     <>
       <h2>Worüber möchtest du sprechen?</h2>
       <p>Der Lehrer spricht auf deinem Niveau, fragt nach und verbessert dich nur bei dem, was wichtig ist.</p>
+      <div className="reihe"><ModellWahl /></div>
       <div className="chips">{THEMEN.map((t) => <button key={t.name} type="button" className="chip" onClick={() => setWas({ art: 'frei', thema: t.text })}>{t.name}</button>)}</div>
       <form className="reihe" onSubmit={(e) => (e.preventDefault(), eigenes.trim() && setWas({ art: 'frei', thema: eigenes.trim() }))}>
         <label className="feld wachsen"><span>Eigenes Thema</span><input value={eigenes} maxLength={300} placeholder="zum Beispiel: Mein neues Projekt vorstellen" onChange={(e) => setEigenes(e.target.value)} /></label>
@@ -73,7 +75,7 @@ function TextPruefen() {
     <>
       <p>Eine E-Mail, eine Nachricht, ein Absatz: Der Lehrer verbessert deinen englischen Text und erklärt dir auf Deutsch, warum.</p>
       <textarea className="schreibfeld" lang="en" rows={8} value={text} maxLength={6000} spellCheck={false} aria-label="Dein Text" placeholder="Paste or write your text here" onChange={(e) => (setText(e.target.value), setAn(0))} />
-      {an === 0 ? <Knopf art="haupt" disabled={text.trim().split(/\s+/).length < 3} onClick={() => setAn(1)}>Prüfen</Knopf> : <Korrigieren key={an} text={text} lektion="text" />}
+      {an === 0 ? <div className="reihe"><ModellWahl /><Knopf art="haupt" disabled={text.trim().split(/\s+/).length < 3} onClick={() => setAn(1)}>Prüfen</Knopf></div> : <Korrigieren key={an} text={text} lektion="text" />}
     </>
   );
 }
